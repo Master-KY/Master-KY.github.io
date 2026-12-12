@@ -1,0 +1,1580 @@
+{
+  "metadata": {
+    "schemaVersion": "1.0.0",
+    "company": {
+      "name": {
+        "zh": "泡泡玛特国际集团有限公司",
+        "en": "Pop Mart International Group Limited"
+      },
+      "ticker": "9992.HK"
+    },
+    "title": {
+      "zh": "管理层承诺兑现度与行为心理学证据底稿",
+      "en": "Management Say-Do and Behavioral Psychology Evidence Workpaper"
+    },
+    "coveragePeriod": {
+      "zh": "承诺覆盖 2023 年至 2024 年；实际结果覆盖截至 2024 年 12 月 31 日止年度及 2024 年上半年。",
+      "en": "Promises cover 2023 and 2024; actual results cover the year ended 31 December 2024 and the first half of 2024."
+    },
+    "researchScope": {
+      "zh": "共纳入 12 项可量化承诺。11 项承诺来自权威媒体对业绩会的一手现场报道，1 项来自公司正式公告；全部实际结果回溯至公司年报、业绩公告或中期业绩公告。心理学部分严格区分公司披露、管理层解释、研究者解释与条件概率演算。",
+      "en": "Twelve quantifiable promises are included. Eleven come from authoritative media's first-hand earnings-call reporting and one from a formal company announcement; every actual result is tied back to an annual report, results announcement, or interim results announcement. The psychology section strictly separates company disclosures, management interpretations, researcher interpretations, and conditional probability calculations."
+    },
+    "nonCausalityNotice": {
+      "zh": "经营数据与心理机制同时出现不等于因果证明。除公司明确披露外，不将盲盒、情绪消费、收集完形或社群分享直接认定为复购、收入或利润增长的唯一原因。",
+      "en": "Co-occurrence of operating data and psychological mechanisms is not proof of causation. Unless explicitly disclosed by the company, blind boxes, emotional consumption, collection completion, or community sharing are not treated as the sole cause of repeat purchases, revenue, or profit growth."
+    }
+  },
+  "currencyAndUnits": {
+    "currency": {
+      "zh": "人民币",
+      "en": "Renminbi"
+    },
+    "moneyUnit": {
+      "zh": "百万元；由人民币千元原始数据除以 1,000 换算。",
+      "en": "RMB millions; source figures in RMB thousands are divided by 1,000."
+    },
+    "percentagePrecision": {
+      "zh": "百分比及百分点均保留 1 位小数；兑现率先使用公司披露的实际百分比，再除以目标阈值。",
+      "en": "Percentages and percentage points are shown to one decimal place; achievement ratios use the company's disclosed actual percentage divided by the target threshold."
+    },
+    "countUnit": {
+      "zh": "门店和机器人商店为年末数量，会员人数为年末累计注册人数。",
+      "en": "Store and roboshop figures are year-end counts; membership figures are cumulative registered members at year-end."
+    }
+  },
+  "statusMethodology": {
+    "statuses": [
+      {
+        "code": "exceeded",
+        "definition": {
+          "zh": "单阈值目标使用“不低于”“至少”“突破”等表述，且实际值严格高于目标阈值。",
+          "en": "The promise uses a single threshold such as 'no less than', 'at least', or 'exceed', and the actual result is strictly above that threshold."
+        }
+      },
+      {
+        "code": "met",
+        "definition": {
+          "zh": "区间目标的实际值落在区间内，或单值目标恰好达到。",
+          "en": "The actual result falls within a targeted range, or exactly meets a single-point target."
+        }
+      },
+      {
+        "code": "missed",
+        "definition": {
+          "zh": "实际值低于承诺目标或目标区间下限。",
+          "en": "The actual result is below the promised target or the lower bound of the target range."
+        }
+      }
+    ],
+    "rangeRule": {
+      "zh": "区间目标只判断是否落入区间，achievementRatioPct 设为 null，避免用区间中点或端点制造虚假的精确度。",
+      "en": "Range targets are assessed only by whether the result falls within the range. achievementRatioPct is null to avoid false precision from using a midpoint or endpoint."
+    },
+    "singleThresholdRatioRule": {
+      "zh": "单阈值目标的 achievementRatioPct = 实际值 ÷ 目标值 × 100。该比率用于衡量相对阈值，不代表收入增速本身，也不代表投资回报率。",
+      "en": "For a single-threshold target, achievementRatioPct = actual value ÷ target value × 100. This measures performance relative to the threshold; it is neither the underlying growth rate nor an investment return."
+    },
+    "evidenceRule": {
+      "zh": "公司公告和年报为 T1；权威媒体记者参加业绩会并直接引述管理层为 T2。T2 不等于公司官方逐字稿。",
+      "en": "Company announcements and annual reports are T1. Direct management quotations from authoritative media attending an earnings call are T2. T2 is not an official company transcript."
+    }
+  },
+  "managementPromises": [
+    {
+      "id": "P2023_01_GROUP_REVENUE_GROWTH",
+      "promiseQuote": {
+        "zh": "公司 2023 年的整体业绩情况比较乐观，预计收入将有 30%–40% 的增长。",
+        "en": "The company's overall performance in 2023 was expected to be relatively optimistic, with revenue growth of 30%–40%."
+      },
+      "promiseDate": "2023-03-29",
+      "promiseEvent": {
+        "zh": "2022 年年度业绩会",
+        "en": "FY2022 annual results briefing"
+      },
+      "executive": {
+        "name": {
+          "zh": "司德",
+          "en": "Si De"
+        },
+        "role": {
+          "zh": "首席运营官",
+          "en": "Chief Operating Officer"
+        }
+      },
+      "targetPeriod": {
+        "zh": "2023 财年",
+        "en": "FY2023"
+      },
+      "targetMetric": {
+        "zh": "集团收入同比增速",
+        "en": "Group revenue year-on-year growth"
+      },
+      "targetValue": {
+        "type": "range",
+        "min": 30.0,
+        "max": 40.0,
+        "unit": "percent"
+      },
+      "actualResult": {
+        "value": 36.5,
+        "unit": "percent",
+        "display": {
+          "zh": "收入由人民币 4,617.3 百万元增至人民币 6,301.0 百万元，同比增长 36.5%。",
+          "en": "Revenue increased from RMB 4,617.3 million to RMB 6,301.0 million, up 36.5% year on year."
+        }
+      },
+      "achievementRatioPct": null,
+      "status": "met",
+      "calculation": {
+        "zh": "（6,301.0 ÷ 4,617.3 − 1）× 100 = 36.5%。",
+        "en": "(6,301.0 ÷ 4,617.3 − 1) × 100 = 36.5%."
+      },
+      "scoringMethod": {
+        "zh": "36.5% 落在 30.0%–40.0% 区间内，判为 met；区间目标不计算兑现率。",
+        "en": "36.5% falls within the 30.0%–40.0% range and is scored met; no achievement ratio is calculated for a range target."
+      },
+      "sourcePromise": {
+        "url": "https://www.cls.cn/detail/1308053",
+        "publicationDate": "2023-03-29",
+        "documentDate": "2023-03-29",
+        "printedPage": null,
+        "pdfPage": null,
+        "locator": {
+          "zh": "财联社 3 月 29 日讯，开头对司德在财报会议上的表述。",
+          "en": "CLS report dated 29 March, opening quotation of Si De at the results briefing."
+        },
+        "sourceType": "authoritative_media_earnings_call_report",
+        "sourceTitle": {
+          "zh": "泡泡玛特 2022 年业绩会相关报道",
+          "en": "Media report on Pop Mart's FY2022 results briefing"
+        }
+      },
+      "sourceActual": {
+        "url": "https://prod-out-res.popmart.com/cms/ANNUAL_REPORT_2023_c2e4bab1ae.pdf",
+        "publicationDate": null,
+        "documentDate": "2023-12-31",
+        "printedPage": 16,
+        "pdfPage": 17,
+        "locator": {
+          "zh": "管理层讨论与分析—财务回顾—销售收入。",
+          "en": "Management Discussion and Analysis—Financial Review—Sales Revenue."
+        },
+        "sourceType": "official_annual_report"
+      },
+      "promiseEvidenceTier": "T2_authoritative_media_no_official_transcript",
+      "verificationNote": {
+        "zh": "承诺引文来自财联社记者业绩会报道，未找到公司官方逐字稿；实际值来自公司官方年报。",
+        "en": "The promise quotation comes from a CLS journalist's earnings-call report; no official company transcript was located. The actual result comes from the company's official annual report."
+      }
+    },
+    {
+      "id": "P2023_02_GROSS_MARGIN_IMPROVEMENT",
+      "promiseQuote": {
+        "zh": "预计 2023 年的毛利率将同比提升 1%–3% 左右。",
+        "en": "Gross profit margin in 2023 was expected to increase by approximately 1–3 percentage points year on year."
+      },
+      "promiseDate": "2023-03-29",
+      "promiseEvent": {
+        "zh": "2022 年年度业绩会",
+        "en": "FY2022 annual results briefing"
+      },
+      "executive": {
+        "name": {
+          "zh": "杨镜冰",
+          "en": "Yang Jingbing"
+        },
+        "role": {
+          "zh": "首席财务官",
+          "en": "Chief Financial Officer"
+        }
+      },
+      "targetPeriod": {
+        "zh": "2023 财年",
+        "en": "FY2023"
+      },
+      "targetMetric": {
+        "zh": "集团毛利率同比提升幅度",
+        "en": "Year-on-year improvement in group gross profit margin"
+      },
+      "targetValue": {
+        "type": "approximate_range",
+        "min": 1.0,
+        "max": 3.0,
+        "unit": "percentage_points"
+      },
+      "actualResult": {
+        "baselineValue": 57.5,
+        "endValue": 61.3,
+        "value": 3.8,
+        "unit": "percentage_points",
+        "display": {
+          "zh": "毛利率由 57.5% 升至 61.3%，提升 3.8 个百分点。",
+          "en": "Gross profit margin rose from 57.5% to 61.3%, an improvement of 3.8 percentage points."
+        }
+      },
+      "achievementRatioPct": 126.7,
+      "status": "exceeded",
+      "calculation": {
+        "zh": "61.3% − 57.5% = 3.8 个百分点；3.8 ÷ 3.0 × 100 = 126.7%。",
+        "en": "61.3% − 57.5% = 3.8 percentage points; 3.8 ÷ 3.0 × 100 = 126.7%."
+      },
+      "scoringMethod": {
+        "zh": "实际提升幅度高于“1%–3% 左右”的上限，判为 exceeded；兑现率以 3.0 个百分点上限为基准，并保留“左右”的近似性提示。",
+        "en": "The actual improvement exceeded the upper end of the approximate 1–3 percentage-point range and is scored exceeded. The ratio uses the 3.0-point upper bound while preserving the approximation caveat."
+      },
+      "sourcePromise": {
+        "url": "https://www.cls.cn/detail/1308053",
+        "publicationDate": "2023-03-29",
+        "documentDate": "2023-03-29",
+        "printedPage": null,
+        "pdfPage": null,
+        "locator": {
+          "zh": "“IP 运营表现稳定，提高毛利率成重点”一节对杨镜冰的直接引述。",
+          "en": "Direct quotation of Yang Jingbing in the section on improving gross margin."
+        },
+        "sourceType": "authoritative_media_earnings_call_report",
+        "sourceTitle": {
+          "zh": "泡泡玛特 2022 年业绩会相关报道",
+          "en": "Media report on Pop Mart's FY2022 results briefing"
+        }
+      },
+      "sourceActual": {
+        "url": "https://prod-out-res.popmart.com/cms/ANNUAL_REPORT_2023_c2e4bab1ae.pdf",
+        "publicationDate": null,
+        "documentDate": "2023-12-31",
+        "printedPage": 24,
+        "pdfPage": 25,
+        "locator": {
+          "zh": "管理层讨论与分析—毛利。",
+          "en": "Management Discussion and Analysis—Gross Profit."
+        },
+        "sourceType": "official_annual_report"
+      },
+      "promiseEvidenceTier": "T2_authoritative_media_no_official_transcript",
+      "verificationNote": {
+        "zh": "原报道使用“1%–3% 左右”，并非精确硬性区间；评分为研究口径，不应改写成公司承诺精确达到 3 个百分点。",
+        "en": "The report says 'approximately 1%–3%', not a precise hard range. The scoring convention must not be rewritten as a precise company commitment to deliver three percentage points."
+      }
+    },
+    {
+      "id": "P2023_03_OVERSEAS_STORE_COUNT",
+      "promiseQuote": {
+        "zh": "预计到 2023 年底，泡泡玛特境外门店的数量有望达到 80–90 家。",
+        "en": "By the end of 2023, the number of Pop Mart stores outside Mainland China was expected to reach 80–90."
+      },
+      "promiseDate": "2023-03-29",
+      "promiseEvent": {
+        "zh": "2022 年年度业绩会",
+        "en": "FY2022 annual results briefing"
+      },
+      "executive": {
+        "name": {
+          "zh": "文德一",
+          "en": "Moon Duk Il"
+        },
+        "role": {
+          "zh": "国际业务总裁",
+          "en": "President of International Business"
+        }
+      },
+      "targetPeriod": {
+        "zh": "截至 2023 年 12 月 31 日",
+        "en": "As of 31 December 2023"
+      },
+      "targetMetric": {
+        "zh": "港澳台及海外门店数量",
+        "en": "Store count in Hong Kong, Macao, Taiwan and overseas"
+      },
+      "targetValue": {
+        "type": "range",
+        "min": 80,
+        "max": 90,
+        "unit": "stores"
+      },
+      "actualResult": {
+        "value": 80,
+        "unit": "stores",
+        "display": {
+          "zh": "年末港澳台及海外门店为 80 家，含合营门店。",
+          "en": "There were 80 stores in Hong Kong, Macao, Taiwan and overseas at year-end, including joint-venture stores."
+        }
+      },
+      "achievementRatioPct": null,
+      "status": "met",
+      "calculation": {
+        "zh": "实际 80 家，等于区间下限 80 家。",
+        "en": "The actual count of 80 equals the lower bound of 80 stores."
+      },
+      "scoringMethod": {
+        "zh": "80 家落在 80–90 家区间内，判为 met；区间目标不计算兑现率。",
+        "en": "80 stores falls within the 80–90 range and is scored met; no achievement ratio is calculated for a range target."
+      },
+      "sourcePromise": {
+        "url": "https://www.cls.cn/detail/1308053",
+        "publicationDate": "2023-03-29",
+        "documentDate": "2023-03-29",
+        "printedPage": null,
+        "pdfPage": null,
+        "locator": {
+          "zh": "“境外业务能否成为业绩推手”一节对文德一的表述。",
+          "en": "Statement by Moon Duk Il in the section on overseas business."
+        },
+        "sourceType": "authoritative_media_earnings_call_report",
+        "sourceTitle": {
+          "zh": "泡泡玛特 2022 年业绩会相关报道",
+          "en": "Media report on Pop Mart's FY2022 results briefing"
+        }
+      },
+      "sourceActual": {
+        "url": "https://prod-out-res.popmart.com/cms/ANNUAL_REPORT_2023_c2e4bab1ae.pdf",
+        "publicationDate": null,
+        "documentDate": "2023-12-31",
+        "printedPage": 14,
+        "pdfPage": 15,
+        "locator": {
+          "zh": "管理层讨论与分析—消费者触达—港澳台及海外渠道。",
+          "en": "Management Discussion and Analysis—Consumer Access—Hong Kong, Macao, Taiwan and overseas channels."
+        },
+        "sourceType": "official_annual_report"
+      },
+      "promiseEvidenceTier": "T2_authoritative_media_no_official_transcript",
+      "verificationNote": {
+        "zh": "门店口径含合营，不能与年报渠道分析中的直营零售店数量混用。",
+        "en": "The store count includes joint ventures and must not be mixed with the direct-to-consumer retail-store count in the channel analysis."
+      }
+    },
+    {
+      "id": "P2023_04_OVERSEAS_ROBOSHOP_COUNT",
+      "promiseQuote": {
+        "zh": "预计到 2023 年底，机器人商店数量有望达到 200 家。",
+        "en": "By the end of 2023, the number of roboshops was expected to reach 200."
+      },
+      "promiseDate": "2023-03-29",
+      "promiseEvent": {
+        "zh": "2022 年年度业绩会",
+        "en": "FY2022 annual results briefing"
+      },
+      "executive": {
+        "name": {
+          "zh": "文德一",
+          "en": "Moon Duk Il"
+        },
+        "role": {
+          "zh": "国际业务总裁",
+          "en": "President of International Business"
+        }
+      },
+      "targetPeriod": {
+        "zh": "截至 2023 年 12 月 31 日",
+        "en": "As of 31 December 2023"
+      },
+      "targetMetric": {
+        "zh": "港澳台及海外机器人商店数量",
+        "en": "Roboshop count in Hong Kong, Macao, Taiwan and overseas"
+      },
+      "targetValue": {
+        "type": "single_threshold",
+        "value": 200,
+        "unit": "roboshops"
+      },
+      "actualResult": {
+        "value": 159,
+        "unit": "roboshops",
+        "display": {
+          "zh": "年末港澳台及海外机器人商店为 159 台，含合营及加盟。",
+          "en": "There were 159 roboshops in Hong Kong, Macao, Taiwan and overseas at year-end, including joint ventures and roboshop partners."
+        }
+      },
+      "achievementRatioPct": 79.5,
+      "status": "missed",
+      "calculation": {
+        "zh": "159 ÷ 200 × 100 = 79.5%。",
+        "en": "159 ÷ 200 × 100 = 79.5%."
+      },
+      "scoringMethod": {
+        "zh": "159 台低于 200 台目标，判为 missed；“有望达到”体现预期语气，但仍可作为可量化目标进行事后对照。",
+        "en": "159 is below the 200 target and is scored missed. 'Expected to reach' signals an expectation rather than a guarantee, but still provides a quantifiable target for ex-post comparison."
+      },
+      "sourcePromise": {
+        "url": "https://www.cls.cn/detail/1308053",
+        "publicationDate": "2023-03-29",
+        "documentDate": "2023-03-29",
+        "printedPage": null,
+        "pdfPage": null,
+        "locator": {
+          "zh": "“境外业务能否成为业绩推手”一节对文德一的表述。",
+          "en": "Statement by Moon Duk Il in the section on overseas business."
+        },
+        "sourceType": "authoritative_media_earnings_call_report",
+        "sourceTitle": {
+          "zh": "泡泡玛特 2022 年业绩会相关报道",
+          "en": "Media report on Pop Mart's FY2022 results briefing"
+        }
+      },
+      "sourceActual": {
+        "url": "https://prod-out-res.popmart.com/cms/ANNUAL_REPORT_2023_c2e4bab1ae.pdf",
+        "publicationDate": null,
+        "documentDate": "2023-12-31",
+        "printedPage": 14,
+        "pdfPage": 15,
+        "locator": {
+          "zh": "管理层讨论与分析—消费者触达—港澳台及海外渠道。",
+          "en": "Management Discussion and Analysis—Consumer Access—Hong Kong, Macao, Taiwan and overseas channels."
+        },
+        "sourceType": "official_annual_report"
+      },
+      "promiseEvidenceTier": "T2_authoritative_media_no_official_transcript",
+      "verificationNote": {
+        "zh": "采用官方年报的 159 台。个别网页或 OCR 摘录曾出现 99 台，与公司官方年报不一致，不采用。",
+        "en": "The official annual-report figure of 159 is used. Some web or OCR extracts showed 99, which conflicts with the official annual report and is not used."
+      }
+    },
+    {
+      "id": "P2023_05_OVERSEAS_REVENUE_RMB1BN",
+      "promiseQuote": {
+        "zh": "今年海外业务至少做到 10 个亿。",
+        "en": "This year, overseas business will reach at least RMB 1 billion."
+      },
+      "promiseDate": "2023-08-23",
+      "promiseEvent": {
+        "zh": "2023 年中期业绩会",
+        "en": "2023 interim results briefing"
+      },
+      "executive": {
+        "name": {
+          "zh": "王宁",
+          "en": "Wang Ning"
+        },
+        "role": {
+          "zh": "董事长兼首席执行官",
+          "en": "Chairman and Chief Executive Officer"
+        }
+      },
+      "targetPeriod": {
+        "zh": "2023 财年",
+        "en": "FY2023"
+      },
+      "targetMetric": {
+        "zh": "港澳台及海外收入",
+        "en": "Revenue from Hong Kong, Macao, Taiwan and overseas"
+      },
+      "targetValue": {
+        "type": "single_threshold",
+        "value": 1000.0,
+        "unit": "RMB_million"
+      },
+      "actualResult": {
+        "value": 1066.1,
+        "unit": "RMB_million",
+        "display": {
+          "zh": "港澳台及海外收入为人民币 1,066.1 百万元。",
+          "en": "Revenue from Hong Kong, Macao, Taiwan and overseas was RMB 1,066.1 million."
+        }
+      },
+      "achievementRatioPct": 106.6,
+      "status": "exceeded",
+      "calculation": {
+        "zh": "1,066.1 ÷ 1,000.0 × 100 = 106.6%。",
+        "en": "1,066.1 ÷ 1,000.0 × 100 = 106.6%."
+      },
+      "scoringMethod": {
+        "zh": "实际收入高于人民币 1,000.0 百万元的最低目标，判为 exceeded。",
+        "en": "Actual revenue exceeded the minimum target of RMB 1,000.0 million and is scored exceeded."
+      },
+      "sourcePromise": {
+        "url": "https://www.caixin.com/2023-08-23/102095903.html",
+        "publicationDate": "2023-08-23",
+        "documentDate": "2023-08-23",
+        "printedPage": null,
+        "pdfPage": null,
+        "locator": {
+          "zh": "财新报道正文对王宁在 8 月 23 日下午半年报财报会发言的直接引述。",
+          "en": "Caixin's direct quotation of Wang Ning at the interim results briefing on the afternoon of 23 August."
+        },
+        "sourceType": "authoritative_media_earnings_call_report",
+        "sourceTitle": {
+          "zh": "泡泡玛特上半年海外业务收入翻倍 今明两年重点拓展东南亚",
+          "en": "Pop Mart's Overseas Revenue Doubled in the First Half; Southeast Asia in Focus"
+        }
+      },
+      "sourceActual": {
+        "url": "https://prod-out-res.popmart.com/cms/ANNUAL_REPORT_2023_c2e4bab1ae.pdf",
+        "publicationDate": null,
+        "documentDate": "2023-12-31",
+        "printedPage": 10,
+        "pdfPage": 11,
+        "locator": {
+          "zh": "管理层讨论与分析—业务回顾。",
+          "en": "Management Discussion and Analysis—Business Review."
+        },
+        "sourceType": "official_annual_report"
+      },
+      "promiseEvidenceTier": "T2_authoritative_media_no_official_transcript",
+      "verificationNote": {
+        "zh": "“海外业务”按公司年报的“港澳台及海外”口径对照，并非仅指中国内地以外的单一区域。",
+        "en": "'Overseas business' is compared using the annual report's 'Hong Kong, Macao, Taiwan and overseas' segment, not a narrower single region outside Mainland China."
+      }
+    },
+    {
+      "id": "P2024_01_OVERSEAS_EXCEEDS_FY2019_GROUP",
+      "promiseQuote": {
+        "zh": "明年的海外业务有信心超过 2019 年的集团整体收入。其实就是在海外再造了一个泡泡玛特。",
+        "en": "Next year, we are confident that overseas business will exceed the group's total revenue in 2019. In effect, this means recreating a Pop Mart overseas."
+      },
+      "promiseDate": "2023-08-23",
+      "promiseEvent": {
+        "zh": "2023 年中期业绩会",
+        "en": "2023 interim results briefing"
+      },
+      "executive": {
+        "name": {
+          "zh": "王宁",
+          "en": "Wang Ning"
+        },
+        "role": {
+          "zh": "董事长兼首席执行官",
+          "en": "Chairman and Chief Executive Officer"
+        }
+      },
+      "targetPeriod": {
+        "zh": "2024 财年",
+        "en": "FY2024"
+      },
+      "targetMetric": {
+        "zh": "港澳台及海外收入相对 2019 年集团收入",
+        "en": "Hong Kong, Macao, Taiwan and overseas revenue relative to FY2019 group revenue"
+      },
+      "targetValue": {
+        "type": "single_threshold",
+        "value": 1683.4,
+        "unit": "RMB_million"
+      },
+      "actualResult": {
+        "value": 5065.7,
+        "unit": "RMB_million",
+        "display": {
+          "zh": "2024 年港澳台及海外收入为人民币 5,065.7 百万元，高于 2019 年集团收入人民币 1,683.4 百万元。",
+          "en": "FY2024 revenue from Hong Kong, Macao, Taiwan and overseas was RMB 5,065.7 million, above FY2019 group revenue of RMB 1,683.4 million."
+        }
+      },
+      "achievementRatioPct": 300.9,
+      "status": "exceeded",
+      "calculation": {
+        "zh": "5,065.7 ÷ 1,683.4 × 100 = 300.9%。",
+        "en": "5,065.7 ÷ 1,683.4 × 100 = 300.9%."
+      },
+      "scoringMethod": {
+        "zh": "2024 年海外收入严格高于 2019 年集团收入，判为 exceeded；300.9% 表示相对历史收入基数，并非同比增速。",
+        "en": "FY2024 overseas revenue strictly exceeded FY2019 group revenue and is scored exceeded. The 300.9% ratio is relative to a historical revenue base, not a year-on-year growth rate."
+      },
+      "sourcePromise": {
+        "url": "https://www.caixin.com/2023-08-23/102095903.html",
+        "publicationDate": "2023-08-23",
+        "documentDate": "2023-08-23",
+        "printedPage": null,
+        "pdfPage": null,
+        "locator": {
+          "zh": "财新报道正文对王宁“海外再造一个泡泡玛特”的直接引述。",
+          "en": "Caixin's direct quotation of Wang Ning's 'recreate a Pop Mart overseas' statement."
+        },
+        "sourceType": "authoritative_media_earnings_call_report",
+        "sourceTitle": {
+          "zh": "泡泡玛特上半年海外业务收入翻倍 今明两年重点拓展东南亚",
+          "en": "Pop Mart's Overseas Revenue Doubled in the First Half; Southeast Asia in Focus"
+        }
+      },
+      "sourceActual": {
+        "url": "https://prod-out-res.popmart.com/cms/ANNUAL_REPORT_2024_976e7e443e.pdf",
+        "publicationDate": null,
+        "documentDate": "2024-12-31",
+        "printedPage": 20,
+        "pdfPage": 21,
+        "locator": {
+          "zh": "管理层讨论与分析—财务回顾—按渠道划分的收入，港澳台及海外合计。",
+          "en": "Management Discussion and Analysis—Financial Review—Revenue by channels, total for Hong Kong, Macao, Taiwan and overseas."
+        },
+        "sourceType": "official_annual_report"
+      },
+      "sourceBaseline": {
+        "url": "https://prod-out-res.popmart.com/cms/ANNUAL_REPORT_2022_e5c3886181.pdf?updated_at=2023-04-21T11%3A24%3A00.017Z",
+        "publicationDate": null,
+        "documentDate": "2022-12-31",
+        "printedPage": 6,
+        "pdfPage": 7,
+        "locator": {
+          "zh": "财务概要—财务业绩摘要，2019 年收入人民币 1,683,434 千元。",
+          "en": "Financial Summary—Financial Performance Highlights, FY2019 revenue of RMB 1,683,434 thousand."
+        },
+        "sourceType": "official_annual_report"
+      },
+      "promiseEvidenceTier": "T2_authoritative_media_no_official_transcript",
+      "verificationNote": {
+        "zh": "这是跨年度、跨范围的规模比较：2024 年海外分部对 2019 年全集团，不是同口径同比增长。",
+        "en": "This is a cross-year, cross-scope scale comparison—FY2024 overseas segment versus FY2019 whole group—not a like-for-like year-on-year growth measure."
+      }
+    },
+    {
+      "id": "P2024_02_GROUP_GROWTH_AT_LEAST_30",
+      "promiseQuote": {
+        "zh": "他预计，2024 年，整个集团收入增长不低于 30%，海外增长不低于 100%。",
+        "en": "He expected group revenue growth to be no less than 30% and overseas growth no less than 100% in 2024."
+      },
+      "promiseDate": "2024-03-20",
+      "promiseEvent": {
+        "zh": "2023 年年度业绩会",
+        "en": "FY2023 annual results briefing"
+      },
+      "executive": {
+        "name": {
+          "zh": "王宁",
+          "en": "Wang Ning"
+        },
+        "role": {
+          "zh": "董事长兼首席执行官",
+          "en": "Chairman and Chief Executive Officer"
+        }
+      },
+      "targetPeriod": {
+        "zh": "2024 财年",
+        "en": "FY2024"
+      },
+      "targetMetric": {
+        "zh": "集团收入同比增速",
+        "en": "Group revenue year-on-year growth"
+      },
+      "targetValue": {
+        "type": "single_threshold",
+        "value": 30.0,
+        "unit": "percent"
+      },
+      "actualResult": {
+        "value": 106.9,
+        "unit": "percent",
+        "display": {
+          "zh": "集团收入同比增长 106.9%。",
+          "en": "Group revenue increased by 106.9% year on year."
+        }
+      },
+      "achievementRatioPct": 356.3,
+      "status": "exceeded",
+      "calculation": {
+        "zh": "收入由人民币 6,301.0 百万元增至人民币 13,037.7 百万元，披露增速为 106.9%；106.9 ÷ 30.0 × 100 = 356.3%。",
+        "en": "Revenue rose from RMB 6,301.0 million to RMB 13,037.7 million, with disclosed growth of 106.9%; 106.9 ÷ 30.0 × 100 = 356.3%."
+      },
+      "scoringMethod": {
+        "zh": "实际增速高于 30.0% 下限，判为 exceeded；兑现率按公司披露的 106.9% 计算。",
+        "en": "Actual growth exceeded the 30.0% floor and is scored exceeded; the ratio uses the company's disclosed 106.9% growth rate."
+      },
+      "sourcePromise": {
+        "url": "https://www.caixin.com/2024-03-20/102177485.html",
+        "publicationDate": "2024-03-20",
+        "documentDate": "2024-03-20",
+        "printedPage": null,
+        "pdfPage": null,
+        "locator": {
+          "zh": "财新报道末段对王宁在财报会上 2024 年指引的表述。",
+          "en": "Closing paragraph of Caixin's report on Wang Ning's 2024 guidance at the results briefing."
+        },
+        "sourceType": "authoritative_media_earnings_call_report",
+        "sourceTitle": {
+          "zh": "泡泡玛特 2023 年业绩及 2024 年指引相关报道",
+          "en": "Media report on Pop Mart's FY2023 results and 2024 guidance"
+        }
+      },
+      "sourceActual": {
+        "url": "https://prod-out-res.popmart.com/cms/ANNUAL_REPORT_2024_976e7e443e.pdf",
+        "publicationDate": null,
+        "documentDate": "2024-12-31",
+        "printedPage": 20,
+        "pdfPage": 21,
+        "locator": {
+          "zh": "管理层讨论与分析—财务回顾—销售收入。",
+          "en": "Management Discussion and Analysis—Financial Review—Sales Revenue."
+        },
+        "sourceType": "official_annual_report"
+      },
+      "promiseEvidenceTier": "T2_authoritative_media_no_official_transcript",
+      "verificationNote": {
+        "zh": "承诺来自财新业绩会报道，未找到公司官方逐字稿；后续 2024 年 8 月管理层上调了指引，本条仍保留对 3 月原指引的独立评分。",
+        "en": "The promise comes from Caixin's earnings-call report and no official transcript was located. Management raised guidance in August 2024; this entry independently scores the original March guidance."
+      }
+    },
+    {
+      "id": "P2024_03_OVERSEAS_GROWTH_AT_LEAST_100",
+      "promiseQuote": {
+        "zh": "他预计，2024 年，整个集团收入增长不低于 30%，海外增长不低于 100%。",
+        "en": "He expected group revenue growth to be no less than 30% and overseas growth no less than 100% in 2024."
+      },
+      "promiseDate": "2024-03-20",
+      "promiseEvent": {
+        "zh": "2023 年年度业绩会",
+        "en": "FY2023 annual results briefing"
+      },
+      "executive": {
+        "name": {
+          "zh": "王宁",
+          "en": "Wang Ning"
+        },
+        "role": {
+          "zh": "董事长兼首席执行官",
+          "en": "Chairman and Chief Executive Officer"
+        }
+      },
+      "targetPeriod": {
+        "zh": "2024 财年",
+        "en": "FY2024"
+      },
+      "targetMetric": {
+        "zh": "港澳台及海外收入同比增速",
+        "en": "Year-on-year growth in Hong Kong, Macao, Taiwan and overseas revenue"
+      },
+      "targetValue": {
+        "type": "single_threshold",
+        "value": 100.0,
+        "unit": "percent"
+      },
+      "actualResult": {
+        "value": 375.2,
+        "unit": "percent",
+        "display": {
+          "zh": "港澳台及海外收入由人民币 1,066.1 百万元增至人民币 5,065.7 百万元，同比增长 375.2%。",
+          "en": "Revenue from Hong Kong, Macao, Taiwan and overseas rose from RMB 1,066.1 million to RMB 5,065.7 million, up 375.2% year on year."
+        }
+      },
+      "achievementRatioPct": 375.2,
+      "status": "exceeded",
+      "calculation": {
+        "zh": "（5,065.7 ÷ 1,066.1 − 1）× 100 = 375.2%；375.2 ÷ 100.0 × 100 = 375.2%。",
+        "en": "(5,065.7 ÷ 1,066.1 − 1) × 100 = 375.2%; 375.2 ÷ 100.0 × 100 = 375.2%."
+      },
+      "scoringMethod": {
+        "zh": "实际增速高于 100.0% 下限，判为 exceeded。",
+        "en": "Actual growth exceeded the 100.0% floor and is scored exceeded."
+      },
+      "sourcePromise": {
+        "url": "https://www.caixin.com/2024-03-20/102177485.html",
+        "publicationDate": "2024-03-20",
+        "documentDate": "2024-03-20",
+        "printedPage": null,
+        "pdfPage": null,
+        "locator": {
+          "zh": "财新报道末段对王宁在财报会上 2024 年指引的表述。",
+          "en": "Closing paragraph of Caixin's report on Wang Ning's 2024 guidance at the results briefing."
+        },
+        "sourceType": "authoritative_media_earnings_call_report",
+        "sourceTitle": {
+          "zh": "泡泡玛特 2023 年业绩及 2024 年指引相关报道",
+          "en": "Media report on Pop Mart's FY2023 results and 2024 guidance"
+        }
+      },
+      "sourceActual": {
+        "url": "https://prod-out-res.popmart.com/cms/ANNUAL_REPORT_2024_976e7e443e.pdf",
+        "publicationDate": null,
+        "documentDate": "2024-12-31",
+        "printedPage": 25,
+        "pdfPage": 26,
+        "locator": {
+          "zh": "按区域划分的港澳台及海外收入。",
+          "en": "Revenue from Hong Kong, Macao, Taiwan and Overseas by regions."
+        },
+        "sourceType": "official_annual_report"
+      },
+      "promiseEvidenceTier": "T2_authoritative_media_no_official_transcript",
+      "verificationNote": {
+        "zh": "承诺来自权威媒体业绩会报道；实际结果由公司官方年报确认。",
+        "en": "The promise comes from authoritative media's earnings-call report; the actual result is confirmed by the company's official annual report."
+      }
+    },
+    {
+      "id": "P2024_04_REVENUE_EXCEEDS_RMB10BN",
+      "promiseQuote": {
+        "zh": "随着今年业务的增长，我们有信心年销售额首次突破 100 亿元。",
+        "en": "With this year's business growth, we are confident that annual sales will exceed RMB 10 billion for the first time."
+      },
+      "promiseDate": "2024-08-21",
+      "promiseEvent": {
+        "zh": "2024 年中期业绩会",
+        "en": "2024 interim results briefing"
+      },
+      "executive": {
+        "name": {
+          "zh": "王宁",
+          "en": "Wang Ning"
+        },
+        "role": {
+          "zh": "董事长兼首席执行官",
+          "en": "Chairman and Chief Executive Officer"
+        }
+      },
+      "targetPeriod": {
+        "zh": "2024 财年",
+        "en": "FY2024"
+      },
+      "targetMetric": {
+        "zh": "集团收入",
+        "en": "Group revenue"
+      },
+      "targetValue": {
+        "type": "single_threshold",
+        "value": 10000.0,
+        "unit": "RMB_million"
+      },
+      "actualResult": {
+        "value": 13037.7,
+        "unit": "RMB_million",
+        "display": {
+          "zh": "集团收入为人民币 13,037.7 百万元。",
+          "en": "Group revenue was RMB 13,037.7 million."
+        }
+      },
+      "achievementRatioPct": 130.4,
+      "status": "exceeded",
+      "calculation": {
+        "zh": "13,037.7 ÷ 10,000.0 × 100 = 130.4%。",
+        "en": "13,037.7 ÷ 10,000.0 × 100 = 130.4%."
+      },
+      "scoringMethod": {
+        "zh": "实际收入高于人民币 10,000.0 百万元门槛，判为 exceeded。",
+        "en": "Actual revenue exceeded the RMB 10,000.0 million threshold and is scored exceeded."
+      },
+      "sourcePromise": {
+        "url": "https://www.caixin.com/2024-08-21/102228214.html",
+        "publicationDate": "2024-08-21",
+        "documentDate": "2024-08-21",
+        "printedPage": null,
+        "pdfPage": null,
+        "locator": {
+          "zh": "财新报道正文对王宁在财报会上的直接引述。",
+          "en": "Caixin's direct quotation of Wang Ning at the results briefing."
+        },
+        "sourceType": "authoritative_media_earnings_call_report",
+        "sourceTitle": {
+          "zh": "泡泡玛特 2024 年中期业绩会相关报道",
+          "en": "Media report on Pop Mart's 2024 interim results briefing"
+        }
+      },
+      "sourceActual": {
+        "url": "https://prod-out-res.popmart.com/cms/ANNUAL_REPORT_2024_976e7e443e.pdf",
+        "publicationDate": null,
+        "documentDate": "2024-12-31",
+        "printedPage": 20,
+        "pdfPage": 21,
+        "locator": {
+          "zh": "管理层讨论与分析—财务回顾—销售收入。",
+          "en": "Management Discussion and Analysis—Financial Review—Sales Revenue."
+        },
+        "sourceType": "official_annual_report"
+      },
+      "promiseEvidenceTier": "T2_authoritative_media_no_official_transcript",
+      "verificationNote": {
+        "zh": "“销售额”在业绩会语境中与公司年度收入对照；不将其解释为 GMV 或终端零售额。",
+        "en": "'Sales' in the earnings-call context is compared with annual revenue; it is not interpreted as GMV or end-market retail sales."
+      }
+    },
+    {
+      "id": "P2024_05_GROUP_GROWTH_AT_LEAST_60",
+      "promiseQuote": {
+        "zh": "上半年的业绩超出我们的预期，我们预计 2024 全年公司整体营收增长不会低于 60%，海外增长不会低于 200%。",
+        "en": "First-half results exceeded our expectations. We expect full-year 2024 company-wide revenue growth to be no less than 60% and overseas growth no less than 200%."
+      },
+      "promiseDate": "2024-08-21",
+      "promiseEvent": {
+        "zh": "2024 年中期业绩会",
+        "en": "2024 interim results briefing"
+      },
+      "executive": {
+        "name": {
+          "zh": "王宁",
+          "en": "Wang Ning"
+        },
+        "role": {
+          "zh": "董事长兼首席执行官",
+          "en": "Chairman and Chief Executive Officer"
+        }
+      },
+      "targetPeriod": {
+        "zh": "2024 财年",
+        "en": "FY2024"
+      },
+      "targetMetric": {
+        "zh": "集团收入同比增速",
+        "en": "Group revenue year-on-year growth"
+      },
+      "targetValue": {
+        "type": "single_threshold",
+        "value": 60.0,
+        "unit": "percent"
+      },
+      "actualResult": {
+        "value": 106.9,
+        "unit": "percent",
+        "display": {
+          "zh": "集团收入同比增长 106.9%。",
+          "en": "Group revenue increased by 106.9% year on year."
+        }
+      },
+      "achievementRatioPct": 178.2,
+      "status": "exceeded",
+      "calculation": {
+        "zh": "106.9 ÷ 60.0 × 100 = 178.2%。",
+        "en": "106.9 ÷ 60.0 × 100 = 178.2%."
+      },
+      "scoringMethod": {
+        "zh": "实际增速高于 60.0% 下限，判为 exceeded。",
+        "en": "Actual growth exceeded the 60.0% floor and is scored exceeded."
+      },
+      "sourcePromise": {
+        "url": "https://www.caixin.com/2024-08-21/102228214.html",
+        "publicationDate": "2024-08-21",
+        "documentDate": "2024-08-21",
+        "printedPage": null,
+        "pdfPage": null,
+        "locator": {
+          "zh": "财新报道正文对王宁在财报会上的直接引述。",
+          "en": "Caixin's direct quotation of Wang Ning at the results briefing."
+        },
+        "sourceType": "authoritative_media_earnings_call_report",
+        "sourceTitle": {
+          "zh": "泡泡玛特 2024 年中期业绩会相关报道",
+          "en": "Media report on Pop Mart's 2024 interim results briefing"
+        }
+      },
+      "sourceActual": {
+        "url": "https://prod-out-res.popmart.com/cms/ANNUAL_REPORT_2024_976e7e443e.pdf",
+        "publicationDate": null,
+        "documentDate": "2024-12-31",
+        "printedPage": 20,
+        "pdfPage": 21,
+        "locator": {
+          "zh": "管理层讨论与分析—财务回顾—销售收入。",
+          "en": "Management Discussion and Analysis—Financial Review—Sales Revenue."
+        },
+        "sourceType": "official_annual_report"
+      },
+      "promiseEvidenceTier": "T2_authoritative_media_no_official_transcript",
+      "verificationNote": {
+        "zh": "本条是 2024 年 8 月上调后的集团指引，应与 3 月“不低于 30%”分别保留，而非覆盖历史承诺。",
+        "en": "This is the raised group guidance issued in August 2024 and is retained separately from March's 'no less than 30%' rather than overwriting the earlier promise."
+      }
+    },
+    {
+      "id": "P2024_06_OVERSEAS_GROWTH_AT_LEAST_200",
+      "promiseQuote": {
+        "zh": "上半年的业绩超出我们的预期，我们预计 2024 全年公司整体营收增长不会低于 60%，海外增长不会低于 200%。",
+        "en": "First-half results exceeded our expectations. We expect full-year 2024 company-wide revenue growth to be no less than 60% and overseas growth no less than 200%."
+      },
+      "promiseDate": "2024-08-21",
+      "promiseEvent": {
+        "zh": "2024 年中期业绩会",
+        "en": "2024 interim results briefing"
+      },
+      "executive": {
+        "name": {
+          "zh": "王宁",
+          "en": "Wang Ning"
+        },
+        "role": {
+          "zh": "董事长兼首席执行官",
+          "en": "Chairman and Chief Executive Officer"
+        }
+      },
+      "targetPeriod": {
+        "zh": "2024 财年",
+        "en": "FY2024"
+      },
+      "targetMetric": {
+        "zh": "港澳台及海外收入同比增速",
+        "en": "Year-on-year growth in Hong Kong, Macao, Taiwan and overseas revenue"
+      },
+      "targetValue": {
+        "type": "single_threshold",
+        "value": 200.0,
+        "unit": "percent"
+      },
+      "actualResult": {
+        "value": 375.2,
+        "unit": "percent",
+        "display": {
+          "zh": "港澳台及海外收入同比增长 375.2%。",
+          "en": "Revenue from Hong Kong, Macao, Taiwan and overseas increased by 375.2% year on year."
+        }
+      },
+      "achievementRatioPct": 187.6,
+      "status": "exceeded",
+      "calculation": {
+        "zh": "375.2 ÷ 200.0 × 100 = 187.6%。",
+        "en": "375.2 ÷ 200.0 × 100 = 187.6%."
+      },
+      "scoringMethod": {
+        "zh": "实际增速高于 200.0% 下限，判为 exceeded。",
+        "en": "Actual growth exceeded the 200.0% floor and is scored exceeded."
+      },
+      "sourcePromise": {
+        "url": "https://www.caixin.com/2024-08-21/102228214.html",
+        "publicationDate": "2024-08-21",
+        "documentDate": "2024-08-21",
+        "printedPage": null,
+        "pdfPage": null,
+        "locator": {
+          "zh": "财新报道正文对王宁在财报会上的直接引述。",
+          "en": "Caixin's direct quotation of Wang Ning at the results briefing."
+        },
+        "sourceType": "authoritative_media_earnings_call_report",
+        "sourceTitle": {
+          "zh": "泡泡玛特 2024 年中期业绩会相关报道",
+          "en": "Media report on Pop Mart's 2024 interim results briefing"
+        }
+      },
+      "sourceActual": {
+        "url": "https://prod-out-res.popmart.com/cms/ANNUAL_REPORT_2024_976e7e443e.pdf",
+        "publicationDate": null,
+        "documentDate": "2024-12-31",
+        "printedPage": 25,
+        "pdfPage": 26,
+        "locator": {
+          "zh": "按区域划分的港澳台及海外收入。",
+          "en": "Revenue from Hong Kong, Macao, Taiwan and Overseas by regions."
+        },
+        "sourceType": "official_annual_report"
+      },
+      "promiseEvidenceTier": "T2_authoritative_media_no_official_transcript",
+      "verificationNote": {
+        "zh": "本条是 2024 年 8 月上调后的海外指引，应与 3 月“不低于 100%”分别保留。",
+        "en": "This is the raised overseas guidance issued in August 2024 and is retained separately from March's 'no less than 100%'."
+      }
+    },
+    {
+      "id": "P2024H1_01_GROUP_GROWTH_AT_LEAST_55",
+      "promiseQuote": {
+        "zh": "预计集团截至 2024 年 6 月 30 日止六个月的收入，较 2023 年同期可能增长不低于 55%。",
+        "en": "It is expected that the Group's revenue for the six months ended 30 June 2024 may increase by no less than 55% as compared with that for the six months ended 30 June 2023."
+      },
+      "promiseDate": "2024-07-18",
+      "promiseEvent": {
+        "zh": "2024 年上半年正面盈利预告",
+        "en": "Positive profit alert for the first half of 2024"
+      },
+      "executive": {
+        "name": {
+          "zh": "王宁（董事会署名）",
+          "en": "Wang Ning (signatory for the Board)"
+        },
+        "role": {
+          "zh": "执行董事、董事长兼首席执行官",
+          "en": "Executive Director, Chairman and Chief Executive Officer"
+        }
+      },
+      "targetPeriod": {
+        "zh": "截至 2024 年 6 月 30 日止六个月",
+        "en": "Six months ended 30 June 2024"
+      },
+      "targetMetric": {
+        "zh": "集团收入同比增速",
+        "en": "Group revenue year-on-year growth"
+      },
+      "targetValue": {
+        "type": "single_threshold",
+        "value": 55.0,
+        "unit": "percent"
+      },
+      "actualResult": {
+        "value": 62.0,
+        "unit": "percent",
+        "display": {
+          "zh": "收入由人民币 2,813.8 百万元增至人民币 4,557.8 百万元，同比增长 62.0%。",
+          "en": "Revenue increased from RMB 2,813.8 million to RMB 4,557.8 million, up 62.0% year on year."
+        }
+      },
+      "achievementRatioPct": 112.7,
+      "status": "exceeded",
+      "calculation": {
+        "zh": "（4,557.8 ÷ 2,813.8 − 1）× 100 = 62.0%；62.0 ÷ 55.0 × 100 = 112.7%。",
+        "en": "(4,557.8 ÷ 2,813.8 − 1) × 100 = 62.0%; 62.0 ÷ 55.0 × 100 = 112.7%."
+      },
+      "scoringMethod": {
+        "zh": "实际增速高于 55.0% 下限，判为 exceeded。",
+        "en": "Actual growth exceeded the 55.0% floor and is scored exceeded."
+      },
+      "sourcePromise": {
+        "url": "https://www1.hkexnews.hk/listedco/listconews/sehk/2024/0718/2024071800309.pdf",
+        "publicationDate": "2024-07-18",
+        "documentDate": "2024-07-18",
+        "printedPage": 1,
+        "pdfPage": 1,
+        "locator": {
+          "zh": "正面盈利预告首段。",
+          "en": "Opening paragraph of the positive profit alert."
+        },
+        "sourceType": "official_hkex_announcement"
+      },
+      "sourceActual": {
+        "url": "https://www1.hkexnews.hk/listedco/listconews/sehk/2024/0820/2024082000564.pdf",
+        "publicationDate": "2024-08-20",
+        "documentDate": "2024-08-20",
+        "printedPage": 1,
+        "pdfPage": 1,
+        "locator": {
+          "zh": "中期业绩公告—中期业绩摘要。",
+          "en": "Interim Results Announcement—Interim Results Highlights."
+        },
+        "sourceType": "official_hkex_results_announcement"
+      },
+      "promiseEvidenceTier": "T1_company_official_announcement",
+      "verificationNote": {
+        "zh": "同一预告中的利润指引剔除金融工具公允价值变动，与中期业绩披露的 Non-IFRS adjusted net profit 剔除股份支付口径不同，因此未纳入利润承诺评分。",
+        "en": "The profit guidance in the same alert excludes fair-value changes in financial instruments, whereas the interim Non-IFRS adjusted net profit excludes share-based payments. Because the adjustment bases differ, the profit promise is not scored."
+      }
+    }
+  ],
+  "behaviorAnalysis": {
+    "memberEvidence": {
+      "mechanism": {
+        "zh": "会员运营与复购的财务映射",
+        "en": "Financial mapping of membership operations and repeat purchases"
+      },
+      "repeatPurchaseDefinition": {
+        "zh": "公司年报将复购率定义为当年购买两次或以上的会员占比。它不是同期群留存率，也不是每名会员平均购买次数。",
+        "en": "The annual reports define repeat purchase rate as the proportion of members who purchased twice or more during the year. It is neither cohort retention nor average purchases per member."
+      },
+      "observations": [
+        {
+          "year": 2022,
+          "registeredMembers": 26004000,
+          "memberSalesSharePct": 93.1,
+          "repeatPurchaseRatePct": 50.7,
+          "source": {
+            "url": "https://prod-out-res.popmart.com/cms/ANNUAL_REPORT_2022_e5c3886181.pdf?updated_at=2023-04-21T11%3A24%3A00.017Z",
+            "printedPage": 12,
+            "pdfPage": 13,
+            "locator": {
+              "zh": "管理层讨论与分析—会员运营及脚注 2。",
+              "en": "Management Discussion and Analysis—Member Operation and footnote 2."
+            },
+            "sourceType": "official_annual_report"
+          }
+        },
+        {
+          "year": 2023,
+          "registeredMembers": 34354000,
+          "memberSalesSharePct": 92.1,
+          "repeatPurchaseRatePct": 50.0,
+          "source": {
+            "url": "https://prod-out-res.popmart.com/cms/ANNUAL_REPORT_2023_c2e4bab1ae.pdf",
+            "printedPage": 13,
+            "pdfPage": 14,
+            "locator": {
+              "zh": "管理层讨论与分析—会员运营及脚注 2。",
+              "en": "Management Discussion and Analysis—Member Operation and footnote 2."
+            },
+            "sourceType": "official_annual_report"
+          }
+        },
+        {
+          "year": 2024,
+          "registeredMembers": 46083000,
+          "memberSalesSharePct": 92.7,
+          "repeatPurchaseRatePct": 49.4,
+          "source": {
+            "url": "https://prod-out-res.popmart.com/cms/ANNUAL_REPORT_2024_976e7e443e.pdf",
+            "printedPage": 16,
+            "pdfPage": 17,
+            "locator": {
+              "zh": "管理层讨论与分析—会员运营及脚注 1。",
+              "en": "Management Discussion and Analysis—Member Operation and footnote 1."
+            },
+            "sourceType": "official_annual_report"
+          }
+        }
+      ],
+      "interpretation": {
+        "zh": "累计注册会员由 2022 年末的 26,004,000 人增至 2024 年末的 46,083,000 人，但复购率由 50.7% 降至 49.4%。会员规模增长不能等同于复购率提升。会员销售占比反映销售归属，不是 ARPU、同期群留存或隐藏款机制有效性的直接证据。",
+        "en": "Cumulative registered members increased from 26,004,000 at end-2022 to 46,083,000 at end-2024, while the repeat purchase rate declined from 50.7% to 49.4%. Membership growth is not equivalent to improving repeat purchase rates. Member sales share describes sales attribution, not ARPU, cohort retention, or direct proof that hidden editions are effective."
+      }
+    },
+    "variableRatioRewards": {
+      "mechanism": {
+        "zh": "间歇性随机奖励：官方产品设计与研究者心理机制解释",
+        "en": "Variable-ratio rewards: official product design and researcher interpretation"
+      },
+      "companyDisclosure": {
+        "zh": "招股书披露，每个盲盒系列通常包含 12 种设计，包括特别设计的隐藏款；同一系列包装相同，消费者开盒前不知道具体款式，并明确称这种不可预测性增加乐趣并吸引重复购买。",
+        "en": "The prospectus states that each blind-box series generally contains twelve designs, including a specially designed hidden edition. Identical packaging means fans do not know which design they will receive, and the company explicitly says this unpredictability increases fun and attracts repeat purchases."
+      },
+      "researcherInterpretation": {
+        "zh": "随机奖励可与间歇性强化机制相联系，但公司披露只能支持“不可预测性增加乐趣并吸引重复购买”的产品逻辑，不能量化隐藏款对 FY2022–FY2024 复购率的独立因果贡献。",
+        "en": "Random rewards can be linked to intermittent reinforcement, but the disclosure supports only the product logic that unpredictability increases fun and attracts repeat purchases. It does not quantify the independent causal contribution of hidden editions to FY2022–FY2024 repeat purchase rates."
+      },
+      "source": {
+        "url": "https://www1.hkexnews.hk/listedco/listconews/sehk/2020/1201/2020120100099.pdf",
+        "publicationDate": "2020-12-01",
+        "documentDate": "2020-12-01",
+        "printedPage": 219,
+        "pdfPage": 229,
+        "locator": {
+          "zh": "业务—产品供应—盲盒。",
+          "en": "Business—Product Offerings—Blind box."
+        },
+        "sourceType": "official_prospectus"
+      }
+    },
+    "conditionalHiddenEditionProbability": {
+      "status": "conditional_math_not_company_wide_fact",
+      "assumption": {
+        "zh": "仅作条件概率演示：假设某一系列官方标注每次独立单盒抽中隐藏款概率为 1/144，且每次抽取相互独立、概率不变。该假设不是 FY2022–FY2024 全公司统一赔率事实，也不模拟整盒购买的特殊规则。",
+        "en": "Conditional probability illustration only: assume that a particular series officially states a 1/144 chance of drawing a hidden edition per independent single-box purchase, with constant probability and independent draws. This is not a company-wide FY2022–FY2024 odds fact and does not model special full-box rules."
+      },
+      "singleBoxProbabilityPct": 0.7,
+      "atLeastOneIn12ProbabilityPct": 8.0,
+      "atLeastOneIn144ProbabilityPct": 63.3,
+      "expectedBoxesPerHiddenEdition": 144,
+      "calculation": {
+        "zh": "单盒概率 = 1 ÷ 144 × 100 ≈ 0.7%；12 次至少一次 = [1 − (143 ÷ 144)^12] × 100 ≈ 8.0%；144 次至少一次 = [1 − (143 ÷ 144)^144] × 100 ≈ 63.3%。几何分布期望为 144 盒一个隐藏款，但不保证第 144 盒或前 144 盒一定出现。",
+        "en": "Single-box probability = 1 ÷ 144 × 100 ≈ 0.7%; at least one in 12 = [1 − (143 ÷ 144)^12] × 100 ≈ 8.0%; at least one in 144 = [1 − (143 ÷ 144)^144] × 100 ≈ 63.3%. The geometric-distribution expectation is one hidden edition per 144 boxes, but there is no guarantee that one appears by or at box 144."
+      },
+      "boundaryEvidence": {
+        "statement": {
+          "zh": "公司当前产品页提示，不同套装抽中隐藏款的概率不同；该页面只用于说明赔率因系列而异的边界，不作为 FY2022–FY2024 统一概率证据。",
+          "en": "A current official product page states that the chances of drawing a secret figurine vary from set to set. It is used only to establish that odds vary by series, not as evidence of uniform FY2022–FY2024 odds."
+        },
+        "source": {
+          "url": "https://www.popmart.com/us/products/1317/skullpanda-the-sound-series-figures",
+          "publicationDate": null,
+          "documentDate": null,
+          "printedPage": null,
+          "pdfPage": null,
+          "locator": {
+            "zh": "产品信息中关于 secret figurine 概率因套装而异的提示。",
+            "en": "Product information stating that chances of drawing a secret figurine vary from set to set."
+          },
+          "sourceType": "official_product_page_boundary_only"
+        }
+      }
+    },
+    "collectionCompletion": {
+      "mechanism": {
+        "zh": "收集完形：研究者解释，缺少公司级行为指标验证",
+        "en": "Collection completion: researcher interpretation without company-level behavioral validation"
+      },
+      "evidence": {
+        "zh": "招股书的系列化设计和 12 款套装结构说明产品具有收集属性。研究者可以提出“未完成套装可能激发补齐动机”的解释。",
+        "en": "The prospectus's serialized designs and twelve-design set structure establish a collectible product format. A researcher may hypothesize that an incomplete set can motivate completion purchases."
+      },
+      "limitation": {
+        "zh": "年报未披露集齐率、重复款率、为集齐产生的购买次数或购买间隔，因此不能把收集完形写成公司已验证的复购驱动因素。",
+        "en": "The annual reports do not disclose set-completion rates, duplicate rates, purchases made specifically to complete a set, or inter-purchase intervals. Collection completion therefore cannot be presented as a company-validated driver of repeat purchases."
+      },
+      "source": {
+        "url": "https://www1.hkexnews.hk/listedco/listconews/sehk/2020/1201/2020120100099.pdf",
+        "publicationDate": "2020-12-01",
+        "documentDate": "2020-12-01",
+        "printedPage": 219,
+        "pdfPage": 229,
+        "locator": {
+          "zh": "业务—产品供应—盲盒及整盒图示。",
+          "en": "Business—Product Offerings—Blind box and full-set illustration."
+        },
+        "sourceType": "official_prospectus"
+      }
+    },
+    "socialCurrencyAndCommunity": {
+      "mechanism": {
+        "zh": "社交货币与社群互动",
+        "en": "Social currency and community interaction"
+      },
+      "companyDisclosure": {
+        "zh": "招股书行业概览称，潮玩粉丝热衷在社交媒体分享感受和偏好，并加入同好社群；业务章节称 Paqu 用户可交易潮玩、讨论艺术家和新品，互动可能引发新购买及重复购买。",
+        "en": "The prospectus's industry overview says pop-toy fans are enthusiastic about sharing feelings and preferences on social media and joining communities of people with similar interests. The business section says Paqu users can trade toys and discuss artists and releases, and that such interaction may lead to new and repeat purchases."
+      },
+      "limitation": {
+        "zh": "这些材料支持“分享与社群是产品生态的一部分”，但 FY2022–FY2024 年报没有社交分享转化率、二级市场溢价对新品销售的贡献或社群用户对照组，不能量化社交货币的财务因果效应。",
+        "en": "These materials support the role of sharing and community in the product ecosystem, but FY2022–FY2024 annual reports provide no social-sharing conversion rate, contribution of secondary-market premiums to new-product sales, or community-user control group. The financial causal effect of social currency cannot be quantified."
+      },
+      "sources": [
+        {
+          "url": "https://www1.hkexnews.hk/listedco/listconews/sehk/2020/1201/2020120100099.pdf",
+          "publicationDate": "2020-12-01",
+          "documentDate": "2020-12-01",
+          "printedPage": 150,
+          "pdfPage": 160,
+          "locator": {
+            "zh": "行业概览—中国潮玩粉丝。",
+            "en": "Industry Overview—Pop Toy Fans in China."
+          },
+          "sourceType": "official_prospectus"
+        },
+        {
+          "url": "https://www1.hkexnews.hk/listedco/listconews/sehk/2020/1201/2020120100099.pdf",
+          "publicationDate": "2020-12-01",
+          "documentDate": "2020-12-01",
+          "printedPage": 238,
+          "pdfPage": 248,
+          "locator": {
+            "zh": "业务—粉丝及潮玩文化推广—Paqu。",
+            "en": "Business—Fans and Pop Toy Culture Promotion—Paqu."
+          },
+          "sourceType": "official_prospectus"
+        }
+      ]
+    },
+    "emotionalConsumptionLipstickEffect": {
+      "mechanism": {
+        "zh": "情绪消费与“口红效应”：管理层解释，不是宏观因果证明",
+        "en": "Emotional consumption and the 'lipstick effect': management interpretation, not macro causal proof"
+      },
+      "managementQuote": {
+        "zh": "开心的时候需要买玩具，不开心的时候也需要买玩具。",
+        "en": "People need toys when they are happy, and they also need toys when they are unhappy."
+      },
+      "speaker": {
+        "name": {
+          "zh": "王宁",
+          "en": "Wang Ning"
+        },
+        "role": {
+          "zh": "董事长兼首席执行官",
+          "en": "Chairman and Chief Executive Officer"
+        }
+      },
+      "financialContext": [
+        {
+          "year": 2022,
+          "revenueRMBMillion": 4617.3,
+          "revenueGrowthPct": 2.8,
+          "grossMarginPct": 57.5
+        },
+        {
+          "year": 2023,
+          "revenueRMBMillion": 6301.0,
+          "revenueGrowthPct": 36.5,
+          "grossMarginPct": 61.3
+        },
+        {
+          "year": 2024,
+          "revenueRMBMillion": 13037.7,
+          "revenueGrowthPct": 106.9,
+          "grossMarginPct": 66.8
+        }
+      ],
+      "interpretation": {
+        "zh": "该引语说明管理层将玩具定位为跨情绪状态的情感消费品，但不能单独证明“口红效应”。2022 年收入仅增长 2.8%，2023 年和 2024 年分别增长 36.5% 和 106.9%；这些结果还受到疫情后恢复、海外扩张、品类创新和渠道变化影响。缺少宏观对照、价格与销量拆分、消费者收入分层和反事实，不应宣称公司已证明抗周期性。",
+        "en": "The quotation shows management positioning toys as emotional purchases across mood states, but it does not by itself prove a lipstick effect. Revenue grew only 2.8% in 2022, followed by 36.5% in 2023 and 106.9% in 2024; post-pandemic recovery, overseas expansion, category innovation, and channel changes also affected these outcomes. Without macro controls, price-volume decomposition, consumer-income segmentation, and a counterfactual, the company should not be described as having proven counter-cyclicality."
+      },
+      "sources": [
+        {
+          "url": "https://www.36kr.com/p/2698481153685377",
+          "publicationDate": "2024-03-21",
+          "documentDate": "2024-03-20",
+          "printedPage": null,
+          "pdfPage": null,
+          "locator": {
+            "zh": "36 氪经授权转载蓝鲸 TMT 报道，对王宁在 2023 年业绩会发言的直接引述。",
+            "en": "36Kr's authorized republication of a Lanjing TMT report, directly quoting Wang Ning at the FY2023 results briefing."
+          },
+          "sourceType": "authorized_media_republication_earnings_call_report"
+        },
+        {
+          "url": "https://prod-out-res.popmart.com/cms/ANNUAL_REPORT_2022_e5c3886181.pdf?updated_at=2023-04-21T11%3A24%3A00.017Z",
+          "publicationDate": null,
+          "documentDate": "2022-12-31",
+          "printedPage": 6,
+          "pdfPage": 7,
+          "locator": {
+            "zh": "财务概要—财务业绩摘要。",
+            "en": "Financial Summary—Financial Performance Highlights."
+          },
+          "sourceType": "official_annual_report"
+        },
+        {
+          "url": "https://prod-out-res.popmart.com/cms/ANNUAL_REPORT_2023_c2e4bab1ae.pdf",
+          "publicationDate": null,
+          "documentDate": "2023-12-31",
+          "printedPage": 16,
+          "pdfPage": 17,
+          "locator": {
+            "zh": "财务回顾—按渠道划分的收入。",
+            "en": "Financial Review—Revenue by channels."
+          },
+          "sourceType": "official_annual_report"
+        },
+        {
+          "url": "https://prod-out-res.popmart.com/cms/ANNUAL_REPORT_2024_976e7e443e.pdf",
+          "publicationDate": null,
+          "documentDate": "2024-12-31",
+          "printedPage": 20,
+          "pdfPage": 21,
+          "locator": {
+            "zh": "财务回顾—按渠道划分的收入。",
+            "en": "Financial Review—Revenue by channels."
+          },
+          "sourceType": "official_annual_report"
+        }
+      ]
+    },
+    "ipLifecycleExtension": {
+      "mechanism": {
+        "zh": "IP 生命周期延展与品类创新",
+        "en": "IP lifecycle extension and category innovation"
+      },
+      "companyDisclosure": {
+        "zh": "2024 年报称，THE MONSTERS 通过多元品类设计和乐园互动表演，从静态潮玩手办延展为可搭配装扮的毛绒挂件和可互动伙伴；公司同时提到海外拓展、本地化设计和 IP 运营对其全球走红的作用。",
+        "en": "The FY2024 annual report says THE MONSTERS expanded beyond static figures into plush accessories with different costumes and interactive companions through diverse category design and theme-park performances. The company also cites overseas expansion, localized design, and IP operations in its global popularity."
+      },
+      "financialMapping": {
+        "theMonstersRevenue2023RMBMillion": 367.9,
+        "theMonstersRevenue2024RMBMillion": 3040.7,
+        "theMonstersGrowthPct": 726.6,
+        "plushRevenue2023RMBMillion": 203.9,
+        "plushRevenue2024RMBMillion": 2832.1,
+        "plushGrowthPct": 1289.0
+      },
+      "interpretation": {
+        "zh": "品类延展与 THE MONSTERS、毛绒收入高速增长同时发生，支持“IP 生命周期延展可映射到收入”的研究命题；但无法拆分 LABUBU 热度、海外扩张、渠道、供给与品类创新各自的因果贡献，也不能仅凭单年高增推断长期生命周期。",
+        "en": "Category extension coincided with rapid growth in THE MONSTERS and plush revenue, supporting the research proposition that IP lifecycle extension can map into revenue. However, the causal contributions of LABUBU's popularity, overseas expansion, channels, supply, and category innovation cannot be separated, and one year of high growth does not prove long-run lifecycle durability."
+      },
+      "sources": [
+        {
+          "url": "https://prod-out-res.popmart.com/cms/ANNUAL_REPORT_2024_976e7e443e.pdf",
+          "publicationDate": null,
+          "documentDate": "2024-12-31",
+          "printedPage": 11,
+          "pdfPage": 12,
+          "locator": {
+            "zh": "管理层讨论与分析—THE MONSTERS 品类延展。",
+            "en": "Management Discussion and Analysis—THE MONSTERS category extension."
+          },
+          "sourceType": "official_annual_report"
+        },
+        {
+          "url": "https://prod-out-res.popmart.com/cms/ANNUAL_REPORT_2024_976e7e443e.pdf",
+          "publicationDate": null,
+          "documentDate": "2024-12-31",
+          "printedPage": 26,
+          "pdfPage": 27,
+          "locator": {
+            "zh": "按 IP 划分的收入。",
+            "en": "Revenue by IPs."
+          },
+          "sourceType": "official_annual_report"
+        },
+        {
+          "url": "https://prod-out-res.popmart.com/cms/ANNUAL_REPORT_2024_976e7e443e.pdf",
+          "publicationDate": null,
+          "documentDate": "2024-12-31",
+          "printedPage": 27,
+          "pdfPage": 28,
+          "locator": {
+            "zh": "根据产品类别划分的收入。",
+            "en": "Revenue by product category."
+          },
+          "sourceType": "official_annual_report"
+        }
+      ]
+    }
+  },
+  "unresolvedItems": [
+    {
+      "id": "U01_OFFICIAL_TRANSCRIPTS",
+      "issue": {
+        "zh": "除 2024 年上半年正面盈利预告外，11 项管理层承诺均来自权威媒体业绩会报道，尚未找到公司官方逐字稿。",
+        "en": "Except for the 2024 interim positive profit alert, eleven management promises come from authoritative media's earnings-call reports; no official company transcripts were located."
+      },
+      "impact": {
+        "zh": "引文可用于 Say-Do 研究，但证据等级必须标为 T2，不能写成公司公告原文或官方 transcript。",
+        "en": "The quotations can support Say-Do research but must remain T2 and must not be described as company-announcement wording or official transcripts."
+      },
+      "requiredEvidence": {
+        "zh": "公司官网或交易所发布的完整业绩会实录、录音或经公司确认的演讲稿。",
+        "en": "A full earnings-call transcript, recording, or company-confirmed speech published on the company website or the exchange."
+      },
+      "relatedUrls": []
+    },
+    {
+      "id": "U02_UNIFORM_1_IN_144_ODDS",
+      "issue": {
+        "zh": "尚未找到 FY2022–FY2024 官方可机读材料证明全公司、全系列统一采用 1/144 隐藏款概率。",
+        "en": "No official machine-readable FY2022–FY2024 material was found proving a uniform 1/144 hidden-edition probability across the company or all series."
+      },
+      "impact": {
+        "zh": "1/144 只能用于明确标注假设的条件概率演算，不得作为全公司历史事实；不同系列概率可能不同。",
+        "en": "1/144 may be used only in explicitly conditional probability calculations, not as a company-wide historical fact; odds may vary by series."
+      },
+      "requiredEvidence": {
+        "zh": "逐系列、逐期间的产品官方概率说明或监管备案材料。",
+        "en": "Series-specific and period-specific official probability disclosures or regulatory filings."
+      },
+      "relatedUrls": [
+        "https://www.popmart.com/us/products/1317/skullpanda-the-sound-series-figures"
+      ]
+    },
+    {
+      "id": "U03_COLLECTION_COMPLETION_METRICS",
+      "issue": {
+        "zh": "未找到 FY2022–FY2024 公司披露的集齐率、重复款率、为补齐套装产生的购买次数或相关同期群数据。",
+        "en": "No FY2022–FY2024 company disclosures were found for set-completion rates, duplicate rates, purchases made to complete sets, or related cohort data."
+      },
+      "impact": {
+        "zh": "收集完形只能作为待验证的研究者解释，不能直接用于解释复购率变化。",
+        "en": "Collection completion remains a researcher hypothesis to be tested and cannot directly explain changes in repeat purchase rates."
+      },
+      "requiredEvidence": {
+        "zh": "匿名化订单序列、套装持有进度、重复款和购买时间间隔数据，或公司专项调研。",
+        "en": "Anonymized order sequences, set-ownership progress, duplicates and inter-purchase intervals, or a dedicated company survey."
+      },
+      "relatedUrls": []
+    },
+    {
+      "id": "U04_LIPSTICK_EFFECT_CAUSALITY",
+      "issue": {
+        "zh": "缺少宏观对照、价格与销量拆分、收入分层和反事实，无法验证“口红效应”或抗周期性。",
+        "en": "Macro controls, price-volume decomposition, income segmentation, and a counterfactual are unavailable, so the lipstick effect and counter-cyclicality cannot be validated."
+      },
+      "impact": {
+        "zh": "王宁引语只能作为管理层对情绪消费的解释，不能作为宏观因果结论。",
+        "en": "Wang Ning's quotation is management's interpretation of emotional consumption, not a macro causal conclusion."
+      },
+      "requiredEvidence": {
+        "zh": "宏观消费下行区间对照、价格与销量分解、消费者收入分层，以及可比非情绪消费品数据。",
+        "en": "Controls across macro consumption downturns, price-volume decomposition, consumer-income segmentation, and comparable non-emotional consumption data."
+      },
+      "relatedUrls": []
+    },
+    {
+      "id": "U05_2024_STORE_OPENING_SCOPE",
+      "issue": {
+        "zh": "2024 年 8 月经济观察报报道“年内计划新增 30 至 40 家海外门店”，但引文未明确这是全年新增目标还是下半年新增目标。",
+        "en": "An August 2024 Economic Observer report cited a plan to add 30–40 overseas stores 'during the year', but the wording does not establish whether this was a full-year or second-half target."
+      },
+      "impact": {
+        "zh": "为避免把 2024 年上半年末 92 家与年末 130 家硬套成下半年净增 38 家，本项未纳入承诺评分。年末总门店 130 家含合营，也不能与 DTC 零售店 120 家混用。",
+        "en": "To avoid forcing the increase from 92 stores at mid-year to 130 at year-end into a second-half net-add score of 38, this item is excluded from promise scoring. The year-end total of 130 includes joint ventures and must not be mixed with the 120 DTC retail-store figure."
+      },
+      "requiredEvidence": {
+        "zh": "管理层完整发言或官方材料，明确新增门店的期间、毛增或净增口径及是否含合营。",
+        "en": "A full management statement or official material specifying the target period, gross versus net additions, and joint-venture scope."
+      },
+      "relatedUrls": [
+        "https://news.qq.com/rain/a/20240821A09NVK00"
+      ]
+    },
+    {
+      "id": "U06_2024H1_PROFIT_GUIDANCE_BASIS",
+      "issue": {
+        "zh": "2024 年上半年正面盈利预告的利润指引剔除金融工具公允价值变动，而中期业绩公告的 Non-IFRS adjusted net profit 剔除股份支付，两者调整口径不同。",
+        "en": "The 2024 interim profit alert excluded fair-value changes in financial instruments, while the interim announcement's Non-IFRS adjusted net profit excluded share-based payments; the adjustment bases differ."
+      },
+      "impact": {
+        "zh": "未将实际 Non-IFRS adjusted net profit 增长 90.1% 与“利润增长不低于 90%”直接配对评分。",
+        "en": "The reported 90.1% growth in Non-IFRS adjusted net profit is not directly paired with the 'no less than 90%' profit guidance for scoring."
+      },
+      "requiredEvidence": {
+        "zh": "按预告相同口径编制的利润调节表，将金融工具公允价值变动从两期利润中一致剔除。",
+        "en": "A profit reconciliation using the alert's exact basis, consistently excluding fair-value changes in financial instruments from both periods."
+      },
+      "relatedUrls": [
+        "https://www1.hkexnews.hk/listedco/listconews/sehk/2024/0718/2024071800309.pdf",
+        "https://www1.hkexnews.hk/listedco/listconews/sehk/2024/0820/2024082000564.pdf"
+      ]
+    }
+  ]
+}

@@ -1,0 +1,44 @@
+{
+  "ok": true,
+  "scenario": "quote",
+  "ticker": "9992.HK",
+  "data": {
+    "files_saved": {
+      "finance-data-ifind-9992.HK.csv": 127
+    },
+    "files": [
+      {
+        "name": "/tmp/finance-data-ifind-9992.HK.csv",
+        "content": "最新成交价,涨跌幅,市盈率(TTM),市净率(LF),流通市值,52周最高,52周最低,wind_code\n134.500,0.75,11.751,6.747,179124302803.5,269.4255910543131,123.8,9992.HK\n"
+      }
+    ],
+    "params_used": {
+      "ticker": "09992.HK",
+      "indexes": "最新成交价,涨跌幅,市盈率(TTM),市净率(LF),流通市值,52周最高,52周最低",
+      "file_path": "/tmp/finance-data-ifind-9992.HK.csv"
+    },
+    "price": 134.5,
+    "change_pct": 0.75,
+    "pe_ttm": 11.751,
+    "pb_lf": 6.747,
+    "float_market_cap": 179124302803.5,
+    "week52_high": 269.4255910543131,
+    "week52_low": 123.8,
+    "currency": null,
+    "normalized_from": "gateway-text-csv",
+    "warnings": []
+  },
+  "provenance": {
+    "layer": "L1",
+    "source": "wind",
+    "latency_ms": 1329,
+    "asof": "2026-12-12",
+    "fetched_at": "2026-12-12",
+    "fallbacks": [],
+    "warnings": [
+      "period 缺省取最近自然季度末 2026-09-30"
+    ],
+    "profile": "personal",
+    "ssot_revision": "2026-11-25"
+  }
+}

@@ -1,0 +1,643 @@
+{
+  "sourceUrl": "https://prod-out-res.popmart.com/cms/ANNUAL_REPORT_2022_e5c3886181.pdf?updated_at=2023-04-21T11%3A24%3A00.017Z",
+  "sourceFile": "G:/我的雲端硬碟/Cool Stuff/cool01/research/raw-notes/source-pdfs/popmart_09992_FY2022_annual_report.pdf",
+  "reportTitle": "POP MART INTERNATIONAL GROUP LIMITED 泡泡瑪特國際集團有限公司 — ANNUAL REPORT 2022 二零二二年年報",
+  "ticker": "09992.HK",
+  "fiscalYearEnd": "2022-12-31",
+  "unit": "RMB_Million",
+  "pageIndexConvention": "pdfPageIndex 为从 1 开始的 PDF 物理页索引；printedPage 为年报印刷页码。本报告 PDF 第 2 页对应印刷第 1 页。",
+  "roundingConvention": "人民币千元披露的金额除以 1,000 转为人民币百万元并四舍五入至 1 位小数；百分比保留 1 位小数。费用以正数列示，原文括号及原始千元数保留在 verbatimEvidence 中。",
+  "pageReview": {
+    "pdfPageCount": 310,
+    "method": "逐页提取并扫描全部 310 页的文本与页眉页脚；对管理层讨论、合并报表及相关附注页面进行全文读取和交叉核对。",
+    "financialStatementApprovalDate": "2023-03-29"
+  },
+  "incomeStatement": {
+    "revenueTotal": {
+      "value": 4617.3,
+      "unit": "RMB_Million",
+      "printedPage": 178,
+      "pdfPageIndex": 179,
+      "note": "Consolidated Statement of Profit or Loss and Other Comprehensive Income; Note 5",
+      "verbatimEvidence": "Revenue 收益 5 4,617,324 4,490,651"
+    },
+    "revenueMainlandChina": {
+      "value": 4163.4,
+      "unit": "RMB_Million",
+      "printedPage": 14,
+      "pdfPageIndex": 15,
+      "note": "Management Discussion and Analysis — Revenue by channels",
+      "verbatimEvidence": "Mainland China 中國內地 Total 合計 4,163,386 57.8% 90.2%"
+    },
+    "revenueHongKongMacaoTaiwanOverseas": {
+      "value": 453.9,
+      "unit": "RMB_Million",
+      "printedPage": 14,
+      "pdfPageIndex": 15,
+      "note": "Management Discussion and Analysis — Revenue by channels",
+      "verbatimEvidence": "Hong Kong, Macao, Taiwan and overseas 港澳台及海外 Total 合計 453,938 54.5% 9.8%"
+    },
+    "costOfSales": {
+      "value": 1962.8,
+      "unit": "RMB_Million",
+      "printedPage": 178,
+      "pdfPageIndex": 179,
+      "note": "Consolidated Statement of Profit or Loss and Other Comprehensive Income",
+      "verbatimEvidence": "Cost of sales 銷售成本 6 (1,962,781) (1,732,027)"
+    },
+    "grossProfit": {
+      "value": 2654.5,
+      "unit": "RMB_Million",
+      "printedPage": 178,
+      "pdfPageIndex": 179,
+      "note": "Consolidated Statement of Profit or Loss and Other Comprehensive Income",
+      "verbatimEvidence": "Gross profit 毛利 2,654,543 2,758,624"
+    },
+    "grossMarginOverall": {
+      "value": 57.5,
+      "unit": "Percent",
+      "printedPage": 14,
+      "pdfPageIndex": 15,
+      "note": "Management Discussion and Analysis — Revenue by channels",
+      "verbatimEvidence": "Grand total 總計 4,617,324 57.5% 100.0%"
+    },
+    "grossMarginMainlandChina": {
+      "value": 57.8,
+      "unit": "Percent",
+      "printedPage": 14,
+      "pdfPageIndex": 15,
+      "note": "Management Discussion and Analysis — Revenue by channels",
+      "verbatimEvidence": "Mainland China 中國內地 Total 合計 4,163,386 57.8% 90.2%"
+    },
+    "grossMarginHongKongMacaoTaiwanOverseas": {
+      "value": 54.5,
+      "unit": "Percent",
+      "printedPage": 14,
+      "pdfPageIndex": 15,
+      "note": "Management Discussion and Analysis — Revenue by channels",
+      "verbatimEvidence": "Hong Kong, Macao, Taiwan and overseas 港澳台及海外 Total 合計 453,938 54.5% 9.8%"
+    },
+    "distributionAndSellingExpenses": {
+      "value": 1470.8,
+      "unit": "RMB_Million",
+      "printedPage": 178,
+      "pdfPageIndex": 179,
+      "note": "Consolidated Statement of Profit or Loss and Other Comprehensive Income; Note 6",
+      "verbatimEvidence": "Distribution and selling expenses 經銷及銷售開支 6 (1,470,753) (1,106,078)"
+    },
+    "generalAndAdministrativeExpenses": {
+      "value": 686.3,
+      "unit": "RMB_Million",
+      "printedPage": 178,
+      "pdfPageIndex": 179,
+      "note": "Consolidated Statement of Profit or Loss and Other Comprehensive Income; Note 6",
+      "verbatimEvidence": "General and administrative expenses 一般及行政開支 6 (686,280) (557,509)"
+    },
+    "operatingProfitOrEBIT": {
+      "value": 583.4,
+      "unit": "RMB_Million",
+      "printedPage": 178,
+      "pdfPageIndex": 179,
+      "note": "报表单列 Operating profit；此处作为 EBIT 口径，非自行推算。",
+      "recompute": "2,654.543 - 1,470.753 - 686.280 - 4.500 + 45.572 + 44.798 = 583.380（人民币百万元）",
+      "verbatimEvidence": "Operating profit 經營溢利 583,380 1,149,812"
+    },
+    "ifrsNetProfit": {
+      "value": 475.8,
+      "unit": "RMB_Million",
+      "printedPage": 178,
+      "pdfPageIndex": 179,
+      "note": "Profit for the year，含非控股权益；不是仅本公司拥有人应占利润。",
+      "verbatimEvidence": "Profit for the year 年內溢利 475,801 854,567"
+    },
+    "profitAttributableToOwners": {
+      "value": 475.7,
+      "unit": "RMB_Million",
+      "printedPage": 178,
+      "pdfPageIndex": 179,
+      "note": "补充口径：本公司拥有人应占利润。",
+      "verbatimEvidence": "Owners of the Company 本公司擁有人 475,660 854,339"
+    },
+    "nonIfrsAdjustedNetProfit": {
+      "value": 573.5,
+      "unit": "RMB_Million",
+      "printedPage": 25,
+      "pdfPageIndex": 26,
+      "note": "Management Discussion and Analysis — Non-IFRS Financial Indicators；仅加回股份支付。",
+      "recompute": "475.801 + 97.739 = 573.540（人民币百万元）",
+      "verbatimEvidence": "Profit for the year 年內溢利 475,801 854,567; Share-based payment 股份支付 97,739 147,068; Non-IFRS adjusted net profit 經調整淨利潤 573,540 1,001,635"
+    },
+    "shareBasedPaymentExpense": {
+      "value": 97.7,
+      "unit": "RMB_Million",
+      "printedPage": 290,
+      "pdfPageIndex": 291,
+      "note": "Note 28 Share-based Compensation；计入损益的 RSU 费用，与 Non-IFRS 调节一致。",
+      "verbatimEvidence": "The total expenses charged the profit and loss for RSUs granted to the Group’s employees under the Post-IPO Share Award Scheme are RMB97,739,000 during the year ended 31 December 2022."
+    },
+    "depreciationPpe": {
+      "value": 193.9,
+      "unit": "RMB_Million",
+      "printedPage": 244,
+      "pdfPageIndex": 245,
+      "note": "Note 6 Expenses by Nature; Note 13",
+      "verbatimEvidence": "Depreciation on property, plant and equipment (Note 13) 193,922 161,834"
+    },
+    "depreciationRouExpense": {
+      "value": 330.1,
+      "unit": "RMB_Million",
+      "printedPage": 244,
+      "pdfPageIndex": 245,
+      "note": "Note 6 Expenses by Nature；用于费用及经营现金流勾稽的 ROU 折旧。",
+      "verbatimEvidence": "Depreciation of right-of-use assets 使用權資產折舊 330,124 221,698"
+    },
+    "depreciationRouTotalChargeSupplemental": {
+      "value": 335.6,
+      "unit": "RMB_Million",
+      "printedPage": 259,
+      "pdfPageIndex": 260,
+      "note": "Note 15(b) Leases；租赁附注披露的 ROU 总折旧费用，与 Note 6 的 330.124 百万元相差 5.506 百万元，年报未在所阅附注中单独调节该差额。",
+      "verbatimEvidence": "Depreciation charge of right-of-use assets: Offices and warehouses 66,352; Retail stores 269,278; 335,630 221,698"
+    },
+    "amortisationIntangibleAssets": {
+      "value": 80.8,
+      "unit": "RMB_Million",
+      "printedPage": 244,
+      "pdfPageIndex": 245,
+      "note": "Note 6 Expenses by Nature; Note 14",
+      "verbatimEvidence": "Amortisation of intangible assets (Note 14) 80,771 51,470"
+    }
+  },
+  "balanceSheet": {
+    "cashAndCashEquivalents": {
+      "value": 685.3,
+      "unit": "RMB_Million",
+      "printedPage": 283,
+      "pdfPageIndex": 284,
+      "note": "Note 24 Cash and Cash Equivalents；不含受限制现金及三个月以上、一年以内定期存款。",
+      "verbatimEvidence": "Cash and cash equivalents 現金及現金等價物 685,314 5,264,710"
+    },
+    "termDepositsOverThreeMonthsWithinOneYear": {
+      "value": 4356.2,
+      "unit": "RMB_Million",
+      "printedPage": 180,
+      "pdfPageIndex": 181,
+      "note": "Consolidated Balance Sheet; Note 24",
+      "verbatimEvidence": "Term deposits with initial term over three months and within one year 24 4,356,220 –"
+    },
+    "shortTermInvestments": {
+      "value": 12.8,
+      "unit": "RMB_Million",
+      "printedPage": 282,
+      "pdfPageIndex": 283,
+      "note": "Note 23 Financial Assets at FVPL；流动部分为上市股本证券，并非定期存款。",
+      "verbatimEvidence": "Current assets 流動資產 – Listed equity securities-stock (a) 12,829 20,544"
+    },
+    "cashTermDepositsAndShortTermInvestments": {
+      "value": 5054.4,
+      "unit": "RMB_Million",
+      "printedPages": [180, 282, 283],
+      "pdfPageIndices": [181, 283, 284],
+      "note": "复算：现金及现金等价物 + 三个月以上、一年以内定期存款 + 流动 FVPL 上市股本证券；不含受限制现金 13.265 百万元及非流动 FVPL。",
+      "recompute": "685.314 + 4,356.220 + 12.829 = 5,054.363（人民币百万元）",
+      "verbatimEvidence": "Cash and cash equivalents 685,314; Term deposits with initial term over three months and within one year 4,356,220; Current assets – Listed equity securities-stock 12,829"
+    },
+    "tradeReceivablesNet": {
+      "value": 194.4,
+      "unit": "RMB_Million",
+      "printedPage": 277,
+      "pdfPageIndex": 278,
+      "note": "Note 19 Trade Receivables",
+      "verbatimEvidence": "Subtotal 小計 201,660 174,528; Less: provision for impairment allowance (7,291) (3,194); Total trade receivables 貿易應收款項總額 194,369 171,334"
+    },
+    "tradeReceivablesGrossSupplemental": {
+      "value": 201.7,
+      "unit": "RMB_Million",
+      "printedPage": 277,
+      "pdfPageIndex": 278,
+      "note": "Note 19 Trade Receivables",
+      "verbatimEvidence": "Subtotal 小計 201,660 174,528"
+    },
+    "inventoryGross": {
+      "value": 876.1,
+      "unit": "RMB_Million",
+      "printedPage": 280,
+      "pdfPageIndex": 281,
+      "note": "Note 21 Inventories；Merchandise 原值。",
+      "verbatimEvidence": "Merchandise (a) 商品 876,057 794,209"
+    },
+    "inventoryImpairmentAllowance": {
+      "value": 9.1,
+      "unit": "RMB_Million",
+      "printedPage": 280,
+      "pdfPageIndex": 281,
+      "note": "Note 21 Inventories；期末减值拨备余额，不是本年减值费用。",
+      "verbatimEvidence": "Less: provision for impairment (b) 減值撥備 (9,072) (5,380)"
+    },
+    "inventoryNet": {
+      "value": 867.0,
+      "unit": "RMB_Million",
+      "printedPage": 280,
+      "pdfPageIndex": 281,
+      "note": "Note 21 Inventories",
+      "recompute": "876.057 - 9.072 = 866.985（人民币百万元）",
+      "verbatimEvidence": "Total 合計 866,985 788,829"
+    },
+    "inventoryImpairmentExpenseSupplemental": {
+      "value": 3.7,
+      "unit": "RMB_Million",
+      "printedPage": 280,
+      "pdfPageIndex": 281,
+      "note": "Note 21(b)；本年计入销售成本的存货减值费用。",
+      "verbatimEvidence": "The provision for impairment of inventory amount to RMB3,692,000 and RMB1,318,000, for the years ended 31 December 2022 and 2021, respectively."
+    },
+    "rightOfUseAssets": {
+      "value": 701.6,
+      "unit": "RMB_Million",
+      "printedPage": 257,
+      "pdfPageIndex": 258,
+      "note": "Note 15(a) Leases",
+      "verbatimEvidence": "Right-of-use assets 使用權資產: Offices and warehouses 213,830; Retail stores 487,797; 701,627 609,517"
+    },
+    "intangibleAssets": {
+      "value": 146.5,
+      "unit": "RMB_Million",
+      "printedPage": 180,
+      "pdfPageIndex": 181,
+      "note": "Consolidated Balance Sheet; Note 14",
+      "verbatimEvidence": "Intangible assets 無形資產 14 146,507 134,032"
+    },
+    "tradePayables": {
+      "value": 259.0,
+      "unit": "RMB_Million",
+      "printedPage": 291,
+      "pdfPageIndex": 292,
+      "note": "Note 29 Trade Payables",
+      "verbatimEvidence": "Merchandise payables 貿易應付款項 259,006 266,098"
+    },
+    "contractLiabilities": {
+      "value": 88.8,
+      "unit": "RMB_Million",
+      "printedPage": 294,
+      "pdfPageIndex": 295,
+      "note": "Note 32 Contract Liabilities",
+      "verbatimEvidence": "Online sales 39,731; Customer loyalty programme 22,077; Wholesales 18,518; License income 8,471; 88,797 119,624"
+    },
+    "bankBorrowings": {
+      "value": 0.0,
+      "unit": "RMB_Million",
+      "printedPage": 27,
+      "pdfPageIndex": 28,
+      "note": "Management Discussion and Analysis — Bank borrowings；明确披露无银行借款，并非未披露。",
+      "verbatimEvidence": "The Group did not have any bank borrowings as of 31 December 2022."
+    },
+    "leaseLiabilitiesCurrent": {
+      "value": 293.6,
+      "unit": "RMB_Million",
+      "printedPage": 257,
+      "pdfPageIndex": 258,
+      "note": "Note 15(a) Leases",
+      "verbatimEvidence": "Lease liabilities 租賃負債 Current 流動 293,567 256,909"
+    },
+    "leaseLiabilitiesNonCurrent": {
+      "value": 447.6,
+      "unit": "RMB_Million",
+      "printedPage": 257,
+      "pdfPageIndex": 258,
+      "note": "Note 15(a) Leases",
+      "verbatimEvidence": "Lease liabilities 租賃負債 Non-current 非流動 447,564 364,543"
+    },
+    "leaseLiabilitiesTotal": {
+      "value": 741.1,
+      "unit": "RMB_Million",
+      "printedPage": 257,
+      "pdfPageIndex": 258,
+      "note": "Note 15(a) Leases",
+      "recompute": "293.567 + 447.564 = 741.131（人民币百万元）",
+      "verbatimEvidence": "Lease liabilities 租賃負債: Current 293,567; Non-current 447,564; 741,131 621,452"
+    },
+    "totalEquity": {
+      "value": 6965.3,
+      "unit": "RMB_Million",
+      "printedPage": 181,
+      "pdfPageIndex": 182,
+      "note": "Consolidated Balance Sheet；含非控股权益。",
+      "verbatimEvidence": "Total equity 總權益 6,965,325 6,820,006"
+    }
+  },
+  "cashFlow": {
+    "netCashGeneratedFromOperatingActivities": {
+      "value": 891.0,
+      "unit": "RMB_Million",
+      "printedPage": 185,
+      "pdfPageIndex": 186,
+      "note": "Consolidated Statement of Cash Flows",
+      "verbatimEvidence": "Net cash generated from operating activities 經營活動所得現金淨額 891,022 779,097"
+    },
+    "capexPpe": {
+      "value": 266.1,
+      "unit": "RMB_Million",
+      "printedPage": 185,
+      "pdfPageIndex": 186,
+      "note": "Consolidated Statement of Cash Flows — investing activities",
+      "verbatimEvidence": "Purchases of property, plant and equipment 購買物業、廠房及設備 (266,132) (287,502)"
+    },
+    "capexIntangibleAssets": {
+      "value": 81.5,
+      "unit": "RMB_Million",
+      "printedPage": 185,
+      "pdfPageIndex": 186,
+      "note": "Consolidated Statement of Cash Flows — investing activities",
+      "verbatimEvidence": "Purchases of intangible assets 購買無形資產 (81,491) (46,246)"
+    },
+    "capexTotal": {
+      "value": 347.6,
+      "unit": "RMB_Million",
+      "printedPage": 28,
+      "pdfPageIndex": 29,
+      "note": "Management Discussion and Analysis — Capital Expenditures",
+      "recompute": "266.132 + 81.491 = 347.623（人民币百万元）",
+      "verbatimEvidence": "Purchases of property, plant and equipment 266,132; Purchases of intangible assets 81,491; Total 合計 347,623 333,748"
+    },
+    "ifrs16LeasePayments": {
+      "principalPaid": {
+        "value": null,
+        "unit": "RMB_Million",
+        "printedPage": 186,
+        "pdfPageIndex": 187,
+        "note": "Consolidated Statement of Cash Flows; Note 15(b), printed p.259; Note 9, printed p.246",
+        "reason": "年报仅披露租赁融资活动现金流出合计 323.041 百万元及租赁利息费用 34.057 百万元，未单独列示本金现金付款；不以利息费用推定利息现金付款后倒算本金。",
+        "verbatimEvidence": "Payment of lease liabilities 支付租賃負債 15 (323,041) (220,126)"
+      },
+      "interestPaid": {
+        "value": null,
+        "unit": "RMB_Million",
+        "printedPage": 246,
+        "pdfPageIndex": 247,
+        "note": "Note 9 Finance Income — Net; Consolidated Statement of Cash Flows, printed pp.185-186",
+        "reason": "34.057 百万元明确为租赁负债利息费用，年报未单独披露租赁利息现金付款，故不将费用直接当作付款。",
+        "verbatimEvidence": "Interest expenses on lease liabilities 租賃負債利息開支 (34,057) (21,186)"
+      },
+      "combinedFinancingCashOutflow": {
+        "value": 323.0,
+        "unit": "RMB_Million",
+        "printedPage": 259,
+        "pdfPageIndex": 260,
+        "note": "Note 15(b) Leases；与合并现金流量表 Payment of lease liabilities 一致，未拆分本金和利息。",
+        "verbatimEvidence": "The cash outflow for leases as financing activities 融資活動的租賃現金流出 323,041 220,126"
+      },
+      "interestExpense": {
+        "value": 34.1,
+        "unit": "RMB_Million",
+        "printedPage": 246,
+        "pdfPageIndex": 247,
+        "note": "Note 9 Finance Income — Net；费用口径。",
+        "verbatimEvidence": "Interest expenses on lease liabilities 租賃負債利息開支 (34,057) (21,186)"
+      },
+      "operatingLeaseCashOutflowSupplemental": {
+        "value": 72.5,
+        "unit": "RMB_Million",
+        "printedPage": 259,
+        "pdfPageIndex": 260,
+        "note": "Note 15(b) Leases；短期及未计入租赁负债的可变租赁等经营活动现金流出。",
+        "verbatimEvidence": "The cash outflow for leases as operating activities 經營活動的租賃現金流出 72,512 88,126"
+      }
+    },
+    "dividendsPaid": {
+      "value": 220.1,
+      "unit": "RMB_Million",
+      "printedPage": 186,
+      "pdfPageIndex": 187,
+      "note": "Consolidated Statement of Cash Flows；FY2022 实际现金支付，不是 FY2022 年末拟派股息。",
+      "verbatimEvidence": "Dividends paid 已付股息 (220,086) (208,834)"
+    },
+    "fy2022FinalDividendProposed": {
+      "value": 119.0,
+      "unit": "RMB_Million",
+      "printedPage": 249,
+      "pdfPageIndex": 250,
+      "note": "Note 11 Dividends；每股人民币 8.70 分，须待 2023-05-17 股东大会批准，未确认为 2022 年应付股利。",
+      "verbatimEvidence": "The Board recommended the payment of a final dividend of RMB8.70 cents per ordinary share of the Company issued for the year ended 31 December 2022, representing an aggregate amount of RMB118,980,000."
+    },
+    "shareRepurchaseCashPaid": {
+      "value": 634.3,
+      "unit": "RMB_Million",
+      "printedPage": 186,
+      "pdfPageIndex": 187,
+      "note": "Consolidated Statement of Cash Flows；Note 25 披露回购总对价同为 RMB634,310,000。",
+      "verbatimEvidence": "Payments for shares repurchase 股份回購付款 (634,310) –"
+    },
+    "sharesRepurchased": {
+      "value": 34.3,
+      "unit": "Million_Shares",
+      "disclosedValue": 34.3474,
+      "printedPage": 284,
+      "pdfPageIndex": 285,
+      "note": "Note 25 Share Capital",
+      "verbatimEvidence": "During the year ended 31 December 2022, the Company repurchased a total of 34,347,400 its own ordinary shares on the Stock Exchange of Hong Kong Limited at an aggregate consideration of approximately RMB634,310,000."
+    }
+  },
+  "operatingKpis": {
+    "registeredMembers": {
+      "value": 26.0,
+      "unit": "Million_Members",
+      "disclosedValue": 26.004,
+      "printedPage": 12,
+      "pdfPageIndex": 13,
+      "note": "Management Discussion and Analysis — Member operation；中国内地注册会员。",
+      "verbatimEvidence": "As of 31 December 2022, the total number of registered members increased from 19.58 million as at the end of 2021 to 26.004 million, among which 6.424 million were newly registered members."
+    },
+    "memberRepeatPurchaseRate": {
+      "value": 50.7,
+      "unit": "Percent",
+      "printedPage": 12,
+      "pdfPageIndex": 13,
+      "note": "脚注定义为 2022 年购买两次或以上的会员比例。",
+      "verbatimEvidence": "In 2022, the sales contributed by our members represent 93.1% of total sales, with a repeat purchase rate of 50.7% from our members."
+    },
+    "mainlandChinaStores": {
+      "value": 329,
+      "unit": "Stores",
+      "printedPage": 12,
+      "pdfPageIndex": 13,
+      "note": "截至 2022 年末内地实体零售店；年内新开 49 家、关闭 8 家。",
+      "verbatimEvidence": "The number of physical stores increased from 288 as at the end of 2021 to 329 as at the end of 2022."
+    },
+    "hongKongMacaoTaiwanOverseasStoresIncludingJvFranchise": {
+      "value": 43,
+      "unit": "Stores",
+      "printedPage": 12,
+      "pdfPageIndex": 13,
+      "note": "截至 2022 年末港澳台及海外实体店，含合营及加盟。",
+      "verbatimEvidence": "As at the end of 2022, the number of our physical stores in Hong Kong, Macao, Taiwan and overseas was 43 (including joint ventures and franchise)."
+    },
+    "hongKongMacaoTaiwanOverseasRetailStoresRevenueSectionSupplemental": {
+      "value": 28,
+      "unit": "Stores",
+      "printedPage": 18,
+      "pdfPageIndex": 19,
+      "note": "补充口径：港澳台及海外零售店收入章节所列 28 家；与含合营及加盟的 43 家不可混用。",
+      "verbatimEvidence": "As of 31 December 2022, there were a total of 28 retail stores with more retail stores covering more regions and countries on the way."
+    }
+  },
+  "ipConcentration": {
+    "proprietaryAndExclusiveLicensedIpRevenue": {
+      "value": 3639.7,
+      "unit": "RMB_Million",
+      "printedPage": 20,
+      "pdfPageIndex": 21,
+      "note": "复算：Proprietary IPs 3,000.750 + Exclusive licensed IPs 638.955；不含非独家授权 IP。",
+      "recompute": "3,000.750 + 638.955 = 3,639.705（人民币百万元）",
+      "verbatimEvidence": "Proprietary IPs 自有IP 3,000,750 65.0%; Exclusive licensed IPs 獨家IP 638,955 13.9%"
+    },
+    "proprietaryAndExclusiveLicensedIpRevenueShare": {
+      "value": 78.9,
+      "unit": "Percent",
+      "printedPage": 20,
+      "pdfPageIndex": 21,
+      "note": "复算：65.0% + 13.9%；约占总收入 78.9%。不等同于包含非独家授权 IP 的 Proprietary products 90.8%。",
+      "recompute": "3,639.705 / 4,617.324 × 100 = 78.8248%，按披露占比相加亦为 78.9%。",
+      "verbatimEvidence": "Proprietary IPs 自有IP 3,000,750 65.0%; Exclusive licensed IPs 獨家IP 638,955 13.9%"
+    },
+    "proprietaryProductsRevenueShareSupplemental": {
+      "value": 90.8,
+      "unit": "Percent",
+      "printedPage": 20,
+      "pdfPageIndex": 21,
+      "note": "补充口径：自主产品，包含自有 IP、独家授权 IP 和非独家授权 IP。",
+      "verbatimEvidence": "Proprietary products 自主產品 4,189,971 90.8%"
+    },
+    "top1IpName": "SKULLPANDA",
+    "top1IpRevenue": {
+      "value": 851.6,
+      "unit": "RMB_Million",
+      "printedPage": 20,
+      "pdfPageIndex": 21,
+      "note": "按单一 IP 收入排序。",
+      "verbatimEvidence": "SKULLPANDA 851,611 18.4%"
+    },
+    "top1IpShare": {
+      "value": 18.4,
+      "unit": "Percent",
+      "printedPage": 20,
+      "pdfPageIndex": 21,
+      "note": "按单一 IP 收入排序；以未取整金额复算为 18.4438%，与披露 18.4% 一致。",
+      "verbatimEvidence": "SKULLPANDA 851,611 18.4%"
+    },
+    "top5IpRevenue": {
+      "value": 2642.7,
+      "unit": "RMB_Million",
+      "printedPage": 20,
+      "pdfPageIndex": 21,
+      "note": "按单一 IP 收入排序后复算，不是年报直接列示的合计行。",
+      "recompute": "851.611 + 802.155 + 577.948 + 263.002 + 147.940 = 2,642.656（人民币百万元）",
+      "verbatimEvidence": "SKULLPANDA 851,611; MOLLY 802,155; DIMOO 577,948; THE MONSTERS 263,002; Sweet Bean 147,940"
+    },
+    "top5IpShare": {
+      "value": 57.2,
+      "unit": "Percent",
+      "printedPage": 20,
+      "pdfPageIndex": 21,
+      "note": "按单一 IP 收入排序后复算；披露占比相加亦为 57.2%。",
+      "recompute": "2,642.656 / 4,617.324 × 100 = 57.2335%",
+      "verbatimEvidence": "SKULLPANDA 18.4%; MOLLY 17.4%; DIMOO 12.5%; THE MONSTERS 5.7%; Sweet Bean 3.2%"
+    },
+    "top5Ip": [
+      {
+        "rank": 1,
+        "name": "SKULLPANDA",
+        "revenueRmbMillion": 851.6,
+        "revenueSharePercent": 18.4,
+        "printedPage": 20,
+        "pdfPageIndex": 21,
+        "verbatimEvidence": "SKULLPANDA 851,611 18.4%"
+      },
+      {
+        "rank": 2,
+        "name": "MOLLY",
+        "revenueRmbMillion": 802.2,
+        "revenueSharePercent": 17.4,
+        "printedPage": 20,
+        "pdfPageIndex": 21,
+        "verbatimEvidence": "MOLLY 802,155 17.4%"
+      },
+      {
+        "rank": 3,
+        "name": "DIMOO",
+        "revenueRmbMillion": 577.9,
+        "revenueSharePercent": 12.5,
+        "printedPage": 20,
+        "pdfPageIndex": 21,
+        "verbatimEvidence": "DIMOO 577,948 12.5%"
+      },
+      {
+        "rank": 4,
+        "name": "THE MONSTERS",
+        "revenueRmbMillion": 263.0,
+        "revenueSharePercent": 5.7,
+        "printedPage": 20,
+        "pdfPageIndex": 21,
+        "verbatimEvidence": "THE MONSTERS 263,002 5.7%"
+      },
+      {
+        "rank": 5,
+        "name": "Sweet Bean",
+        "revenueRmbMillion": 147.9,
+        "revenueSharePercent": 3.2,
+        "printedPage": 20,
+        "pdfPageIndex": 21,
+        "verbatimEvidence": "Sweet Bean 小甜豆 147,940 3.2%"
+      }
+    ]
+  },
+  "shareCount": {
+    "weightedAverageDilutedShares": {
+      "value": 1366.5,
+      "unit": "Million_Shares",
+      "disclosedValue": 1366.541,
+      "printedPage": 251,
+      "pdfPageIndex": 252,
+      "note": "Note 12(b) Earnings Per Share；FY2022 摊薄每股盈利所用加权平均股数，不是期末已发行股数。",
+      "verbatimEvidence": "Weighted average number of shares for diluted earnings per shares (in thousands) 1,366,541 1,378,827"
+    },
+    "periodEndIssuedOrdinarySharesSupplemental": {
+      "value": 1380.5,
+      "unit": "Million_Shares",
+      "disclosedValue": 1380.54055,
+      "printedPage": 284,
+      "pdfPageIndex": 285,
+      "note": "Note 25 Share Capital；2022-12-31 已发行普通股，补充以避免与摊薄加权平均股数混用。",
+      "verbatimEvidence": "At 31 December 2022 於2022年12月31日 1,380,540,550 139 908"
+    }
+  },
+  "managementQuantifiedTargetsAndCommitments": {
+    "publicOperatingTargets": {
+      "value": null,
+      "printedPages": [29, 30],
+      "pdfPageIndices": [30, 31],
+      "reason": "未来展望仅披露定性战略，未见管理层对 FY2023 收入、利润、开店数量或海外收入设定明确量化目标；实际经营数据及股份奖励的个人绩效条件不冒充公开经营目标。",
+      "verbatimEvidence": "We will strive to expand our channel network so as to reach more users."
+    },
+    "quantifiedCommitments": [
+      {
+        "type": "Board final dividend recommendation",
+        "value": 119.0,
+        "unit": "RMB_Million",
+        "perShareRmbCents": 8.70,
+        "expectedPaymentDateSubjectToApproval": "2023-06-08",
+        "printedPage": 249,
+        "pdfPageIndex": 250,
+        "note": "Note 11 Dividends；须股东批准，且若记录日期前已发行股本变化，总额会相应调整。",
+        "verbatimEvidence": "The Board recommended the payment of a final dividend of RMB8.70 cents per ordinary share of the Company issued for the year ended 31 December 2022, representing an aggregate amount of RMB118,980,000. Upon Shareholders’ approval, such dividend will be paid on 8 June 2023."
+      }
+    ]
+  },
+  "keyExceptions": [
+    "ROU 折旧存在披露口径差异：Note 6 及现金流勾稽为 RMB330.124 百万元，Note 15(b) 总折旧费用为 RMB335.630 百万元，差额 RMB5.506 百万元；年报所阅附注未提供单独调节，JSON 分别保留。",
+    "IFRS 16 租赁现金付款未拆分本金与利息：仅披露融资活动租赁现金流出 RMB323.041 百万元和利息费用 RMB34.057 百万元；principalPaid 与 interestPaid 均为 null。",
+    "海外门店有两个口径：含合营及加盟为 43 家（印刷第 12 页），零售店收入章节另列 28 家（印刷第 18 页），不可混用。",
+    "存货期末减值拨备为 RMB9.072 百万元，本年存货减值费用为 RMB3.692 百万元；两者是余额与期间费用的不同口径。",
+    "IFRS 年度净利润为 RMB475.801 百万元；本公司拥有人应占利润为 RMB475.660 百万元，Non-IFRS 调节以前者为起点。",
+    "FY2022 实际现金股利支付为 RMB220.086 百万元；FY2022 年末拟派末期股息为 RMB118.980 百万元，后者尚待批准且未确认为 2022 年应付股利。"
+  ]
+}

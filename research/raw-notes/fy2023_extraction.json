@@ -1,0 +1,1031 @@
+{
+  "sourceUrl": "https://prod-out-res.popmart.com/cms/ANNUAL_REPORT_2023_c2e4bab1ae.pdf",
+  "sourceType": "公司投资者关系官方年报 PDF",
+  "sourceFile": "cool01/research/raw-notes/source-pdfs/popmart_09992_FY2023_annual_report.pdf",
+  "reportTitle": "POP MART INTERNATIONAL GROUP LIMITED 泡泡瑪特國際集團有限公司 — ANNUAL REPORT 2023 二零二三年年報",
+  "stockCode": "09992.HK / 9992.HK",
+  "reportingPeriod": "2023-01-01 to 2023-12-31",
+  "unit": "RMB_Million",
+  "rounding": "除股数、门店数、会员数及特别标明的每股金额外，金额为人民币百万元并保留 1 位小数；百分比保留 1 位小数。换算方法为年报人民币千元除以 1,000。",
+  "pageConvention": "printedPage 为年报印刷页码；pdfPageIndex 为从 0 开始的 PDF 页索引；pdfPageNumber 为从 1 开始的 PDF 页序号。封面 pdfPageIndex=0，故本报告印刷页码通常等于 pdfPageIndex。",
+  "extractionMethod": "逐页遍历并提取全部 322 个 PDF 页面的文本，再核对管理层讨论与分析、综合财务报表及相关附注。所有财务数字仅取自上述公司官方年报。",
+  "thirdPartyFinancialDataUsed": false,
+  "incomeStatement": {
+    "totalRevenue": {
+      "value": 6301.0,
+      "source": {
+        "printedPage": 180,
+        "pdfPageIndex": 180,
+        "pdfPageNumber": 181,
+        "note": "综合损益及其他全面收益表；附注 6",
+        "verbatimEvidence": "Revenue 收益 6 6,301,002 4,617,324"
+      }
+    },
+    "mainlandChinaRevenue": {
+      "value": 5234.9,
+      "source": {
+        "printedPage": 243,
+        "pdfPageIndex": 243,
+        "pdfPageNumber": 244,
+        "note": "附注 6 Revenue",
+        "verbatimEvidence": "Subtotal 小計 5,234,901 4,163,386"
+      }
+    },
+    "hkMacaoTaiwanOverseasRevenue": {
+      "value": 1066.1,
+      "source": {
+        "printedPage": 243,
+        "pdfPageIndex": 243,
+        "pdfPageNumber": 244,
+        "note": "附注 6 Revenue",
+        "verbatimEvidence": "Subtotal 小計 1,066,101 453,938"
+      }
+    },
+    "costOfSales": {
+      "value": 2436.9,
+      "signConvention": "以开支正数列示；综合损益表原列为负数",
+      "source": {
+        "printedPage": 180,
+        "pdfPageIndex": 180,
+        "pdfPageNumber": 181,
+        "note": "综合损益及其他全面收益表；附注 7",
+        "verbatimEvidence": "Cost of sales 銷售成本 7 (2,436,931) (1,962,781)"
+      }
+    },
+    "grossProfit": {
+      "value": 3864.1,
+      "source": {
+        "printedPage": 180,
+        "pdfPageIndex": 180,
+        "pdfPageNumber": 181,
+        "note": "综合损益及其他全面收益表",
+        "verbatimEvidence": "Gross profit 毛利 3,864,071 2,654,543"
+      }
+    },
+    "grossProfitMargins": {
+      "overallPercent": {
+        "value": 61.3,
+        "source": {
+          "printedPage": 16,
+          "pdfPageIndex": 16,
+          "pdfPageNumber": 17,
+          "note": "管理层讨论与分析 — Revenue by channels",
+          "verbatimEvidence": "Grand total 總計 6,301,002 61.3% 100.0%"
+        }
+      },
+      "mainlandChinaPercent": {
+        "value": 60.6,
+        "source": {
+          "printedPage": 16,
+          "pdfPageIndex": 16,
+          "pdfPageNumber": 17,
+          "note": "管理层讨论与分析 — Mainland China Total",
+          "verbatimEvidence": "Total 合計 5,234,901 60.6% 83.1%"
+        }
+      },
+      "hkMacaoTaiwanOverseasPercent": {
+        "value": 64.9,
+        "source": {
+          "printedPage": 16,
+          "pdfPageIndex": 16,
+          "pdfPageNumber": 17,
+          "note": "管理层讨论与分析 — Hong Kong, Macao, Taiwan and overseas Total",
+          "verbatimEvidence": "Total 合計 1,066,101 64.9% 16.9%"
+        }
+      }
+    },
+    "regionalGrossProfit": {
+      "mainlandChina": {
+        "value": 3172.0,
+        "source": {
+          "printedPage": 241,
+          "pdfPageIndex": 241,
+          "pdfPageNumber": 242,
+          "note": "附注 5 Segment Information",
+          "verbatimEvidence": "Gross profit 毛利 3,171,997 692,074 3,864,071"
+        }
+      },
+      "hkMacaoTaiwanOverseas": {
+        "value": 692.1,
+        "source": {
+          "printedPage": 241,
+          "pdfPageIndex": 241,
+          "pdfPageNumber": 242,
+          "note": "附注 5 Segment Information",
+          "verbatimEvidence": "Gross profit 毛利 3,171,997 692,074 3,864,071"
+        }
+      }
+    },
+    "distributionAndSellingExpenses": {
+      "value": 2004.7,
+      "signConvention": "以开支正数列示；综合损益表原列为负数",
+      "source": {
+        "printedPage": 180,
+        "pdfPageIndex": 180,
+        "pdfPageNumber": 181,
+        "note": "综合损益及其他全面收益表；附注 7",
+        "verbatimEvidence": "Distribution and selling expenses 經銷及銷售開支 7 (2,004,706) (1,470,753)"
+      }
+    },
+    "generalAndAdministrativeExpenses": {
+      "value": 707.3,
+      "signConvention": "以开支正数列示；综合损益表原列为负数",
+      "source": {
+        "printedPage": 180,
+        "pdfPageIndex": 180,
+        "pdfPageNumber": 181,
+        "note": "综合损益及其他全面收益表；附注 7",
+        "verbatimEvidence": "General and administrative expenses 一般及行政開支 7 (707,300) (686,280)"
+      }
+    },
+    "operatingProfitEBIT": {
+      "value": 1230.6,
+      "disclosureStatus": "已单列，无需以 EBIT 近似值替代",
+      "recomputableComposition": "3,864.071 - 2,004.706 - 707.300 - 0.745 + 74.900 + 4.426 = 1,230.646",
+      "source": {
+        "printedPage": 180,
+        "pdfPageIndex": 180,
+        "pdfPageNumber": 181,
+        "note": "综合损益及其他全面收益表",
+        "verbatimEvidence": "Operating profit 經營溢利 1,230,646 583,380"
+      }
+    },
+    "ifrsNetProfit": {
+      "value": 1088.8,
+      "definition": "本集团年内利润，包含非控股权益",
+      "source": {
+        "printedPage": 180,
+        "pdfPageIndex": 180,
+        "pdfPageNumber": 181,
+        "note": "综合损益及其他全面收益表",
+        "verbatimEvidence": "Profit for the year 年內溢利 1,088,771 475,801"
+      }
+    },
+    "nonIfrsAdjustedNetProfit": {
+      "value": 1190.5,
+      "reconciliation": "1,088.771 + 101.748 = 1,190.519",
+      "source": {
+        "printedPage": 27,
+        "pdfPageIndex": 27,
+        "pdfPageNumber": 28,
+        "note": "管理层讨论与分析 — Non-IFRS Financial Indicators",
+        "verbatimEvidence": "Non-IFRS adjusted net profit 非國際財務報告準則經調整純利 1,190,519 573,540"
+      }
+    },
+    "shareBasedCompensationSBC": {
+      "value": 101.7,
+      "source": {
+        "printedPage": 296,
+        "pdfPageIndex": 296,
+        "pdfPageNumber": 297,
+        "note": "附注 33 Wages, Salaries and Other Employee Benefits；附注 28",
+        "verbatimEvidence": "Share-based compensation expenses (Note 28) 以股份為基礎的報酬開支 （附註28） 101,748 97,739"
+      }
+    },
+    "depreciationAndAmortisation": {
+      "ppeDepreciation": {
+        "value": 233.3,
+        "source": {
+          "printedPage": 245,
+          "pdfPageIndex": 245,
+          "pdfPageNumber": 246,
+          "note": "附注 7 Expenses by Nature；附注 14",
+          "verbatimEvidence": "Depreciation on property, plant and equipment (Note 14) 物業、廠房及設備折舊 （附註14） 233,291 193,922"
+        }
+      },
+      "rouDepreciation": {
+        "value": 348.4,
+        "source": {
+          "printedPage": 245,
+          "pdfPageIndex": 245,
+          "pdfPageNumber": 246,
+          "note": "附注 7 Expenses by Nature；附注 16",
+          "verbatimEvidence": "Depreciation of right-of-use assets (Note 16) 使用權資產折舊 （附註16） 348,390 330,124"
+        }
+      },
+      "intangibleAssetsAmortisation": {
+        "value": 86.9,
+        "source": {
+          "printedPage": 245,
+          "pdfPageIndex": 245,
+          "pdfPageNumber": 246,
+          "note": "附注 7 Expenses by Nature；附注 15",
+          "verbatimEvidence": "Amortisation of intangible assets (Note 15) 無形資產攤銷 （附註15） 86,884 80,771"
+        }
+      },
+      "totalDepreciationAndAmortisation": {
+        "value": 668.6,
+        "calculation": "233.291 + 348.390 + 86.884 = 668.565",
+        "source": {
+          "printedPage": 245,
+          "pdfPageIndex": 245,
+          "pdfPageNumber": 246,
+          "note": "按附注 7 三项损益折旧摊销复算",
+          "verbatimEvidence": "Depreciation of right-of-use assets (Note 16) 使用權資產折舊 （附註16） 348,390 330,124; Depreciation on property, plant and equipment (Note 14) 物業、廠房及設備折舊 （附註14） 233,291 193,922; Amortisation of intangible assets (Note 15) 無形資產攤銷 （附註15） 86,884 80,771"
+        }
+      }
+    }
+  },
+  "balanceSheet": {
+    "cashTermDepositsAndShortTermInvestments": {
+      "cashAndCashEquivalents": {
+        "value": 2077.9,
+        "source": {
+          "printedPage": 284,
+          "pdfPageIndex": 284,
+          "pdfPageNumber": 285,
+          "note": "附注 24 Cash and Cash Equivalents",
+          "verbatimEvidence": "Cash and cash equivalents 現金及現金等價物 2,077,927 685,314"
+        }
+      },
+      "termDepositsOverThreeMonthsWithinOneYear": {
+        "value": 3885.4,
+        "source": {
+          "printedPage": 182,
+          "pdfPageIndex": 182,
+          "pdfPageNumber": 183,
+          "note": "综合资产负债表；附注 24",
+          "verbatimEvidence": "Term deposits with initial term over three months and within one year 初步為期三個月以上及 一年以內的定期存款 24 3,885,362 4,356,220"
+        }
+      },
+      "shortTermInvestments": {
+        "value": 8.4,
+        "definition": "流动性投资，即流动资产中的上市股本证券；不包括非流动按公平值计入损益的金融资产",
+        "source": {
+          "printedPage": 299,
+          "pdfPageIndex": 299,
+          "pdfPageNumber": 300,
+          "note": "附注 34(c) Net cash/(debt) reconciliation；附注 23",
+          "verbatimEvidence": "Liquid investments 流動性投資 8,415 12,829"
+        }
+      },
+      "aggregate": {
+        "value": 5971.7,
+        "calculation": "2,077.927 + 3,885.362 + 8.415 = 5,971.704",
+        "source": {
+          "printedPage": 299,
+          "pdfPageIndex": 299,
+          "pdfPageNumber": 300,
+          "note": "按现金、定期存款及流动性投资复算；不含受限制现金",
+          "verbatimEvidence": "Cash and cash equivalents 現金及現金等價物 2,077,927; Liquid investments 流動性投資 8,415"
+        }
+      },
+      "restrictedCashExcludedFromAggregate": {
+        "value": 18.2,
+        "source": {
+          "printedPage": 182,
+          "pdfPageIndex": 182,
+          "pdfPageNumber": 183,
+          "note": "综合资产负债表；附注 24",
+          "verbatimEvidence": "Restricted cash 受限制現金 24 18,159 13,265"
+        }
+      }
+    },
+    "tradeReceivables": {
+      "netValue": {
+        "value": 321.3,
+        "source": {
+          "printedPage": 276,
+          "pdfPageIndex": 276,
+          "pdfPageNumber": 277,
+          "note": "附注 20 Trade Receivables",
+          "verbatimEvidence": "Total trade receivables 貿易應收款項總額 321,337 194,369"
+        }
+      },
+      "grossValue": {
+        "value": 328.7,
+        "source": {
+          "printedPage": 276,
+          "pdfPageIndex": 276,
+          "pdfPageNumber": 277,
+          "note": "附注 20 Trade Receivables",
+          "verbatimEvidence": "Subtotal 小計 328,656 201,660"
+        }
+      },
+      "impairmentAllowance": {
+        "value": 7.3,
+        "source": {
+          "printedPage": 276,
+          "pdfPageIndex": 276,
+          "pdfPageNumber": 277,
+          "note": "附注 20 Trade Receivables",
+          "verbatimEvidence": "Less: provision for impairment allowance (b) 減：減值撥備 (b) (7,319) (7,291)"
+        }
+      }
+    },
+    "inventories": {
+      "grossValue": {
+        "value": 921.8,
+        "source": {
+          "printedPage": 281,
+          "pdfPageIndex": 281,
+          "pdfPageNumber": 282,
+          "note": "附注 22 Inventories",
+          "verbatimEvidence": "Merchandise (a) 商品(a) 921,796 876,057"
+        }
+      },
+      "impairmentProvisionBalance": {
+        "value": 17.1,
+        "source": {
+          "printedPage": 281,
+          "pdfPageIndex": 281,
+          "pdfPageNumber": 282,
+          "note": "附注 22 Inventories",
+          "verbatimEvidence": "Less: provision for impairment (b) 減：減值撥備 (b) (17,088) (9,072)"
+        }
+      },
+      "netValue": {
+        "value": 904.7,
+        "calculation": "921.796 - 17.088 = 904.708",
+        "source": {
+          "printedPage": 281,
+          "pdfPageIndex": 281,
+          "pdfPageNumber": 282,
+          "note": "附注 22 Inventories",
+          "verbatimEvidence": "Total 總計 904,708 866,985"
+        }
+      },
+      "currentYearImpairmentExpense": {
+        "value": 8.0,
+        "source": {
+          "printedPage": 281,
+          "pdfPageIndex": 281,
+          "pdfPageNumber": 282,
+          "note": "附注 22(b)；计入销售成本，非期末拨备余额",
+          "verbatimEvidence": "The provision for impairment of inventory amount to RMB8,016,000 and RMB3,692,000, for the years ended 31 December 2023 and 2022, respectively."
+        }
+      }
+    },
+    "rightOfUseAssets": {
+      "value": 726.1,
+      "source": {
+        "printedPage": 257,
+        "pdfPageIndex": 257,
+        "pdfPageNumber": 258,
+        "note": "附注 16(a) Leases",
+        "verbatimEvidence": "Right-of-use assets 使用權資產; 726,053 701,627"
+      }
+    },
+    "intangibleAssets": {
+      "value": 115.9,
+      "source": {
+        "printedPage": 255,
+        "pdfPageIndex": 255,
+        "pdfPageNumber": 256,
+        "note": "附注 15 Intangible Assets",
+        "verbatimEvidence": "Closing net book amount 年末賬面淨值 94,027 8,828 12,930 103 115,888"
+      }
+    },
+    "tradePayables": {
+      "value": 444.9,
+      "source": {
+        "printedPage": 292,
+        "pdfPageIndex": 292,
+        "pdfPageNumber": 293,
+        "note": "附注 29 Trade Payables",
+        "verbatimEvidence": "Merchandise payables 商品應付款項 444,944 259,006"
+      }
+    },
+    "contractLiabilities": {
+      "value": 112.1,
+      "source": {
+        "printedPage": 295,
+        "pdfPageIndex": 295,
+        "pdfPageNumber": 296,
+        "note": "附注 32 Contract Liabilities",
+        "verbatimEvidence": "112,143 88,797 119,624"
+      }
+    },
+    "bankBorrowings": {
+      "value": 15.1,
+      "definition": "收购附属公司产生的短期无抵押日元借款，固定利率 1.475%，一年内到期",
+      "source": {
+        "printedPage": 300,
+        "pdfPageIndex": 300,
+        "pdfPageNumber": 301,
+        "note": "附注 34(c)(i)",
+        "verbatimEvidence": "the outstanding short-term borrowing which arose from acquisition of a subsidiary represented an amount of JPY 300,000,000 (equivalent to RMB15,058,000) at a fixed interest rate of 1.475%."
+      }
+    },
+    "leaseLiabilities": {
+      "current": {
+        "value": 351.8,
+        "source": {
+          "printedPage": 257,
+          "pdfPageIndex": 257,
+          "pdfPageNumber": 258,
+          "note": "附注 16(a) Leases",
+          "verbatimEvidence": "Current 流動 351,799 293,567"
+        }
+      },
+      "nonCurrent": {
+        "value": 426.0,
+        "source": {
+          "printedPage": 257,
+          "pdfPageIndex": 257,
+          "pdfPageNumber": 258,
+          "note": "附注 16(a) Leases",
+          "verbatimEvidence": "Non-current 非流動 425,954 447,564"
+        }
+      },
+      "total": {
+        "value": 777.8,
+        "calculation": "351.799 + 425.954 = 777.753",
+        "source": {
+          "printedPage": 257,
+          "pdfPageIndex": 257,
+          "pdfPageNumber": 258,
+          "note": "附注 16(a) Leases",
+          "verbatimEvidence": "777,753 741,131"
+        }
+      }
+    },
+    "totalEquity": {
+      "value": 7780.4,
+      "source": {
+        "printedPage": 183,
+        "pdfPageIndex": 183,
+        "pdfPageNumber": 184,
+        "note": "综合资产负债表",
+        "verbatimEvidence": "Total equity 總權益 7,780,382 6,965,325"
+      }
+    }
+  },
+  "cashFlow": {
+    "netCashGeneratedFromOperatingActivitiesOCF": {
+      "value": 1990.6,
+      "source": {
+        "printedPage": 187,
+        "pdfPageIndex": 187,
+        "pdfPageNumber": 188,
+        "note": "综合现金流量表",
+        "verbatimEvidence": "Net cash generated from operating activities 經營活動所得現金淨額 1,990,596 891,022"
+      }
+    },
+    "capitalExpenditures": {
+      "ppePurchases": {
+        "value": 324.2,
+        "signConvention": "以现金流出正数列示",
+        "source": {
+          "printedPage": 187,
+          "pdfPageIndex": 187,
+          "pdfPageNumber": 188,
+          "note": "综合现金流量表 — 投资活动",
+          "verbatimEvidence": "Purchases of property, plant and equipment 購買物業、廠房及設備 (324,179) (266,132)"
+        }
+      },
+      "intangibleAssetPurchases": {
+        "value": 68.3,
+        "signConvention": "以现金流出正数列示",
+        "source": {
+          "printedPage": 187,
+          "pdfPageIndex": 187,
+          "pdfPageNumber": 188,
+          "note": "综合现金流量表 — 投资活动",
+          "verbatimEvidence": "Purchases of intangible assets 購買無形資產 (68,287) (81,491)"
+        }
+      },
+      "total": {
+        "value": 392.5,
+        "calculation": "324.179 + 68.287 = 392.466",
+        "source": {
+          "printedPage": 30,
+          "pdfPageIndex": 30,
+          "pdfPageNumber": 31,
+          "note": "管理层讨论与分析 — Capital Expenditures",
+          "verbatimEvidence": "Total 合計 392,466 347,623"
+        }
+      }
+    },
+    "ifrs16LeasePayments": {
+      "totalFinancingCashOutflow": {
+        "value": 385.0,
+        "signConvention": "以现金流出正数列示",
+        "source": {
+          "printedPage": 259,
+          "pdfPageIndex": 259,
+          "pdfPageNumber": 260,
+          "note": "附注 16(b) Leases；综合现金流量表印刷页 188",
+          "verbatimEvidence": "The cash outflow for leases as financing activities 租賃作為融資活動之現金流出 384,999 323,041"
+        }
+      },
+      "principalPayment": {
+        "value": null,
+        "reason": "年报仅披露租赁负债融资现金流出总额 384,999 千元，未将实际现金付款明确拆分为本金与利息；利息开支和应计利息并不等同已付利息，故不以费用数推算本金。",
+        "source": {
+          "printedPage": 188,
+          "pdfPageIndex": 188,
+          "pdfPageNumber": 189,
+          "note": "综合现金流量表；附注 16 及 34(c)",
+          "verbatimEvidence": "Payment of lease liabilities 租賃負債付款 16, 34(c) (384,999) (323,041)"
+        }
+      },
+      "interestPayment": {
+        "value": null,
+        "reason": "未单独披露租赁利息实际付款额。年报披露租赁负债利息开支 30,754 千元及净现金对账中的应计利息 35,405 千元，但两者均不能直接视为现金利息付款。",
+        "source": {
+          "printedPage": 247,
+          "pdfPageIndex": 247,
+          "pdfPageNumber": 248,
+          "note": "附注 10 Finance Income — Net",
+          "verbatimEvidence": "– Interest expenses on lease liabilities －租賃負債利息開支 (30,754) (34,057)"
+        }
+      },
+      "interestExpenseNotCashPayment": {
+        "value": 30.8,
+        "source": {
+          "printedPage": 247,
+          "pdfPageIndex": 247,
+          "pdfPageNumber": 248,
+          "note": "附注 10 Finance Income — Net",
+          "verbatimEvidence": "– Interest expenses on lease liabilities －租賃負債利息開支 (30,754) (34,057)"
+        }
+      },
+      "interestAccruedInNetCashReconciliationNotCashPayment": {
+        "value": 35.4,
+        "source": {
+          "printedPage": 300,
+          "pdfPageIndex": 300,
+          "pdfPageNumber": 301,
+          "note": "附注 34(c) Net cash/(debt) reconciliation",
+          "verbatimEvidence": "Interests accrued for leases liabilities 租賃負債之應計利息 – – (35,405) – – (35,405)"
+        }
+      }
+    },
+    "dividends": {
+      "cashPaidPerCashFlowStatement": {
+        "value": 121.6,
+        "signConvention": "以现金流出正数列示",
+        "source": {
+          "printedPage": 188,
+          "pdfPageIndex": 188,
+          "pdfPageNumber": 189,
+          "note": "综合现金流量表；附注 34(c)",
+          "verbatimEvidence": "Dividends paid 已付股息 34(c) (121,609) (220,086)"
+        }
+      },
+      "dividendsDeclaredAndDescribedAsPaidInNote12": {
+        "value": 117.3,
+        "source": {
+          "printedPage": 250,
+          "pdfPageIndex": 250,
+          "pdfPageNumber": 251,
+          "note": "附注 12 Dividends",
+          "verbatimEvidence": "The total dividends paid in 2023 amounted to RMB117,317,000 or RMB8.70 cents per share"
+        }
+      },
+      "reconciliationNote": "附注 34(c) 另列股息外汇调整 4,292 千元；117,317 + 4,292 = 121,609 千元，与现金流量表一致。"
+    },
+    "shareRepurchases": {
+      "cashPaid": {
+        "value": 333.7,
+        "signConvention": "以现金流出正数列示",
+        "source": {
+          "printedPage": 188,
+          "pdfPageIndex": 188,
+          "pdfPageNumber": 189,
+          "note": "综合现金流量表；附注 25",
+          "verbatimEvidence": "Payments for purchase of own shares 回購自身股份付款 25 (333,709) (634,310)"
+        }
+      },
+      "sharesRepurchasedMillion": 19.947,
+      "hkDollarConsiderationMillion": 370.688,
+      "source": {
+        "printedPage": 285,
+        "pdfPageIndex": 285,
+        "pdfPageNumber": 286,
+        "note": "附注 25(i) Share Capital and Treasury Shares",
+        "verbatimEvidence": "During the year ended 31 December 2023, the Company acquired 19,947,000 ordinary shares of the Company (2022: 34,347,000 ordinary shares) through purchases on the open market.; The total amount paid to acquire the shares during the year was HKD370,688,000 (equivalent to approximately RMB333,709,000) (2022: HKD735,364,000 (equivalent to approximately RMB634,310,000))."
+      }
+    }
+  },
+  "operatingMetrics": {
+    "registeredMembers": {
+      "value": 34.4,
+      "unit": "million members",
+      "preciseChineseDisclosureMillion": 34.354,
+      "scope": "截至 2023 年末中国内地累计注册会员；英文正文四舍五入为 34.4 百万，中文正文为 3,435.4 万人",
+      "source": {
+        "printedPage": 13,
+        "pdfPageIndex": 13,
+        "pdfPageNumber": 14,
+        "note": "管理层讨论与分析 — Member operation",
+        "verbatimEvidence": "2,600.4 萬人增至 3,435.4 萬人，新增註冊會 員835.0 萬人。"
+      }
+    },
+    "memberRepeatPurchaseRatePercent": {
+      "value": 50.0,
+      "definition": "2023 年购买两次或以上的会员占比",
+      "source": {
+        "printedPage": 13,
+        "pdfPageIndex": 13,
+        "pdfPageNumber": 14,
+        "note": "管理层讨论与分析 — Member operation 及脚注 2",
+        "verbatimEvidence": "In 2023, the sales contributed by our members represented 92.1% of total sales, with repeat purchase rate of our members of 50.0% 2."
+      }
+    },
+    "proprietaryProductsRevenueSharePercent": {
+      "value": 93.0,
+      "source": {
+        "printedPage": 22,
+        "pdfPageIndex": 22,
+        "pdfPageNumber": 23,
+        "note": "管理层讨论与分析 — Revenue by IPs",
+        "verbatimEvidence": "During the year ended 31 December 2023, revenue from proprietary products contributed 93.0% of our total revenue."
+      }
+    },
+    "proprietaryAndExclusiveIpRevenueSharePercent": {
+      "value": 76.5,
+      "definition": "Artist IPs 收入占比；2023 年新分类将原自有 IP 及独家 IP 合并为 Artist IPs，未分别披露原自有与独家 IP 各自占比",
+      "source": {
+        "printedPage": 22,
+        "pdfPageIndex": 22,
+        "pdfPageNumber": 23,
+        "note": "管理层讨论与分析 — Revenue by IPs 及脚注 6",
+        "verbatimEvidence": "Artist IPs include original proprietary IPs and exclusive IPs, while licensed IPs are non-exclusive IPs."
+      }
+    },
+    "top1IpRevenueSharePercent": {
+      "value": 16.3,
+      "ipName": "SKULLPANDA",
+      "source": {
+        "printedPage": 22,
+        "pdfPageIndex": 22,
+        "pdfPageNumber": 23,
+        "note": "管理层讨论与分析 — Revenue by IPs",
+        "verbatimEvidence": "SKULLPANDA 1,024,788 16.3% 851,611 18.4%"
+      }
+    },
+    "top5IpRevenueSharePercent": {
+      "value": 55.6,
+      "valueBasis": "按前五大 IP 各自披露收入合计除以总收入复算",
+      "calculation": "(1,024.788 + 1,020.305 + 737.666 + 367.871 + 351.201) / 6,301.002 × 100 = 55.5765%",
+      "reportedApproximateValuePercent": 55.0,
+      "source": {
+        "printedPage": 8,
+        "pdfPageIndex": 8,
+        "pdfPageNumber": 9,
+        "note": "董事长致辞；详细 IP 表见印刷页 22",
+        "verbatimEvidence": "The top five IPs in terms of sales accounted for around 55% of the total"
+      }
+    },
+    "storeCounts": {
+      "mainlandChinaPhysicalStores": {
+        "value": 363,
+        "unit": "stores",
+        "source": {
+          "printedPage": 13,
+          "pdfPageIndex": 13,
+          "pdfPageNumber": 14,
+          "note": "管理层讨论与分析 — Offline channels",
+          "verbatimEvidence": "The number of physical stores increased from 329 as of 31 December 2022 to 363 1 as of 31 December 2023."
+        }
+      },
+      "hkMacaoTaiwanOverseasPhysicalStoresIncludingJointVentures": {
+        "value": 80,
+        "unit": "stores",
+        "source": {
+          "printedPage": 14,
+          "pdfPageIndex": 14,
+          "pdfPageNumber": 15,
+          "note": "管理层讨论与分析 — Hong Kong, Macao, Taiwan and overseas channels",
+          "verbatimEvidence": "the number of our physical stores in Hong Kong, Macao, Taiwan and overseas was 80 (including those operated by joint venture)"
+        }
+      },
+      "hkMacaoTaiwanOverseasStoresInRevenueChannelAnalysis": {
+        "value": 70,
+        "unit": "stores",
+        "reason": "印刷页 20 的零售店收入渠道分析列示 70 家，与印刷页 14 含合营门店的总数 80 家口径不同，故单独保留。",
+        "source": {
+          "printedPage": 20,
+          "pdfPageIndex": 20,
+          "pdfPageNumber": 21,
+          "note": "管理层讨论与分析 — Hong Kong, Macao, Taiwan and Overseas retail stores",
+          "verbatimEvidence": "As of 31 December 2023, there were a total of 70 retail stores."
+        }
+      }
+    },
+    "topFiveIpDetails": [
+      {
+        "rank": 1,
+        "ipName": "SKULLPANDA",
+        "revenue": 1024.8,
+        "revenueSharePercent": 16.3,
+        "source": {
+          "printedPage": 22,
+          "pdfPageIndex": 22,
+          "pdfPageNumber": 23,
+          "note": "管理层讨论与分析 — Revenue by IPs",
+          "verbatimEvidence": "SKULLPANDA 1,024,788 16.3%"
+        }
+      },
+      {
+        "rank": 2,
+        "ipName": "MOLLY",
+        "revenue": 1020.3,
+        "revenueSharePercent": 16.2,
+        "source": {
+          "printedPage": 22,
+          "pdfPageIndex": 22,
+          "pdfPageNumber": 23,
+          "note": "管理层讨论与分析 — Revenue by IPs",
+          "verbatimEvidence": "MOLLY 1,020,305 16.2%"
+        }
+      },
+      {
+        "rank": 3,
+        "ipName": "DIMOO",
+        "revenue": 737.7,
+        "revenueSharePercent": 11.7,
+        "source": {
+          "printedPage": 22,
+          "pdfPageIndex": 22,
+          "pdfPageNumber": 23,
+          "note": "管理层讨论与分析 — Revenue by IPs",
+          "verbatimEvidence": "DIMOO 737,666 11.7%"
+        }
+      },
+      {
+        "rank": 4,
+        "ipName": "THE MONSTERS",
+        "revenue": 367.9,
+        "revenueSharePercent": 5.8,
+        "source": {
+          "printedPage": 22,
+          "pdfPageIndex": 22,
+          "pdfPageNumber": 23,
+          "note": "管理层讨论与分析 — Revenue by IPs",
+          "verbatimEvidence": "THE MONSTERS 367,871 5.8%"
+        }
+      },
+      {
+        "rank": 5,
+        "ipName": "HIRONO 小野",
+        "revenue": 351.2,
+        "revenueSharePercent": 5.6,
+        "source": {
+          "printedPage": 22,
+          "pdfPageIndex": 22,
+          "pdfPageNumber": 23,
+          "note": "管理层讨论与分析 — Revenue by IPs",
+          "verbatimEvidence": "HIRONO 小野 351,201 5.6%"
+        }
+      }
+    ],
+    "topFiveIpCombinedRevenue": {
+      "value": 3501.8,
+      "calculation": "1,024.788 + 1,020.305 + 737.666 + 367.871 + 351.201 = 3,501.831",
+      "source": {
+        "printedPage": 22,
+        "pdfPageIndex": 22,
+        "pdfPageNumber": 23,
+        "note": "按管理层讨论与分析前五大 IP 收入复算",
+        "verbatimEvidence": "SKULLPANDA 1,024,788; MOLLY 1,020,305; DIMOO 737,666; THE MONSTERS 367,871; HIRONO 小野 351,201"
+      }
+    }
+  },
+  "shareData": {
+    "weightedAverageDilutedShares": {
+      "value": 1340.5,
+      "unit": "million shares",
+      "preciseReportedValueMillion": 1340.506,
+      "definition": "FY2023 每股摊薄盈利所用加权平均股数，并非期末已发行股数",
+      "calculationFromThousands": "1,340,506 千股 ÷ 1,000 = 1,340.506 百万股",
+      "source": {
+        "printedPage": 251,
+        "pdfPageIndex": 251,
+        "pdfPageNumber": 252,
+        "note": "附注 13(b) Earnings Per Share",
+        "verbatimEvidence": "Weighted average number of shares for diluted earnings per share (in thousands) 每股攤薄盈利股份加權平均數 （千股） 1,340,506 1,366,541"
+      }
+    },
+    "periodEndIssuedSharesSupplementary": {
+      "value": 1348.2,
+      "unit": "million shares",
+      "preciseReportedValueMillion": 1348.24315,
+      "source": {
+        "printedPage": 285,
+        "pdfPageIndex": 285,
+        "pdfPageNumber": 286,
+        "note": "附注 25 Share Capital and Treasury Shares",
+        "verbatimEvidence": "At 31 December 2023 於2023 年12月31日 1,348,243,150"
+      }
+    }
+  },
+  "managementQuantifiedTargetsAndCommitments": {
+    "quantifiedOperatingGuidance": {
+      "value": null,
+      "reason": "管理层 Outlook 仅作定性说明，未披露 FY2024 或以后年度的量化收入、利润或门店数量指引。",
+      "source": {
+        "printedPage": 32,
+        "pdfPageIndex": 32,
+        "pdfPageNumber": 33,
+        "note": "管理层讨论与分析 — Outlook",
+        "verbatimEvidence": "Our international business will continue to grow rapidly, driving the global penetration of our brands through the continued promotion of our overseas DTC strategy"
+      }
+    },
+    "items": [
+      {
+        "category": "年度股息政策",
+        "target": "每年拟派股息不少于可分派纯利的 20%，惟须由董事酌情决定",
+        "valuePercent": 20.0,
+        "source": {
+          "printedPage": 40,
+          "pdfPageIndex": 40,
+          "pdfPageNumber": 41,
+          "note": "董事会报告书 — Dividend Distribution",
+          "verbatimEvidence": "We intend to distribute dividends to our Shareholders on an annual basis of no less than 20% of our distributable net profit, which is subject to the discretion of our Directors."
+        }
+      },
+      {
+        "category": "FY2023 末期股息",
+        "target": "每股人民币 28.21 分，总额约人民币 378.8 百万元；待股东大会批准后预计于 2024-06-12 分派",
+        "rmbMillion": 378.8,
+        "perShareRmb": 0.2821,
+        "source": {
+          "printedPage": 250,
+          "pdfPageIndex": 250,
+          "pdfPageNumber": 251,
+          "note": "附注 12 Dividends；预计分派日期见印刷页 41",
+          "verbatimEvidence": "The Board recommended the payment of a final dividend of RMB28.21 cents per ordinary share of the Company issued for the year ended 31 December 2023, representing an aggregate amount of RMB378,840,000"
+        }
+      },
+      {
+        "category": "上市所得款项使用承诺",
+        "target": "未动用上市所得款项的拟定使用期限延至 2025-12-31 前；公司承诺按招股书拟定用途使用",
+        "deadline": "2025-12-31",
+        "source": {
+          "printedPage": 74,
+          "pdfPageIndex": 74,
+          "pdfPageNumber": 75,
+          "note": "董事会报告书 — Use of Net Proceeds from Listing",
+          "verbatimEvidence": "Before 31 December 2025; The Group will utilise the Net Proceeds of the initial public offering in accordance with the intended purposes as set out in the Prospectus."
+        }
+      },
+      {
+        "category": "减排目标",
+        "target": "截至 2030 年底，范围一及范围二温室气体排放实现碳达峰",
+        "deadline": "2030-12-31",
+        "source": {
+          "printedPage": 125,
+          "pdfPageIndex": 125,
+          "pdfPageNumber": 126,
+          "note": "2023 ESG Report — Environmental Goals and Progress Achieved",
+          "verbatimEvidence": "By the end of 2030, the greenhouse gas emissions (Scope 1 and 2) (1) of the Company will reach a carbon dioxide emission peak."
+        }
+      },
+      {
+        "category": "减废目标",
+        "target": "截至 2023 年底，至少 40% 线下门店普及可循环物流箱；实际达成 46.7%",
+        "targetPercent": 40.0,
+        "actualPercent": 46.7,
+        "deadline": "2023-12-31",
+        "source": {
+          "printedPage": 125,
+          "pdfPageIndex": 125,
+          "pdfPageNumber": 126,
+          "note": "2023 ESG Report — Environmental Goals and Progress Achieved",
+          "verbatimEvidence": "The goal has been achieved, with 46.7% of our physical stores using recyclable logistics boxes by the end of 2023."
+        }
+      },
+      {
+        "category": "节能目标",
+        "target": "截至 2025 年底，人均办公耗电量较 2020 年减少 10%",
+        "targetReductionPercent": 10.0,
+        "deadline": "2025-12-31",
+        "source": {
+          "printedPage": 126,
+          "pdfPageIndex": 126,
+          "pdfPageNumber": 127,
+          "note": "2023 ESG Report — Environmental Goals and Progress Achieved",
+          "verbatimEvidence": "By the end of 2025, office electricity consumption per capita will be reduced by 10% as compared with that of 2020."
+        }
+      },
+      {
+        "category": "节水目标",
+        "target": "截至 2025 年底，人均办公耗水量较 2020 年减少 10%",
+        "targetReductionPercent": 10.0,
+        "deadline": "2025-12-31",
+        "source": {
+          "printedPage": 126,
+          "pdfPageIndex": 126,
+          "pdfPageNumber": 127,
+          "note": "2023 ESG Report — Environmental Goals and Progress Achieved",
+          "verbatimEvidence": "By the end of 2025, office water consumption per capita will be reduced by 10% as compared with that of 2020."
+        }
+      }
+    ]
+  },
+  "keyAnomaliesAndQualifications": [
+    {
+      "issue": "使用权资产折旧存在两个不同口径",
+      "detail": "附注 16(a) 使用权资产变动表列折旧费用 357,043 千元，而附注 7、附注 16(b) 及现金流对账列损益折旧 348,390 千元，差额 8,653 千元。提取值采用损益口径 348,390 千元；相邻披露未解释差额，不作自行调整。",
+      "sources": [
+        {
+          "printedPage": 258,
+          "pdfPageIndex": 258,
+          "pdfPageNumber": 259,
+          "note": "附注 16(a)",
+          "verbatimEvidence": "Depreciation charge 折舊費用 (357,043) (335,630)"
+        },
+        {
+          "printedPage": 259,
+          "pdfPageIndex": 259,
+          "pdfPageNumber": 260,
+          "note": "附注 16(b)",
+          "verbatimEvidence": "Depreciation charge of right-of-use assets 使用權資產折舊費用; 348,390 330,124"
+        }
+      ]
+    },
+    {
+      "issue": "海外门店数量存在含合营与收入渠道分析两种口径",
+      "detail": "印刷页 14 披露 80 家（含合营），印刷页 20 的零售店收入渠道分析披露 70 家。主提取保留含合营总数并另列 70 家，不将两者混用。",
+      "sources": [
+        {
+          "printedPage": 14,
+          "pdfPageIndex": 14,
+          "pdfPageNumber": 15,
+          "note": "管理层讨论与分析",
+          "verbatimEvidence": "80 (including those operated by joint venture)"
+        },
+        {
+          "printedPage": 20,
+          "pdfPageIndex": 20,
+          "pdfPageNumber": 21,
+          "note": "管理层讨论与分析",
+          "verbatimEvidence": "there were a total of 70 retail stores."
+        }
+      ]
+    },
+    {
+      "issue": "租赁利息开支与净现金对账应计利息不同",
+      "detail": "附注 10 列租赁负债利息开支 30,754 千元，附注 34(c) 列应计利息 35,405 千元，差额 4,651 千元；现金流量表只列租赁负债付款总额，因此本金和利息实际付款均保留为 null。",
+      "sources": [
+        {
+          "printedPage": 247,
+          "pdfPageIndex": 247,
+          "pdfPageNumber": 248,
+          "note": "附注 10",
+          "verbatimEvidence": "– Interest expenses on lease liabilities －租賃負債利息開支 (30,754) (34,057)"
+        },
+        {
+          "printedPage": 300,
+          "pdfPageIndex": 300,
+          "pdfPageNumber": 301,
+          "note": "附注 34(c)",
+          "verbatimEvidence": "Interests accrued for leases liabilities 租賃負債之應計利息 – – (35,405) – – (35,405)"
+        }
+      ]
+    },
+    {
+      "issue": "股息附注与现金流量表金额不同但可勾稽",
+      "detail": "附注 12 列 2023 年股息 117,317 千元，现金流量表列已付股息 121,609 千元；附注 34(c) 的股息外汇调整 4,292 千元恰好解释差额。现金流提取值采用 121,609 千元。",
+      "sources": [
+        {
+          "printedPage": 250,
+          "pdfPageIndex": 250,
+          "pdfPageNumber": 251,
+          "note": "附注 12",
+          "verbatimEvidence": "The total dividends paid in 2023 amounted to RMB117,317,000"
+        },
+        {
+          "printedPage": 188,
+          "pdfPageIndex": 188,
+          "pdfPageNumber": 189,
+          "note": "综合现金流量表",
+          "verbatimEvidence": "Dividends paid 已付股息 34(c) (121,609)"
+        }
+      ]
+    },
+    {
+      "issue": "IP 分类在 2023 年改变",
+      "detail": "Artist IPs 包括原自有 IP 及独家 IP，Licensed IPs 为非独家 IP；因此 76.5% 是原自有及独家 IP 的合并口径，不能进一步拆分。",
+      "sources": [
+        {
+          "printedPage": 22,
+          "pdfPageIndex": 22,
+          "pdfPageNumber": 23,
+          "note": "管理层讨论与分析脚注 6",
+          "verbatimEvidence": "Artist IPs include original proprietary IPs and exclusive IPs, while licensed IPs are non-exclusive IPs."
+        }
+      ]
+    }
+  ],
+  "undisclosedFields": [
+    {
+      "field": "cashFlow.ifrs16LeasePayments.principalPayment",
+      "value": null,
+      "reason": "未单独披露，且不使用利息费用或应计利息代替实际现金利息来倒算。"
+    },
+    {
+      "field": "cashFlow.ifrs16LeasePayments.interestPayment",
+      "value": null,
+      "reason": "未单独披露租赁利息实际现金付款。"
+    },
+    {
+      "field": "managementQuantifiedTargetsAndCommitments.quantifiedOperatingGuidance",
+      "value": null,
+      "reason": "年报 Outlook 未披露量化收入、利润或门店数量指引。"
+    }
+  ]
+}

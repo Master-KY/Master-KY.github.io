@@ -1,0 +1,214 @@
+<!doctype html>
+<html lang="zh-Hans">
+<head>
+  <meta charset="utf-8">
+  <meta name="viewport" content="width=device-width, initial-scale=1">
+  <meta name="description" content="HKYHUGH 的数字作品收藏夹：《看懂一家公司》交互拆解合集、《模拟开店人生》文字小游戏、商业冷知识数据库与大白话科普短片。">
+  <title>HKYHUGH — Cool Stuff 数字作品收藏夹</title>
+  <link rel="stylesheet" href="./assets/css/main.css">
+</head>
+<body class="portfolio-page">
+  <header class="site-header site-header--light">
+    <a class="brand" href="#top" aria-label="HKYHUGH Collection Home">
+      <span>HKYHUGH</span>
+      <small data-i18n="brandSubPortfolio">COOL STUFF · 个人数字作品收藏夹</small>
+    </a>
+    <nav class="portfolio-nav" aria-label="Primary navigation">
+      <a href="#collections" data-i18n="navCollections">作品收藏夹</a>
+      <a href="#profile" data-i18n="navProfile">关于我</a>
+    </nav>
+    <div class="header-actions">
+      <a class="header-ext-link" href="https://www.linkedin.com/in/hugh-hon" target="_blank" rel="noopener noreferrer">LinkedIn ↗</a>
+      <div class="language-control" role="group" aria-label="Language">
+        <button type="button" data-set-language="zh" class="is-active">中文</button>
+        <button type="button" data-set-language="en">EN</button>
+      </div>
+    </div>
+  </header>
+
+  <main id="top">
+    <section class="collection-hero">
+      <div class="collection-hero-inner">
+        <p class="collection-eyebrow" data-i18n="heroOverline">HKYHUGH'S DIGITAL SHELF · 公司拆解 · 模拟小游戏 · 数据 · 影片</p>
+        <h1 data-i18n-html="heroTitle">把好奇的商业逻辑与脑洞，<br>装进能点、能玩的数字收藏夹。</h1>
+        <p class="collection-lead" data-i18n="heroSummary">这里收集了我在读书与探索途中动手做出来的各类小作品——既有翻开年报拆解上市公司的交互工作台，也有正在孵化的文字开店模拟小游戏、数据仓库和知识讲解短片。挑一个感兴趣的系列点进去玩玩看吧。</p>
+      </div>
+    </section>
+
+    <section id="collections" class="collection-shelf-section">
+      <div class="collection-shelf-inner">
+        <div class="shelf-toolbar">
+          <div>
+            <h2 data-i18n="collectionHeading">系列收藏夹</h2>
+            <p data-i18n="collectionSubnote">每个系列都是一个独立主题抽屉，点开卡片按键就能进入或抢先试玩。</p>
+          </div>
+          <div id="category-filters" class="category-filters" role="group" aria-label="Filter collections">
+            <button type="button" data-category="all" class="is-active" data-i18n="filterAll">全部系列 (04)</button>
+            <button type="button" data-category="research" data-i18n="filterResearch">看懂一家公司</button>
+            <button type="button" data-category="game" data-i18n="filterGame">文字模拟小游戏</button>
+            <button type="button" data-category="data" data-i18n="filterData">数据库</button>
+            <button type="button" data-category="video" data-i18n="filterVideo">知识讲解影片</button>
+          </div>
+        </div>
+
+        <div class="bento-grid">
+          <!-- SERIES 01: Inside a Company -->
+          <article class="folder-card folder-card--featured" data-series-cat="research">
+            <div class="folder-card-top">
+              <span class="folder-tag" data-i18n="s1Tag">系列 01 · 上市公司拆解合集</span>
+              <span class="folder-status folder-status--live"><i class="live-dot"></i><b data-i18n="s1Status">已上线 · 持续收录公司</b></span>
+            </div>
+
+            <div class="folder-featured-layout">
+              <div class="folder-main-copy">
+                <h3 data-i18n="s1Title">看懂一家公司</h3>
+                <p data-i18n="s1Desc">不拽复杂的金融黑话，直接翻开年报看底牌。每研究一家好奇的公司，只搞懂三件事：它到底靠什么赚大钱？账上的利润是不是真金白银？管理层当年立下的 Flag 兑现了多少？所有估值假设都支持你自己拖动滑块重算。</p>
+                <div class="folder-cta-wrap">
+                  <a class="folder-btn folder-btn--primary" href="./workbench/" data-i18n="s1Btn">进入《看懂一家公司》 ↗</a>
+                </div>
+              </div>
+
+              <div class="folder-roster-box">
+                <span class="roster-label" data-i18n="s1InsideLabel">本系列收录公司（点击已上线公司可直接进入）：</span>
+                <div class="roster-list">
+                  <a class="roster-item roster-item--live" href="./workbench/">
+                    <div>
+                      <strong data-i18n="s1Co1Name">9992.HK 泡泡玛特</strong>
+                      <small data-i18n="s1Co1Note">盲盒心理学 × 66.8% 毛利与门店租金排雷</small>
+                    </div>
+                    <em data-i18n="s1Co1Badge">已上线 ↗</em>
+                  </a>
+                  <div class="roster-item roster-item--queued">
+                    <div>
+                      <strong data-i18n="s1Co2Name">AAPL Apple 苹果</strong>
+                      <small data-i18n="s1Co2Note">软硬件生态粘性 × 现金流与回购机器</small>
+                    </div>
+                    <em data-i18n="s1Co2Badge">排队中</em>
+                  </div>
+                  <div class="roster-item roster-item--queued">
+                    <div>
+                      <strong data-i18n="s1Co3Name">6862.HK 海底捞</strong>
+                      <small data-i18n="s1Co3Note">翻台率滑块 × 啄木鸟计划核验</small>
+                    </div>
+                    <em data-i18n="s1Co3Badge">排队中</em>
+                  </div>
+                </div>
+                <p class="roster-more" data-i18n="s1More">+ 更多好奇的公司持续装入中…</p>
+              </div>
+            </div>
+          </article>
+
+          <!-- SERIES 02: Pure Fun Text Sim Mini-Game -->
+          <article class="folder-card" data-series-cat="game">
+            <div class="folder-card-top">
+              <span class="folder-tag" data-i18n="s2Tag">系列 02 · 文字模拟小游戏</span>
+              <span class="folder-status folder-status--lab" data-i18n="s2Status">企划孵化中 · 可试玩开局</span>
+            </div>
+            <h3 data-i18n="s2Title">模拟开店人生</h3>
+            <p data-i18n="s2Desc">揣着刚凑齐的第一桶金，从零开一家属于你的小店！租大商场旺铺还是巷子角落？菜单怎么定价？遇到探店博主突然带火排长队，要不要咬牙爆肝备货？应对奇葩顾客、突发停电和月底交租日——看看你能撑过几个月，还是直接开成全城连锁！</p>
+            <div class="folder-chips">
+              <span data-i18n="s2Chip1">🎲 奇葩顾客与随机突发事件</span>
+              <span data-i18n="s2Chip2">🔥 网红爆单还是门可罗雀</span>
+              <span data-i18n="s2Chip3">🏪 从街角小店开到全城连锁</span>
+            </div>
+            <div class="folder-cta-wrap">
+              <button type="button" class="folder-btn folder-btn--secondary" data-open-modal="s2" data-i18n="s2Btn">点开试玩开局第 1 天 →</button>
+            </div>
+          </article>
+
+          <!-- SERIES 03: Structured Data Vault -->
+          <article class="folder-card" data-series-cat="data">
+            <div class="folder-card-top">
+              <span class="folder-tag" data-i18n="s3Tag">系列 03 · 趣味数据夹</span>
+              <span class="folder-status" data-i18n="s3Status">持续整理中</span>
+            </div>
+            <h3 data-i18n="s3Title">商业与财报冷知识数据库</h3>
+            <p data-i18n="s3Desc">把平时看资料、读年报攒下来的好玩数据整理成干净好查的公开表格：各行各业真实的赚钱效率对比、常见财报“美颜套路”速查字典，以及用 Python / SQL 清洗干净的数据集。</p>
+            <div class="folder-chips">
+              <span data-i18n="s3Chip1">📊 各行业赚钱效率对比表</span>
+              <span data-i18n="s3Chip2">🚦 财报常见套路速查字典</span>
+              <span data-i18n="s3Chip3">🐍 Python / SQL 干净数据集</span>
+            </div>
+            <div class="folder-cta-wrap">
+              <button type="button" class="folder-btn folder-btn--secondary" data-open-modal="s3" data-i18n="s3Btn">点开数据库目录预览 →</button>
+            </div>
+          </article>
+
+          <!-- SERIES 04: Plain-Talk Business Videos -->
+          <article class="folder-card" data-series-cat="video">
+            <div class="folder-card-top">
+              <span class="folder-tag" data-i18n="s4Tag">系列 04 · 知识讲解影片</span>
+              <span class="folder-status" data-i18n="s4Status">脚本筹备中</span>
+            </div>
+            <h3 data-i18n="s4Title">大白话讲商业与账本</h3>
+            <p data-i18n="s4Desc">不念教科书、不掉书袋。用几分钟的轻松短片和直观画面，把“为什么几十块的盲盒这么暴利”“怎么三分钟看穿一家公司的纸面富贵”这些有意思的商业问题聊得明明白白。</p>
+            <div class="folder-chips">
+              <span data-i18n="s4Chip1">🎬 EP.01 盲盒让人上瘾的秘密</span>
+              <span data-i18n="s4Chip2">📉 怎么三分钟看穿纸面富贵</span>
+              <span data-i18n="s4Chip3">🧋 街边奶茶与火锅店怎么算账</span>
+            </div>
+            <div class="folder-cta-wrap">
+              <button type="button" class="folder-btn folder-btn--secondary" data-open-modal="s4" data-i18n="s4Btn">点开首期片单预览 →</button>
+            </div>
+          </article>
+        </div>
+      </div>
+    </section>
+
+    <section id="profile" class="editorial-section profile-section">
+      <header class="section-label">
+        <span data-i18n="profileSectionCode">ABOUT ME</span>
+        <h2 data-i18n="profileTitle">关于我与这个收藏夹</h2>
+      </header>
+      <div class="section-body profile-grid">
+        <div class="profile-bio-col">
+          <p class="statement" data-i18n="profileStatement">你好，我是 Hugh，目前就读于香港科技大学商学院（HKUST Business School），在此之前就读于香港专业教育学院（IVE）。建这个网站的初衷很简单：想把平时脑子里冒出来觉得好玩的公司研究、文字模拟小游戏、数据整理和知识讲解短片一件件动手做出来，存进这个随时能打开和大家分享的收藏夹里。</p>
+          <a class="profile-linkedin-link" href="https://www.linkedin.com/in/hugh-hon" target="_blank" rel="noopener noreferrer" data-i18n="profileLinkedinBtn">在 LinkedIn 找我交流 (hugh-hon) ↗</a>
+        </div>
+        <dl class="profile-facts">
+          <div><dt data-i18n="factSchool">当前就读</dt><dd data-i18n="factSchoolVal">HKUST Business School</dd></div>
+          <div><dt data-i18n="factUstGpa">HKUST CGPA</dt><dd data-i18n="factUstGpaVal">进行中 (In Progress)</dd></div>
+          <div><dt data-i18n="factIveGpa">过往学业 (IVE HD)</dt><dd data-i18n="factIveGpaVal">CGPA 3.95+</dd></div>
+          <div><dt data-i18n="factBase">实务与专业背景</dt><dd data-i18n="factBaseVal">CPA 背景 / 财务顾问实习</dd></div>
+          <div><dt data-i18n="factTools">常用工具</dt><dd data-i18n="factToolsVal">Excel · Python · SQL</dd></div>
+        </dl>
+      </div>
+    </section>
+  </main>
+
+  <!-- Interactive Folder Preview Modal for Series 02 / 03 / 04 -->
+  <div id="series-modal-backdrop" class="modal-backdrop" hidden>
+    <div class="series-modal" role="dialog" aria-modal="true" aria-labelledby="modal-title">
+      <div class="modal-topbar">
+        <span id="modal-badge" class="folder-tag"></span>
+        <button type="button" id="modal-close" class="modal-close-btn" data-i18n="modalClose">关闭 ✕</button>
+      </div>
+      <h3 id="modal-title" class="modal-title"></h3>
+      <p id="modal-intro" class="modal-intro"></p>
+      <div id="modal-body" class="modal-body"></div>
+      <p class="modal-foot-note" data-i18n="modalFooterNote">该系列正在动手制作中，欢迎先去体验已上线的【系列 01：看懂一家公司】，或在 LinkedIn 和我聊聊你的想法！</p>
+      <div class="modal-actions">
+        <a class="folder-btn folder-btn--primary" href="./workbench/" data-i18n="s1Btn">进入《看懂一家公司》 ↗</a>
+        <a class="folder-btn folder-btn--secondary" href="https://www.linkedin.com/in/hugh-hon" target="_blank" rel="noopener noreferrer">LinkedIn ↗</a>
+      </div>
+    </div>
+  </div>
+
+  <footer class="portfolio-footer">
+    <div class="footer-inner">
+      <div class="footer-main">
+        <span class="footer-brand">HKYHUGH · COOL STUFF COLLECTION</span>
+        <p data-i18n="footerTagline">一个装满好奇心、公司研究与好玩小作品的个人数字收藏夹。</p>
+      </div>
+      <div class="footer-links">
+        <a class="text-link text-link--light" href="./workbench/" data-i18n="footerCta">进入系列 01：看懂一家公司 ↗</a>
+        <a class="text-link text-link--light" href="https://www.linkedin.com/in/hugh-hon" target="_blank" rel="noopener noreferrer" data-i18n="footerLinkedin">LinkedIn: hugh-hon ↗</a>
+      </div>
+    </div>
+    <div class="footer-legal">
+      <small data-i18n="disclaimer">免责声明：本项目仅用于个人学术研究与数字作品展示，不构成任何投资建议或目标价承诺。</small>
+    </div>
+  </footer>
+  <script type="module" src="./assets/js/ui/portfolio.js"></script>
+</body>
+</html>
