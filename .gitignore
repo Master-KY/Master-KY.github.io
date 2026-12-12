@@ -1,0 +1,18 @@
+# Google Drive & OS metadata files
+desktop.ini
+Thumbs.db
+.DS_Store
+
+# Python cache
+__pycache__/
+*.py[cod]
+
+# Node / Build / Provenance local files
+node_modules/
+dist/
+.vscode/
+.idea/
+.finance-fetch-provenance.jsonl
+
+# Large raw annual report PDFs (official URLs are linked in README.md & 9992.HK.json)
+research/raw-notes/source-pdfs/*.pdf

@@ -1,0 +1,59 @@
+{
+  "defaultTicker": "9992.HK",
+  "companies": [
+    {
+      "ticker": "9992.HK",
+      "name": {
+        "zh": "泡泡玛特",
+        "en": "Pop Mart"
+      },
+      "sector": {
+        "zh": "可选消费 · IP 潮玩零售",
+        "en": "Consumer · IP Toy Retail"
+      },
+      "lens": {
+        "zh": "盲盒消费心理 · 66.8% 高毛利密码 · 门店租金还原与爆款集中度",
+        "en": "Blind-Box Psychology · 66.8% Gross Margin · Lease Cash & IP Concentration"
+      },
+      "market": "HKEX",
+      "dataPath": "../data/companies/9992.HK.json",
+      "status": "live"
+    },
+    {
+      "ticker": "AAPL.US",
+      "name": {
+        "zh": "Apple 苹果",
+        "en": "Apple Inc."
+      },
+      "sector": {
+        "zh": "科技硬件与生态服务",
+        "en": "Consumer Tech & Ecosystem"
+      },
+      "lens": {
+        "zh": "软硬件生态粘性 · 自由现金流印钞机与巨额回购拆解",
+        "en": "Ecosystem Lock-In · FCF Machine & Share Buyback Anatomy"
+      },
+      "market": "NASDAQ",
+      "dataPath": null,
+      "status": "planned"
+    },
+    {
+      "ticker": "6862.HK",
+      "name": {
+        "zh": "海底捞",
+        "en": "Haidilao"
+      },
+      "sector": {
+        "zh": "连锁餐饮零售",
+        "en": "Chain Dining Retail"
+      },
+      "lens": {
+        "zh": "门店数 × 翻台率沙盘 · 闭店减值与「啄木鸟计划」言行核验",
+        "en": "Store × Table-Turnover Sandbox · Impairment & Woodpecker Plan Say–Do"
+      },
+      "market": "HKEX",
+      "dataPath": null,
+      "status": "planned"
+    }
+  ]
+}

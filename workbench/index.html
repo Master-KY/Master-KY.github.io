@@ -1,0 +1,278 @@
+<!doctype html>
+<html lang="zh-Hans">
+<head>
+  <meta charset="utf-8">
+  <meta name="viewport" content="width=device-width, initial-scale=1">
+  <meta name="description" content="HKYHUGH 系列 01《看懂一家公司》：用大白话和真数据拆解商业模式、财报健康度与合理估值（首发案例：泡泡玛特 9992.HK）。">
+  <title>看懂一家公司 — HKYHUGH Collection</title>
+  <link rel="stylesheet" href="../assets/css/main.css">
+</head>
+<body class="workbench-page">
+  <header class="site-header workbench-header">
+    <a class="brand" href="../index.html">
+      <span>HKYHUGH</span>
+      <small data-i18n="brandSubWorkbench">← 返回作品收藏夹</small>
+    </a>
+    <span class="series-header-tag" data-i18n="workbenchSeriesBadge">系列 01 · 看懂一家公司</span>
+    <div class="header-company">
+      <label for="company-select" data-i18n="companyLabel">切换标的</label>
+      <select id="company-select" aria-label="Select company">
+        <option value="9992.HK">9992.HK · 泡泡玛特</option>
+      </select>
+    </div>
+    <div class="header-actions">
+      <a class="header-ext-link" href="https://www.linkedin.com/in/hugh-hon" target="_blank" rel="noopener noreferrer">LinkedIn ↗</a>
+      <div class="language-control" role="group" aria-label="Language">
+        <button type="button" data-set-language="zh" class="is-active">中文</button>
+        <button type="button" data-set-language="en">EN</button>
+      </div>
+      <button id="menu-toggle" class="menu-toggle" type="button" aria-expanded="false" aria-controls="research-nav" data-i18n="menu">目录</button>
+    </div>
+  </header>
+
+  <div class="workbench-layout">
+    <aside id="research-nav" class="research-nav" aria-label="Research sections">
+      <div class="nav-company">
+        <span id="nav-company-market">HKEX / IFRS</span>
+        <strong id="nav-company-ticker">9992.HK</strong>
+      </div>
+      <nav>
+        <a href="#overview" class="is-active"><span>01</span><b data-i18n="navOverview">投资概览</b></a>
+        <a href="#behavior"><span>02</span><b id="nav-behavior-label" data-i18n="navBehavior">商业驱动与护城河</b></a>
+        <a href="#financials"><span>03</span><b data-i18n="navFinancials">财报与勾稽</b></a>
+        <a href="#forensics"><span>04</span><b data-i18n="navForensics">CPA 排雷</b></a>
+        <a href="#valuation"><span>05</span><b data-i18n="navValuation">估值沙盘</b></a>
+        <a href="#credibility"><span>06</span><b data-i18n="navCredibility">管理层兑现度</b></a>
+        <a href="#sources"><span>07</span><b data-i18n="navSources">底稿与出处</b></a>
+      </nav>
+      <div class="nav-foot"><span class="live-dot"></span><span data-i18n="officialData">一手年报勾稽核验</span></div>
+    </aside>
+    <button id="nav-backdrop" class="nav-backdrop" type="button" aria-label="Close navigation"></button>
+
+    <main class="research-main">
+      <div id="loading-state" class="loading-state" role="status" data-i18n="loading">正在加载年报数据包与金融计算引擎…</div>
+      <div id="error-state" class="error-state" role="alert" hidden></div>
+      <div id="workbench-content" hidden>
+        <section id="overview" class="research-section overview-section">
+          <div class="section-heading">
+            <div>
+              <span class="section-code">01 / INVESTMENT OVERVIEW</span>
+              <h1 id="company-name">泡泡玛特 · 9992.HK</h1>
+              <p id="company-tagline"></p>
+            </div>
+            <div class="report-badge">
+              <span id="badge-standard">IFRS</span>
+              <strong id="badge-years">FY2022—FY2024</strong>
+              <small id="badge-unit">RMB MILLION</small>
+            </div>
+          </div>
+          <div id="overview-kpis" class="kpi-grid"></div>
+          <div class="overview-grid">
+            <article class="data-panel data-panel--wide">
+              <div class="panel-heading">
+                <div>
+                  <span data-i18n="revenueTrajectory">核心财务轨迹</span>
+                  <small data-i18n="auditedAnnual">经审计年度数据 (RMB 百万元)</small>
+                </div>
+                <select id="chart-metric" aria-label="Chart metric">
+                  <option value="revenue">总营收</option>
+                  <option value="profit">IFRS 净利润</option>
+                  <option value="margin">整体毛利率</option>
+                </select>
+              </div>
+              <div id="main-chart" class="chart-container"></div>
+            </article>
+            <article class="data-panel">
+              <div class="panel-heading">
+                <div>
+                  <span data-i18n="regionalMix">区域收入结构演变</span>
+                  <small id="regional-year"></small>
+                </div>
+              </div>
+              <div id="regional-mix" class="regional-mix"></div>
+            </article>
+          </div>
+        </section>
+
+        <section id="behavior" class="research-section">
+          <div class="section-heading section-heading--compact">
+            <div>
+              <span class="section-code">02 / DRIVERS &amp; MOAT</span>
+              <h2 id="behavior-heading" data-i18n="behaviorTitle">核心商业驱动与财务映射</h2>
+            </div>
+            <p id="behavior-note" data-i18n="behaviorNote">拆解公司核心定价权、增长飞轮及其在财务报表上的量化投射。</p>
+          </div>
+          <div id="behavior-list" class="behavior-list"></div>
+        </section>
+
+        <section id="financials" class="research-section">
+          <div class="section-heading section-heading--compact">
+            <div>
+              <span class="section-code">03 / FINANCIAL EVIDENCE</span>
+              <h2 data-i18n="financialTitle">三年财务报表与经营勾稽</h2>
+            </div>
+            <p data-i18n="financialNote">单位：人民币百万元（百分比、天数与门店数除外），附注原页出处随表同步列示。</p>
+          </div>
+          <div class="table-toolbar">
+            <div id="financial-tabs" class="segmented-control" role="group" aria-label="Financial statement">
+              <button type="button" data-statement="incomeStatement" class="is-active" data-i18n="incomeStatement">综合损益表</button>
+              <button type="button" data-statement="balanceSheet" data-i18n="balanceSheet">资产负债表</button>
+              <button type="button" data-statement="cashFlow" data-i18n="cashFlow">现金流量表（含租赁还原）</button>
+              <button type="button" data-statement="operationalKPIs" data-i18n="operationalKPIs">核心经营指标</button>
+            </div>
+          </div>
+          <div class="table-scroll">
+            <table class="financial-table">
+              <thead id="financial-head"></thead>
+              <tbody id="financial-body"></tbody>
+            </table>
+          </div>
+          <div id="financial-citation" class="citation-line"></div>
+        </section>
+
+        <section id="forensics" class="research-section">
+          <div class="section-heading section-heading--compact">
+            <div>
+              <span class="section-code">04 / CPA FORENSICS</span>
+              <h2 data-i18n="forensicTitle">CPA 会计排雷红绿灯</h2>
+            </div>
+            <p data-i18n="forensicNote">灯号代表财务尽调关注优先级（绿灯稳健 / 黄灯重点跟踪 / 红灯高危预警）。</p>
+          </div>
+          <div id="forensic-summary" class="forensic-summary"></div>
+          <div id="forensic-list" class="forensic-list"></div>
+        </section>
+
+        <section id="valuation" class="research-section">
+          <div class="section-heading section-heading--compact">
+            <div>
+              <span class="section-code">05 / VALUATION SANDBOX</span>
+              <h2 data-i18n="valuationTitle">交互式估值沙盘（FCFF DCF + 核心倍数）</h2>
+            </div>
+            <button id="reset-dcf" class="button-secondary" type="button" data-i18n="resetAssumptions">重置基准假设</button>
+          </div>
+
+          <div class="valuation-grid">
+            <form id="dcf-controls" class="dcf-controls">
+              <div class="control-group">
+                <label for="growth-slider"><span data-i18n="revenueGrowth">未来 5 年收入 CAGR</span><output id="growth-output"></output></label>
+                <input id="growth-slider" data-dcf-key="revenueCagr5YrBasePct" type="range" min="-10" max="60" step="0.5">
+              </div>
+              <div class="control-group">
+                <label for="ebit-slider"><span data-i18n="ebitMargin">目标 EBIT 经营利润率</span><output id="ebit-output"></output></label>
+                <input id="ebit-slider" data-dcf-key="ebitMarginTargetPct" type="range" min="5" max="50" step="0.5">
+              </div>
+              <div class="control-group">
+                <label for="wacc-slider"><span>WACC</span><output id="wacc-output"></output></label>
+                <input id="wacc-slider" data-dcf-key="waccBasePct" type="range" min="6" max="18" step="0.1">
+              </div>
+              <div class="control-group">
+                <label for="terminal-slider"><span data-i18n="terminalGrowth">永续增长率 g</span><output id="terminal-output"></output></label>
+                <input id="terminal-slider" data-dcf-key="terminalGrowthPct" type="range" min="0" max="5" step="0.1">
+              </div>
+              <div class="assumption-details">
+                <label for="tax-input" data-i18n="taxRate">实际税率 %</label>
+                <input id="tax-input" data-dcf-key="effectiveTaxRatePct" type="number" min="0" max="60" step="0.1">
+                <label for="capex-input" data-i18n="capexRate">资本开支 / 收入 %</label>
+                <input id="capex-input" data-dcf-key="capexPctOfRevenue" type="number" min="0" max="30" step="0.1">
+              </div>
+            </form>
+
+            <div class="valuation-output">
+              <div class="fair-value">
+                <div class="fair-value-head">
+                  <span data-i18n="fairValue">DCF 当前假设每股价值</span>
+                  <em id="ref-delta-badge" class="ref-delta-badge" hidden></em>
+                </div>
+                <strong id="fair-value"></strong>
+                <small data-i18n="fairValueUnit">港元 / 股 · 动态情景测算（非投资建议）</small>
+              </div>
+              <div class="valuation-breakdown">
+                <div><span data-i18n="enterpriseValue">企业价值 (EV)</span><b id="enterprise-value"></b></div>
+                <div><span data-i18n="equityValue">股权价值 (Equity)</span><b id="equity-value"></b></div>
+                <div><span data-i18n="terminalWeight">终值现值占比</span><b id="terminal-weight"></b></div>
+                <div><span data-i18n="impliedPe">DCF 隐含 FY24 P/E</span><b id="implied-pe"></b></div>
+                <div><span data-i18n="impliedEvEbitda">DCF 隐含 EV/EBITDA</span><b id="implied-ev-ebitda"></b></div>
+              </div>
+              <button id="download-assumptions" class="button-primary" type="button" data-i18n="downloadAssumptions">导出当前估值假设与预测表 (JSON)</button>
+            </div>
+          </div>
+
+          <div id="dcf-error" class="inline-error" role="alert" hidden></div>
+
+          <article id="multiples-panel" class="data-panel multiples-panel">
+            <div class="panel-heading">
+              <div>
+                <span data-i18n="multiplesTitle">核心相对估值倍数与同业估值走廊（Valuation Football Field）</span>
+                <small data-i18n="multiplesNote">口径对齐：EV 已扣除 IFRS 16 租赁负债，对应 EBITDA 采用含使用权资产折旧的同口径指标。</small>
+              </div>
+            </div>
+            <div id="football-field" class="ff-rows"></div>
+          </article>
+
+          <div class="sensitivity-heading">
+            <h3 data-i18n="sensitivityTitle">WACC × 永续增长率 二维敏感性矩阵</h3>
+            <span data-i18n="sensitivityUnit">每股股权价值（港元 / 股）</span>
+          </div>
+          <div class="table-scroll">
+            <table class="sensitivity-table">
+              <thead id="sensitivity-head"></thead>
+              <tbody id="sensitivity-body"></tbody>
+            </table>
+          </div>
+
+          <div class="data-panel projection-panel">
+            <div class="panel-heading">
+              <div>
+                <span data-i18n="projectionTitle">未来 5 年企业自由现金流（FCFF）预测轨迹</span>
+                <small data-i18n="projectionNote">年末折现约定 · 净现金桥已扣除租赁负债</small>
+              </div>
+            </div>
+            <div id="projection-chart" class="chart-container chart-container--small"></div>
+          </div>
+        </section>
+
+        <section id="credibility" class="research-section">
+          <div class="section-heading section-heading--compact">
+            <div>
+              <span class="section-code">06 / SAY–DO RATIO</span>
+              <h2 data-i18n="credibilityTitle">管理层承诺兑现度追踪器（Say–Do Ratio）</h2>
+            </div>
+            <p data-i18n="credibilityNote">逐条核验公开量化指引与经审计财报实际业绩，超额完成不额外加分。</p>
+          </div>
+          <div class="credibility-layout">
+            <div class="credibility-score">
+              <span data-i18n="overallScore">综合信誉兑现分</span>
+              <strong id="credibility-score"></strong><small>/ 100</small>
+              <p id="credibility-verdict"></p>
+            </div>
+            <div id="promise-list" class="promise-list"></div>
+          </div>
+        </section>
+
+        <section id="sources" class="research-section sources-section">
+          <div class="section-heading section-heading--compact">
+            <div>
+              <span class="section-code">07 / AUDIT TRAIL</span>
+              <h2 data-i18n="sourcesTitle">审计底稿、口径说明与一手出处</h2>
+            </div>
+          </div>
+          <div class="source-actions">
+            <a class="source-link" href="../research/raw-notes/popmart_psychology_and_audit_report.md">
+              <span data-i18n="readReport">阅读完整研究与排雷底稿</span><b>MARKDOWN ↗</b>
+            </a>
+            <a class="source-link" href="../data/companies/9992.HK.json" download>
+              <span data-i18n="downloadData">下载标准化双语数据包</span><b>JSON ↓</b>
+            </a>
+            <a class="source-link" href="../research/scripts/validate_9992.py" download>
+              <span data-i18n="downloadValidator">下载 Python 财报勾稽校验脚本</span><b>PYTHON ↓</b>
+            </a>
+          </div>
+          <div id="source-register" class="source-register"></div>
+          <p class="disclaimer" data-i18n="disclaimer">免责声明：本项目仅用于个人学术研究与投研工程作品展示，不构成任何投资建议或目标价承诺。</p>
+        </section>
+      </div>
+    </main>
+  </div>
+  <script type="module" src="../assets/js/ui/workbench.js"></script>
+</body>
+</html>

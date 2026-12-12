@@ -1,0 +1,279 @@
+{
+  "templateGuide": {
+    "zh": "复制本文件为 data/companies/<ticker>.json。历史数组按 meta.fiscalYears 排序，金额统一为人民币百万元并保留 1 位小数；未披露填 null，不得猜测。所有展示文字使用 zh/en 双语对象，所有事实保留官方文件页码。fieldSources 的每个来源数组与对应历史数组逐年对齐。",
+    "en": "Copy this file to data/companies/<ticker>.json. Align historical arrays with meta.fiscalYears, use RMB millions to one decimal, and use null rather than estimates for undisclosed items. All display text requires zh/en objects and every fact needs an official page citation. Each fieldSources array aligns year by year with its historical series."
+  },
+  "meta": {
+    "schemaVersion": "1.0",
+    "ticker": "",
+    "name": { "zh": "", "en": "" },
+    "sector": { "zh": "", "en": "" },
+    "tagline": { "zh": "", "en": "" },
+    "moatSection": {
+      "nav": { "zh": "商业驱动", "en": "Business Drivers" },
+      "title": { "zh": "核心商业驱动与财务映射", "en": "Core Business Drivers & Financial Mapping" },
+      "note": { "zh": "拆解公司核心定价权、增长飞轮及其在财务报表上的量化投射。", "en": "Mapping key pricing power and growth drivers into audited financial statement metrics." }
+    },
+    "accountingStandard": "IFRS",
+    "reportingCurrency": "RMB",
+    "tradingCurrency": "HKD",
+    "fxRateRmbToHkd": null,
+    "unit": "RMB_Million",
+    "unitLabel": { "zh": "百万元人民币", "en": "RMB Million" },
+    "fiscalYears": ["", "", ""],
+    "latestMarketSnapshot": {
+      "dilutedSharesMillion": null,
+      "referenceSharePriceHkd": null,
+      "source": { "zh": "", "en": "" }
+    }
+  },
+  "behavioralMoat": [
+    {
+      "id": "",
+      "title": { "zh": "", "en": "" },
+      "psychologyLogic": { "zh": "", "en": "" },
+      "financialImpact": { "zh": "", "en": "" },
+      "source": { "zh": "", "en": "" }
+    }
+  ],
+  "historicalFinancials": {
+    "incomeStatement": {
+      "revenueTotal": [null, null, null],
+      "revenueMainland": [null, null, null],
+      "revenueOverseasAndHKMT": [null, null, null],
+      "costOfSales": [null, null, null],
+      "grossProfit": [null, null, null],
+      "grossMarginPct": [null, null, null],
+      "grossMarginMainlandPct": [null, null, null],
+      "grossMarginOverseasPct": [null, null, null],
+      "sellingAndDistributionExp": [null, null, null],
+      "adminExp": [null, null, null],
+      "operatingProfitEBIT": [null, null, null],
+      "operatingMarginPct": [null, null, null],
+      "netProfitIFRS": [null, null, null],
+      "netProfitNonIFRS": [null, null, null],
+      "shareBasedCompensation": [null, null, null],
+      "depreciationPPE": [null, null, null],
+      "depreciationROUAssets_IFRS16": [null, null, null],
+      "amortizationIntangibles": [null, null, null]
+    },
+    "balanceSheet": {
+      "cashAndEquivalents": [null, null, null],
+      "termDepositsAndShortTermInvestments": [null, null, null],
+      "tradeReceivables": [null, null, null],
+      "inventoryGross": [null, null, null],
+      "inventoryProvision": [null, null, null],
+      "inventoryNet": [null, null, null],
+      "rightOfUseAssets_IFRS16": [null, null, null],
+      "intangibleAssets": [null, null, null],
+      "tradePayables": [null, null, null],
+      "contractLiabilities": [null, null, null],
+      "bankBorrowingsTotal": [null, null, null],
+      "leaseLiabilitiesTotal_IFRS16": [null, null, null],
+      "totalEquity": [null, null, null]
+    },
+    "cashFlow": {
+      "operatingCashFlow_IFRS": [null, null, null],
+      "capexPPE": [null, null, null],
+      "capexIntangibles": [null, null, null],
+      "leasePrincipalAndInterestPaid_IFRS16": [null, null, null],
+      "leaseAdjustedOCF": [null, null, null],
+      "freeCashFlow_LeaseAdjusted": [null, null, null],
+      "dividendsPaid": [null, null, null],
+      "shareBuybacks": [null, null, null]
+    },
+    "operationalKPIs": {
+      "registeredMembersMillion": [null, null, null],
+      "memberRepeatPurchaseRatePct": [null, null, null],
+      "proprietaryAndExclusiveIPRevenuePct": [null, null, null],
+      "top1IPRevenuePct": [null, null, null],
+      "top5IPsRevenuePct": [null, null, null],
+      "mainlandRetailStores": [null, null, null],
+      "overseasRetailStores": [null, null, null]
+    },
+    "citations": {
+      "incomeStatement": { "zh": "", "en": "" },
+      "balanceSheetAndNotes": { "zh": "", "en": "" },
+      "cashFlowAndLeaseOutflow": { "zh": "", "en": "" },
+      "operationalKPIs": { "zh": "", "en": "" }
+    }
+  },
+  "fieldSources": {
+    "incomeStatement": {
+      "revenueTotal": [
+        { "zh": "", "en": "" },
+        { "zh": "", "en": "" },
+        { "zh": "", "en": "" }
+      ]
+    },
+    "balanceSheet": {},
+    "cashFlow": {},
+    "operationalKPIs": {}
+  },
+  "ipPortfolio": [
+    {
+      "year": "",
+      "items": [
+        {
+          "name": "",
+          "revenue": null,
+          "revenueSharePct": null,
+          "source": { "zh": "", "en": "" }
+        }
+      ]
+    }
+  ],
+  "calculationBaselines": {
+    "priorFiscalYear": {
+      "revenueTotal": null,
+      "inventoryNet": null,
+      "tradeReceivables": null,
+      "source": { "zh": "", "en": "" }
+    }
+  },
+  "forensicChecks": [
+    {
+      "id": "ifrs16_cash_quality",
+      "name": { "zh": "经租赁还原后的现金流含金量", "en": "Lease-Adjusted OCF / Net Income" },
+      "formula": "(Operating Cash Flow - IFRS 16 Lease Principal & Interest Paid) / IFRS Net Profit",
+      "unit": "x",
+      "valuesByYear": [null, null, null],
+      "latestValue": null,
+      "thresholds": { "green": 1.0, "yellow": 0.7 },
+      "status": "green | yellow | red | unknown",
+      "metrics": {},
+      "cpaCommentary": { "zh": "", "en": "" },
+      "source": { "zh": "", "en": "" }
+    },
+    {
+      "id": "inventory_divergence_and_provision",
+      "name": { "zh": "存货增长背离、DIO 与跌价拨备", "en": "Inventory Divergence, DIO and Provision" },
+      "formula": "Inventory net growth - revenue growth; average net inventory / cost of sales × 365; provision / gross inventory",
+      "unit": "pp",
+      "valuesByYear": [null, null, null],
+      "latestValue": null,
+      "thresholds": { "green": 10, "yellow": 25 },
+      "status": "green | yellow | red | unknown",
+      "metrics": {
+        "inventoryGrowthPct": [null, null, null],
+        "revenueGrowthPct": [null, null, null],
+        "dioDays": [null, null, null],
+        "provisionRatePct": [null, null, null]
+      },
+      "cpaCommentary": { "zh": "", "en": "" },
+      "source": { "zh": "", "en": "" }
+    },
+    {
+      "id": "ip_concentration_risk",
+      "name": { "zh": "爆款 IP 与 Top 5 集中度", "en": "Top IP and Top 5 Concentration" },
+      "formula": "Largest IP revenue / total revenue; sum of five largest IP revenues / total revenue",
+      "unit": "pct",
+      "valuesByYear": [null, null, null],
+      "latestValue": null,
+      "thresholds": { "green": 20, "yellow": 35 },
+      "status": "green | yellow | red | unknown",
+      "metrics": {
+        "top1IPRevenuePct": [null, null, null],
+        "top5IPsRevenuePct": [null, null, null]
+      },
+      "cpaCommentary": { "zh": "", "en": "" },
+      "source": { "zh": "", "en": "" }
+    },
+    {
+      "id": "non_ifrs_sbc_gap",
+      "name": { "zh": "Non-IFRS 利润差异与股份支付", "en": "Non-IFRS Profit Gap and SBC" },
+      "formula": "(Non-IFRS net profit / IFRS net profit - 1) × 100; SBC / IFRS net profit × 100",
+      "unit": "pct",
+      "valuesByYear": [null, null, null],
+      "latestValue": null,
+      "thresholds": { "green": 10, "yellow": 25 },
+      "status": "green | yellow | red | unknown",
+      "metrics": {
+        "nonIfrsGapPct": [null, null, null],
+        "sbcToNetIfsPct": [null, null, null]
+      },
+      "cpaCommentary": { "zh": "", "en": "" },
+      "source": { "zh": "", "en": "" }
+    },
+    {
+      "id": "ar_channel_stuffing_check",
+      "name": { "zh": "应收款、海外渠道压货与 DSO", "en": "Receivables, Channel-Stuffing Risk and DSO" },
+      "formula": "Trade receivables growth vs overseas revenue growth; average trade receivables / total revenue × 365",
+      "unit": "days",
+      "valuesByYear": [null, null, null],
+      "latestValue": null,
+      "thresholds": { "green": 30, "yellow": 45 },
+      "status": "green | yellow | red | unknown",
+      "metrics": {
+        "receivablesGrowthPct": [null, null, null],
+        "overseasRevenueGrowthPct": [null, null, null],
+        "dsoDays": [null, null, null]
+      },
+      "cpaCommentary": { "zh": "", "en": "" },
+      "source": { "zh": "", "en": "" }
+    },
+    {
+      "id": "lease_leverage_rigidity",
+      "name": { "zh": "全球门店租赁刚性杠杆", "en": "Lease Leverage Rigidity" },
+      "formula": "Total IFRS 16 lease liabilities / operating profit (EBIT)",
+      "unit": "x",
+      "valuesByYear": [null, null, null],
+      "latestValue": null,
+      "thresholds": { "green": 1, "yellow": 2 },
+      "status": "green | yellow | red | unknown",
+      "metrics": { "leaseLiabilitiesToEbitX": [null, null, null] },
+      "cpaCommentary": { "zh": "", "en": "" },
+      "source": { "zh": "", "en": "" }
+    }
+  ],
+  "managementCredibility": {
+    "overallScorePct": null,
+    "verdict": { "zh": "", "en": "" },
+    "promises": [
+      {
+        "id": "",
+        "dateOrReportMade": { "zh": "", "en": "" },
+        "executive": { "zh": "", "en": "" },
+        "category": { "zh": "", "en": "" },
+        "promiseStatement": { "zh": "", "en": "" },
+        "targetPeriod": { "zh": "", "en": "" },
+        "targetMetric": { "zh": "", "en": "" },
+        "actualResult": { "zh": "", "en": "" },
+        "achievementRatioPct": null,
+        "status": "exceeded | met | partial | missed",
+        "sourcePromise": { "zh": "", "en": "" },
+        "sourceActual": { "zh": "", "en": "" },
+        "evidenceTier": "T1_official | T2_authoritative_media_no_official_transcript",
+        "verificationNote": { "zh": "", "en": "" },
+        "scoringMethod": { "zh": "", "en": "" }
+      }
+    ]
+  },
+  "dcfAssumptionsBase": {
+    "projectionYears": 5,
+    "revenueCagr5YrBasePct": null,
+    "mainlandGrowthBasePct": null,
+    "overseasGrowthBasePct": null,
+    "grossMarginTargetPct": null,
+    "ebitMarginTargetPct": null,
+    "effectiveTaxRatePct": null,
+    "capexPctOfRevenue": null,
+    "daPctOfRevenue": null,
+    "nwcChangePctOfRevenueDelta": null,
+    "waccBasePct": null,
+    "terminalGrowthPct": null,
+    "comparableMultiples": {
+      "peers": [],
+      "targetPERange": [null, null],
+      "targetEvEbitdaRange": [null, null]
+    },
+    "rationale": { "zh": "", "en": "" }
+  },
+  "evidenceSources": [
+    {
+      "title": { "zh": "", "en": "" },
+      "scope": { "zh": "", "en": "" },
+      "url": "https://"
+    }
+  ]
+}

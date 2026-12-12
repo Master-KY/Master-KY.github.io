@@ -1,0 +1,12 @@
+{
+  "name": "cool01-equity-workbench",
+  "version": "1.0.0",
+  "private": true,
+  "type": "module",
+  "description": "Zero-build bilingual personal portfolio and institutional equity workbench.",
+  "scripts": {
+    "dev": "node scripts/dev-server.mjs",
+    "test:engines": "node research/scripts/test_engines.mjs",
+    "test:data": "python research/scripts/validate_9992.py"
+  }
+}
