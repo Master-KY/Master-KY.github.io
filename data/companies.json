@@ -17,6 +17,11 @@
       },
       "market": "HKEX",
       "dataPath": "../data/companies/9992.HK.json",
+      "auditTrail": {
+        "reportPath": "../research/raw-notes/popmart_psychology_and_audit_report.md",
+        "jsonPath": "../data/companies/9992.HK.json",
+        "validatorPath": "../research/scripts/validate_9992.py"
+      },
       "status": "live"
     },
     {
@@ -26,16 +31,44 @@
         "en": "Apple Inc."
       },
       "sector": {
-        "zh": "科技硬件与生态服务",
-        "en": "Consumer Tech & Ecosystem"
+        "zh": "消费科技 · 硬件生态与软件服务",
+        "en": "Consumer Tech · Hardware Ecosystem & Services"
       },
       "lens": {
-        "zh": "软硬件生态粘性 · 自由现金流印钞机与巨额回购拆解",
-        "en": "Ecosystem Lock-In · FCF Machine & Share Buyback Anatomy"
+        "zh": "22 亿设备生态锁定 · 75.4% 服务毛利 · 负现金周期与巨额回购缩股机器",
+        "en": "2.2B-Device Ecosystem · 75.4% Services Margin · Negative CCC & Buyback Engine"
       },
       "market": "NASDAQ",
-      "dataPath": null,
-      "status": "planned"
+      "dataPath": "../data/companies/AAPL.US.json",
+      "auditTrail": {
+        "reportPath": "../research/raw-notes/apple_ecosystem_and_audit_report.md",
+        "jsonPath": "../data/companies/AAPL.US.json",
+        "validatorPath": "../research/scripts/validate_aapl.py"
+      },
+      "status": "live"
+    },
+    {
+      "ticker": "0005.HK",
+      "name": {
+        "zh": "汇丰控股",
+        "en": "HSBC Holdings"
+      },
+      "sector": {
+        "zh": "商业银行 · 全球财富与交易银行",
+        "en": "Commercial Banking · Global Wealth & Transaction Bank"
+      },
+      "lens": {
+        "zh": "香港存款护城河 · 超额收益 Residual Income 银行估值 · 香港 CRE 不良与 CET1 排雷",
+        "en": "HK Deposit Moat · Residual Income Bank Model · HK CRE ECL & CET1 Audit"
+      },
+      "market": "HKEX",
+      "dataPath": "../data/companies/0005.HK.json",
+      "auditTrail": {
+        "reportPath": "../research/raw-notes/hsbc_banking_and_audit_report.md",
+        "jsonPath": "../data/companies/0005.HK.json",
+        "validatorPath": "../research/scripts/validate_hsbc.py"
+      },
+      "status": "live"
     },
     {
       "ticker": "6862.HK",
@@ -44,16 +77,21 @@
         "en": "Haidilao"
       },
       "sector": {
-        "zh": "连锁餐饮零售",
-        "en": "Chain Dining Retail"
+        "zh": "可选消费 · 连锁餐饮零售",
+        "en": "Consumer · Chain Dining Retail"
       },
       "lens": {
-        "zh": "门店数 × 翻台率沙盘 · 闭店减值与「啄木鸟计划」言行核验",
-        "en": "Store × Table-Turnover Sandbox · Impairment & Woodpecker Plan Say–Do"
+        "zh": "翻台率 3.9 次经营杠杆 · IFRS 16 租赁还原现金流 · 啄木鸟止血与 86% 高派息排雷",
+        "en": "3.9x Turnover Leverage · Lease-Adjusted FCF · Woodpecker Repair & 86% Payout Audit"
       },
       "market": "HKEX",
-      "dataPath": null,
-      "status": "planned"
+      "dataPath": "../data/companies/6862.HK.json",
+      "auditTrail": {
+        "reportPath": "../research/raw-notes/haidilao_dining_and_audit_report.md",
+        "jsonPath": "../data/companies/6862.HK.json",
+        "validatorPath": "../research/scripts/validate_haidilao.py"
+      },
+      "status": "live"
     }
   ]
 }

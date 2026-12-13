@@ -3,7 +3,7 @@
 <head>
   <meta charset="utf-8">
   <meta name="viewport" content="width=device-width, initial-scale=1">
-  <meta name="description" content="HKYHUGH 系列 01《看懂一家公司》：用大白话和真数据拆解商业模式、财报健康度与合理估值（首发案例：泡泡玛特 9992.HK）。">
+  <meta name="description" content="HKYHUGH 系列 01《看懂一家公司》：跨四大行业（消费零售、科技生态、商业银行、连锁餐饮）的真财报拆解、CPA 排雷与交互估值工作台。">
   <title>看懂一家公司 — HKYHUGH Collection</title>
   <link rel="stylesheet" href="../assets/css/main.css">
 </head>
@@ -21,6 +21,7 @@
       </select>
     </div>
     <div class="header-actions">
+      <a class="header-ext-link" href="mailto:hkyhugh@gmail.com">Email ↗</a>
       <a class="header-ext-link" href="https://www.linkedin.com/in/hugh-hon" target="_blank" rel="noopener noreferrer">LinkedIn ↗</a>
       <div class="language-control" role="group" aria-label="Language">
         <button type="button" data-set-language="zh" class="is-active">中文</button>
@@ -72,7 +73,7 @@
               <div class="panel-heading">
                 <div>
                   <span data-i18n="revenueTrajectory">核心财务轨迹</span>
-                  <small data-i18n="auditedAnnual">经审计年度数据 (RMB 百万元)</small>
+                  <small id="audited-annual-note" data-i18n="auditedAnnual">经审计年度数据 (RMB 百万元)</small>
                 </div>
                 <select id="chart-metric" aria-label="Chart metric">
                   <option value="revenue">总营收</option>
@@ -85,7 +86,7 @@
             <article class="data-panel">
               <div class="panel-heading">
                 <div>
-                  <span data-i18n="regionalMix">区域收入结构演变</span>
+                  <span id="regional-mix-title" data-i18n="regionalMix">区域收入结构演变</span>
                   <small id="regional-year"></small>
                 </div>
               </div>
@@ -109,16 +110,16 @@
           <div class="section-heading section-heading--compact">
             <div>
               <span class="section-code">03 / FINANCIAL EVIDENCE</span>
-              <h2 data-i18n="financialTitle">三年财务报表与经营勾稽</h2>
+              <h2 data-i18n="financialTitle">历年财务报表与经营勾稽</h2>
             </div>
-            <p data-i18n="financialNote">单位：人民币百万元（百分比、天数与门店数除外），附注原页出处随表同步列示。</p>
+            <p id="financial-note" data-i18n="financialNote">单位：人民币百万元（百分比、天数与门店数除外），附注原页出处随表同步列示。</p>
           </div>
           <div class="table-toolbar">
             <div id="financial-tabs" class="segmented-control" role="group" aria-label="Financial statement">
-              <button type="button" data-statement="incomeStatement" class="is-active" data-i18n="incomeStatement">综合损益表</button>
-              <button type="button" data-statement="balanceSheet" data-i18n="balanceSheet">资产负债表</button>
-              <button type="button" data-statement="cashFlow" data-i18n="cashFlow">现金流量表（含租赁还原）</button>
-              <button type="button" data-statement="operationalKPIs" data-i18n="operationalKPIs">核心经营指标</button>
+              <button id="tab-income" type="button" data-statement="incomeStatement" class="is-active" data-i18n="incomeStatement">综合损益表</button>
+              <button id="tab-balance" type="button" data-statement="balanceSheet" data-i18n="balanceSheet">资产负债表</button>
+              <button id="tab-cashflow" type="button" data-statement="cashFlow" data-i18n="cashFlow">现金流量表</button>
+              <button id="tab-kpis" type="button" data-statement="operationalKPIs" data-i18n="operationalKPIs">核心经营指标</button>
             </div>
           </div>
           <div class="table-scroll">
@@ -146,34 +147,55 @@
           <div class="section-heading section-heading--compact">
             <div>
               <span class="section-code">05 / VALUATION SANDBOX</span>
-              <h2 data-i18n="valuationTitle">交互式估值沙盘（FCFF DCF + 核心倍数）</h2>
+              <h2 id="valuation-heading" data-i18n="valuationTitle">交互式估值沙盘（FCFF DCF + 核心倍数）</h2>
             </div>
             <button id="reset-dcf" class="button-secondary" type="button" data-i18n="resetAssumptions">重置基准假设</button>
           </div>
 
           <div class="valuation-grid">
             <form id="dcf-controls" class="dcf-controls">
-              <div class="control-group">
-                <label for="growth-slider"><span data-i18n="revenueGrowth">未来 5 年收入 CAGR</span><output id="growth-output"></output></label>
-                <input id="growth-slider" data-dcf-key="revenueCagr5YrBasePct" type="range" min="-10" max="60" step="0.5">
+              <div id="fcff-control-set">
+                <div class="control-group">
+                  <label for="growth-slider"><span data-i18n="revenueGrowth">未来 5 年收入 CAGR</span><output id="growth-output"></output></label>
+                  <input id="growth-slider" data-dcf-key="revenueCagr5YrBasePct" type="range" min="-10" max="60" step="0.5">
+                </div>
+                <div class="control-group">
+                  <label for="ebit-slider"><span data-i18n="ebitMargin">目标 EBIT 经营利润率</span><output id="ebit-output"></output></label>
+                  <input id="ebit-slider" data-dcf-key="ebitMarginTargetPct" type="range" min="5" max="50" step="0.5">
+                </div>
+                <div class="control-group">
+                  <label for="wacc-slider"><span>WACC</span><output id="wacc-output"></output></label>
+                  <input id="wacc-slider" data-dcf-key="waccBasePct" type="range" min="6" max="18" step="0.1">
+                </div>
+                <div class="control-group">
+                  <label for="terminal-slider"><span data-i18n="terminalGrowth">永续增长率 g</span><output id="terminal-output"></output></label>
+                  <input id="terminal-slider" data-dcf-key="terminalGrowthPct" type="range" min="0" max="5" step="0.1">
+                </div>
+                <div class="assumption-details">
+                  <label for="tax-input" data-i18n="taxRate">实际税率 %</label>
+                  <input id="tax-input" data-dcf-key="effectiveTaxRatePct" type="number" min="0" max="60" step="0.1">
+                  <label for="capex-input" data-i18n="capexRate">资本开支 / 收入 %</label>
+                  <input id="capex-input" data-dcf-key="capexPctOfRevenue" type="number" min="0" max="30" step="0.1">
+                </div>
               </div>
-              <div class="control-group">
-                <label for="ebit-slider"><span data-i18n="ebitMargin">目标 EBIT 经营利润率</span><output id="ebit-output"></output></label>
-                <input id="ebit-slider" data-dcf-key="ebitMarginTargetPct" type="range" min="5" max="50" step="0.5">
-              </div>
-              <div class="control-group">
-                <label for="wacc-slider"><span>WACC</span><output id="wacc-output"></output></label>
-                <input id="wacc-slider" data-dcf-key="waccBasePct" type="range" min="6" max="18" step="0.1">
-              </div>
-              <div class="control-group">
-                <label for="terminal-slider"><span data-i18n="terminalGrowth">永续增长率 g</span><output id="terminal-output"></output></label>
-                <input id="terminal-slider" data-dcf-key="terminalGrowthPct" type="range" min="0" max="5" step="0.1">
-              </div>
-              <div class="assumption-details">
-                <label for="tax-input" data-i18n="taxRate">实际税率 %</label>
-                <input id="tax-input" data-dcf-key="effectiveTaxRatePct" type="number" min="0" max="60" step="0.1">
-                <label for="capex-input" data-i18n="capexRate">资本开支 / 收入 %</label>
-                <input id="capex-input" data-dcf-key="capexPctOfRevenue" type="number" min="0" max="30" step="0.1">
+
+              <div id="bank-ri-control-set" hidden>
+                <div class="control-group">
+                  <label for="roe-slider"><span data-i18n="roeTargetLabel">目标可持续 ROE</span><output id="roe-output"></output></label>
+                  <input id="roe-slider" data-dcf-key="roeTargetPct" type="range" min="2" max="28" step="0.2">
+                </div>
+                <div class="control-group">
+                  <label for="ke-slider"><span data-i18n="costOfEquityLabel">股权成本 (Ke)</span><output id="ke-output"></output></label>
+                  <input id="ke-slider" data-dcf-key="costOfEquityPct" type="range" min="5" max="18" step="0.1">
+                </div>
+                <div class="control-group">
+                  <label for="payout-slider"><span data-i18n="payoutRatioLabel">分红派息率 %</span><output id="payout-output"></output></label>
+                  <input id="payout-slider" data-dcf-key="payoutRatioPct" type="range" min="0" max="90" step="1">
+                </div>
+                <div class="control-group">
+                  <label for="bank-terminal-slider"><span data-i18n="terminalGrowth">永续增长率 g</span><output id="bank-terminal-output"></output></label>
+                  <input id="bank-terminal-slider" data-dcf-key="terminalGrowthPct" type="range" min="0" max="5" step="0.1">
+                </div>
               </div>
             </form>
 
@@ -184,14 +206,14 @@
                   <em id="ref-delta-badge" class="ref-delta-badge" hidden></em>
                 </div>
                 <strong id="fair-value"></strong>
-                <small data-i18n="fairValueUnit">港元 / 股 · 动态情景测算（非投资建议）</small>
+                <small id="fair-value-unit" data-i18n="fairValueUnit">港元 / 股 · 动态情景测算（非投资建议）</small>
               </div>
               <div class="valuation-breakdown">
-                <div><span data-i18n="enterpriseValue">企业价值 (EV)</span><b id="enterprise-value"></b></div>
-                <div><span data-i18n="equityValue">股权价值 (Equity)</span><b id="equity-value"></b></div>
-                <div><span data-i18n="terminalWeight">终值现值占比</span><b id="terminal-weight"></b></div>
-                <div><span data-i18n="impliedPe">DCF 隐含 FY24 P/E</span><b id="implied-pe"></b></div>
-                <div><span data-i18n="impliedEvEbitda">DCF 隐含 EV/EBITDA</span><b id="implied-ev-ebitda"></b></div>
+                <div><span id="ev-card-label" data-i18n="enterpriseValue">企业价值 (EV)</span><b id="enterprise-value"></b></div>
+                <div><span id="eq-card-label" data-i18n="equityValue">股权价值 (Equity)</span><b id="equity-value"></b></div>
+                <div><span id="tv-card-label" data-i18n="terminalWeight">终值现值占比</span><b id="terminal-weight"></b></div>
+                <div><span id="implied-pe-label" data-i18n="impliedPe">DCF 隐含市盈率 (P/E)</span><b id="implied-pe"></b></div>
+                <div><span id="implied-second-label" data-i18n="impliedEvEbitda">DCF 隐含 EV/EBITDA</span><b id="implied-ev-ebitda"></b></div>
               </div>
               <button id="download-assumptions" class="button-primary" type="button" data-i18n="downloadAssumptions">导出当前估值假设与预测表 (JSON)</button>
             </div>
@@ -203,15 +225,15 @@
             <div class="panel-heading">
               <div>
                 <span data-i18n="multiplesTitle">核心相对估值倍数与同业估值走廊（Valuation Football Field）</span>
-                <small data-i18n="multiplesNote">口径对齐：EV 已扣除 IFRS 16 租赁负债，对应 EBITDA 采用含使用权资产折旧的同口径指标。</small>
+                <small id="multiples-note" data-i18n="multiplesNote">把你算出的内在价值，与可比同行的核心估值倍数区间及市场现价放在同一把尺子上比一比。</small>
               </div>
             </div>
             <div id="football-field" class="ff-rows"></div>
           </article>
 
           <div class="sensitivity-heading">
-            <h3 data-i18n="sensitivityTitle">WACC × 永续增长率 二维敏感性矩阵</h3>
-            <span data-i18n="sensitivityUnit">每股股权价值（港元 / 股）</span>
+            <h3 id="sensitivity-heading-title" data-i18n="sensitivityTitle">WACC × 永续增长率 二维敏感性矩阵</h3>
+            <span id="sensitivity-unit-label" data-i18n="sensitivityUnit">每股股权价值（港元 / 股）</span>
           </div>
           <div class="table-scroll">
             <table class="sensitivity-table">
@@ -223,8 +245,8 @@
           <div class="data-panel projection-panel">
             <div class="panel-heading">
               <div>
-                <span data-i18n="projectionTitle">未来 5 年企业自由现金流（FCFF）预测轨迹</span>
-                <small data-i18n="projectionNote">年末折现约定 · 净现金桥已扣除租赁负债</small>
+                <span id="projection-heading-title" data-i18n="projectionTitle">未来 5 年企业自由现金流（FCFF）预测轨迹</span>
+                <small id="projection-heading-note" data-i18n="projectionNote">年末折现约定 · 净现金桥已扣除租赁负债</small>
               </div>
             </div>
             <div id="projection-chart" class="chart-container chart-container--small"></div>
@@ -257,13 +279,13 @@
             </div>
           </div>
           <div class="source-actions">
-            <a class="source-link" href="../research/raw-notes/popmart_psychology_and_audit_report.md">
+            <a id="audit-report-link" class="source-link" href="../research/raw-notes/popmart_psychology_and_audit_report.md">
               <span data-i18n="readReport">阅读完整研究与排雷底稿</span><b>MARKDOWN ↗</b>
             </a>
-            <a class="source-link" href="../data/companies/9992.HK.json" download>
+            <a id="audit-json-link" class="source-link" href="../data/companies/9992.HK.json" download>
               <span data-i18n="downloadData">下载标准化双语数据包</span><b>JSON ↓</b>
             </a>
-            <a class="source-link" href="../research/scripts/validate_9992.py" download>
+            <a id="audit-validator-link" class="source-link" href="../research/scripts/validate_9992.py" download>
               <span data-i18n="downloadValidator">下载 Python 财报勾稽校验脚本</span><b>PYTHON ↓</b>
             </a>
           </div>
@@ -273,6 +295,6 @@
       </div>
     </main>
   </div>
-  <script type="module" src="../assets/js/ui/workbench.js"></script>
+  <script type="module" src="../assets/js/ui/workbench.js?v=20261213v2"></script>
 </body>
 </html>

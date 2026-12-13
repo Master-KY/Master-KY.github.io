@@ -1,0 +1,2477 @@
+{
+  "meta": {
+    "schemaVersion": "1.1",
+    "ticker": "AAPL.US",
+    "name": {
+      "zh": "苹果公司",
+      "en": "Apple Inc."
+    },
+    "sector": {
+      "zh": "消费科技 · 硬件生态与软件服务",
+      "en": "Consumer Technology · Hardware Ecosystem & Services"
+    },
+    "tagline": {
+      "zh": "全球 22 亿台以上活跃设备筑起的封闭生态：以 75.4% 服务毛利率、负现金周期与巨额回购驱动每股复利",
+      "en": "A 2.2B+ active-device ecosystem pairing 75.4% Services gross margin, a negative cash cycle and relentless per-share compounding"
+    },
+    "moatSection": {
+      "nav": {
+        "zh": "生态与资本飞轮",
+        "en": "Ecosystem & Capital"
+      },
+      "title": {
+        "zh": "封闭生态与资本配置如何映射至财务报表",
+        "en": "How Apple's Ecosystem & Capital Allocation Map Into Financials"
+      },
+      "note": {
+        "zh": "拆解苹果从硬件入口到高毛利服务变现、负现金周期与巨额回购的底层财务机器，并用六项原数复算检验风险边界。",
+        "en": "Tracing how Apple turns hardware scale into high-margin Services, a negative cash cycle and per-share compounding, with six filing-based forensic tests."
+      }
+    },
+    "accountingStandard": "US GAAP",
+    "reportingCurrency": "USD",
+    "tradingCurrency": "USD",
+    "fxRateRmbToHkd": 1.0,
+    "unit": "USD_Million",
+    "unitLabel": {
+      "zh": "百万美元",
+      "en": "USD Million"
+    },
+    "fiscalYears": [
+      "FY2023",
+      "FY2024",
+      "FY2025"
+    ],
+    "latestMarketSnapshot": {
+      "dilutedSharesMillion": 15004.7,
+      "referenceSharePriceHkd": 338.65,
+      "source": {
+        "zh": "摊薄股数为 FY2025 Form 10-K，Item 8，Note 3，p.36 的加权平均摊薄股数 15,004.7 百万股，并非期末流通股数；参考股价为 Yahoo Finance 2026-12-11 美元收盘价 338.65。字段名沿用工作台兼容键，实际币种为 USD，换算乘数 1.0。",
+        "en": "Diluted shares are FY2025 weighted-average diluted shares of 15,004.7 million (Form 10-K, Item 8, Note 3, p.36), not period-end shares outstanding. The 338.65 reference price is Yahoo Finance's USD close on 2026-12-11. The legacy field name is retained for workbench compatibility; the actual currency is USD and the conversion multiplier is 1.0."
+      }
+    }
+  },
+  "behavioralMoat": [
+    {
+      "id": "ecosystem_services_flywheel",
+      "title": {
+        "zh": "封闭生态锁定 × 高毛利 Services 飞轮",
+        "en": "Closed-Ecosystem Lock-In x High-Margin Services Flywheel"
+      },
+      "psychologyLogic": {
+        "zh": "硬件、操作系统、应用与支付的一体化降低跨设备摩擦，并提高迁移成本。超过 22 亿台活跃设备形成分发入口，App Store、iCloud、Apple Pay、AppleCare 与第三方授权在同一账户和支付关系中反复变现；用户购买的已不只是单台设备，而是可持续扩展的使用体验。",
+        "en": "Integrated hardware, operating systems, apps and payments reduce cross-device friction and raise switching costs. More than 2.2 billion active devices form a distribution gateway for the App Store, iCloud, Apple Pay, AppleCare and third-party licensing within one account and payment relationship. Customers buy an extensible experience rather than a stand-alone device."
+      },
+      "financialImpact": {
+        "zh": "FY2025 Services 收入 109,158.0 百万美元，占集团 26.2%；毛利率 75.4%，毛利 82,314.0 百万美元，占集团毛利 42.2%。FY2023–FY2025 Services 毛利占比由 35.7% 升至 42.2%，显示利润结构持续向服务迁移，但监管集中度风险同步上升。",
+        "en": "FY2025 Services revenue was USD 109,158.0 million, or 26.2% of the group; its 75.4% gross margin generated USD 82,314.0 million, or 42.2% of group gross profit. The Services contribution rose from 35.7% in FY2023, confirming a profit-mix shift while increasing regulatory concentration risk."
+      },
+      "source": {
+        "zh": "活跃设备：Apple Q1 FY2024 官方业绩稿第二段（2024-02-01）；财务：FY2025 Form 10-K，Item 7 pp.23–24、Item 8 p.29。",
+        "en": "Installed base: Apple Q1 FY2024 official release, second paragraph (2024-02-01); financials: FY2025 Form 10-K, Item 7 pp.23-24 and Item 8 p.29."
+      }
+    },
+    {
+      "id": "negative_ccc_supply_chain",
+      "title": {
+        "zh": "极致供应链议价权 × 负现金转换周期",
+        "en": "Supply-Chain Bargaining Power x Negative CCC"
+      },
+      "psychologyLogic": {
+        "zh": "全球采购规模、标准化产品节奏与强渠道动销，使 Apple 能把库存压得很低，同时获得远长于自身收款周期的供应商账期。消费者与渠道先提供现金，供应商后收到货款，增长未必需要同比例垫付营运资金。",
+        "en": "Global procurement scale, standardized launch cadence and strong sell-through keep inventory lean while supplier payment terms extend well beyond customer collection. Cash arrives before suppliers are paid, so growth does not necessarily require proportionate working-capital funding."
+      },
+      "financialImpact": {
+        "zh": "FY2025 DIO 12.2 天、DSO 32.1 天、DPO 130.5 天，CCC 为 −86.2 天；资本开支仅占收入 3.1%，自由现金流 98,767.0 百万美元。三年 CCC 均为负，但 DSO 从 27.5 天升至 32.1 天，是需要跟踪的边际变化。",
+        "en": "FY2025 DIO was 12.2 days, DSO 32.1 days and DPO 130.5 days, producing CCC of -86.2 days. CapEx was 3.1% of revenue and FCF USD 98,767.0 million. CCC was negative throughout, although DSO rising from 27.5 to 32.1 days warrants monitoring."
+      },
+      "source": {
+        "zh": "FY2025 Form 10-K，Item 8 pp.29、31、33；FY2023 Form 10-K p.30；按平均余额及 Products 销售成本复算。",
+        "en": "FY2025 Form 10-K, Item 8 pp.29,31,33; FY2023 Form 10-K p.30; recomputed using average balances and Products cost of sales."
+      }
+    },
+    {
+      "id": "buyback_per_share_compounding",
+      "title": {
+        "zh": "Net Cash Neutral × 回购缩股机器",
+        "en": "Net Cash Neutral x the Repurchase Engine"
+      },
+      "psychologyLogic": {
+        "zh": "轻资产供应链产生远超内部再投资需求的现金，管理层把多余资本持续返还股东。回购在盈利不变时减少分母，长期提升每股经济权益；其代价是账面权益与安全边际下降，因此必须与现金池和债务同步评估。",
+        "en": "An asset-light supply chain generates cash far beyond internal reinvestment needs, which management returns persistently. Repurchases reduce the share count and increase per-share economic ownership even without earnings growth. The trade-off is lower book equity and a thinner capital buffer, requiring joint analysis of cash and debt."
+      },
+      "financialImpact": {
+        "zh": "FY2023–FY2025 回购现金支出合计 263,210.0 百万美元，加权平均摊薄股数由 15,812.5 降至 15,004.7 百万股，累计减少 5.1%。FY2025 平均权益 ROE 171.4%，部分来自回购压低权益分母；期末广义净现金仍有 33,763.0 百万美元，不能只看高 ROE 就断言偿债风险。",
+        "en": "FY2023-FY2025 repurchase cash outflows totaled USD 263,210.0 million, while weighted-average diluted shares fell 5.1% from 15,812.5 to 15,004.7 million. FY2025 average-equity ROE was 171.4%, partly because buybacks compressed the denominator. Broad net cash remained USD 33,763.0 million, so high ROE alone does not establish solvency risk."
+      },
+      "source": {
+        "zh": "FY2025 Form 10-K，Item 5 p.19、Item 7 p.25、Item 8 pp.29、31、33、36、43–44、Note 10 p.44。",
+        "en": "FY2025 Form 10-K, Item 5 p.19, Item 7 p.25, Item 8 pp.29,31,33,36,43-44 and Note 10 p.44."
+      }
+    }
+  ],
+  "historicalFinancials": {
+    "revenueMix": [
+      {
+        "label": {
+          "zh": "硬件产品（Products）",
+          "en": "Products"
+        },
+        "value": 307003.0
+      },
+      {
+        "label": {
+          "zh": "高毛利服务（Services）",
+          "en": "Services"
+        },
+        "value": 109158.0
+      }
+    ],
+    "incomeStatement": {
+      "revenueTotal": [
+        383285.0,
+        391035.0,
+        416161.0
+      ],
+      "revenueProducts": [
+        298085.0,
+        294866.0,
+        307003.0
+      ],
+      "revenueServices": [
+        85200.0,
+        96169.0,
+        109158.0
+      ],
+      "revenueGreaterChina": [
+        72559.0,
+        66952.0,
+        64377.0
+      ],
+      "productsCostOfSales": [
+        189282.0,
+        185233.0,
+        194116.0
+      ],
+      "servicesCostOfSales": [
+        24855.0,
+        25119.0,
+        26844.0
+      ],
+      "costOfSales": [
+        214137.0,
+        210352.0,
+        220960.0
+      ],
+      "productsGrossProfit": [
+        108803.0,
+        109633.0,
+        112887.0
+      ],
+      "servicesGrossProfit": [
+        60345.0,
+        71050.0,
+        82314.0
+      ],
+      "grossProfit": [
+        169148.0,
+        180683.0,
+        195201.0
+      ],
+      "grossMarginPct": [
+        44.1,
+        46.2,
+        46.9
+      ],
+      "grossMarginProductsPct": [
+        36.5,
+        37.2,
+        36.8
+      ],
+      "grossMarginServicesPct": [
+        70.8,
+        73.9,
+        75.4
+      ],
+      "researchAndDevelopmentExp": [
+        29915.0,
+        31370.0,
+        34550.0
+      ],
+      "sgaExp": [
+        24932.0,
+        26097.0,
+        27601.0
+      ],
+      "operatingProfitEBIT": [
+        114301.0,
+        123216.0,
+        133050.0
+      ],
+      "netProfitIFRS": [
+        96995.0,
+        93736.0,
+        112010.0
+      ],
+      "shareBasedCompensation": [
+        10833.0,
+        11688.0,
+        12863.0
+      ],
+      "depreciationAndAmortization": [
+        11519.0,
+        11445.0,
+        11698.0
+      ],
+      "operatingMarginPct": [
+        29.8,
+        31.5,
+        32.0
+      ]
+    },
+    "balanceSheet": {
+      "cashAndEquivalents": [
+        29965.0,
+        29943.0,
+        35934.0
+      ],
+      "currentMarketableSecurities": [
+        31590.0,
+        35228.0,
+        18763.0
+      ],
+      "noncurrentMarketableSecurities": [
+        100544.0,
+        91479.0,
+        77723.0
+      ],
+      "tradeReceivables": [
+        29508.0,
+        33410.0,
+        39777.0
+      ],
+      "vendorNonTradeReceivables": [
+        31477.0,
+        32833.0,
+        33180.0
+      ],
+      "inventoryNet": [
+        6331.0,
+        7286.0,
+        5718.0
+      ],
+      "rightOfUseAssets_IFRS16": [
+        10661.0,
+        10234.0,
+        11205.0
+      ],
+      "tradePayables": [
+        62611.0,
+        68960.0,
+        69860.0
+      ],
+      "deferredRevenue": [
+        12100.0,
+        12800.0,
+        13700.0
+      ],
+      "commercialPaper": [
+        5985.0,
+        9967.0,
+        7979.0
+      ],
+      "currentTermDebt": [
+        9822.0,
+        10912.0,
+        12350.0
+      ],
+      "noncurrentTermDebt": [
+        95281.0,
+        85750.0,
+        78328.0
+      ],
+      "operatingLeaseLiabilitiesCurrent": [
+        1410.0,
+        1488.0,
+        1579.0
+      ],
+      "operatingLeaseLiabilitiesNoncurrent": [
+        10408.0,
+        10046.0,
+        10911.0
+      ],
+      "totalEquity": [
+        62146.0,
+        56950.0,
+        73733.0
+      ],
+      "termDepositsAndShortTermInvestments": [
+        132134.0,
+        126707.0,
+        96486.0
+      ],
+      "bankBorrowingsTotal": [
+        111088.0,
+        106629.0,
+        98657.0
+      ],
+      "leaseLiabilitiesTotal_IFRS16": [
+        11818.0,
+        11534.0,
+        12490.0
+      ]
+    },
+    "cashFlow": {
+      "operatingCashFlow_IFRS": [
+        110543.0,
+        118254.0,
+        111482.0
+      ],
+      "capexPPE": [
+        10959.0,
+        9447.0,
+        12715.0
+      ],
+      "dividendsPaid": [
+        15025.0,
+        15234.0,
+        15421.0
+      ],
+      "shareBuybacks": [
+        77550.0,
+        94949.0,
+        90711.0
+      ],
+      "freeCashFlow": [
+        99584.0,
+        108807.0,
+        98767.0
+      ]
+    },
+    "operationalKPIs": {
+      "servicesRevenueSharePct": [
+        22.2,
+        24.6,
+        26.2
+      ],
+      "servicesGrossProfitSharePct": [
+        35.7,
+        39.3,
+        42.2
+      ],
+      "greaterChinaRevenueSharePct": [
+        18.9,
+        17.1,
+        15.5
+      ],
+      "dilutedSharesMillion": [
+        15812.5,
+        15408.1,
+        15004.7
+      ],
+      "cashConversionCycleDays": [
+        -83.8,
+        -86.8,
+        -86.2
+      ],
+      "roePct": [
+        171.9,
+        157.4,
+        171.4
+      ]
+    },
+    "citations": {
+      "incomeStatement": {
+        "zh": "FY2025 Form 10-K，Item 8，合并经营表 p.29；Item 7 Gross Margin pp.23–24；Note 13 pp.46–48。金额为百万美元，费用以正数列示。",
+        "en": "FY2025 Form 10-K, Item 8, Consolidated Statements of Operations p.29; Item 7 Gross Margin pp.23-24; Note 13 pp.46-48. USD million; expenses shown as positive amounts."
+      },
+      "balanceSheetAndNotes": {
+        "zh": "FY2025 Form 10-K，Item 8，合并资产负债表 p.31，Note 2 p.35、Note 4 pp.36–39、Note 8 pp.41–42、Note 9 pp.43–44；FY2023 Form 10-K p.30。广义投资字段为流动＋非流动有价证券；租赁字段仅含 ASC 842 经营租赁，FY2025 另有融资租赁负债 1,230.0 及融资租赁 ROU 资产 1,033.0，不混入。",
+        "en": "FY2025 Form 10-K, Item 8, Consolidated Balance Sheets p.31, Note 2 p.35, Note 4 pp.36-39, Note 8 pp.41-42 and Note 9 pp.43-44; FY2023 Form 10-K p.30. Investments combine current and non-current marketable securities. Lease fields contain ASC 842 operating leases only; FY2025 finance-lease liabilities of 1,230.0 and finance ROU assets of 1,033.0 are disclosed separately and excluded."
+      },
+      "cashFlowAndLeaseOutflow": {
+        "zh": "FY2025 Form 10-K，Item 8，合并现金流量表 p.33。CapEx、股息与回购按正数绝对值存储；ASC 842 经营租赁固定现金付款已含在 OCF，不另作 IFRS 16 式重复扣减。",
+        "en": "FY2025 Form 10-K, Item 8, Consolidated Statements of Cash Flows p.33. CapEx, dividends and repurchases are positive absolute values. Fixed ASC 842 operating-lease cash payments already sit in OCF and are not deducted again in an IFRS 16-style adjustment."
+      },
+      "operationalKPIs": {
+        "zh": "CCC 使用平均存货、平均 trade AR、平均 AP 与 365 天；DIO/DPO 分母为 Products 销售成本，DSO 分母为总收入。ROE 使用期初、期末平均权益。FY2022 基数见 FY2023 Form 10-K p.30。",
+        "en": "CCC uses average inventory, average trade AR, average AP and 365 days. DIO/DPO use Products cost of sales; DSO uses total revenue. ROE uses average opening and closing equity. FY2022 baselines come from FY2023 Form 10-K, p.30."
+      }
+    }
+  },
+  "fieldSources": {
+    "incomeStatement": {
+      "revenueTotal": [
+        {
+          "zh": "FY2023：FY2025 Form 10-K，Item 8，合并经营表 p.29（三年比较列）。",
+          "en": "FY2023: FY2025 Form 10-K, Item 8, Consolidated Statements of Operations, p.29 (three-year comparative columns)."
+        },
+        {
+          "zh": "FY2024：FY2025 Form 10-K，Item 8，合并经营表 p.29（三年比较列）。",
+          "en": "FY2024: FY2025 Form 10-K, Item 8, Consolidated Statements of Operations, p.29 (three-year comparative columns)."
+        },
+        {
+          "zh": "FY2025：FY2025 Form 10-K，Item 8，合并经营表 p.29（三年比较列）。",
+          "en": "FY2025: FY2025 Form 10-K, Item 8, Consolidated Statements of Operations, p.29 (three-year comparative columns)."
+        }
+      ],
+      "revenueProducts": [
+        {
+          "zh": "FY2023：FY2025 Form 10-K，Item 8，合并经营表 p.29（三年比较列）。",
+          "en": "FY2023: FY2025 Form 10-K, Item 8, Consolidated Statements of Operations, p.29 (three-year comparative columns)."
+        },
+        {
+          "zh": "FY2024：FY2025 Form 10-K，Item 8，合并经营表 p.29（三年比较列）。",
+          "en": "FY2024: FY2025 Form 10-K, Item 8, Consolidated Statements of Operations, p.29 (three-year comparative columns)."
+        },
+        {
+          "zh": "FY2025：FY2025 Form 10-K，Item 8，合并经营表 p.29（三年比较列）。",
+          "en": "FY2025: FY2025 Form 10-K, Item 8, Consolidated Statements of Operations, p.29 (three-year comparative columns)."
+        }
+      ],
+      "revenueServices": [
+        {
+          "zh": "FY2023：FY2025 Form 10-K，Item 8，合并经营表 p.29（三年比较列）。",
+          "en": "FY2023: FY2025 Form 10-K, Item 8, Consolidated Statements of Operations, p.29 (three-year comparative columns)."
+        },
+        {
+          "zh": "FY2024：FY2025 Form 10-K，Item 8，合并经营表 p.29（三年比较列）。",
+          "en": "FY2024: FY2025 Form 10-K, Item 8, Consolidated Statements of Operations, p.29 (three-year comparative columns)."
+        },
+        {
+          "zh": "FY2025：FY2025 Form 10-K，Item 8，合并经营表 p.29（三年比较列）。",
+          "en": "FY2025: FY2025 Form 10-K, Item 8, Consolidated Statements of Operations, p.29 (three-year comparative columns)."
+        }
+      ],
+      "revenueGreaterChina": [
+        {
+          "zh": "FY2023：FY2025 Form 10-K，Item 8，Note 13 – Segment Information and Geographic Data，pp.46–48。",
+          "en": "FY2023: FY2025 Form 10-K, Item 8, Note 13 - Segment Information and Geographic Data, pp.46-48."
+        },
+        {
+          "zh": "FY2024：FY2025 Form 10-K，Item 8，Note 13 – Segment Information and Geographic Data，pp.46–48。",
+          "en": "FY2024: FY2025 Form 10-K, Item 8, Note 13 - Segment Information and Geographic Data, pp.46-48."
+        },
+        {
+          "zh": "FY2025：FY2025 Form 10-K，Item 8，Note 13 – Segment Information and Geographic Data，pp.46–48。",
+          "en": "FY2025: FY2025 Form 10-K, Item 8, Note 13 - Segment Information and Geographic Data, pp.46-48."
+        }
+      ],
+      "productsCostOfSales": [
+        {
+          "zh": "FY2023：FY2025 Form 10-K，Item 8，合并经营表 p.29（三年比较列）。",
+          "en": "FY2023: FY2025 Form 10-K, Item 8, Consolidated Statements of Operations, p.29 (three-year comparative columns)."
+        },
+        {
+          "zh": "FY2024：FY2025 Form 10-K，Item 8，合并经营表 p.29（三年比较列）。",
+          "en": "FY2024: FY2025 Form 10-K, Item 8, Consolidated Statements of Operations, p.29 (three-year comparative columns)."
+        },
+        {
+          "zh": "FY2025：FY2025 Form 10-K，Item 8，合并经营表 p.29（三年比较列）。",
+          "en": "FY2025: FY2025 Form 10-K, Item 8, Consolidated Statements of Operations, p.29 (three-year comparative columns)."
+        }
+      ],
+      "servicesCostOfSales": [
+        {
+          "zh": "FY2023：FY2025 Form 10-K，Item 8，合并经营表 p.29（三年比较列）。",
+          "en": "FY2023: FY2025 Form 10-K, Item 8, Consolidated Statements of Operations, p.29 (three-year comparative columns)."
+        },
+        {
+          "zh": "FY2024：FY2025 Form 10-K，Item 8，合并经营表 p.29（三年比较列）。",
+          "en": "FY2024: FY2025 Form 10-K, Item 8, Consolidated Statements of Operations, p.29 (three-year comparative columns)."
+        },
+        {
+          "zh": "FY2025：FY2025 Form 10-K，Item 8，合并经营表 p.29（三年比较列）。",
+          "en": "FY2025: FY2025 Form 10-K, Item 8, Consolidated Statements of Operations, p.29 (three-year comparative columns)."
+        }
+      ],
+      "costOfSales": [
+        {
+          "zh": "FY2023：FY2025 Form 10-K，Item 8，合并经营表 p.29（三年比较列）。",
+          "en": "FY2023: FY2025 Form 10-K, Item 8, Consolidated Statements of Operations, p.29 (three-year comparative columns)."
+        },
+        {
+          "zh": "FY2024：FY2025 Form 10-K，Item 8，合并经营表 p.29（三年比较列）。",
+          "en": "FY2024: FY2025 Form 10-K, Item 8, Consolidated Statements of Operations, p.29 (three-year comparative columns)."
+        },
+        {
+          "zh": "FY2025：FY2025 Form 10-K，Item 8，合并经营表 p.29（三年比较列）。",
+          "en": "FY2025: FY2025 Form 10-K, Item 8, Consolidated Statements of Operations, p.29 (three-year comparative columns)."
+        }
+      ],
+      "productsGrossProfit": [
+        {
+          "zh": "FY2023：FY2025 Form 10-K，Item 7，Gross Margin pp.23–24；Item 8，合并经营表 p.29。",
+          "en": "FY2023: FY2025 Form 10-K, Item 7, Gross Margin, pp.23-24; Item 8, Consolidated Statements of Operations, p.29."
+        },
+        {
+          "zh": "FY2024：FY2025 Form 10-K，Item 7，Gross Margin pp.23–24；Item 8，合并经营表 p.29。",
+          "en": "FY2024: FY2025 Form 10-K, Item 7, Gross Margin, pp.23-24; Item 8, Consolidated Statements of Operations, p.29."
+        },
+        {
+          "zh": "FY2025：FY2025 Form 10-K，Item 7，Gross Margin pp.23–24；Item 8，合并经营表 p.29。",
+          "en": "FY2025: FY2025 Form 10-K, Item 7, Gross Margin, pp.23-24; Item 8, Consolidated Statements of Operations, p.29."
+        }
+      ],
+      "servicesGrossProfit": [
+        {
+          "zh": "FY2023：FY2025 Form 10-K，Item 7，Gross Margin pp.23–24；Item 8，合并经营表 p.29。",
+          "en": "FY2023: FY2025 Form 10-K, Item 7, Gross Margin, pp.23-24; Item 8, Consolidated Statements of Operations, p.29."
+        },
+        {
+          "zh": "FY2024：FY2025 Form 10-K，Item 7，Gross Margin pp.23–24；Item 8，合并经营表 p.29。",
+          "en": "FY2024: FY2025 Form 10-K, Item 7, Gross Margin, pp.23-24; Item 8, Consolidated Statements of Operations, p.29."
+        },
+        {
+          "zh": "FY2025：FY2025 Form 10-K，Item 7，Gross Margin pp.23–24；Item 8，合并经营表 p.29。",
+          "en": "FY2025: FY2025 Form 10-K, Item 7, Gross Margin, pp.23-24; Item 8, Consolidated Statements of Operations, p.29."
+        }
+      ],
+      "grossProfit": [
+        {
+          "zh": "FY2023：FY2025 Form 10-K，Item 8，合并经营表 p.29（三年比较列）。",
+          "en": "FY2023: FY2025 Form 10-K, Item 8, Consolidated Statements of Operations, p.29 (three-year comparative columns)."
+        },
+        {
+          "zh": "FY2024：FY2025 Form 10-K，Item 8，合并经营表 p.29（三年比较列）。",
+          "en": "FY2024: FY2025 Form 10-K, Item 8, Consolidated Statements of Operations, p.29 (three-year comparative columns)."
+        },
+        {
+          "zh": "FY2025：FY2025 Form 10-K，Item 8，合并经营表 p.29（三年比较列）。",
+          "en": "FY2025: FY2025 Form 10-K, Item 8, Consolidated Statements of Operations, p.29 (three-year comparative columns)."
+        }
+      ],
+      "grossMarginPct": [
+        {
+          "zh": "FY2023：FY2025 Form 10-K，Item 7，Gross Margin pp.23–24；Item 8，合并经营表 p.29。",
+          "en": "FY2023: FY2025 Form 10-K, Item 7, Gross Margin, pp.23-24; Item 8, Consolidated Statements of Operations, p.29."
+        },
+        {
+          "zh": "FY2024：FY2025 Form 10-K，Item 7，Gross Margin pp.23–24；Item 8，合并经营表 p.29。",
+          "en": "FY2024: FY2025 Form 10-K, Item 7, Gross Margin, pp.23-24; Item 8, Consolidated Statements of Operations, p.29."
+        },
+        {
+          "zh": "FY2025：FY2025 Form 10-K，Item 7，Gross Margin pp.23–24；Item 8，合并经营表 p.29。",
+          "en": "FY2025: FY2025 Form 10-K, Item 7, Gross Margin, pp.23-24; Item 8, Consolidated Statements of Operations, p.29."
+        }
+      ],
+      "grossMarginProductsPct": [
+        {
+          "zh": "FY2023：FY2025 Form 10-K，Item 8，合并经营表 p.29（三年比较列）。",
+          "en": "FY2023: FY2025 Form 10-K, Item 8, Consolidated Statements of Operations, p.29 (three-year comparative columns)."
+        },
+        {
+          "zh": "FY2024：FY2025 Form 10-K，Item 8，合并经营表 p.29（三年比较列）。",
+          "en": "FY2024: FY2025 Form 10-K, Item 8, Consolidated Statements of Operations, p.29 (three-year comparative columns)."
+        },
+        {
+          "zh": "FY2025：FY2025 Form 10-K，Item 8，合并经营表 p.29（三年比较列）。",
+          "en": "FY2025: FY2025 Form 10-K, Item 8, Consolidated Statements of Operations, p.29 (three-year comparative columns)."
+        }
+      ],
+      "grossMarginServicesPct": [
+        {
+          "zh": "FY2023：FY2025 Form 10-K，Item 8，合并经营表 p.29（三年比较列）。",
+          "en": "FY2023: FY2025 Form 10-K, Item 8, Consolidated Statements of Operations, p.29 (three-year comparative columns)."
+        },
+        {
+          "zh": "FY2024：FY2025 Form 10-K，Item 8，合并经营表 p.29（三年比较列）。",
+          "en": "FY2024: FY2025 Form 10-K, Item 8, Consolidated Statements of Operations, p.29 (three-year comparative columns)."
+        },
+        {
+          "zh": "FY2025：FY2025 Form 10-K，Item 8，合并经营表 p.29（三年比较列）。",
+          "en": "FY2025: FY2025 Form 10-K, Item 8, Consolidated Statements of Operations, p.29 (three-year comparative columns)."
+        }
+      ],
+      "researchAndDevelopmentExp": [
+        {
+          "zh": "FY2023：FY2025 Form 10-K，Item 8，合并经营表 p.29（三年比较列）。",
+          "en": "FY2023: FY2025 Form 10-K, Item 8, Consolidated Statements of Operations, p.29 (three-year comparative columns)."
+        },
+        {
+          "zh": "FY2024：FY2025 Form 10-K，Item 8，合并经营表 p.29（三年比较列）。",
+          "en": "FY2024: FY2025 Form 10-K, Item 8, Consolidated Statements of Operations, p.29 (three-year comparative columns)."
+        },
+        {
+          "zh": "FY2025：FY2025 Form 10-K，Item 8，合并经营表 p.29（三年比较列）。",
+          "en": "FY2025: FY2025 Form 10-K, Item 8, Consolidated Statements of Operations, p.29 (three-year comparative columns)."
+        }
+      ],
+      "sgaExp": [
+        {
+          "zh": "FY2023：FY2025 Form 10-K，Item 8，合并经营表 p.29（三年比较列）。",
+          "en": "FY2023: FY2025 Form 10-K, Item 8, Consolidated Statements of Operations, p.29 (three-year comparative columns)."
+        },
+        {
+          "zh": "FY2024：FY2025 Form 10-K，Item 8，合并经营表 p.29（三年比较列）。",
+          "en": "FY2024: FY2025 Form 10-K, Item 8, Consolidated Statements of Operations, p.29 (three-year comparative columns)."
+        },
+        {
+          "zh": "FY2025：FY2025 Form 10-K，Item 8，合并经营表 p.29（三年比较列）。",
+          "en": "FY2025: FY2025 Form 10-K, Item 8, Consolidated Statements of Operations, p.29 (three-year comparative columns)."
+        }
+      ],
+      "operatingProfitEBIT": [
+        {
+          "zh": "FY2023：FY2025 Form 10-K，Item 8，合并经营表 p.29（三年比较列）。",
+          "en": "FY2023: FY2025 Form 10-K, Item 8, Consolidated Statements of Operations, p.29 (three-year comparative columns)."
+        },
+        {
+          "zh": "FY2024：FY2025 Form 10-K，Item 8，合并经营表 p.29（三年比较列）。",
+          "en": "FY2024: FY2025 Form 10-K, Item 8, Consolidated Statements of Operations, p.29 (three-year comparative columns)."
+        },
+        {
+          "zh": "FY2025：FY2025 Form 10-K，Item 8，合并经营表 p.29（三年比较列）。",
+          "en": "FY2025: FY2025 Form 10-K, Item 8, Consolidated Statements of Operations, p.29 (three-year comparative columns)."
+        }
+      ],
+      "netProfitIFRS": [
+        {
+          "zh": "FY2023：FY2025 Form 10-K，Item 8，合并经营表 p.29（三年比较列）。",
+          "en": "FY2023: FY2025 Form 10-K, Item 8, Consolidated Statements of Operations, p.29 (three-year comparative columns)."
+        },
+        {
+          "zh": "FY2024：FY2025 Form 10-K，Item 8，合并经营表 p.29（三年比较列）。",
+          "en": "FY2024: FY2025 Form 10-K, Item 8, Consolidated Statements of Operations, p.29 (three-year comparative columns)."
+        },
+        {
+          "zh": "FY2025：FY2025 Form 10-K，Item 8，合并经营表 p.29（三年比较列）。",
+          "en": "FY2025: FY2025 Form 10-K, Item 8, Consolidated Statements of Operations, p.29 (three-year comparative columns)."
+        }
+      ],
+      "shareBasedCompensation": [
+        {
+          "zh": "FY2023：FY2025 Form 10-K，Item 8，合并经营表 p.29（三年比较列）。",
+          "en": "FY2023: FY2025 Form 10-K, Item 8, Consolidated Statements of Operations, p.29 (three-year comparative columns)."
+        },
+        {
+          "zh": "FY2024：FY2025 Form 10-K，Item 8，合并经营表 p.29（三年比较列）。",
+          "en": "FY2024: FY2025 Form 10-K, Item 8, Consolidated Statements of Operations, p.29 (three-year comparative columns)."
+        },
+        {
+          "zh": "FY2025：FY2025 Form 10-K，Item 8，合并经营表 p.29（三年比较列）。",
+          "en": "FY2025: FY2025 Form 10-K, Item 8, Consolidated Statements of Operations, p.29 (three-year comparative columns)."
+        }
+      ],
+      "depreciationAndAmortization": [
+        {
+          "zh": "FY2023：FY2025 Form 10-K，Item 8，合并经营表 p.29（三年比较列）。",
+          "en": "FY2023: FY2025 Form 10-K, Item 8, Consolidated Statements of Operations, p.29 (three-year comparative columns)."
+        },
+        {
+          "zh": "FY2024：FY2025 Form 10-K，Item 8，合并经营表 p.29（三年比较列）。",
+          "en": "FY2024: FY2025 Form 10-K, Item 8, Consolidated Statements of Operations, p.29 (three-year comparative columns)."
+        },
+        {
+          "zh": "FY2025：FY2025 Form 10-K，Item 8，合并经营表 p.29（三年比较列）。",
+          "en": "FY2025: FY2025 Form 10-K, Item 8, Consolidated Statements of Operations, p.29 (three-year comparative columns)."
+        }
+      ],
+      "operatingMarginPct": [
+        {
+          "zh": "FY2023：由 FY2025 Form 10-K，Item 8，p.29 的报表原数复算。",
+          "en": "FY2023: Recomputed from reported amounts in FY2025 Form 10-K, Item 8, p.29."
+        },
+        {
+          "zh": "FY2024：由 FY2025 Form 10-K，Item 8，p.29 的报表原数复算。",
+          "en": "FY2024: Recomputed from reported amounts in FY2025 Form 10-K, Item 8, p.29."
+        },
+        {
+          "zh": "FY2025：由 FY2025 Form 10-K，Item 8，p.29 的报表原数复算。",
+          "en": "FY2025: Recomputed from reported amounts in FY2025 Form 10-K, Item 8, p.29."
+        }
+      ]
+    },
+    "balanceSheet": {
+      "cashAndEquivalents": [
+        {
+          "zh": "FY2023 Form 10-K，Item 8，合并资产负债表；FY2023 p.30，FY2025 p.31。",
+          "en": "FY2023 Form 10-K, Item 8, Consolidated Balance Sheets; FY2023 p.30 and FY2025 p.31."
+        },
+        {
+          "zh": "FY2024 比较数据：FY2025 Form 10-K，Item 8，合并资产负债表；FY2023 p.30，FY2025 p.31。",
+          "en": "FY2024 comparative: FY2025 Form 10-K, Item 8, Consolidated Balance Sheets; FY2023 p.30 and FY2025 p.31."
+        },
+        {
+          "zh": "FY2025 比较数据：FY2025 Form 10-K，Item 8，合并资产负债表；FY2023 p.30，FY2025 p.31。",
+          "en": "FY2025 comparative: FY2025 Form 10-K, Item 8, Consolidated Balance Sheets; FY2023 p.30 and FY2025 p.31."
+        }
+      ],
+      "currentMarketableSecurities": [
+        {
+          "zh": "FY2023 Form 10-K，Item 8，合并资产负债表及 Note 4 – Financial Instruments；FY2023 pp.30、35–36，FY2025 pp.31、36–37。",
+          "en": "FY2023 Form 10-K, Item 8, Consolidated Balance Sheets and Note 4 - Financial Instruments; FY2023 pp.30,35-36 and FY2025 pp.31,36-37."
+        },
+        {
+          "zh": "FY2024 比较数据：FY2025 Form 10-K，Item 8，合并资产负债表及 Note 4 – Financial Instruments；FY2023 pp.30、35–36，FY2025 pp.31、36–37。",
+          "en": "FY2024 comparative: FY2025 Form 10-K, Item 8, Consolidated Balance Sheets and Note 4 - Financial Instruments; FY2023 pp.30,35-36 and FY2025 pp.31,36-37."
+        },
+        {
+          "zh": "FY2025 比较数据：FY2025 Form 10-K，Item 8，合并资产负债表及 Note 4 – Financial Instruments；FY2023 pp.30、35–36，FY2025 pp.31、36–37。",
+          "en": "FY2025 comparative: FY2025 Form 10-K, Item 8, Consolidated Balance Sheets and Note 4 - Financial Instruments; FY2023 pp.30,35-36 and FY2025 pp.31,36-37."
+        }
+      ],
+      "noncurrentMarketableSecurities": [
+        {
+          "zh": "FY2023 Form 10-K，Item 8，合并资产负债表及 Note 4 – Financial Instruments；FY2023 pp.30、35–36，FY2025 pp.31、36–37。",
+          "en": "FY2023 Form 10-K, Item 8, Consolidated Balance Sheets and Note 4 - Financial Instruments; FY2023 pp.30,35-36 and FY2025 pp.31,36-37."
+        },
+        {
+          "zh": "FY2024 比较数据：FY2025 Form 10-K，Item 8，合并资产负债表及 Note 4 – Financial Instruments；FY2023 pp.30、35–36，FY2025 pp.31、36–37。",
+          "en": "FY2024 comparative: FY2025 Form 10-K, Item 8, Consolidated Balance Sheets and Note 4 - Financial Instruments; FY2023 pp.30,35-36 and FY2025 pp.31,36-37."
+        },
+        {
+          "zh": "FY2025 比较数据：FY2025 Form 10-K，Item 8，合并资产负债表及 Note 4 – Financial Instruments；FY2023 pp.30、35–36，FY2025 pp.31、36–37。",
+          "en": "FY2025 comparative: FY2025 Form 10-K, Item 8, Consolidated Balance Sheets and Note 4 - Financial Instruments; FY2023 pp.30,35-36 and FY2025 pp.31,36-37."
+        }
+      ],
+      "tradeReceivables": [
+        {
+          "zh": "FY2023 Form 10-K，Item 8，合并资产负债表；FY2023 p.30，FY2025 p.31。",
+          "en": "FY2023 Form 10-K, Item 8, Consolidated Balance Sheets; FY2023 p.30 and FY2025 p.31."
+        },
+        {
+          "zh": "FY2024 比较数据：FY2025 Form 10-K，Item 8，合并资产负债表；FY2023 p.30，FY2025 p.31。",
+          "en": "FY2024 comparative: FY2025 Form 10-K, Item 8, Consolidated Balance Sheets; FY2023 p.30 and FY2025 p.31."
+        },
+        {
+          "zh": "FY2025 比较数据：FY2025 Form 10-K，Item 8，合并资产负债表；FY2023 p.30，FY2025 p.31。",
+          "en": "FY2025 comparative: FY2025 Form 10-K, Item 8, Consolidated Balance Sheets; FY2023 p.30 and FY2025 p.31."
+        }
+      ],
+      "vendorNonTradeReceivables": [
+        {
+          "zh": "FY2023 Form 10-K，Item 8，合并资产负债表；FY2023 p.30，FY2025 p.31。",
+          "en": "FY2023 Form 10-K, Item 8, Consolidated Balance Sheets; FY2023 p.30 and FY2025 p.31."
+        },
+        {
+          "zh": "FY2024 比较数据：FY2025 Form 10-K，Item 8，合并资产负债表；FY2023 p.30，FY2025 p.31。",
+          "en": "FY2024 comparative: FY2025 Form 10-K, Item 8, Consolidated Balance Sheets; FY2023 p.30 and FY2025 p.31."
+        },
+        {
+          "zh": "FY2025 比较数据：FY2025 Form 10-K，Item 8，合并资产负债表；FY2023 p.30，FY2025 p.31。",
+          "en": "FY2025 comparative: FY2025 Form 10-K, Item 8, Consolidated Balance Sheets; FY2023 p.30 and FY2025 p.31."
+        }
+      ],
+      "inventoryNet": [
+        {
+          "zh": "FY2023 Form 10-K，Item 8，合并资产负债表；FY2023 p.30，FY2025 p.31。",
+          "en": "FY2023 Form 10-K, Item 8, Consolidated Balance Sheets; FY2023 p.30 and FY2025 p.31."
+        },
+        {
+          "zh": "FY2024 比较数据：FY2025 Form 10-K，Item 8，合并资产负债表；FY2023 p.30，FY2025 p.31。",
+          "en": "FY2024 comparative: FY2025 Form 10-K, Item 8, Consolidated Balance Sheets; FY2023 p.30 and FY2025 p.31."
+        },
+        {
+          "zh": "FY2025 比较数据：FY2025 Form 10-K，Item 8，合并资产负债表；FY2023 p.30，FY2025 p.31。",
+          "en": "FY2025 comparative: FY2025 Form 10-K, Item 8, Consolidated Balance Sheets; FY2023 p.30 and FY2025 p.31."
+        }
+      ],
+      "rightOfUseAssets_IFRS16": [
+        {
+          "zh": "FY2023 Form 10-K，Item 8，Note 8 – Leases，pp.41–42；仅经营租赁口径。",
+          "en": "FY2023 Form 10-K, Item 8, Note 8 - Leases, pp.41-42; operating-lease-only basis."
+        },
+        {
+          "zh": "FY2024 比较数据：FY2025 Form 10-K，Item 8，Note 8 – Leases，pp.41–42；仅经营租赁口径。",
+          "en": "FY2024 comparative: FY2025 Form 10-K, Item 8, Note 8 - Leases, pp.41-42; operating-lease-only basis."
+        },
+        {
+          "zh": "FY2025 比较数据：FY2025 Form 10-K，Item 8，Note 8 – Leases，pp.41–42；仅经营租赁口径。",
+          "en": "FY2025 comparative: FY2025 Form 10-K, Item 8, Note 8 - Leases, pp.41-42; operating-lease-only basis."
+        }
+      ],
+      "tradePayables": [
+        {
+          "zh": "FY2023 Form 10-K，Item 8，合并资产负债表；FY2023 p.30，FY2025 p.31。",
+          "en": "FY2023 Form 10-K, Item 8, Consolidated Balance Sheets; FY2023 p.30 and FY2025 p.31."
+        },
+        {
+          "zh": "FY2024 比较数据：FY2025 Form 10-K，Item 8，合并资产负债表；FY2023 p.30，FY2025 p.31。",
+          "en": "FY2024 comparative: FY2025 Form 10-K, Item 8, Consolidated Balance Sheets; FY2023 p.30 and FY2025 p.31."
+        },
+        {
+          "zh": "FY2025 比较数据：FY2025 Form 10-K，Item 8，合并资产负债表；FY2023 p.30，FY2025 p.31。",
+          "en": "FY2025 comparative: FY2025 Form 10-K, Item 8, Consolidated Balance Sheets; FY2023 p.30 and FY2025 p.31."
+        }
+      ],
+      "deferredRevenue": [
+        {
+          "zh": "FY2023 Form 10-K，Item 8，Note 2 – Revenue，p.34；总递延收入披露为 12.1 billion。",
+          "en": "FY2023 Form 10-K, Item 8, Note 2 - Revenue, p.34; total deferred revenue disclosed as USD 12.1 billion."
+        },
+        {
+          "zh": "FY2024 比较数据：FY2025 Form 10-K，Item 8，Note 2 – Revenue，p.35；总递延收入披露为 12.8 billion。",
+          "en": "FY2024 comparative: FY2025 Form 10-K, Item 8, Note 2 - Revenue, p.35; total deferred revenue disclosed as USD 12.8 billion."
+        },
+        {
+          "zh": "FY2025 Form 10-K，Item 8，Note 2 – Revenue，p.35；总递延收入披露为 13.7 billion。",
+          "en": "FY2025 Form 10-K, Item 8, Note 2 - Revenue, p.35; total deferred revenue disclosed as USD 13.7 billion."
+        }
+      ],
+      "commercialPaper": [
+        {
+          "zh": "FY2023 Form 10-K，Item 8，合并资产负债表及 Note 9 – Debt；FY2023 pp.30、42–43，FY2025 pp.31、43–44。",
+          "en": "FY2023 Form 10-K, Item 8, Consolidated Balance Sheets and Note 9 - Debt; FY2023 pp.30,42-43 and FY2025 pp.31,43-44."
+        },
+        {
+          "zh": "FY2024 比较数据：FY2025 Form 10-K，Item 8，合并资产负债表及 Note 9 – Debt；FY2023 pp.30、42–43，FY2025 pp.31、43–44。",
+          "en": "FY2024 comparative: FY2025 Form 10-K, Item 8, Consolidated Balance Sheets and Note 9 - Debt; FY2023 pp.30,42-43 and FY2025 pp.31,43-44."
+        },
+        {
+          "zh": "FY2025 比较数据：FY2025 Form 10-K，Item 8，合并资产负债表及 Note 9 – Debt；FY2023 pp.30、42–43，FY2025 pp.31、43–44。",
+          "en": "FY2025 comparative: FY2025 Form 10-K, Item 8, Consolidated Balance Sheets and Note 9 - Debt; FY2023 pp.30,42-43 and FY2025 pp.31,43-44."
+        }
+      ],
+      "currentTermDebt": [
+        {
+          "zh": "FY2023 Form 10-K，Item 8，合并资产负债表及 Note 9 – Debt；FY2023 pp.30、42–43，FY2025 pp.31、43–44。",
+          "en": "FY2023 Form 10-K, Item 8, Consolidated Balance Sheets and Note 9 - Debt; FY2023 pp.30,42-43 and FY2025 pp.31,43-44."
+        },
+        {
+          "zh": "FY2024 比较数据：FY2025 Form 10-K，Item 8，合并资产负债表及 Note 9 – Debt；FY2023 pp.30、42–43，FY2025 pp.31、43–44。",
+          "en": "FY2024 comparative: FY2025 Form 10-K, Item 8, Consolidated Balance Sheets and Note 9 - Debt; FY2023 pp.30,42-43 and FY2025 pp.31,43-44."
+        },
+        {
+          "zh": "FY2025 比较数据：FY2025 Form 10-K，Item 8，合并资产负债表及 Note 9 – Debt；FY2023 pp.30、42–43，FY2025 pp.31、43–44。",
+          "en": "FY2025 comparative: FY2025 Form 10-K, Item 8, Consolidated Balance Sheets and Note 9 - Debt; FY2023 pp.30,42-43 and FY2025 pp.31,43-44."
+        }
+      ],
+      "noncurrentTermDebt": [
+        {
+          "zh": "FY2023 Form 10-K，Item 8，合并资产负债表及 Note 9 – Debt；FY2023 pp.30、42–43，FY2025 pp.31、43–44。",
+          "en": "FY2023 Form 10-K, Item 8, Consolidated Balance Sheets and Note 9 - Debt; FY2023 pp.30,42-43 and FY2025 pp.31,43-44."
+        },
+        {
+          "zh": "FY2024 比较数据：FY2025 Form 10-K，Item 8，合并资产负债表及 Note 9 – Debt；FY2023 pp.30、42–43，FY2025 pp.31、43–44。",
+          "en": "FY2024 comparative: FY2025 Form 10-K, Item 8, Consolidated Balance Sheets and Note 9 - Debt; FY2023 pp.30,42-43 and FY2025 pp.31,43-44."
+        },
+        {
+          "zh": "FY2025 比较数据：FY2025 Form 10-K，Item 8，合并资产负债表及 Note 9 – Debt；FY2023 pp.30、42–43，FY2025 pp.31、43–44。",
+          "en": "FY2025 comparative: FY2025 Form 10-K, Item 8, Consolidated Balance Sheets and Note 9 - Debt; FY2023 pp.30,42-43 and FY2025 pp.31,43-44."
+        }
+      ],
+      "operatingLeaseLiabilitiesCurrent": [
+        {
+          "zh": "FY2023 Form 10-K，Item 8，Note 8 – Leases，pp.41–42；仅经营租赁口径。",
+          "en": "FY2023 Form 10-K, Item 8, Note 8 - Leases, pp.41-42; operating-lease-only basis."
+        },
+        {
+          "zh": "FY2024 比较数据：FY2025 Form 10-K，Item 8，Note 8 – Leases，pp.41–42；仅经营租赁口径。",
+          "en": "FY2024 comparative: FY2025 Form 10-K, Item 8, Note 8 - Leases, pp.41-42; operating-lease-only basis."
+        },
+        {
+          "zh": "FY2025 比较数据：FY2025 Form 10-K，Item 8，Note 8 – Leases，pp.41–42；仅经营租赁口径。",
+          "en": "FY2025 comparative: FY2025 Form 10-K, Item 8, Note 8 - Leases, pp.41-42; operating-lease-only basis."
+        }
+      ],
+      "operatingLeaseLiabilitiesNoncurrent": [
+        {
+          "zh": "FY2023 Form 10-K，Item 8，Note 8 – Leases，pp.41–42；仅经营租赁口径。",
+          "en": "FY2023 Form 10-K, Item 8, Note 8 - Leases, pp.41-42; operating-lease-only basis."
+        },
+        {
+          "zh": "FY2024 比较数据：FY2025 Form 10-K，Item 8，Note 8 – Leases，pp.41–42；仅经营租赁口径。",
+          "en": "FY2024 comparative: FY2025 Form 10-K, Item 8, Note 8 - Leases, pp.41-42; operating-lease-only basis."
+        },
+        {
+          "zh": "FY2025 比较数据：FY2025 Form 10-K，Item 8，Note 8 – Leases，pp.41–42；仅经营租赁口径。",
+          "en": "FY2025 comparative: FY2025 Form 10-K, Item 8, Note 8 - Leases, pp.41-42; operating-lease-only basis."
+        }
+      ],
+      "totalEquity": [
+        {
+          "zh": "FY2023 Form 10-K，Item 8，合并资产负债表；FY2023 p.30，FY2025 p.31。",
+          "en": "FY2023 Form 10-K, Item 8, Consolidated Balance Sheets; FY2023 p.30 and FY2025 p.31."
+        },
+        {
+          "zh": "FY2024 比较数据：FY2025 Form 10-K，Item 8，合并资产负债表；FY2023 p.30，FY2025 p.31。",
+          "en": "FY2024 comparative: FY2025 Form 10-K, Item 8, Consolidated Balance Sheets; FY2023 p.30 and FY2025 p.31."
+        },
+        {
+          "zh": "FY2025 比较数据：FY2025 Form 10-K，Item 8，合并资产负债表；FY2023 p.30，FY2025 p.31。",
+          "en": "FY2025 comparative: FY2025 Form 10-K, Item 8, Consolidated Balance Sheets; FY2023 p.30 and FY2025 p.31."
+        }
+      ],
+      "termDepositsAndShortTermInvestments": [
+        {
+          "zh": "FY2023：由相应财年资产负债表及附注原数复算；FY2023 另见 FY2023 Form 10-K p.30。",
+          "en": "FY2023: Recomputed from the applicable balance-sheet and note amounts; FY2023 also uses FY2023 Form 10-K, p.30."
+        },
+        {
+          "zh": "FY2024：由相应财年资产负债表及附注原数复算；FY2023 另见 FY2023 Form 10-K p.30。",
+          "en": "FY2024: Recomputed from the applicable balance-sheet and note amounts; FY2023 also uses FY2023 Form 10-K, p.30."
+        },
+        {
+          "zh": "FY2025：由相应财年资产负债表及附注原数复算；FY2023 另见 FY2023 Form 10-K p.30。",
+          "en": "FY2025: Recomputed from the applicable balance-sheet and note amounts; FY2023 also uses FY2023 Form 10-K, p.30."
+        }
+      ],
+      "bankBorrowingsTotal": [
+        {
+          "zh": "FY2023：由相应财年资产负债表及附注原数复算；FY2023 另见 FY2023 Form 10-K p.30。",
+          "en": "FY2023: Recomputed from the applicable balance-sheet and note amounts; FY2023 also uses FY2023 Form 10-K, p.30."
+        },
+        {
+          "zh": "FY2024：由相应财年资产负债表及附注原数复算；FY2023 另见 FY2023 Form 10-K p.30。",
+          "en": "FY2024: Recomputed from the applicable balance-sheet and note amounts; FY2023 also uses FY2023 Form 10-K, p.30."
+        },
+        {
+          "zh": "FY2025：由相应财年资产负债表及附注原数复算；FY2023 另见 FY2023 Form 10-K p.30。",
+          "en": "FY2025: Recomputed from the applicable balance-sheet and note amounts; FY2023 also uses FY2023 Form 10-K, p.30."
+        }
+      ],
+      "leaseLiabilitiesTotal_IFRS16": [
+        {
+          "zh": "FY2023 Form 10-K，Item 8，Note 8 – Leases，pp.41–42；仅经营租赁口径。",
+          "en": "FY2023 Form 10-K, Item 8, Note 8 - Leases, pp.41-42; operating-lease-only basis."
+        },
+        {
+          "zh": "FY2024 比较数据：FY2025 Form 10-K，Item 8，Note 8 – Leases，pp.41–42；仅经营租赁口径。",
+          "en": "FY2024 comparative: FY2025 Form 10-K, Item 8, Note 8 - Leases, pp.41-42; operating-lease-only basis."
+        },
+        {
+          "zh": "FY2025 比较数据：FY2025 Form 10-K，Item 8，Note 8 – Leases，pp.41–42；仅经营租赁口径。",
+          "en": "FY2025 comparative: FY2025 Form 10-K, Item 8, Note 8 - Leases, pp.41-42; operating-lease-only basis."
+        }
+      ]
+    },
+    "cashFlow": {
+      "operatingCashFlow_IFRS": [
+        {
+          "zh": "FY2023：FY2025 Form 10-K，Item 8，合并现金流量表 p.33；现金流出以正数绝对值列示。",
+          "en": "FY2023: FY2025 Form 10-K, Item 8, Consolidated Statements of Cash Flows, p.33; cash outflows are stored as positive absolute values."
+        },
+        {
+          "zh": "FY2024：FY2025 Form 10-K，Item 8，合并现金流量表 p.33；现金流出以正数绝对值列示。",
+          "en": "FY2024: FY2025 Form 10-K, Item 8, Consolidated Statements of Cash Flows, p.33; cash outflows are stored as positive absolute values."
+        },
+        {
+          "zh": "FY2025：FY2025 Form 10-K，Item 8，合并现金流量表 p.33；现金流出以正数绝对值列示。",
+          "en": "FY2025: FY2025 Form 10-K, Item 8, Consolidated Statements of Cash Flows, p.33; cash outflows are stored as positive absolute values."
+        }
+      ],
+      "capexPPE": [
+        {
+          "zh": "FY2023：FY2025 Form 10-K，Item 8，合并现金流量表 p.33；现金流出以正数绝对值列示。",
+          "en": "FY2023: FY2025 Form 10-K, Item 8, Consolidated Statements of Cash Flows, p.33; cash outflows are stored as positive absolute values."
+        },
+        {
+          "zh": "FY2024：FY2025 Form 10-K，Item 8，合并现金流量表 p.33；现金流出以正数绝对值列示。",
+          "en": "FY2024: FY2025 Form 10-K, Item 8, Consolidated Statements of Cash Flows, p.33; cash outflows are stored as positive absolute values."
+        },
+        {
+          "zh": "FY2025：FY2025 Form 10-K，Item 8，合并现金流量表 p.33；现金流出以正数绝对值列示。",
+          "en": "FY2025: FY2025 Form 10-K, Item 8, Consolidated Statements of Cash Flows, p.33; cash outflows are stored as positive absolute values."
+        }
+      ],
+      "dividendsPaid": [
+        {
+          "zh": "FY2023：FY2025 Form 10-K，Item 8，合并现金流量表 p.33；现金流出以正数绝对值列示。",
+          "en": "FY2023: FY2025 Form 10-K, Item 8, Consolidated Statements of Cash Flows, p.33; cash outflows are stored as positive absolute values."
+        },
+        {
+          "zh": "FY2024：FY2025 Form 10-K，Item 8，合并现金流量表 p.33；现金流出以正数绝对值列示。",
+          "en": "FY2024: FY2025 Form 10-K, Item 8, Consolidated Statements of Cash Flows, p.33; cash outflows are stored as positive absolute values."
+        },
+        {
+          "zh": "FY2025：FY2025 Form 10-K，Item 8，合并现金流量表 p.33；现金流出以正数绝对值列示。",
+          "en": "FY2025: FY2025 Form 10-K, Item 8, Consolidated Statements of Cash Flows, p.33; cash outflows are stored as positive absolute values."
+        }
+      ],
+      "shareBuybacks": [
+        {
+          "zh": "FY2023：FY2025 Form 10-K，Item 8，合并现金流量表 p.33；现金流出以正数绝对值列示。",
+          "en": "FY2023: FY2025 Form 10-K, Item 8, Consolidated Statements of Cash Flows, p.33; cash outflows are stored as positive absolute values."
+        },
+        {
+          "zh": "FY2024：FY2025 Form 10-K，Item 8，合并现金流量表 p.33；现金流出以正数绝对值列示。",
+          "en": "FY2024: FY2025 Form 10-K, Item 8, Consolidated Statements of Cash Flows, p.33; cash outflows are stored as positive absolute values."
+        },
+        {
+          "zh": "FY2025：FY2025 Form 10-K，Item 8，合并现金流量表 p.33；现金流出以正数绝对值列示。",
+          "en": "FY2025: FY2025 Form 10-K, Item 8, Consolidated Statements of Cash Flows, p.33; cash outflows are stored as positive absolute values."
+        }
+      ],
+      "freeCashFlow": [
+        {
+          "zh": "FY2023：经营现金流减资本开支复算；原数见 FY2025 Form 10-K，Item 8，p.33。",
+          "en": "FY2023: Operating cash flow less capital expenditure; reported inputs in FY2025 Form 10-K, Item 8, p.33."
+        },
+        {
+          "zh": "FY2024：经营现金流减资本开支复算；原数见 FY2025 Form 10-K，Item 8，p.33。",
+          "en": "FY2024: Operating cash flow less capital expenditure; reported inputs in FY2025 Form 10-K, Item 8, p.33."
+        },
+        {
+          "zh": "FY2025：经营现金流减资本开支复算；原数见 FY2025 Form 10-K，Item 8，p.33。",
+          "en": "FY2025: Operating cash flow less capital expenditure; reported inputs in FY2025 Form 10-K, Item 8, p.33."
+        }
+      ]
+    },
+    "operationalKPIs": {
+      "servicesRevenueSharePct": [
+        {
+          "zh": "FY2023：由 FY2025 Form 10-K，Item 8，pp.29、46–48 的收入及毛利原数复算。",
+          "en": "FY2023: Recomputed from revenue and gross-profit amounts in FY2025 Form 10-K, Item 8, pp.29,46-48."
+        },
+        {
+          "zh": "FY2024：由 FY2025 Form 10-K，Item 8，pp.29、46–48 的收入及毛利原数复算。",
+          "en": "FY2024: Recomputed from revenue and gross-profit amounts in FY2025 Form 10-K, Item 8, pp.29,46-48."
+        },
+        {
+          "zh": "FY2025：由 FY2025 Form 10-K，Item 8，pp.29、46–48 的收入及毛利原数复算。",
+          "en": "FY2025: Recomputed from revenue and gross-profit amounts in FY2025 Form 10-K, Item 8, pp.29,46-48."
+        }
+      ],
+      "servicesGrossProfitSharePct": [
+        {
+          "zh": "FY2023：由 FY2025 Form 10-K，Item 8，pp.29、46–48 的收入及毛利原数复算。",
+          "en": "FY2023: Recomputed from revenue and gross-profit amounts in FY2025 Form 10-K, Item 8, pp.29,46-48."
+        },
+        {
+          "zh": "FY2024：由 FY2025 Form 10-K，Item 8，pp.29、46–48 的收入及毛利原数复算。",
+          "en": "FY2024: Recomputed from revenue and gross-profit amounts in FY2025 Form 10-K, Item 8, pp.29,46-48."
+        },
+        {
+          "zh": "FY2025：由 FY2025 Form 10-K，Item 8，pp.29、46–48 的收入及毛利原数复算。",
+          "en": "FY2025: Recomputed from revenue and gross-profit amounts in FY2025 Form 10-K, Item 8, pp.29,46-48."
+        }
+      ],
+      "greaterChinaRevenueSharePct": [
+        {
+          "zh": "FY2023：由 FY2025 Form 10-K，Item 8，pp.29、46–48 的收入及毛利原数复算。",
+          "en": "FY2023: Recomputed from revenue and gross-profit amounts in FY2025 Form 10-K, Item 8, pp.29,46-48."
+        },
+        {
+          "zh": "FY2024：由 FY2025 Form 10-K，Item 8，pp.29、46–48 的收入及毛利原数复算。",
+          "en": "FY2024: Recomputed from revenue and gross-profit amounts in FY2025 Form 10-K, Item 8, pp.29,46-48."
+        },
+        {
+          "zh": "FY2025：由 FY2025 Form 10-K，Item 8，pp.29、46–48 的收入及毛利原数复算。",
+          "en": "FY2025: Recomputed from revenue and gross-profit amounts in FY2025 Form 10-K, Item 8, pp.29,46-48."
+        }
+      ],
+      "dilutedSharesMillion": [
+        {
+          "zh": "FY2023：FY2025 Form 10-K，Item 8，Note 3 – Earnings Per Share，p.36；加权平均摊薄股数由千股换算为百万股。",
+          "en": "FY2023: FY2025 Form 10-K, Item 8, Note 3 - Earnings Per Share, p.36; weighted-average diluted shares converted from thousands to millions."
+        },
+        {
+          "zh": "FY2024：FY2025 Form 10-K，Item 8，Note 3 – Earnings Per Share，p.36；加权平均摊薄股数由千股换算为百万股。",
+          "en": "FY2024: FY2025 Form 10-K, Item 8, Note 3 - Earnings Per Share, p.36; weighted-average diluted shares converted from thousands to millions."
+        },
+        {
+          "zh": "FY2025：FY2025 Form 10-K，Item 8，Note 3 – Earnings Per Share，p.36；加权平均摊薄股数由千股换算为百万股。",
+          "en": "FY2025: FY2025 Form 10-K, Item 8, Note 3 - Earnings Per Share, p.36; weighted-average diluted shares converted from thousands to millions."
+        }
+      ],
+      "cashConversionCycleDays": [
+        {
+          "zh": "FY2023：以期初、期末平均存货／应收账款／应付账款复算；FY2022 期初基数见 FY2023 Form 10-K p.30，其余见 FY2025 Form 10-K pp.29、31。",
+          "en": "FY2023: Recomputed using average inventory, trade receivables and payables; FY2022 opening balances from FY2023 Form 10-K, p.30, with remaining inputs in FY2025 Form 10-K, pp.29,31."
+        },
+        {
+          "zh": "FY2024：以期初、期末平均存货／应收账款／应付账款复算；FY2022 期初基数见 FY2023 Form 10-K p.30，其余见 FY2025 Form 10-K pp.29、31。",
+          "en": "FY2024: Recomputed using average inventory, trade receivables and payables; FY2022 opening balances from FY2023 Form 10-K, p.30, with remaining inputs in FY2025 Form 10-K, pp.29,31."
+        },
+        {
+          "zh": "FY2025：以期初、期末平均存货／应收账款／应付账款复算；FY2022 期初基数见 FY2023 Form 10-K p.30，其余见 FY2025 Form 10-K pp.29、31。",
+          "en": "FY2025: Recomputed using average inventory, trade receivables and payables; FY2022 opening balances from FY2023 Form 10-K, p.30, with remaining inputs in FY2025 Form 10-K, pp.29,31."
+        }
+      ],
+      "roePct": [
+        {
+          "zh": "FY2023：GAAP 净利润除以期初、期末平均股东权益；权益见 FY2023 Form 10-K p.30 及 FY2025 Form 10-K p.31。",
+          "en": "FY2023: GAAP net income divided by average opening and closing shareholders' equity; equity per FY2023 Form 10-K, p.30 and FY2025 Form 10-K, p.31."
+        },
+        {
+          "zh": "FY2024：GAAP 净利润除以期初、期末平均股东权益；权益见 FY2023 Form 10-K p.30 及 FY2025 Form 10-K p.31。",
+          "en": "FY2024: GAAP net income divided by average opening and closing shareholders' equity; equity per FY2023 Form 10-K, p.30 and FY2025 Form 10-K, p.31."
+        },
+        {
+          "zh": "FY2025：GAAP 净利润除以期初、期末平均股东权益；权益见 FY2023 Form 10-K p.30 及 FY2025 Form 10-K p.31。",
+          "en": "FY2025: GAAP net income divided by average opening and closing shareholders' equity; equity per FY2023 Form 10-K, p.30 and FY2025 Form 10-K, p.31."
+        }
+      ]
+    }
+  },
+  "calculationBaselines": {
+    "FY2022": {
+      "inventoryNet": 4946.0,
+      "tradeReceivables": 28184.0,
+      "tradePayables": 64115.0,
+      "totalEquity": 50672.0,
+      "source": {
+        "zh": "FY2023 Form 10-K，Item 8，比较资产负债表 p.30；FY2022 期末余额仅用于 FY2023 平均余额计算。",
+        "en": "FY2023 Form 10-K, Item 8, comparative Consolidated Balance Sheets, p.30; FY2022 closing balances are used only for FY2023 average-balance calculations."
+      }
+    }
+  },
+  "forensicChecks": [
+    {
+      "id": "fcf_cash_quality",
+      "name": {
+        "zh": "自由现金流含金量（FCF / 净利润）",
+        "en": "Free Cash Flow Conversion (FCF / Net Income)"
+      },
+      "formula": "(Operating Cash Flow - CapEx) / GAAP Net Income",
+      "direction": "higher",
+      "unit": "x",
+      "valuesByYear": [
+        1.03,
+        1.16,
+        0.88
+      ],
+      "latestValue": 0.88,
+      "thresholds": {
+        "green": 0.95,
+        "yellow": 0.8
+      },
+      "status": "yellow",
+      "metrics": {
+        "operatingCashFlow_IFRS": [
+          110543.0,
+          118254.0,
+          111482.0
+        ],
+        "capexPPE": [
+          10959.0,
+          9447.0,
+          12715.0
+        ],
+        "freeCashFlow": [
+          99584.0,
+          108807.0,
+          98767.0
+        ],
+        "netProfitIFRS": [
+          96995.0,
+          93736.0,
+          112010.0
+        ]
+      },
+      "calculation": {
+        "zh": "FY2025：（经营现金流 111,482.0 − 资本开支 12,715.0）÷ GAAP 净利润 112,010.0 = 98,767.0 ÷ 112,010.0 = 0.88x。",
+        "en": "FY2025: (OCF 111,482.0 - CapEx 12,715.0) / GAAP net income 112,010.0 = 98,767.0 / 112,010.0 = 0.88x."
+      },
+      "cpaCommentary": {
+        "zh": "FY2025 降至 0.88x，触发黄灯：资本开支回升且营运资金变动使经营现金流下降。FCF 仍高达 98,767.0 百万美元，但利润增长并未等比例转化为当年现金；压力测试应同时下调 OCF、上调 CapEx，而非只看净利润。ASC 842 经营租赁付款本就在经营现金流内，不重复扣除。",
+        "en": "FY2025 fell to 0.88x, triggering Yellow: capital expenditure increased and working-capital movements reduced OCF. FCF remained USD 98,767.0 million, but earnings growth did not convert one-for-one into current-year cash. Downside work should stress OCF and CapEx together rather than focus on net income alone. ASC 842 operating-lease payments already sit within OCF and must not be deducted twice."
+      },
+      "source": {
+        "zh": "FY2023–FY2025：FY2025 Form 10-K，Item 8，合并经营表 p.29、合并现金流量表 p.33；租赁口径见 Note 8 pp.41–42。",
+        "en": "FY2023-FY2025: FY2025 Form 10-K, Item 8, Consolidated Statements of Operations p.29 and Cash Flows p.33; lease basis in Note 8, pp.41-42."
+      }
+    },
+    {
+      "id": "negative_working_capital_ccc",
+      "name": {
+        "zh": "负现金转换周期与供应链融资",
+        "en": "Negative Cash Conversion Cycle & Supplier Financing"
+      },
+      "formula": "DIO + DSO - DPO; DIO and DPO use Products cost of sales, DSO uses trade AR and total revenue",
+      "direction": "lower",
+      "unit": "days",
+      "valuesByYear": [
+        -83.8,
+        -86.8,
+        -86.2
+      ],
+      "latestValue": -86.2,
+      "thresholds": {
+        "green": 0,
+        "yellow": 15
+      },
+      "status": "green",
+      "metrics": {
+        "averageInventory": [
+          5638.5,
+          6808.5,
+          6502.0
+        ],
+        "averageTradeReceivables": [
+          28846.0,
+          31459.0,
+          36593.5
+        ],
+        "averageTradePayables": [
+          63363.0,
+          65785.5,
+          69410.0
+        ],
+        "productsCostOfSales": [
+          189282.0,
+          185233.0,
+          194116.0
+        ],
+        "revenueTotal": [
+          383285.0,
+          391035.0,
+          416161.0
+        ],
+        "dioDays": [
+          10.9,
+          13.4,
+          12.2
+        ],
+        "dsoDays": [
+          27.5,
+          29.4,
+          32.1
+        ],
+        "dpoDays": [
+          122.2,
+          129.6,
+          130.5
+        ],
+        "tradeReceivables": [
+          29508.0,
+          33410.0,
+          39777.0
+        ],
+        "vendorNonTradeReceivables": [
+          31477.0,
+          32833.0,
+          33180.0
+        ],
+        "inventoryNet": [
+          6331.0,
+          7286.0,
+          5718.0
+        ],
+        "tradePayables": [
+          62611.0,
+          68960.0,
+          69860.0
+        ]
+      },
+      "calculation": {
+        "zh": "FY2025：DIO = ((7,286.0 + 5,718.0) ÷ 2) ÷ Products 销售成本 194,116.0 × 365 = 12.2 天；DSO = ((33,410.0 + 39,777.0) ÷ 2) ÷ 总收入 416,161.0 × 365 = 32.1 天；DPO = ((68,960.0 + 69,860.0) ÷ 2) ÷ 194,116.0 × 365 = 130.5 天；CCC = 12.2 + 32.1 − 130.5 = −86.2 天。",
+        "en": "FY2025: DIO = ((7,286.0 + 5,718.0) / 2) / Products cost of sales 194,116.0 x 365 = 12.2 days; DSO = ((33,410.0 + 39,777.0) / 2) / total revenue 416,161.0 x 365 = 32.1 days; DPO = ((68,960.0 + 69,860.0) / 2) / 194,116.0 x 365 = 130.5 days; CCC = 12.2 + 32.1 - 130.5 = -86.2 days."
+      },
+      "cpaCommentary": {
+        "zh": "三年 CCC 均显著为负，供应链实际上为经营提供融资。DSO 只用 trade accounts receivable，绝不含供应商非贸易应收款；DIO/DPO 用 Products 销售成本，避免服务成本扭曲硬件周转。该指标采用 365 天近似，且应付账款未必全部对应存货采购。压力测试应缩短 DPO、延长 DSO 并提高库存，观察现金释放是否逆转。",
+        "en": "CCC was deeply negative in all three years, allowing the supply chain to finance operations. DSO uses trade accounts receivable only and excludes vendor non-trade receivables; DIO/DPO use Products cost of sales to avoid distorting hardware turnover with Services costs. The 365-day convention is an approximation, and not every payable relates to inventory. Downside work should compress DPO, extend DSO and raise inventory to test a reversal of working-capital release."
+      },
+      "source": {
+        "zh": "FY2025 Form 10-K，Item 8，pp.29、31；FY2023 Form 10-K，Item 8，p.30（FY2022 平均余额基数）；FY2025 Note 1 信用风险说明区分 trade 与 vendor non-trade receivables。",
+        "en": "FY2025 Form 10-K, Item 8, pp.29,31; FY2023 Form 10-K, Item 8, p.30 for FY2022 average-balance baselines; FY2025 Note 1 distinguishes trade and vendor non-trade receivables."
+      }
+    },
+    {
+      "id": "capital_return_equity_leverage",
+      "name": {
+        "zh": "资本回报后的账面财务杠杆",
+        "en": "Balance-Sheet Leverage After Capital Returns"
+      },
+      "formula": "Total Debt / Total Shareholders' Equity",
+      "direction": "lower",
+      "unit": "x",
+      "valuesByYear": [
+        1.79,
+        1.87,
+        1.34
+      ],
+      "latestValue": 1.34,
+      "thresholds": {
+        "green": 1.5,
+        "yellow": 3.0
+      },
+      "status": "green",
+      "metrics": {
+        "commercialPaper": [
+          5985.0,
+          9967.0,
+          7979.0
+        ],
+        "currentTermDebt": [
+          9822.0,
+          10912.0,
+          12350.0
+        ],
+        "noncurrentTermDebt": [
+          95281.0,
+          85750.0,
+          78328.0
+        ],
+        "bankBorrowingsTotal": [
+          111088.0,
+          106629.0,
+          98657.0
+        ],
+        "totalEquity": [
+          62146.0,
+          56950.0,
+          73733.0
+        ]
+      },
+      "calculation": {
+        "zh": "FY2025：（商业票据 7,979.0 + 流动定期债务 12,350.0 + 非流动定期债务 78,328.0）÷ 股东权益 73,733.0 = 98,657.0 ÷ 73,733.0 = 1.34x。",
+        "en": "FY2025: (Commercial paper 7,979.0 + current term debt 12,350.0 + non-current term debt 78,328.0) / shareholders' equity 73,733.0 = 98,657.0 / 73,733.0 = 1.34x."
+      },
+      "cpaCommentary": {
+        "zh": "FY2023–FY2024 分别为 1.79x、1.87x，均处黄灯；FY2025 利润留存与债务下降使其回到 1.34x 绿灯。这里用账面总债务、不扣现金，也不含经营租赁，不能把高 ROE 直接解释为经营风险上升。期末广义净现金仍为 33,763.0 百万美元，但持续回购会压缩安全边际。",
+        "en": "FY2023-FY2024 were 1.79x and 1.87x (Yellow); FY2025 returned to 1.34x (Green) as retained earnings rose and debt declined. This is gross book debt before cash and excludes operating leases, so high ROE must not be read as equivalent operating risk. Broad net cash remained USD 33,763.0 million, although sustained repurchases can erode that buffer."
+      },
+      "source": {
+        "zh": "FY2025 Form 10-K，Item 8，合并资产负债表 p.31、Note 9 – Debt pp.43–44；FY2023 Form 10-K p.30、Note 9 pp.42–43。",
+        "en": "FY2025 Form 10-K, Item 8, Consolidated Balance Sheets p.31 and Note 9 - Debt pp.43-44; FY2023 Form 10-K p.30 and Note 9 pp.42-43."
+      }
+    },
+    {
+      "id": "sbc_buyback_dilution_offset",
+      "name": {
+        "zh": "股份支付与回购抵摊薄压力",
+        "en": "SBC Burden & Buyback Dilution Offset"
+      },
+      "formula": "Share-Based Compensation / GAAP Net Income x 100; SBC / Share Buybacks shown separately",
+      "direction": "lower",
+      "unit": "pct",
+      "valuesByYear": [
+        11.2,
+        12.5,
+        11.5
+      ],
+      "latestValue": 11.5,
+      "thresholds": {
+        "green": 12,
+        "yellow": 25
+      },
+      "status": "green",
+      "metrics": {
+        "shareBasedCompensation": [
+          10833.0,
+          11688.0,
+          12863.0
+        ],
+        "netProfitIFRS": [
+          96995.0,
+          93736.0,
+          112010.0
+        ],
+        "shareBuybacks": [
+          77550.0,
+          94949.0,
+          90711.0
+        ],
+        "sbcToNetIncomePct": [
+          11.2,
+          12.5,
+          11.5
+        ],
+        "sbcToBuybacksPct": [
+          14.0,
+          12.3,
+          14.2
+        ]
+      },
+      "calculation": {
+        "zh": "FY2025：SBC 12,863.0 ÷ GAAP 净利润 112,010.0 = 11.5%；辅助比率：SBC 12,863.0 ÷ 现金流量表回购支出 90,711.0 = 14.2%。",
+        "en": "FY2025: SBC 12,863.0 / GAAP net income 112,010.0 = 11.5%; auxiliary ratio: SBC 12,863.0 / cash-flow share repurchases 90,711.0 = 14.2%."
+      },
+      "cpaCommentary": {
+        "zh": "FY2024 的 12.5% 触发黄灯，FY2025 回落至 11.5%。三年回购现金支出远高于 SBC，且加权平均摊薄股数由 15,812.5 降至 15,004.7 百万股，说明回购并非只填股权激励的坑。但 SBC 是非现金费用、回购是真实现金流出，两者跨口径比较仅用于观察相对规模，不能当成精确摊薄对冲率。",
+        "en": "FY2024 triggered Yellow at 12.5%, before FY2025 eased to 11.5%. Repurchase cash outflows substantially exceeded SBC, while weighted-average diluted shares fell from 15,812.5 to 15,004.7 million, showing buybacks did more than offset equity awards. SBC is non-cash expense whereas repurchases are cash outflows, so the auxiliary ratio measures relative scale rather than a precise dilution hedge."
+      },
+      "source": {
+        "zh": "FY2025 Form 10-K，Item 8，合并经营表及 Note 3 pp.29、36，合并现金流量表 p.33，Note 11 – Share-Based Compensation pp.44–45。",
+        "en": "FY2025 Form 10-K, Item 8, Statements of Operations and Note 3 pp.29,36, Cash Flows p.33, and Note 11 - Share-Based Compensation pp.44-45."
+      }
+    },
+    {
+      "id": "greater_china_geo_risk",
+      "name": {
+        "zh": "大中华区收入与地缘竞争风险",
+        "en": "Greater China Revenue & Geopolitical Exposure"
+      },
+      "formula": "Greater China Revenue / Total Revenue x 100",
+      "direction": "lower",
+      "unit": "pct",
+      "valuesByYear": [
+        18.9,
+        17.1,
+        15.5
+      ],
+      "latestValue": 15.5,
+      "thresholds": {
+        "green": 15,
+        "yellow": 25
+      },
+      "status": "yellow",
+      "metrics": {
+        "revenueGreaterChina": [
+          72559.0,
+          66952.0,
+          64377.0
+        ],
+        "revenueTotal": [
+          383285.0,
+          391035.0,
+          416161.0
+        ],
+        "greaterChinaRevenueSharePct": [
+          18.9,
+          17.1,
+          15.5
+        ]
+      },
+      "calculation": {
+        "zh": "FY2025：大中华区收入 64,377.0 ÷ 总收入 416,161.0 = 15.5%；FY2023 为 72,559.0 ÷ 383,285.0 = 18.9%。",
+        "en": "FY2025: Greater China revenue 64,377.0 / total revenue 416,161.0 = 15.5%; FY2023 was 72,559.0 / 383,285.0 = 18.9%."
+      },
+      "cpaCommentary": {
+        "zh": "占比下降并未解除黄灯：FY2025 仍高于 15% 审慎线，且大中华区收入连续两年下滑，FY2025 10-K 将当年下降主要归因于 iPhone、部分由 Mac 抵消。压力测试应同时考虑本地竞争、需求、汇率与供应链限制；区域收入占比不是完整的供应链风险敞口。",
+        "en": "A falling share does not clear Yellow: FY2025 remained above the 15% watch line and Greater China revenue declined for a second year. The FY2025 10-K attributes the latest decline primarily to iPhone, partly offset by Mac. Stress cases should combine local competition, demand, FX and supply-chain restrictions; revenue share alone is not the full supply-chain exposure."
+      },
+      "source": {
+        "zh": "FY2025 Form 10-K，Item 7 大中华区讨论 pp.21–22；Item 8，Note 13 pp.46–48。",
+        "en": "FY2025 Form 10-K, Item 7 Greater China discussion pp.21-22; Item 8, Note 13 pp.46-48."
+      }
+    },
+    {
+      "id": "services_profit_concentration",
+      "name": {
+        "zh": "Services 毛利集中度与监管冲击",
+        "en": "Services Gross-Profit Concentration & Regulatory Exposure"
+      },
+      "formula": "Services Gross Profit / Total Gross Profit x 100",
+      "direction": "lower",
+      "unit": "pct",
+      "valuesByYear": [
+        35.7,
+        39.3,
+        42.2
+      ],
+      "latestValue": 42.2,
+      "thresholds": {
+        "green": 35,
+        "yellow": 50
+      },
+      "status": "yellow",
+      "metrics": {
+        "revenueServices": [
+          85200.0,
+          96169.0,
+          109158.0
+        ],
+        "servicesGrossProfit": [
+          60345.0,
+          71050.0,
+          82314.0
+        ],
+        "productsGrossProfit": [
+          108803.0,
+          109633.0,
+          112887.0
+        ],
+        "grossProfit": [
+          169148.0,
+          180683.0,
+          195201.0
+        ],
+        "servicesGrossMarginPct": [
+          70.8,
+          73.9,
+          75.4
+        ],
+        "servicesGrossProfitSharePct": [
+          35.7,
+          39.3,
+          42.2
+        ]
+      },
+      "calculation": {
+        "zh": "FY2025：Services 毛利 82,314.0 ÷ 总毛利 195,201.0 = 42.2%；Services 收入 109,158.0、毛利率 75.4%。",
+        "en": "FY2025: Services gross profit 82,314.0 / total gross profit 195,201.0 = 42.2%; Services revenue was 109,158.0 with a 75.4% gross margin."
+      },
+      "cpaCommentary": {
+        "zh": "Services 以 26.2% 收入贡献 42.2% 毛利，是估值中枢上移的核心，也构成集中度黄灯。欧盟 DMA 可能改变平台 economics；Google 搜索分发案若在上诉后转向 DOJ 最初救济并禁止商业条款，可能重大冲击授权收入。Apple 未披露 Google 具体付款额，压力测试只能按 Services 收入／毛利情景，不应把媒体估算冒充公司数据。",
+        "en": "Services generated 42.2% of gross profit from 26.2% of revenue, powering the valuation rerating while creating concentration risk (Yellow). The EU DMA may alter platform economics. If appellate proceedings displaced the current Google search remedy with DOJ's original proposal to prohibit commercial distribution terms, licensing revenue could be materially affected. Apple does not disclose Google's payment, so downside scenarios must use Services revenue/margin sensitivities rather than media estimates presented as company data."
+      },
+      "source": {
+        "zh": "FY2025 Form 10-K，Item 1A pp.13–14；Item 7 Gross Margin pp.23–24；Item 8，合并经营表 p.29、Note 2 pp.35–36。",
+        "en": "FY2025 Form 10-K, Item 1A pp.13-14; Item 7 Gross Margin pp.23-24; Item 8, Consolidated Statements of Operations p.29 and Note 2 pp.35-36."
+      }
+    }
+  ],
+  "managementCredibility": {
+    "overallScorePct": 91.7,
+    "verdict": {
+      "zh": "15 个公开承诺包中，12 个已到期并可评分：8 个 met、3 个 exceeded、1 个 delayed，平均分 91.7；1000 亿美元新回购、Net Cash Neutral 与 2030 碳中和仍在进行，不纳入分母。季度指引均保留 T1 官方业绩会与 T2 文字转录的双层证据，实际结果由 T1 官方披露核验；未虚构年度总营收指引。",
+      "en": "Of 15 public commitment packages, 12 are due and scored: eight met, three exceeded and one delayed, averaging 91.7. The new USD 100 billion authorization, Net Cash Neutral and Apple 2030 remain ongoing and are excluded. Quarterly guidance retains T1 official-call and T2 transcript evidence, with T1 actuals; no annual total-revenue guidance is invented."
+    },
+    "promises": [
+      {
+        "id": "FY2024_Q1_GUIDANCE",
+        "dateOrReportMade": {
+          "zh": "2023-11-02",
+          "en": "2023-11-02"
+        },
+        "executive": {
+          "zh": "Luca Maestri（首席财务官）",
+          "en": "Luca Maestri (CFO)"
+        },
+        "category": {
+          "zh": "季度业绩指引",
+          "en": "Quarterly Guidance"
+        },
+        "promiseStatement": {
+          "zh": "FY2024 Q1 总营收与上年同期相近（且少一周），公司毛利率 45%–46%。",
+          "en": "FY2024 Q1 total revenue similar to the prior year despite one fewer week, with company gross margin of 45%-46%."
+        },
+        "targetPeriod": {
+          "zh": "FY2024 Q1（13 周）",
+          "en": "FY2024 Q1 (13 weeks)"
+        },
+        "targetMetric": {
+          "zh": "收入同比相近；毛利率 45.0%–46.0%",
+          "en": "Revenue approximately flat YoY; gross margin 45.0%-46.0%"
+        },
+        "actualResult": {
+          "zh": "收入 119,575.0 百万美元，同比 +2.1%；毛利率 54,855.0 ÷ 119,575.0 = 45.9%。",
+          "en": "Revenue was USD 119,575.0 million, +2.1% YoY; gross margin was 54,855.0 / 119,575.0 = 45.9%."
+        },
+        "achievementRatioPct": null,
+        "status": "met",
+        "sourcePromise": {
+          "zh": "T1 Apple 官方业绩会入口 https://www.apple.com/investor/earnings-call/ ；T2 文字转录：https://finance.yahoo.com/news/apple-inc-nasdaq-aapl-q4-164911077.html",
+          "en": "T1 Apple official earnings-call portal https://www.apple.com/investor/earnings-call/ ; T2 transcript: https://finance.yahoo.com/news/apple-inc-nasdaq-aapl-q4-164911077.html"
+        },
+        "sourceActual": {
+          "zh": "T1 Apple Q1 FY2024 业绩稿及财务报表 p.1：https://www.apple.com/newsroom/2024/02/apple-reports-first-quarter-results/",
+          "en": "T1 Apple Q1 FY2024 release and financial statements, p.1: https://www.apple.com/newsroom/2024/02/apple-reports-first-quarter-results/"
+        },
+        "evidenceTier": "T1_official_webcast_T2_transcript",
+        "verificationNote": {
+          "zh": "“Similar”不是精确零增长；本期 13 周、上年同期 14 周，不能外推为年度营收指引。",
+          "en": "'Similar' is not a precise zero-growth target; the quarter had 13 weeks versus 14, and it is not annual revenue guidance."
+        },
+        "scoringMethod": {
+          "zh": "收入与毛利率均符合定性／区间指引，判为 met，不计算机械兑现率。",
+          "en": "Both revenue and gross margin met the qualitative/range guidance; scored met with no mechanical achievement ratio."
+        }
+      },
+      {
+        "id": "FY2024_Q3_GUIDANCE",
+        "dateOrReportMade": {
+          "zh": "2024-05-02",
+          "en": "2024-05-02"
+        },
+        "executive": {
+          "zh": "Luca Maestri（首席财务官）",
+          "en": "Luca Maestri (CFO)"
+        },
+        "category": {
+          "zh": "季度业绩指引",
+          "en": "Quarterly Guidance"
+        },
+        "promiseStatement": {
+          "zh": "FY2024 Q3 总营收低个位数增长；Services 与 iPad 双位数增长；毛利率 45.5%–46.5%。",
+          "en": "FY2024 Q3 total revenue to grow low single digits, Services and iPad double digits, and gross margin of 45.5%-46.5%."
+        },
+        "targetPeriod": {
+          "zh": "FY2024 Q3",
+          "en": "FY2024 Q3"
+        },
+        "targetMetric": {
+          "zh": "收入低个位数增长；Services、iPad 双位数增长；毛利率 45.5%–46.5%",
+          "en": "Low-single-digit revenue growth; double-digit Services and iPad growth; gross margin 45.5%-46.5%"
+        },
+        "actualResult": {
+          "zh": "收入 +4.9%，高于低个位数指引；Services +14.1%、iPad +23.7%；毛利率 46.3%。",
+          "en": "Revenue grew 4.9%, above low-single-digit guidance; Services +14.1%, iPad +23.7%; gross margin 46.3%."
+        },
+        "achievementRatioPct": null,
+        "status": "exceeded",
+        "sourcePromise": {
+          "zh": "T1 Apple 官方业绩会入口 https://www.apple.com/investor/earnings-call/ ；T2 文字转录：https://in.investing.com/news/earnings-call-apple-reports-solid-growth-with-services-hitting-record-revenue-93CH-4167093",
+          "en": "T1 Apple official earnings-call portal https://www.apple.com/investor/earnings-call/ ; T2 transcript: https://in.investing.com/news/earnings-call-apple-reports-solid-growth-with-services-hitting-record-revenue-93CH-4167093"
+        },
+        "sourceActual": {
+          "zh": "T1 Apple Q3 FY2024 业绩稿及财务报表 pp.1、6：https://www.apple.com/newsroom/2024/08/apple-reports-third-quarter-results/",
+          "en": "T1 Apple Q3 FY2024 release and financial statements, pp.1,6: https://www.apple.com/newsroom/2024/08/apple-reports-third-quarter-results/"
+        },
+        "evidenceTier": "T1_official_webcast_T2_transcript",
+        "verificationNote": {
+          "zh": "汇率约 2.5 个百分点逆风是指引语境，不再次加回实际增速。",
+          "en": "The roughly 2.5-point FX headwind framed guidance and is not mechanically added back to actual growth."
+        },
+        "scoringMethod": {
+          "zh": "总收入超出定性区间，其余指标达标，承诺包判为 exceeded。",
+          "en": "Total revenue exceeded its qualitative range while other metrics were met; the package is scored exceeded."
+        }
+      },
+      {
+        "id": "FY2024_Q4_GUIDANCE",
+        "dateOrReportMade": {
+          "zh": "2024-08-01",
+          "en": "2024-08-01"
+        },
+        "executive": {
+          "zh": "Luca Maestri（首席财务官）",
+          "en": "Luca Maestri (CFO)"
+        },
+        "category": {
+          "zh": "季度业绩指引",
+          "en": "Quarterly Guidance"
+        },
+        "promiseStatement": {
+          "zh": "FY2024 Q4 总营收增速与六月季度约 5% 相似；Services 双位数增长；毛利率 45.5%–46.5%。",
+          "en": "FY2024 Q4 revenue growth similar to approximately 5% in June; double-digit Services growth; gross margin of 45.5%-46.5%."
+        },
+        "targetPeriod": {
+          "zh": "FY2024 Q4",
+          "en": "FY2024 Q4"
+        },
+        "targetMetric": {
+          "zh": "收入增速约 5%；Services 双位数增长；毛利率 45.5%–46.5%",
+          "en": "Revenue growth around 5%; double-digit Services growth; gross margin 45.5%-46.5%"
+        },
+        "actualResult": {
+          "zh": "收入 +6.1%；Services +11.9%；毛利率 46.2%。",
+          "en": "Revenue +6.1%; Services +11.9%; gross margin 46.2%."
+        },
+        "achievementRatioPct": null,
+        "status": "met",
+        "sourcePromise": {
+          "zh": "T1 Apple 官方业绩会入口 https://www.apple.com/investor/earnings-call/ ；T2 文字转录：https://www.earningslabs.com/stock/AAPL/2024/Q3",
+          "en": "T1 Apple official earnings-call portal https://www.apple.com/investor/earnings-call/ ; T2 transcript: https://www.earningslabs.com/stock/AAPL/2024/Q3"
+        },
+        "sourceActual": {
+          "zh": "T1 Apple Q4 FY2024 业绩稿及财务报表 p.1：https://www.apple.com/newsroom/2024/10/apple-reports-fourth-quarter-results/",
+          "en": "T1 Apple Q4 FY2024 release and financial statements, p.1: https://www.apple.com/newsroom/2024/10/apple-reports-fourth-quarter-results/"
+        },
+        "evidenceTier": "T1_official_webcast_T2_transcript",
+        "verificationNote": {
+          "zh": "约 5% 是参照点而非硬上限；6.1% 保守记为符合，不夸大超预期。",
+          "en": "Approximately 5% was a reference point rather than a hard ceiling; 6.1% is conservatively scored met rather than materially ahead."
+        },
+        "scoringMethod": {
+          "zh": "三项均符合指引，判为 met。",
+          "en": "All three components were consistent with guidance; scored met."
+        }
+      },
+      {
+        "id": "FY2025_Q1_GUIDANCE",
+        "dateOrReportMade": {
+          "zh": "2024-10-31",
+          "en": "2024-10-31"
+        },
+        "executive": {
+          "zh": "Luca Maestri（首席财务官）",
+          "en": "Luca Maestri (CFO)"
+        },
+        "category": {
+          "zh": "季度业绩指引",
+          "en": "Quarterly Guidance"
+        },
+        "promiseStatement": {
+          "zh": "FY2025 Q1 总营收低至中个位数增长；Services 双位数增长；毛利率 46%–47%。",
+          "en": "FY2025 Q1 total revenue to grow low-to-mid single digits, Services double digits, and gross margin of 46%-47%."
+        },
+        "targetPeriod": {
+          "zh": "FY2025 Q1",
+          "en": "FY2025 Q1"
+        },
+        "targetMetric": {
+          "zh": "收入低至中个位数增长；Services 双位数增长；毛利率 46.0%–47.0%",
+          "en": "Low-to-mid-single-digit revenue growth; double-digit Services growth; gross margin 46.0%-47.0%"
+        },
+        "actualResult": {
+          "zh": "收入 124,300.0 百万美元、+4.0%；Services +13.9%；毛利率 46.9%。",
+          "en": "Revenue was USD 124,300.0 million, +4.0%; Services +13.9%; gross margin 46.9%."
+        },
+        "achievementRatioPct": null,
+        "status": "met",
+        "sourcePromise": {
+          "zh": "T1 Apple 官方业绩会入口 https://www.apple.com/investor/earnings-call/ ；T2 文字转录：https://www.investing.com/news/stock-market-news/earnings-call-apple-highlights-record-revenue-in-q4-optimistic-despite-headwinds-93CH-3697843",
+          "en": "T1 Apple official earnings-call portal https://www.apple.com/investor/earnings-call/ ; T2 transcript: https://www.investing.com/news/stock-market-news/earnings-call-apple-highlights-record-revenue-in-q4-optimistic-despite-headwinds-93CH-3697843"
+        },
+        "sourceActual": {
+          "zh": "T1 Apple Q1 FY2025 业绩稿及 Q1 10-Q pp.1、14–15：https://www.apple.com/newsroom/2025/01/apple-reports-first-quarter-results/",
+          "en": "T1 Apple Q1 FY2025 release and Q1 Form 10-Q, pp.1,14-15: https://www.apple.com/newsroom/2025/01/apple-reports-first-quarter-results/"
+        },
+        "evidenceTier": "T1_official_webcast_T2_transcript",
+        "verificationNote": {
+          "zh": "季度实际值不得外推为 FY2025 全年承诺。",
+          "en": "Quarterly actuals must not be extrapolated into an FY2025 annual commitment."
+        },
+        "scoringMethod": {
+          "zh": "三项均落在指引范围，判为 met。",
+          "en": "All three components met their ranges; scored met."
+        }
+      },
+      {
+        "id": "FY2025_Q2_GUIDANCE",
+        "dateOrReportMade": {
+          "zh": "2025-01-30",
+          "en": "2025-01-30"
+        },
+        "executive": {
+          "zh": "Kevan Parekh（首席财务官）",
+          "en": "Kevan Parekh (CFO)"
+        },
+        "category": {
+          "zh": "季度业绩指引",
+          "en": "Quarterly Guidance"
+        },
+        "promiseStatement": {
+          "zh": "FY2025 Q2 总营收低至中个位数增长；Services 低双位数增长；毛利率 46.5%–47.5%。",
+          "en": "FY2025 Q2 total revenue to grow low-to-mid single digits, Services low double digits, and gross margin of 46.5%-47.5%."
+        },
+        "targetPeriod": {
+          "zh": "FY2025 Q2",
+          "en": "FY2025 Q2"
+        },
+        "targetMetric": {
+          "zh": "收入低至中个位数增长；Services 低双位数增长；毛利率 46.5%–47.5%",
+          "en": "Low-to-mid-single-digit revenue growth; low-double-digit Services growth; gross margin 46.5%-47.5%"
+        },
+        "actualResult": {
+          "zh": "收入 +5.1%；Services +11.6%；毛利率 47.1%。",
+          "en": "Revenue +5.1%; Services +11.6%; gross margin 47.1%."
+        },
+        "achievementRatioPct": null,
+        "status": "met",
+        "sourcePromise": {
+          "zh": "T1 Apple 官方业绩会入口 https://www.apple.com/investor/earnings-call/ ；T2 文字转录：https://www.nasdaq.com/articles/apple-aapl-q1-2025-earnings-call-transcript",
+          "en": "T1 Apple official earnings-call portal https://www.apple.com/investor/earnings-call/ ; T2 transcript: https://www.nasdaq.com/articles/apple-aapl-q1-2025-earnings-call-transcript"
+        },
+        "sourceActual": {
+          "zh": "T1 Apple Q2 FY2025 业绩稿及财务报表 pp.1、6：https://www.apple.com/newsroom/2025/05/apple-reports-second-quarter-results/",
+          "en": "T1 Apple Q2 FY2025 release and financial statements, pp.1,6: https://www.apple.com/newsroom/2025/05/apple-reports-second-quarter-results/"
+        },
+        "evidenceTier": "T1_official_webcast_T2_transcript",
+        "verificationNote": {
+          "zh": "5.1% 位于定性区间上沿，保守判为 met；2.5 个百分点汇率逆风不重复调整。",
+          "en": "5.1% sits at the upper edge of the qualitative range and is conservatively met; the 2.5-point FX headwind is not adjusted twice."
+        },
+        "scoringMethod": {
+          "zh": "实际结果符合指引，判为 met。",
+          "en": "Actual results were consistent with guidance; scored met."
+        }
+      },
+      {
+        "id": "FY2025_Q3_GUIDANCE",
+        "dateOrReportMade": {
+          "zh": "2025-05-01",
+          "en": "2025-05-01"
+        },
+        "executive": {
+          "zh": "Kevan Parekh（首席财务官）",
+          "en": "Kevan Parekh (CFO)"
+        },
+        "category": {
+          "zh": "季度业绩指引",
+          "en": "Quarterly Guidance"
+        },
+        "promiseStatement": {
+          "zh": "FY2025 Q3 总营收低至中个位数增长；毛利率 45.5%–46.5%，已含估计 900.0 百万美元关税成本。",
+          "en": "FY2025 Q3 total revenue to grow low-to-mid single digits and gross margin of 45.5%-46.5%, including an estimated USD 900.0 million tariff cost."
+        },
+        "targetPeriod": {
+          "zh": "FY2025 Q3",
+          "en": "FY2025 Q3"
+        },
+        "targetMetric": {
+          "zh": "收入低至中个位数增长；毛利率 45.5%–46.5%；关税假设 900.0 百万美元",
+          "en": "Low-to-mid-single-digit revenue growth; gross margin 45.5%-46.5%; tariff assumption USD 900.0 million"
+        },
+        "actualResult": {
+          "zh": "收入 +9.6%，明显超出；毛利率 46.5% 位于上限；实际关税成本约 800.0 百万美元。",
+          "en": "Revenue grew 9.6%, clearly ahead; gross margin was 46.5% at the upper bound; actual tariff cost was about USD 800.0 million."
+        },
+        "achievementRatioPct": null,
+        "status": "exceeded",
+        "sourcePromise": {
+          "zh": "T1 Apple 官方业绩会入口 https://www.apple.com/investor/earnings-call/ ；T2 文字转录：https://tickertrends.io/transcripts/AAPL.NE/Q2-earnings-transcript-2025",
+          "en": "T1 Apple official earnings-call portal https://www.apple.com/investor/earnings-call/ ; T2 transcript: https://tickertrends.io/transcripts/AAPL.NE/Q2-earnings-transcript-2025"
+        },
+        "sourceActual": {
+          "zh": "T1 Apple Q3 FY2025 业绩稿及财务报表 p.1：https://www.apple.com/newsroom/2025/07/apple-reports-third-quarter-results/",
+          "en": "T1 Apple Q3 FY2025 release and financial statements, p.1: https://www.apple.com/newsroom/2025/07/apple-reports-third-quarter-results/"
+        },
+        "evidenceTier": "T1_official_webcast_T2_transcript",
+        "verificationNote": {
+          "zh": "900.0 百万美元是 Q3 关税假设，不与 Q4 的 1,100.0 百万美元混用。",
+          "en": "The USD 900.0 million tariff assumption belongs to Q3 and is not confused with Q4's USD 1,100.0 million."
+        },
+        "scoringMethod": {
+          "zh": "总收入显著超出定性指引，毛利率达标，承诺包判为 exceeded。",
+          "en": "Revenue materially exceeded its qualitative guidance and gross margin was met; the package is scored exceeded."
+        }
+      },
+      {
+        "id": "FY2025_Q4_GUIDANCE",
+        "dateOrReportMade": {
+          "zh": "2025-07-31",
+          "en": "2025-07-31"
+        },
+        "executive": {
+          "zh": "Kevan Parekh（首席财务官）",
+          "en": "Kevan Parekh (CFO)"
+        },
+        "category": {
+          "zh": "季度业绩指引",
+          "en": "Quarterly Guidance"
+        },
+        "promiseStatement": {
+          "zh": "FY2025 Q4 总营收中至高个位数增长；Services 增速与约 13.3% 相似；毛利率 46%–47%，含 1,100.0 百万美元关税假设。",
+          "en": "FY2025 Q4 revenue to grow mid-to-high single digits, Services growth similar to roughly 13.3%, and gross margin of 46%-47% including a USD 1,100.0 million tariff assumption."
+        },
+        "targetPeriod": {
+          "zh": "FY2025 Q4",
+          "en": "FY2025 Q4"
+        },
+        "targetMetric": {
+          "zh": "收入中至高个位数增长；Services 约 13.3%；毛利率 46.0%–47.0%",
+          "en": "Mid-to-high-single-digit revenue growth; Services around 13.3%; gross margin 46.0%-47.0%"
+        },
+        "actualResult": {
+          "zh": "收入 +7.9%；Services +15.1%；毛利率 47.2%。",
+          "en": "Revenue +7.9%; Services +15.1%; gross margin 47.2%."
+        },
+        "achievementRatioPct": null,
+        "status": "exceeded",
+        "sourcePromise": {
+          "zh": "T1 Apple 官方业绩会入口 https://www.apple.com/investor/earnings-call/ ；T2 文字转录：https://www.investing.com/news/transcripts/earnings-call-transcript-apple-beats-q4-2025-forecasts-stock-rises-93CH-4322156",
+          "en": "T1 Apple official earnings-call portal https://www.apple.com/investor/earnings-call/ ; T2 transcript: https://www.investing.com/news/transcripts/earnings-call-transcript-apple-beats-q4-2025-forecasts-stock-rises-93CH-4322156"
+        },
+        "sourceActual": {
+          "zh": "T1 Apple Q4 FY2025 业绩稿及财务报表 p.1：https://www.apple.com/newsroom/2025/10/apple-reports-fourth-quarter-results/",
+          "en": "T1 Apple Q4 FY2025 release and financial statements, p.1: https://www.apple.com/newsroom/2025/10/apple-reports-fourth-quarter-results/"
+        },
+        "evidenceTier": "T1_official_webcast_T2_transcript",
+        "verificationNote": {
+          "zh": "13.3% 是“similar to”参照点，不是硬上限；收入本身符合指引。",
+          "en": "13.3% was a 'similar to' reference, not a hard ceiling; revenue itself met guidance."
+        },
+        "scoringMethod": {
+          "zh": "Services 与毛利率高于参照／上限，承诺包判为 exceeded。",
+          "en": "Services and gross margin exceeded their reference/upper bound; the package is scored exceeded."
+        }
+      },
+      {
+        "id": "BUYBACK_2024_110B",
+        "dateOrReportMade": {
+          "zh": "2024-05-02",
+          "en": "2024-05-02"
+        },
+        "executive": {
+          "zh": "Apple 董事会",
+          "en": "Apple Board of Directors"
+        },
+        "category": {
+          "zh": "资本回报",
+          "en": "Capital Return"
+        },
+        "promiseStatement": {
+          "zh": "新增最高 110,000.0 百万美元普通股回购授权。",
+          "en": "Authorized an additional program to repurchase up to USD 110,000.0 million of common stock."
+        },
+        "targetPeriod": {
+          "zh": "无固定截止日；FY2025 Q4 已执行完毕",
+          "en": "No fixed deadline; fully utilized by FY2025 Q4"
+        },
+        "targetMetric": {
+          "zh": "新增授权上限 110,000.0 百万美元",
+          "en": "Additional authorization of up to USD 110,000.0 million"
+        },
+        "actualResult": {
+          "zh": "FY2025 Q4 使用该计划最后 19,800.0 百万美元，110,000.0 百万美元授权已用尽。",
+          "en": "The final USD 19,800.0 million was used in FY2025 Q4, fully utilizing the USD 110,000.0 million authorization."
+        },
+        "achievementRatioPct": null,
+        "status": "met",
+        "sourcePromise": {
+          "zh": "T1 Apple Q2 FY2024 业绩稿，股息与回购段：https://www.apple.com/newsroom/2024/05/apple-reports-second-quarter-results/",
+          "en": "T1 Apple Q2 FY2024 release, dividend and repurchase section: https://www.apple.com/newsroom/2024/05/apple-reports-second-quarter-results/"
+        },
+        "sourceActual": {
+          "zh": "T1 FY2025 Form 10-K，Item 5，Share Repurchase Program，p.19：https://www.sec.gov/Archives/edgar/data/320193/000032019325000079/aapl-20250927.htm",
+          "en": "T1 FY2025 Form 10-K, Item 5, Share Repurchase Program, p.19: https://www.sec.gov/Archives/edgar/data/320193/000032019325000079/aapl-20250927.htm"
+        },
+        "evidenceTier": "T1_company_official_disclosure",
+        "verificationNote": {
+          "zh": "“Up to”是授权上限，计划不强制最低回购量；met 仅因实际额度已用尽。",
+          "en": "'Up to' is an authorization ceiling with no minimum purchase obligation; met reflects full utilization, not a legal guarantee."
+        },
+        "scoringMethod": {
+          "zh": "授权全部使用，判为 met；不把授权额当现金流出。",
+          "en": "The authorization was fully utilized and is scored met; authorization is not treated as cash outflow."
+        }
+      },
+      {
+        "id": "DIVIDEND_2024_4PCT",
+        "dateOrReportMade": {
+          "zh": "2024-05-02",
+          "en": "2024-05-02"
+        },
+        "executive": {
+          "zh": "Apple 董事会",
+          "en": "Apple Board of Directors"
+        },
+        "category": {
+          "zh": "资本回报",
+          "en": "Capital Return"
+        },
+        "promiseStatement": {
+          "zh": "季度现金股息由 0.24 提至 0.25 美元／股，增幅 4%，于 2024-05-16 支付。",
+          "en": "Quarterly cash dividend increased from USD 0.24 to USD 0.25 per share, or 4%, payable on 2024-05-16."
+        },
+        "targetPeriod": {
+          "zh": "2024 年 5 月季度股息",
+          "en": "May 2024 quarterly dividend"
+        },
+        "targetMetric": {
+          "zh": "0.25 美元／股；同比提高 4.0%",
+          "en": "USD 0.25 per share; a 4.0% increase"
+        },
+        "actualResult": {
+          "zh": "公司随后确认 0.25 美元季度股息并完成宣派、支付。",
+          "en": "Apple subsequently confirmed and paid the USD 0.25 quarterly dividend."
+        },
+        "achievementRatioPct": null,
+        "status": "met",
+        "sourcePromise": {
+          "zh": "T1 Apple Q2 FY2024 业绩稿，股息段：https://www.apple.com/newsroom/2024/05/apple-reports-second-quarter-results/",
+          "en": "T1 Apple Q2 FY2024 release, dividend section: https://www.apple.com/newsroom/2024/05/apple-reports-second-quarter-results/"
+        },
+        "sourceActual": {
+          "zh": "T1 FY2025 Form 10-K，Item 7 Capital Return Program p.25、Item 8 现金流量表 p.33。",
+          "en": "T1 FY2025 Form 10-K, Item 7 Capital Return Program p.25 and Item 8 Cash Flows p.33."
+        },
+        "evidenceTier": "T1_company_official_disclosure",
+        "verificationNote": {
+          "zh": "单次 4% 提升不等于承诺未来每年固定增长 4%。",
+          "en": "A single 4% increase is not a promise of fixed 4% annual growth thereafter."
+        },
+        "scoringMethod": {
+          "zh": "股息率及付款节点兑现，判为 met。",
+          "en": "The dividend rate and payment event were delivered; scored met."
+        }
+      },
+      {
+        "id": "BUYBACK_2025_100B",
+        "dateOrReportMade": {
+          "zh": "2025-05-01",
+          "en": "2025-05-01"
+        },
+        "executive": {
+          "zh": "Apple 董事会",
+          "en": "Apple Board of Directors"
+        },
+        "category": {
+          "zh": "资本回报",
+          "en": "Capital Return"
+        },
+        "promiseStatement": {
+          "zh": "新增最高 100,000.0 百万美元普通股回购授权。",
+          "en": "Authorized an additional program to repurchase up to USD 100,000.0 million of common stock."
+        },
+        "targetPeriod": {
+          "zh": "无固定截止日",
+          "en": "No fixed deadline"
+        },
+        "targetMetric": {
+          "zh": "新增授权上限 100,000.0 百万美元",
+          "en": "Additional authorization of up to USD 100,000.0 million"
+        },
+        "actualResult": {
+          "zh": "截至 FY2025 年末仅使用 221.0 百万美元，计划仍在执行。",
+          "en": "Only USD 221.0 million had been utilized by FY2025 year-end; the program remains open."
+        },
+        "achievementRatioPct": null,
+        "status": "ongoing",
+        "sourcePromise": {
+          "zh": "T1 Apple Q2 FY2025 业绩稿，股息与回购段：https://www.apple.com/newsroom/2025/05/apple-reports-second-quarter-results/",
+          "en": "T1 Apple Q2 FY2025 release, dividend and repurchase section: https://www.apple.com/newsroom/2025/05/apple-reports-second-quarter-results/"
+        },
+        "sourceActual": {
+          "zh": "T1 FY2025 Form 10-K，Item 5，p.19；Note 10，p.44。",
+          "en": "T1 FY2025 Form 10-K, Item 5, p.19 and Note 10, p.44."
+        },
+        "evidenceTier": "T1_company_official_disclosure",
+        "verificationNote": {
+          "zh": "FY2025 全公司 89.3 billion 回购绝大部分属于旧计划，不能全归入新授权。",
+          "en": "Most of Apple's USD 89.3 billion FY2025 repurchases belonged to prior authorizations and cannot all be assigned to the new plan."
+        },
+        "scoringMethod": {
+          "zh": "无到期日且仅部分使用，列 ongoing，不纳入评分。",
+          "en": "With no deadline and only partial utilization, this is ongoing and excluded from scoring."
+        }
+      },
+      {
+        "id": "DIVIDEND_2025_4PCT",
+        "dateOrReportMade": {
+          "zh": "2025-05-01",
+          "en": "2025-05-01"
+        },
+        "executive": {
+          "zh": "Apple 董事会",
+          "en": "Apple Board of Directors"
+        },
+        "category": {
+          "zh": "资本回报",
+          "en": "Capital Return"
+        },
+        "promiseStatement": {
+          "zh": "季度现金股息由 0.25 提至 0.26 美元／股，增幅 4%，于 2025-05-15 支付。",
+          "en": "Quarterly cash dividend increased from USD 0.25 to USD 0.26 per share, or 4%, payable on 2025-05-15."
+        },
+        "targetPeriod": {
+          "zh": "2025 年 5 月季度股息",
+          "en": "May 2025 quarterly dividend"
+        },
+        "targetMetric": {
+          "zh": "0.26 美元／股；同比提高 4.0%",
+          "en": "USD 0.26 per share; a 4.0% increase"
+        },
+        "actualResult": {
+          "zh": "FY2025 10-K 确认季度股息 0.26 美元；全年支付股息及等价物 15,421.0 百万美元。",
+          "en": "FY2025 Form 10-K confirms the USD 0.26 quarterly dividend; annual dividends and equivalents paid were USD 15,421.0 million."
+        },
+        "achievementRatioPct": null,
+        "status": "met",
+        "sourcePromise": {
+          "zh": "T1 Apple Q2 FY2025 业绩稿，股息段：https://www.apple.com/newsroom/2025/05/apple-reports-second-quarter-results/",
+          "en": "T1 Apple Q2 FY2025 release, dividend section: https://www.apple.com/newsroom/2025/05/apple-reports-second-quarter-results/"
+        },
+        "sourceActual": {
+          "zh": "T1 FY2025 Form 10-K，Item 7 p.25、Item 8 p.33。",
+          "en": "T1 FY2025 Form 10-K, Item 7 p.25 and Item 8 p.33."
+        },
+        "evidenceTier": "T1_company_official_disclosure",
+        "verificationNote": {
+          "zh": "15,421.0 百万美元是全年股息及等价物现金支出，不是单次普通股股息。",
+          "en": "USD 15,421.0 million is full-year dividends and equivalents paid, not the single common-stock dividend."
+        },
+        "scoringMethod": {
+          "zh": "股息率及支付节点兑现，判为 met。",
+          "en": "The dividend rate and payment event were delivered; scored met."
+        }
+      },
+      {
+        "id": "NET_CASH_NEUTRAL",
+        "dateOrReportMade": {
+          "zh": "2024-05-02；2025-05-01 重申",
+          "en": "2024-05-02; reiterated 2025-05-01"
+        },
+        "executive": {
+          "zh": "Luca Maestri／Kevan Parekh",
+          "en": "Luca Maestri / Kevan Parekh"
+        },
+        "category": {
+          "zh": "长期资本配置",
+          "en": "Long-Term Capital Allocation"
+        },
+        "promiseStatement": {
+          "zh": "继续维持“随着时间推进达到净现金中性”的目标。",
+          "en": "Maintain the goal of reaching net cash neutral over time."
+        },
+        "targetPeriod": {
+          "zh": "Over time；无截止日",
+          "en": "Over time; no deadline"
+        },
+        "targetMetric": {
+          "zh": "广义净现金逐步趋近零；未设分年度目标",
+          "en": "Broad net cash to approach zero over time; no annual milestones"
+        },
+        "actualResult": {
+          "zh": "净现金由 FY2024 的 50,021.0 降至 FY2025 的 33,763.0 百万美元：现金及有价证券 132,420.0 − 总债务 98,657.0。方向明确但尚未归零。",
+          "en": "Broad net cash fell from USD 50,021.0 million in FY2024 to USD 33,763.0 million in FY2025: cash and marketable securities 132,420.0 less total debt 98,657.0. Clear progress, but not zero."
+        },
+        "achievementRatioPct": null,
+        "status": "ongoing",
+        "sourcePromise": {
+          "zh": "T1 官方业绩会；T2 文字转录：https://tickertrends.io/transcripts/AAPL/Q2-earnings-transcript-2024 及 https://tickertrends.io/transcripts/AAPL.NE/Q2-earnings-transcript-2025",
+          "en": "T1 official earnings calls; T2 transcripts: https://tickertrends.io/transcripts/AAPL/Q2-earnings-transcript-2024 and https://tickertrends.io/transcripts/AAPL.NE/Q2-earnings-transcript-2025"
+        },
+        "sourceActual": {
+          "zh": "T1 FY2025 Form 10-K，Item 8 合并资产负债表 p.31、Note 4 pp.36–37、Note 9 pp.43–44。",
+          "en": "T1 FY2025 Form 10-K, Item 8 Consolidated Balance Sheets p.31, Note 4 pp.36-37 and Note 9 pp.43-44."
+        },
+        "evidenceTier": "T1_official_webcast_T2_transcript",
+        "verificationNote": {
+          "zh": "净现金下降是进展而非目标完成；不能自行添加截止期限，也不记 missed。",
+          "en": "Lower net cash is progress, not completion; no deadline may be invented and it is not missed."
+        },
+        "scoringMethod": {
+          "zh": "目标仍在进行，列 ongoing，不纳入兑现率。",
+          "en": "The goal remains in progress and is excluded from the achievement score."
+        }
+      },
+      {
+        "id": "APPLE_2030_CARBON_NEUTRAL",
+        "dateOrReportMade": {
+          "zh": "2020-07-21；2023-09-12 产品节点重申",
+          "en": "2020-07-21; product milestone reiterated 2023-09-12"
+        },
+        "executive": {
+          "zh": "Apple／Lisa Jackson",
+          "en": "Apple / Lisa Jackson"
+        },
+        "category": {
+          "zh": "长期环境目标",
+          "en": "Long-Term Environmental Target"
+        },
+        "promiseStatement": {
+          "zh": "到 2030 年全价值链及每件产品碳中和；先较 2015 年减排 75%，再以高质量碳信用处理剩余排放。",
+          "en": "Carbon neutrality across the value chain and for every product by 2030, cutting emissions 75% from 2015 before applying high-quality credits to residuals."
+        },
+        "targetPeriod": {
+          "zh": "2030 年末",
+          "en": "By 2030"
+        },
+        "targetMetric": {
+          "zh": "2030 碳中和；较 2015 年减排 75.0%",
+          "en": "Carbon neutral by 2030; 75.0% emissions reduction versus 2015"
+        },
+        "actualResult": {
+          "zh": "截至 2025-04-16，全球温室气体排放较 2015 年已减少超过 60%，尚未达到 75% 路径目标或全产品碳中和。",
+          "en": "As of 2025-04-16, global greenhouse-gas emissions were down more than 60% from 2015, short of both the 75% pathway target and full product carbon neutrality."
+        },
+        "achievementRatioPct": null,
+        "status": "ongoing",
+        "sourcePromise": {
+          "zh": "T1 Apple 2030 承诺：https://www.apple.com/newsroom/2020/07/apple-commits-to-be-100-percent-carbon-neutral-for-its-supply-chain-and-products-by-2030/ ；2023 产品公告：https://www.apple.com/newsroom/2023/09/apple-unveils-its-first-carbon-neutral-products/",
+          "en": "T1 Apple 2030 commitment: https://www.apple.com/newsroom/2020/07/apple-commits-to-be-100-percent-carbon-neutral-for-its-supply-chain-and-products-by-2030/ ; 2023 product announcement: https://www.apple.com/newsroom/2023/09/apple-unveils-its-first-carbon-neutral-products/"
+        },
+        "sourceActual": {
+          "zh": "T1 Apple 2025-04-16 环境进展：https://www.apple.com/newsroom/2025/04/apple-surpasses-60-percent-reduction-in-global-greenhouse-gas-emissions/",
+          "en": "T1 Apple environmental progress dated 2025-04-16: https://www.apple.com/newsroom/2025/04/apple-surpasses-60-percent-reduction-in-global-greenhouse-gas-emissions/"
+        },
+        "evidenceTier": "T1_company_official_disclosure",
+        "verificationNote": {
+          "zh": "减排超过 60% 不等于已经碳中和；个别产品碳中和也不等于全产品目标完成。",
+          "en": "A reduction above 60% is not carbon neutrality; selected carbon-neutral products do not complete the all-product goal."
+        },
+        "scoringMethod": {
+          "zh": "2030 尚未到期，列 ongoing，不纳入评分。",
+          "en": "The 2030 target is not yet due and is excluded from scoring."
+        }
+      },
+      {
+        "id": "PERSONALIZED_SIRI_DELAY",
+        "dateOrReportMade": {
+          "zh": "2024-06-10",
+          "en": "2024-06-10"
+        },
+        "executive": {
+          "zh": "Apple",
+          "en": "Apple"
+        },
+        "category": {
+          "zh": "AI 产品节点",
+          "en": "AI Product Milestone"
+        },
+        "promiseStatement": {
+          "zh": "Apple Intelligence 于 2024 年秋季 beta 推出，个性化 Siri 的 personal context、onscreen awareness 与跨 App 操作在随后一年陆续提供。",
+          "en": "Apple Intelligence to launch in beta in fall 2024, with personalized Siri features including personal context, onscreen awareness and cross-app actions rolling out over the following year."
+        },
+        "targetPeriod": {
+          "zh": "2024 年秋季起及随后一年",
+          "en": "Fall 2024 and the following year"
+        },
+        "targetMetric": {
+          "zh": "特定个性化 Siri 功能在随后一年上线",
+          "en": "Specified personalized Siri features during the following year"
+        },
+        "actualResult": {
+          "zh": "2025-03-07 公司承认需要比预期更长时间；2025-12-01 官方稿仍称更个性化 Siri 将于下一年推出，节点延期。",
+          "en": "On 2025-03-07 Apple acknowledged it would take longer than expected; a 2025-12-01 official release still placed the more personalized Siri in the following year, confirming delay."
+        },
+        "achievementRatioPct": null,
+        "status": "delayed",
+        "sourcePromise": {
+          "zh": "T1 Apple Intelligence 官方公告：https://www.apple.com/newsroom/2024/06/introducing-apple-intelligence-for-iphone-ipad-and-mac/ ；T2 延期声明记录：http://kb.daringfireball.net/",
+          "en": "T1 Apple Intelligence announcement: https://www.apple.com/newsroom/2024/06/introducing-apple-intelligence-for-iphone-ipad-and-mac/ ; T2 delay statement record: http://kb.daringfireball.net/"
+        },
+        "sourceActual": {
+          "zh": "T1 Apple 2025-12-01 官方公告，Tim Cook 引述段：https://www.apple.com/newsroom/2025/12/john-giannandrea-to-retire-from-apple/",
+          "en": "T1 Apple official announcement dated 2025-12-01, Tim Cook quotation: https://www.apple.com/newsroom/2025/12/john-giannandrea-to-retire-from-apple/"
+        },
+        "evidenceTier": "T1_official_announcement_T2_delay_report",
+        "verificationNote": {
+          "zh": "延期只针对特定个性化 Siri 功能，不能写成整个 Apple Intelligence 未发布。",
+          "en": "The delay applies to specified personalized Siri features, not the entire Apple Intelligence rollout."
+        },
+        "scoringMethod": {
+          "zh": "原定节奏未兑现且公司确认延期，计 0 分。",
+          "en": "The original cadence was not met and Apple confirmed delay; scored zero."
+        }
+      },
+      {
+        "id": "APPLE_INTELLIGENCE_LANGUAGE_EXPANSION",
+        "dateOrReportMade": {
+          "zh": "2025-02-21",
+          "en": "2025-02-21"
+        },
+        "executive": {
+          "zh": "Apple",
+          "en": "Apple"
+        },
+        "category": {
+          "zh": "AI 产品节点",
+          "en": "AI Product Milestone"
+        },
+        "promiseStatement": {
+          "zh": "2025 年 4 月随指定系统版本增加 8 种语言及新加坡／印度本地化英语，首次向欧盟 iPhone／iPad 开放，并扩展至 Vision Pro。",
+          "en": "In April 2025, add eight languages plus localized English for Singapore and India through specified OS releases, launch on EU iPhone/iPad and expand to Vision Pro."
+        },
+        "targetPeriod": {
+          "zh": "2025 年 4 月",
+          "en": "April 2025"
+        },
+        "targetMetric": {
+          "zh": "8 种新增语言、2 个本地化英语市场、欧盟及 Vision Pro 节点",
+          "en": "Eight new languages, two localized-English markets, EU and Vision Pro availability"
+        },
+        "actualResult": {
+          "zh": "2025-03-31 已正式可用，覆盖承诺语言、欧盟及 Vision Pro，按期且略提前。",
+          "en": "Availability began on 2025-03-31 across the promised languages, EU and Vision Pro, on time and slightly early."
+        },
+        "achievementRatioPct": null,
+        "status": "met",
+        "sourcePromise": {
+          "zh": "T1 Apple 2025-02-21 官方公告：https://www.apple.com/newsroom/2025/02/apple-intelligence-expands-to-more-languages-and-regions-in-april/",
+          "en": "T1 Apple official announcement dated 2025-02-21: https://www.apple.com/newsroom/2025/02/apple-intelligence-expands-to-more-languages-and-regions-in-april/"
+        },
+        "sourceActual": {
+          "zh": "T1 Apple 2025-03-31 官方公告：https://www.apple.com/newsroom/2025/03/apple-intelligence-features-expand-to-new-languages-and-regions-today/",
+          "en": "T1 Apple official announcement dated 2025-03-31: https://www.apple.com/newsroom/2025/03/apple-intelligence-features-expand-to-new-languages-and-regions-today/"
+        },
+        "evidenceTier": "T1_company_official_disclosure",
+        "verificationNote": {
+          "zh": "该已兑现节点与个性化 Siri 延期是不同功能包，必须分开评分。",
+          "en": "This delivered milestone and the personalized-Siri delay are separate feature packages and must be scored separately."
+        },
+        "scoringMethod": {
+          "zh": "节点与覆盖范围兑现，判为 met。",
+          "en": "The timing and coverage were delivered; scored met."
+        }
+      }
+    ]
+  },
+  "dcfAssumptionsBase": {
+    "projectionYears": 5,
+    "revenueCagr5YrBasePct": 6.0,
+    "grossMarginTargetPct": 47.0,
+    "ebitMarginTargetPct": 32.0,
+    "effectiveTaxRatePct": 16.5,
+    "capexPctOfRevenue": 3.0,
+    "daPctOfRevenue": 2.8,
+    "nwcChangePctOfRevenueDelta": 0.0,
+    "waccBasePct": 8.5,
+    "terminalGrowthPct": 3.0,
+    "comparableMultiples": {
+      "peers": [
+        "Microsoft (MSFT)",
+        "Alphabet (GOOGL)",
+        "Meta (META)",
+        "Samsung (005930.KS)"
+      ],
+      "targetPERange": [
+        24,
+        32
+      ],
+      "targetEvEbitdaRange": [
+        18,
+        24
+      ]
+    },
+    "rationale": {
+      "zh": "以上均为研究者基准情景，不是公司指引或一致预期。6.0% 收入 CAGR 反映服务渗透与硬件成熟并存；47.0% 毛利率、32.0% EBIT 率接近 FY2025 实际；16.5% 税率略高于 FY2025 的 15.6%，不把 FY2024 欧盟 State Aid 一次性税项常态化。尽管 CCC 为负，增量营运资金投资设为收入的 0.0%，避免把供应商融资释放永久资本化。WACC 8.5%、永续增长 3.0% 对成熟平台采用中性假设。参考价 338.65 对 FY2025 摊薄 EPS 7.46 约 45.4x，明显高于 24–32x 情景区间，估值已隐含很强的持续性，不能仅凭高 ROE 推断便宜。",
+      "en": "These are researcher assumptions, not company guidance or consensus. The 6.0% revenue CAGR balances Services penetration with hardware maturity; 47.0% gross and 32.0% EBIT margins are near FY2025 actuals. The 16.5% tax rate sits above FY2025's 15.6% and does not normalize FY2024's one-off EU State Aid charge. Despite negative CCC, incremental NWC investment is set to 0.0% of the revenue delta to avoid capitalizing perpetual supplier-financing release. WACC of 8.5% and terminal growth of 3.0% are neutral mature-platform assumptions. At USD 338.65, the reference price is about 45.4x FY2025 diluted EPS of 7.46, well above the 24-32x scenario range and already embedding substantial durability; high ROE alone does not imply cheapness."
+    }
+  },
+  "evidenceSources": [
+    {
+      "title": {
+        "zh": "Apple FY2025 Form 10-K",
+        "en": "Apple FY2025 Form 10-K"
+      },
+      "url": "https://www.sec.gov/Archives/edgar/data/320193/000032019325000079/aapl-20250927.htm",
+      "scope": {
+        "zh": "FY2023–FY2025 三年经营表及现金流量表，FY2024–FY2025 资产负债表、附注与风险；审计意见 pp.49–50。",
+        "en": "Three-year FY2023-FY2025 operations and cash flows, FY2024-FY2025 balance sheets, notes and risks; audit opinion pp.49-50."
+      }
+    },
+    {
+      "title": {
+        "zh": "Apple FY2023 Form 10-K",
+        "en": "Apple FY2023 Form 10-K"
+      },
+      "url": "https://www.sec.gov/Archives/edgar/data/320193/000032019323000106/aapl-20230930.htm",
+      "scope": {
+        "zh": "FY2023 与 FY2022 比较资产负债表 p.30，为 FY2023 平均余额提供期初基数。",
+        "en": "FY2023 and FY2022 comparative balance sheet p.30, supplying opening balances for FY2023 averages."
+      }
+    },
+    {
+      "title": {
+        "zh": "Apple Q1 FY2024 业绩与活跃设备",
+        "en": "Apple Q1 FY2024 Results & Installed Base"
+      },
+      "url": "https://www.apple.com/newsroom/2024/02/apple-reports-first-quarter-results/",
+      "scope": {
+        "zh": "官方活跃设备超过 22 亿节点及季度实际结果。",
+        "en": "Official installed base above 2.2 billion and quarterly actual results."
+      }
+    },
+    {
+      "title": {
+        "zh": "Apple Q2 FY2024 业绩与资本回报",
+        "en": "Apple Q2 FY2024 Results & Capital Return"
+      },
+      "url": "https://www.apple.com/newsroom/2024/05/apple-reports-second-quarter-results/",
+      "scope": {
+        "zh": "110,000.0 百万美元回购授权、0.25 美元季度股息及季度实际结果。",
+        "en": "USD 110,000.0 million repurchase authorization, USD 0.25 quarterly dividend and quarterly actuals."
+      }
+    },
+    {
+      "title": {
+        "zh": "Apple Q3 FY2024 业绩",
+        "en": "Apple Q3 FY2024 Results"
+      },
+      "url": "https://www.apple.com/newsroom/2024/08/apple-reports-third-quarter-results/",
+      "scope": {
+        "zh": "季度实际收入、Services、iPad 与毛利。",
+        "en": "Quarterly actual revenue, Services, iPad and gross profit."
+      }
+    },
+    {
+      "title": {
+        "zh": "Apple Q4 FY2024 业绩",
+        "en": "Apple Q4 FY2024 Results"
+      },
+      "url": "https://www.apple.com/newsroom/2024/10/apple-reports-fourth-quarter-results/",
+      "scope": {
+        "zh": "季度实际结果及毛利率。",
+        "en": "Quarterly actual results and gross margin."
+      }
+    },
+    {
+      "title": {
+        "zh": "Apple Q1 FY2025 业绩",
+        "en": "Apple Q1 FY2025 Results"
+      },
+      "url": "https://www.apple.com/newsroom/2025/01/apple-reports-first-quarter-results/",
+      "scope": {
+        "zh": "季度实际结果及大中华区压力。",
+        "en": "Quarterly actual results and Greater China pressure."
+      }
+    },
+    {
+      "title": {
+        "zh": "Apple Q2 FY2025 业绩与资本回报",
+        "en": "Apple Q2 FY2025 Results & Capital Return"
+      },
+      "url": "https://www.apple.com/newsroom/2025/05/apple-reports-second-quarter-results/",
+      "scope": {
+        "zh": "100,000.0 百万美元回购授权、0.26 美元季度股息及季度实际结果。",
+        "en": "USD 100,000.0 million repurchase authorization, USD 0.26 quarterly dividend and quarterly actuals."
+      }
+    },
+    {
+      "title": {
+        "zh": "Apple Q3 FY2025 业绩",
+        "en": "Apple Q3 FY2025 Results"
+      },
+      "url": "https://www.apple.com/newsroom/2025/07/apple-reports-third-quarter-results/",
+      "scope": {
+        "zh": "季度实际收入、毛利率及关税成本。",
+        "en": "Quarterly actual revenue, gross margin and tariff cost."
+      }
+    },
+    {
+      "title": {
+        "zh": "Apple Q4 FY2025 业绩",
+        "en": "Apple Q4 FY2025 Results"
+      },
+      "url": "https://www.apple.com/newsroom/2025/10/apple-reports-fourth-quarter-results/",
+      "scope": {
+        "zh": "FY2025 Q4 实际收入、Services 与毛利率。",
+        "en": "FY2025 Q4 actual revenue, Services and gross margin."
+      }
+    },
+    {
+      "title": {
+        "zh": "Apple 2030 碳中和承诺",
+        "en": "Apple 2030 Carbon-Neutral Commitment"
+      },
+      "url": "https://www.apple.com/newsroom/2020/07/apple-commits-to-be-100-percent-carbon-neutral-for-its-supply-chain-and-products-by-2030/",
+      "scope": {
+        "zh": "2030 全价值链碳中和与较 2015 年减排 75% 的长期路径。",
+        "en": "2030 value-chain carbon neutrality and 75% reduction pathway from 2015."
+      }
+    },
+    {
+      "title": {
+        "zh": "Apple 2025 环境进展",
+        "en": "Apple 2025 Environmental Progress"
+      },
+      "url": "https://www.apple.com/newsroom/2025/04/apple-surpasses-60-percent-reduction-in-global-greenhouse-gas-emissions/",
+      "scope": {
+        "zh": "截至 2025-04-16 较 2015 年减排超过 60% 的实际进度。",
+        "en": "Actual emissions reduction above 60% from 2015 as of 2025-04-16."
+      }
+    },
+    {
+      "title": {
+        "zh": "Apple Intelligence 初始发布",
+        "en": "Apple Intelligence Introduction"
+      },
+      "url": "https://www.apple.com/newsroom/2024/06/introducing-apple-intelligence-for-iphone-ipad-and-mac/",
+      "scope": {
+        "zh": "2024 年秋季 beta 与个性化 Siri 功能后续 rollout 节点。",
+        "en": "Fall 2024 beta and subsequent personalized-Siri rollout milestones."
+      }
+    },
+    {
+      "title": {
+        "zh": "Apple Intelligence 语言扩展承诺",
+        "en": "Apple Intelligence Language-Expansion Plan"
+      },
+      "url": "https://www.apple.com/newsroom/2025/02/apple-intelligence-expands-to-more-languages-and-regions-in-april/",
+      "scope": {
+        "zh": "2025 年 4 月语言、欧盟与 Vision Pro 覆盖承诺。",
+        "en": "April 2025 language, EU and Vision Pro coverage commitments."
+      }
+    },
+    {
+      "title": {
+        "zh": "Apple Intelligence 语言扩展实际发布",
+        "en": "Apple Intelligence Language-Expansion Delivery"
+      },
+      "url": "https://www.apple.com/newsroom/2025/03/apple-intelligence-features-expand-to-new-languages-and-regions-today/",
+      "scope": {
+        "zh": "2025-03-31 实际可用范围。",
+        "en": "Actual availability on 2025-03-31."
+      }
+    },
+    {
+      "title": {
+        "zh": "Apple 2025-12-01 Siri 最新节点",
+        "en": "Apple 2025-12-01 Siri Update"
+      },
+      "url": "https://www.apple.com/newsroom/2025/12/john-giannandrea-to-retire-from-apple/",
+      "scope": {
+        "zh": "Tim Cook 对更个性化 Siri 下一年推出的最新官方表述。",
+        "en": "Tim Cook's latest official statement placing the more personalized Siri in the following year."
+      }
+    },
+    {
+      "title": {
+        "zh": "Yahoo Finance AAPL 历史行情",
+        "en": "Yahoo Finance AAPL Historical Prices"
+      },
+      "url": "https://finance.yahoo.com/quote/AAPL/history/",
+      "scope": {
+        "zh": "参考股价为 2026-12-11 美元收盘价 338.65；仅作估值快照，不属于 10-K 财务数据。",
+        "en": "USD 338.65 closing-price snapshot dated 2026-12-11; valuation reference only, not Form 10-K financial data."
+      }
+    }
+  ]
+}

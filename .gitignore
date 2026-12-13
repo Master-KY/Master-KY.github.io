@@ -14,5 +14,6 @@ dist/
 .idea/
 .finance-fetch-provenance.jsonl
 
-# Large raw annual report PDFs (official URLs are linked in README.md & 9992.HK.json)
-research/raw-notes/source-pdfs/*.pdf
+# Large raw annual report PDFs & SEC HTML/TXT dumps (official URLs are linked in README.md & company JSONs)
+research/raw-notes/source-pdfs/*
+research/raw-notes/*_10k_official.*

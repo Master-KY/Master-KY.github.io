@@ -1,6 +1,7 @@
 /**
- * 会计排雷灯色引擎。仅根据 latestValue 与阈值计算，不修改输入对象。
- * Forensic traffic-light engine. Inputs are never mutated.
+ * 跨行业通用会计排雷灯色引擎。仅根据 latestValue、direction 与阈值计算，不修改输入对象。
+ * Cross-industry forensic traffic-light engine. Supports both legacy built-in check IDs
+ * and 100% JSON-driven checks (direction + thresholds) for any sector (Retail, Tech, Banking, SaaS).
  */
 
 const RULES = {
@@ -19,18 +20,29 @@ function numericThreshold(candidate, fallback) {
   return typeof candidate === "number" && Number.isFinite(candidate) ? candidate : fallback;
 }
 
-function resolveThresholds(check, rule) {
-  const supplied = check.thresholds && typeof check.thresholds === "object" ? check.thresholds : {};
-  if (rule.direction === "higher") {
-    return {
-      greenMin: numericThreshold(supplied.greenMin ?? supplied.green, rule.green),
-      yellowMin: numericThreshold(supplied.yellowMin ?? supplied.yellow, rule.yellow),
-    };
+function resolveDirection(check, fallbackRule) {
+  if (check.direction === "higher" || check.direction === "lower") {
+    return check.direction;
   }
-  return {
-    greenMax: numericThreshold(supplied.greenMax ?? supplied.green, rule.green),
-    yellowMax: numericThreshold(supplied.yellowMax ?? supplied.yellow, rule.yellow),
-  };
+  return fallbackRule ? fallbackRule.direction : null;
+}
+
+function resolveThresholds(check, direction, fallbackRule) {
+  const supplied = check.thresholds && typeof check.thresholds === "object" ? check.thresholds : {};
+  const defaultGreen = fallbackRule ? fallbackRule.green : undefined;
+  const defaultYellow = fallbackRule ? fallbackRule.yellow : undefined;
+
+  if (direction === "higher") {
+    const greenMin = numericThreshold(supplied.greenMin ?? supplied.green, defaultGreen);
+    const yellowMin = numericThreshold(supplied.yellowMin ?? supplied.yellow, defaultYellow);
+    if (!Number.isFinite(greenMin) || !Number.isFinite(yellowMin)) return null;
+    return { greenMin, yellowMin };
+  }
+
+  const greenMax = numericThreshold(supplied.greenMax ?? supplied.green, defaultGreen);
+  const yellowMax = numericThreshold(supplied.yellowMax ?? supplied.yellow, defaultYellow);
+  if (!Number.isFinite(greenMax) || !Number.isFinite(yellowMax)) return null;
+  return { greenMax, yellowMax };
 }
 
 function calculateStatus(value, direction, thresholds) {
@@ -45,7 +57,7 @@ function calculateStatus(value, direction, thresholds) {
 }
 
 /**
- * @param {Array<object>} checks 每项至少包含 type/id 与 latestValue。
+ * @param {Array<object>} checks 每项包含 type/id、latestValue，以及可选 direction + thresholds。
  * @returns {Array<object>} 带计算后 status 的新数组；缺失值或不支持类型为 unknown。
  */
 export function evaluateForensics(checks) {
@@ -59,12 +71,14 @@ export function evaluateForensics(checks) {
     }
 
     const type = check.type ?? check.id;
-    const rule = RULES[type];
-    if (!rule) {
+    const fallbackRule = RULES[type];
+    const direction = resolveDirection(check, fallbackRule);
+
+    if (!direction) {
       return {
         ...check,
         status: "unknown",
-        statusReason: "Unsupported check type / 不支持的检查类型",
+        statusReason: "Unsupported check type / 不支持的检查类型（未提供 direction 与阈值）",
       };
     }
 
@@ -76,10 +90,19 @@ export function evaluateForensics(checks) {
       };
     }
 
-    const thresholds = resolveThresholds(check, rule);
+    const thresholds = resolveThresholds(check, direction, fallbackRule);
+    if (!thresholds) {
+      return {
+        ...check,
+        status: "unknown",
+        statusReason: "Missing or invalid thresholds / 缺失或无效的阈值配置",
+      };
+    }
+
     return {
       ...check,
-      status: calculateStatus(check.latestValue, rule.direction, thresholds),
+      direction,
+      status: calculateStatus(check.latestValue, direction, thresholds),
       statusReason: "Calculated from latestValue and thresholds / 根据 latestValue 与阈值计算",
       appliedThresholds: thresholds,
     };

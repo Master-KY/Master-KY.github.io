@@ -142,6 +142,7 @@
       "thresholds": { "green": 1.0, "yellow": 0.7 },
       "status": "green | yellow | red | unknown",
       "metrics": {},
+      "calculation": { "zh": "代入最新年报真实数字的完整复算算式", "en": "Substituted filing arithmetic equation for the latest fiscal year" },
       "cpaCommentary": { "zh": "", "en": "" },
       "source": { "zh": "", "en": "" }
     },
