@@ -292,6 +292,16 @@ data["forensicChecks"] = [
         "id": "ifrs16_cash_quality", "name": {"zh": "经租赁还原后的现金流含金量", "en": "Lease-Adjusted OCF / Net Income"},
         "formula": "(Operating Cash Flow - IFRS 16 Lease Principal & Interest Paid) / IFRS Net Profit", "unit": "x",
         "valuesByYear": series["cashQuality"], "latestValue": series["cashQuality"][-1], "thresholds": {"green": 1.0, "yellow": 0.7}, "status": status(series["cashQuality"], True),
+        "metrics": {
+            "operatingCashFlow_IFRS": cf["operatingCashFlow_IFRS"],
+            "leasePrincipalAndInterestPaid_IFRS16": cf["leasePrincipalAndInterestPaid_IFRS16"],
+            "leaseAdjustedOCF": cf["leaseAdjustedOCF"],
+            "netProfitIFRS": income["netProfitIFRS"]
+        },
+        "calculation": {
+            "zh": f"FY2024：(经营现金流 {cf['operatingCashFlow_IFRS'][-1]:,.1f} − 租赁本息付款 {cf['leasePrincipalAndInterestPaid_IFRS16'][-1]:,.1f}) ÷ IFRS 净利润 {income['netProfitIFRS'][-1]:,.1f} = {cf['leaseAdjustedOCF'][-1]:,.1f} ÷ {income['netProfitIFRS'][-1]:,.1f} = {series['cashQuality'][-1]:.2f}x",
+            "en": f"FY2024: (OCF {cf['operatingCashFlow_IFRS'][-1]:,.1f} − Lease Outflows {cf['leasePrincipalAndInterestPaid_IFRS16'][-1]:,.1f}) ÷ IFRS Net Profit {income['netProfitIFRS'][-1]:,.1f} = {cf['leaseAdjustedOCF'][-1]:,.1f} ÷ {income['netProfitIFRS'][-1]:,.1f} = {series['cashQuality'][-1]:.2f}x"
+        },
         "cpaCommentary": {
             "zh": f"IFRS 16 将大部分门店租赁本金付款列入融资活动，单看 OCF 会高估零售连锁可自由支配现金。扣除租赁付款后，FY2024 现金含金量为 {series['cashQuality'][-1]:.2f}x；FY2022–FY2024 均高于 1.0x，但这不等于剔除全部短租及可变租金后的经济自由现金流。",
             "en": f"IFRS 16 classifies most store lease principal payments as financing, so unadjusted OCF overstates discretionary cash for a retail chain. After deducting total lease payments, FY2024 cash conversion is {series['cashQuality'][-1]:.2f}x; all three years exceed 1.0x. This still does not remove every short-term or variable lease outflow."
@@ -303,6 +313,10 @@ data["forensicChecks"] = [
         "formula": "Inventory net growth - revenue growth; average net inventory / cost of sales × 365; provision / gross inventory", "unit": "pp",
         "valuesByYear": series["inventoryDivergence"], "latestValue": series["inventoryDivergence"][-1], "thresholds": {"green": 10, "yellow": 25}, "status": generic_status(series["inventoryDivergence"][-1], 10, 25),
         "metrics": {key: metrics[key] for key in ("inventoryGrowthPct", "revenueGrowthPct", "dioDays", "provisionRatePct")},
+        "calculation": {
+            "zh": f"FY2024 背离度：{metrics['inventoryGrowthPct'][-1]:.1f}% − {metrics['revenueGrowthPct'][-1]:.1f}% = {series['inventoryDivergence'][-1]:.1f} pp｜DIO：(({bs['inventoryNet'][-2]:,.1f} + {bs['inventoryNet'][-1]:,.1f}) ÷ 2) ÷ {income['costOfSales'][-1]:,.1f} × 365 = {metrics['dioDays'][-1]:.1f} 天｜拨备率：{bs['inventoryProvision'][-1]:,.1f} ÷ {bs['inventoryGross'][-1]:,.1f} = {metrics['provisionRatePct'][-1]:.1f}%",
+            "en": f"FY2024 Divergence: {metrics['inventoryGrowthPct'][-1]:.1f}% − {metrics['revenueGrowthPct'][-1]:.1f}% = {series['inventoryDivergence'][-1]:.1f} pp | DIO: (({bs['inventoryNet'][-2]:,.1f} + {bs['inventoryNet'][-1]:,.1f}) ÷ 2) ÷ {income['costOfSales'][-1]:,.1f} × 365 = {metrics['dioDays'][-1]:.1f}d | Provision: {bs['inventoryProvision'][-1]:,.1f} ÷ {bs['inventoryGross'][-1]:,.1f} = {metrics['provisionRatePct'][-1]:.1f}%"
+        },
         "cpaCommentary": {
             "zh": f"FY2024 存货净值增长 {metrics['inventoryGrowthPct'][-1]:.1f}%，低于收入增速 {metrics['revenueGrowthPct'][-1]:.1f}%，背离度 {series['inventoryDivergence'][-1]:.1f}pp；DIO 由 FY2023 的 {metrics['dioDays'][-2]:.1f} 天降至 {metrics['dioDays'][-1]:.1f} 天。但期末拨备率由 {metrics['provisionRatePct'][-2]:.1f}% 升至 {metrics['provisionRatePct'][-1]:.1f}%，仍需按 IP 与账龄检查是否充分，而不能只看总量。",
             "en": f"FY2024 net inventory grew {metrics['inventoryGrowthPct'][-1]:.1f}%, below revenue growth of {metrics['revenueGrowthPct'][-1]:.1f}%, a {series['inventoryDivergence'][-1]:.1f}pp divergence. DIO fell from {metrics['dioDays'][-2]:.1f} to {metrics['dioDays'][-1]:.1f} days. However, the closing provision rate rose from {metrics['provisionRatePct'][-2]:.1f}% to {metrics['provisionRatePct'][-1]:.1f}%; IP-level aging and adequacy still require review."
@@ -314,6 +328,10 @@ data["forensicChecks"] = [
         "formula": "Largest IP revenue / total revenue; sum of five largest IP revenues / total revenue", "unit": "pct",
         "valuesByYear": kpi["top1IPRevenuePct"], "latestValue": kpi["top1IPRevenuePct"][-1], "thresholds": {"green": 20, "yellow": 35}, "status": generic_status(kpi["top1IPRevenuePct"][-1], 20, 35),
         "metrics": {"top1IPRevenuePct": kpi["top1IPRevenuePct"], "top5IPsRevenuePct": kpi["top5IPsRevenuePct"]},
+        "calculation": {
+            "zh": f"FY2024 Top 1 (THE MONSTERS)：3,040.7 ÷ {income['revenueTotal'][-1]:,.1f} = {kpi['top1IPRevenuePct'][-1]:.1f}%｜Top 5 IP 合计：8,516.7 ÷ {income['revenueTotal'][-1]:,.1f} = {kpi['top5IPsRevenuePct'][-1]:.1f}%",
+            "en": f"FY2024 Top 1 (THE MONSTERS): 3,040.7 ÷ {income['revenueTotal'][-1]:,.1f} = {kpi['top1IPRevenuePct'][-1]:.1f}% | Top 5 Sum: 8,516.7 ÷ {income['revenueTotal'][-1]:,.1f} = {kpi['top5IPsRevenuePct'][-1]:.1f}%"
+        },
         "cpaCommentary": {
             "zh": "FY2024 第一大 IP（THE MONSTERS）单年收入暴增 726.6%，占总营收比重由 16.3% 跳升至 23.3%，突破 20% 单一爆款审慎线并触发黄灯关注；前五大 IP 集中度同步升至 65.3%。超级爆款拉动业绩跳升的同时，也放大了后续潮流周期波动对补货备货、存货可变现净值及单店坪效的敏感度，估值下行测试应对头部 IP 单独折价。",
             "en": "In FY2024, Top 1 IP (THE MONSTERS) surged 726.6% YoY, lifting its revenue share from 16.3% to 23.3%—crossing the 20% single-IP watch threshold (Yellow)—while Top 5 concentration rose to 65.3%. Breakout IP momentum accelerates operating leverage, but heightens sensitivity to trend cyclicality, inventory NRV provisioning, and store productivity in downside scenarios."
@@ -325,6 +343,10 @@ data["forensicChecks"] = [
         "formula": "(Non-IFRS net profit / IFRS net profit - 1) × 100; SBC / IFRS net profit × 100", "unit": "pct",
         "valuesByYear": metrics["nonIfrsGapPct"], "latestValue": metrics["nonIfrsGapPct"][-1], "thresholds": {"green": 10, "yellow": 25}, "status": generic_status(metrics["nonIfrsGapPct"][-1], 10, 25),
         "metrics": {"nonIfrsGapPct": metrics["nonIfrsGapPct"], "sbcToNetIfsPct": metrics["sbcToNetIfsPct"]},
+        "calculation": {
+            "zh": f"FY2024 差异率：({income['netProfitNonIFRS'][-1]:,.1f} ÷ {income['netProfitIFRS'][-1]:,.1f} − 1) × 100% = {metrics['nonIfrsGapPct'][-1]:.1f}%｜SBC 占比：{income['shareBasedCompensation'][-1]:,.1f} ÷ {income['netProfitIFRS'][-1]:,.1f} = {metrics['sbcToNetIfsPct'][-1]:.1f}%",
+            "en": f"FY2024 Gap: ({income['netProfitNonIFRS'][-1]:,.1f} ÷ {income['netProfitIFRS'][-1]:,.1f} − 1) × 100% = {metrics['nonIfrsGapPct'][-1]:.1f}% | SBC / IFRS NP: {income['shareBasedCompensation'][-1]:,.1f} ÷ {income['netProfitIFRS'][-1]:,.1f} = {metrics['sbcToNetIfsPct'][-1]:.1f}%"
+        },
         "cpaCommentary": {
             "zh": f"三年 Non-IFRS 调整均仅加回股份支付。FY2024 差异率降至 {metrics['nonIfrsGapPct'][-1]:.1f}%，SBC 为 94.8 百万元；差异不大，但股份支付仍是真实股东摊薄成本，估值时不应把 Non-IFRS 利润直接当作可分配现金利润。",
             "en": f"Across all three years, the only Non-IFRS adjustment is share-based compensation. The FY2024 gap narrowed to {metrics['nonIfrsGapPct'][-1]:.1f}% with SBC of RMB 94.8 million. Although modest, SBC remains a real dilution cost; Non-IFRS profit should not be treated as distributable cash earnings."
@@ -336,6 +358,10 @@ data["forensicChecks"] = [
         "formula": "Trade receivables growth vs overseas revenue growth; average trade receivables / total revenue × 365", "unit": "days",
         "valuesByYear": metrics["dsoDays"], "latestValue": metrics["dsoDays"][-1], "thresholds": {"green": 30, "yellow": 45}, "status": generic_status(metrics["dsoDays"][-1], 30, 45),
         "metrics": {key: metrics[key] for key in ("receivablesGrowthPct", "overseasRevenueGrowthPct", "dsoDays")},
+        "calculation": {
+            "zh": f"FY2024 DSO：(({bs['tradeReceivables'][-2]:,.1f} + {bs['tradeReceivables'][-1]:,.1f}) ÷ 2) ÷ {income['revenueTotal'][-1]:,.1f} × 365 = {metrics['dsoDays'][-1]:.1f} 天｜应收增速 {metrics['receivablesGrowthPct'][-1]:.1f}% vs. 海外收入增速 {metrics['overseasRevenueGrowthPct'][-1]:.1f}%",
+            "en": f"FY2024 DSO: (({bs['tradeReceivables'][-2]:,.1f} + {bs['tradeReceivables'][-1]:,.1f}) ÷ 2) ÷ {income['revenueTotal'][-1]:,.1f} × 365 = {metrics['dsoDays'][-1]:.1f}d | AR Growth {metrics['receivablesGrowthPct'][-1]:.1f}% vs. Overseas Rev {metrics['overseasRevenueGrowthPct'][-1]:.1f}%"
+        },
         "cpaCommentary": {
             "zh": f"FY2024 应收款增长 {metrics['receivablesGrowthPct'][-1]:.1f}%，远低于海外收入增速 {metrics['overseasRevenueGrowthPct'][-1]:.1f}%，DSO 为 {metrics['dsoDays'][-1]:.1f} 天，未见总量压货信号。但 DSO 以集团总收入为分母，可能受 DTC 占比高而稀释，批发渠道账龄、期后回款和退货仍需单查。",
             "en": f"FY2024 receivables grew {metrics['receivablesGrowthPct'][-1]:.1f}%, far below overseas revenue growth of {metrics['overseasRevenueGrowthPct'][-1]:.1f}%, and DSO was {metrics['dsoDays'][-1]:.1f} days. No aggregate stuffing signal is visible. However, group-revenue DSO is diluted by high DTC mix; wholesale aging, subsequent cash collection and returns still require separate testing."
@@ -347,6 +373,10 @@ data["forensicChecks"] = [
         "formula": "Total IFRS 16 lease liabilities / operating profit (EBIT)", "unit": "x",
         "valuesByYear": metrics["leaseLiabilitiesToEbitX"], "latestValue": metrics["leaseLiabilitiesToEbitX"][-1], "thresholds": {"green": 1, "yellow": 2}, "status": status(metrics["leaseLiabilitiesToEbitX"]),
         "metrics": {"leaseLiabilitiesToEbitX": metrics["leaseLiabilitiesToEbitX"]},
+        "calculation": {
+            "zh": f"FY2024：期末租赁负债总额 {bs['leaseLiabilitiesTotal_IFRS16'][-1]:,.1f} ÷ 当年经营利润 EBIT {income['operatingProfitEBIT'][-1]:,.1f} = {metrics['leaseLiabilitiesToEbitX'][-1]:.2f}x",
+            "en": f"FY2024: Total Lease Liabilities {bs['leaseLiabilitiesTotal_IFRS16'][-1]:,.1f} ÷ Operating Profit (EBIT) {income['operatingProfitEBIT'][-1]:,.1f} = {metrics['leaseLiabilitiesToEbitX'][-1]:.2f}x"
+        },
         "cpaCommentary": {
             "zh": f"FY2024 租赁负债为 964.6 百万元，仅为 EBIT 的 {metrics['leaseLiabilitiesToEbitX'][-1]:.2f}x，低于 1.0x 绿灯阈值。比例改善部分源于 EBIT 高增长，并不代表核心商圈租约可灵活退出；仍需关注租期、续租租金、闭店减值和海外固定成本承诺。",
             "en": f"FY2024 lease liabilities were RMB 964.6 million, or {metrics['leaseLiabilitiesToEbitX'][-1]:.2f}x EBIT, below the 1.0x green threshold. The improvement partly reflects rapid EBIT growth and does not imply flexible exits from prime-location leases. Tenor, renewal rents, closure impairment and overseas fixed commitments remain relevant."

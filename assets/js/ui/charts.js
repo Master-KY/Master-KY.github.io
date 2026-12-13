@@ -14,6 +14,7 @@ export function lineChart({ labels, values, title = "Financial trend", formatter
   if (min > 0) min = Math.max(0, min - padding); else min -= padding;
   const x = (index) => margin.left + (labels.length === 1 ? innerW / 2 : index * innerW / (labels.length - 1));
   const y = (value) => margin.top + (max - value) * innerH / (max - min);
+  const baselineY = Math.max(margin.top, Math.min(margin.top + innerH, y(0)));
   const points = values.map((value, index) => Number.isFinite(value) ? { x: x(index), y: y(value), value, index } : null);
   const segments = [];
   let segment = [];
@@ -24,7 +25,7 @@ export function lineChart({ labels, values, title = "Financial trend", formatter
   if (segment.length) segments.push(segment);
   const paths = segments.map((items) => items.map((point, index) => `${index ? "L" : "M"}${point.x.toFixed(1)},${point.y.toFixed(1)}`).join(" "));
   const firstSegment = segments[0] || [];
-  const area = firstSegment.length > 1 ? `${paths[0]} L${firstSegment.at(-1).x},${margin.top + innerH} L${firstSegment[0].x},${margin.top + innerH} Z` : "";
+  const area = firstSegment.length > 1 ? `${paths[0]} L${firstSegment.at(-1).x.toFixed(1)},${baselineY.toFixed(1)} L${firstSegment[0].x.toFixed(1)},${baselineY.toFixed(1)} Z` : "";
   const ticks = Array.from({ length: 4 }, (_, index) => min + (max - min) * index / 3);
   return `<svg viewBox="0 0 ${width} ${height}" role="img" aria-label="${escape(title)}">
     <title>${escape(title)}</title>
@@ -36,11 +37,11 @@ export function lineChart({ labels, values, title = "Financial trend", formatter
   </svg>`;
 }
 
-export function projectionChart(projections, formatter) {
+export function projectionChart(projections, formatter, title = "5-Year cash flow / excess return forecast") {
   return lineChart({
     labels: projections.map((item) => `FY+${item.year}`),
-    values: projections.map((item) => item.fcff),
-    title: "Free cash flow to the firm forecast",
+    values: projections.map((item) => Number.isFinite(item.residualIncome) ? item.residualIncome : item.fcff),
+    title,
     formatter
   });
 }

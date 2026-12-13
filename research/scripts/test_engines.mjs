@@ -182,4 +182,52 @@ deepEqual(calculateCredibility([]), {
   method: credibility.method,
 }, "空数组应可计算且总分为 0");
 
-console.log(`✅ Engine tests passed: ${assertions} assertions (DCF, forensics, credibility).`);
+const _unused = {
+
+  Equal: equal,
+};
+void Equal;
+
+// 6. 跨行业自定义 JSON 排雷指标（如 Apple US GAAP / 银行业 NIM & 拨备覆盖率）。
+const customSectorChecks = evaluateForensics([
+  { id: "fcf_cash_quality", direction: "higher", latestValue: 0.88, thresholds: { green: 0.95, yellow: 0.8 } },
+  { id: "bank_npl_ratio", direction: "lower", latestValue: 1.25, thresholds: { green: 1.5, yellow: 2.2 } },
+  { id: "bank_provision_coverage", direction: "higher", latestValue: 145, thresholds: { green: 200, yellow: 150 } },
+]);
+equal(customSectorChecks[0].status, "yellow", "自定义 higher 指标黄灯判定");
+equal(customSectorChecks[1].status, "green", "银行业不良率 lower 指标绿灯判定");
+equal(customSectorChecks[2].status, "red", "银行业拨备覆盖率 higher 指标红灯判定");
+
+// 7. 管理层承诺：ongoing / pending 不计入分母，delayed 计 0 分。
+const appleStylePromises = calculateCredibility([
+  { id: "q1", status: "met" },
+  { id: "q2", status: "exceeded" },
+  { id: "siri", status: "delayed" },
+  { id: "carbon2030", status: "ongoing" },
+]);
+closeTo(appleStylePromises.overallScorePct, 200 / 3, "ongoing 不纳入评分分母，delayed 计 0 分");
+equal(appleStylePromises.scoredPromises[3].score, null, "ongoing 单项 score 为 null");
+
+// 8. 银行业 Residual Income（超额收益）模型：稳态下严格收敛至 Gordon P/B = (ROE - g) / (Ke - g)。
+const bankSteadyInput = {
+  baseBookValue: 1000,
+  baseRoePct: 15,
+  assumptions: {
+    valuationModel: "residual_income",
+    projectionYears: 5,
+    baseBookValue: 1000,
+    baseRoePct: 15,
+    roeTargetPct: 15,
+    costOfEquityPct: 10,
+    payoutRatioPct: 80, // g = ROE * (1 - 0.8) = 3%
+    terminalGrowthPct: 3,
+  },
+  dilutedSharesMillion: 100,
+  fxRateRmbToHkd: 1.0,
+};
+const bankRi = runDCF(bankSteadyInput);
+equal(bankRi.modelType, "residual_income", "runDCF 自动路由至银行 Residual Income 引擎");
+closeTo(bankRi.impliedPb, (15 - 3) / (10 - 3), "5 年显性期 + 终值严格等于 Gordon P/B = (15-3)/(10-3)", 1e-6);
+closeTo(bankRi.equityValue, 1000 * ((15 - 3) / (10 - 3)), "银行股权内在价值收敛核验", 1e-3);
+
+console.log(`✅ Engine tests passed: ${assertions} assertions (DCF, Residual Income, forensics, credibility).`);

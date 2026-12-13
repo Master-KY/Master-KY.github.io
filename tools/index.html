@@ -1,0 +1,165 @@
+<!doctype html>
+<html lang="zh-Hans">
+<head>
+  <meta charset="utf-8">
+  <meta name="viewport" content="width=device-width, initial-scale=1">
+  <meta name="description" content="HKYHUGH 口袋算账工具箱：跨市场财报货币与单位换算、单店保本生死线、Reverse DCF 隐含增速与 CAGR 速算。">
+  <title>口袋算账工具箱 — HKYHUGH</title>
+  <link rel="stylesheet" href="../assets/css/main.css">
+  <link rel="stylesheet" href="../assets/css/desk-widgets.css">
+</head>
+<body class="tools-page">
+  <header class="site-header workbench-header tools-header">
+    <a class="brand" href="../index.html">
+      <span>HKYHUGH</span>
+      <small data-i18n="brandSubWorkbench">← 返回作品收藏夹</small>
+    </a>
+    <span class="series-header-tag" data-i18n="toolkitSeriesBadge">POCKET TOOLKIT · 口袋算账工具箱</span>
+    <div class="header-actions">
+      <a class="header-ext-link" href="mailto:hkyhugh@gmail.com">Email ↗</a>
+      <a class="header-ext-link" href="https://www.linkedin.com/in/hugh-hon" target="_blank" rel="noopener noreferrer">LinkedIn ↗</a>
+      <div class="language-control" role="group" aria-label="Language">
+        <button type="button" data-set-language="zh" class="is-active">中文</button>
+        <button type="button" data-set-language="en">EN</button>
+      </div>
+    </div>
+  </header>
+
+  <section class="tools-hero">
+    <div class="tools-hero-inner">
+      <div class="tools-hero-copy">
+        <p class="collection-eyebrow" data-i18n="toolsOverline">POCKET FINANCE TOOLKIT · READ THE NUMBER, THEN ASK WHY</p>
+        <h1 data-i18n="toolsTitle">口袋算账工具箱</h1>
+        <p data-i18n="toolsIntro">把读财报、看门店和做估值时最常心算的三件事，变成透明可复算的小工具。每个公式都摆在台面上，每个假设都可以由你改掉。</p>
+        <div class="tools-hero-meta"><span class="tools-meta-pill" data-i18n="toolsNoSignup">零登录 · 零上传 · 浏览器本地计算</span><span id="fx-updated-at"></span></div>
+      </div>
+      <aside class="tools-hero-panel" aria-labelledby="hero-fx-title">
+        <div class="tools-hero-panel-head">
+          <span>LIVE FX DESK</span>
+          <strong id="hero-fx-title" data-i18n="toolsFxBoardTitle">当前基准汇率速览</strong>
+        </div>
+        <div id="hero-fx-strip" class="tools-fx-strip"></div>
+        <p class="tools-hero-panel-note" data-i18n="toolsFxBoardNote">自动同步市场脉搏；修改下方汇率时此处实时联动。</p>
+      </aside>
+    </div>
+  </section>
+
+  <main class="tools-main">
+
+    <nav class="tools-jump-nav" aria-label="Pocket tools">
+      <a href="#converter" data-tool-nav="converter"><span>01</span><b data-i18n="toolConverterShort">跨市场财报货币 &amp; 单位秒换</b></a>
+      <a href="#breakeven" data-tool-nav="breakeven"><span>02</span><b data-i18n="toolBreakevenShort">单店回本生死线速算卡</b></a>
+      <a href="#reverse-dcf" data-tool-nav="reverse-dcf"><span>03</span><b data-i18n="toolReverseDcfShort">股价隐含增速反推 &amp; CAGR</b></a>
+    </nav>
+
+    <section id="converter" class="tool-section" aria-labelledby="converter-title">
+      <header class="tool-section-heading">
+        <span class="section-code">01 / FILING BRIDGE</span>
+        <h2 id="converter-title" data-i18n="converterTitle">跨市场财报货币 &amp; 单位秒换</h2>
+        <p data-i18n="converterIntro">先统一币种，再统一单位。所有汇率均表示「1 美元可兑换多少目标货币」，避免把乘除方向弄反。</p>
+      </header>
+      <div class="tool-workspace">
+        <form id="converter-form" class="tool-form">
+          <div class="panel-kicker" data-i18n="toolsPanelInputs">INPUTS · 参数设定</div>
+          <div class="tool-form-grid tool-form-grid--three">
+            <label><span data-i18n="filingAmount">财报原值</span><input id="convert-amount" type="number" value="13037.7" step="any" inputmode="decimal"></label>
+            <label><span data-i18n="sourceCurrency">原币种</span><select id="convert-currency"><option value="RMB">RMB</option><option value="HKD">HKD</option><option value="USD">USD</option><option value="JPY">JPY</option></select></label>
+            <label><span data-i18n="sourceUnit">财报单位</span><select id="convert-unit"><option value="raw" data-i18n="unitRaw">元 / 原始单位</option><option value="thousand" data-i18n="unitThousand">千元 / '000</option><option value="million" selected data-i18n="unitMillion">百万 / Million</option><option value="yi" data-i18n="unitYi">亿 / 億円</option><option value="billion" data-i18n="unitBillion">十亿 / Billion</option></select></label>
+          </div>
+          <details class="fx-editor">
+            <summary data-i18n="fxEdit">微调汇率（1 USD 兑）</summary>
+            <div class="fx-grid">
+              <label>USD<input id="fx-USD" type="number" value="1" readonly aria-readonly="true"></label>
+              <label>HKD<input id="fx-HKD" type="number" value="7.7785" min="0" step="any" inputmode="decimal"></label>
+              <label>RMB<input id="fx-RMB" type="number" value="7.245" min="0" step="any" inputmode="decimal"></label>
+              <label>JPY<input id="fx-JPY" type="number" value="152.4" min="0" step="any" inputmode="decimal"></label>
+            </div>
+          </details>
+          <div class="preset-row" role="group" aria-label="Conversion examples">
+            <button type="button" data-convert-preset="popmart" data-i18n="presetPopmart">泡泡玛特 FY24 营收</button>
+            <button type="button" data-convert-preset="rent" data-i18n="presetRent">港股附注租金支出</button>
+            <button type="button" data-convert-preset="japan" data-i18n="presetJapan">日股同行营收</button>
+          </div>
+          <p class="form-footnote" data-i18n="converterFootnote">示例：13,037.7 以「RMB · 百万」输入，代表人民币 13,037,700,000 元。</p>
+        </form>
+        <div class="tool-output" aria-live="polite">
+          <div class="panel-kicker panel-kicker--accent" data-i18n="toolsPanelOutput">LIVE OUTPUT · 实时测算</div>
+          <p id="converter-error" class="tool-error" role="alert" hidden></p>
+          <div id="converter-results" class="conversion-results"></div>
+        </div>
+      </div>
+    </section>
+
+    <section id="breakeven" class="tool-section" aria-labelledby="breakeven-title">
+      <header class="tool-section-heading">
+        <span class="section-code">02 / STORE SURVIVAL</span>
+        <h2 id="breakeven-title" data-i18n="breakevenTitle">单店回本生死线速算卡</h2>
+        <p data-i18n="breakevenIntro">客单价不是每单能赚的钱。先扣掉原材料，剩下的边际贡献才用来交租、发工资，最后才轮到自己。</p>
+      </header>
+      <div class="tool-workspace">
+        <form id="breakeven-form" class="tool-form">
+          <div class="panel-kicker" data-i18n="toolsPanelInputs">INPUTS · 参数设定</div>
+          <div class="tool-form-grid tool-form-grid--three">
+            <label><span data-i18n="monthlyRent">每月租金（HKD）</span><input id="store-rent" type="number" value="30000" min="0" step="100" inputmode="decimal"></label>
+            <label><span data-i18n="monthlyLabor">每月人工（HKD）</span><input id="store-labor" type="number" value="45000" min="0" step="100" inputmode="decimal"></label>
+            <label><span data-i18n="monthlyOther">其他每月固定开支（HKD）</span><input id="store-other" type="number" value="8000" min="0" step="100" inputmode="decimal"></label>
+            <label><span data-i18n="avgOrderValue">平均客单价（HKD）</span><input id="store-aov" type="number" value="120" min="0" step="1" inputmode="decimal"></label>
+            <label><span data-i18n="grossMarginPct">毛利率（%）</span><input id="store-margin" type="number" value="65" min="0" max="100" step="0.1" inputmode="decimal"></label>
+            <label><span data-i18n="operatingDays">每月营业天数</span><input id="store-days" type="number" value="30" min="1" max="31" step="1" inputmode="numeric"></label>
+            <label><span data-i18n="initialCapex">前期装修与设备投入（HKD）</span><input id="store-capex" type="number" value="300000" min="0" step="1000" inputmode="decimal"></label>
+          </div>
+          <label class="range-field" for="store-orders"><span data-i18n="simulatedDailyOrders">模拟每天卖出单量</span><output id="store-orders-output">50</output></label>
+          <input id="store-orders" type="range" min="0" max="200" step="1" value="50">
+        </form>
+        <div class="tool-output" aria-live="polite">
+          <div class="panel-kicker panel-kicker--accent" data-i18n="toolsPanelOutput">LIVE OUTPUT · 实时测算</div>
+          <p id="breakeven-error" class="tool-error" role="alert" hidden></p>
+          <div id="breakeven-results"></div>
+        </div>
+      </div>
+      <a class="shopkeeper-bridge" href="../index.html#collections"><span data-i18n="shopkeeperBridge">算完觉得开店很容易？去【系列 02：模拟开店人生】试试遇到奇葩顾客和网红退潮你能撑几个月</span><b>→</b></a>
+    </section>
+
+    <section id="reverse-dcf" class="tool-section" aria-labelledby="reverse-title">
+      <header class="tool-section-heading">
+        <span class="section-code">03 / EXPECTATIONS REVERSAL</span>
+        <h2 id="reverse-title" data-i18n="reverseTitle">股价隐含增速反推 &amp; CAGR</h2>
+        <p data-i18n="reverseIntro">不先问「它值多少钱」，而是反问「今天的估值倍数，已经要求未来利润跑多快」。模型以基期盈利 1 元、年末折现与永续现金流为统一起点。</p>
+      </header>
+      <div class="tool-workspace">
+        <form id="reverse-form" class="tool-form">
+          <div class="panel-kicker" data-i18n="toolsPanelInputs">INPUTS · 参数设定</div>
+          <div class="tool-form-grid tool-form-grid--three">
+            <label><span data-i18n="currentMultiple">当前盈利倍数（P/E，x）</span><input id="reverse-multiple" type="number" value="30" min="0" step="0.1" inputmode="decimal"></label>
+            <label><span data-i18n="discountRate">折现率（%）</span><input id="reverse-discount" type="number" value="10.5" step="0.1" inputmode="decimal"></label>
+            <label><span data-i18n="reverseTerminalGrowth">永续增长率（%）</span><input id="reverse-terminal" type="number" value="3" step="0.1" inputmode="decimal"></label>
+            <label><span data-i18n="highGrowthYears">前段增长年数（1–15）</span><input id="reverse-years" type="number" value="5" min="1" max="15" step="1" inputmode="numeric"></label>
+            <label><span data-i18n="fcfConversion">自由现金流 / 盈利（x）</span><input id="reverse-conversion" type="number" value="1" min="0" step="0.05" inputmode="decimal"></label>
+          </div>
+          <p class="form-footnote" data-i18n="reverseFootnote">这是教学用简化盈利—FCF 模型，不含净现金、股本变化或个别公司的会计调整，不等同于完整 DCF 目标价。</p>
+        </form>
+        <div class="tool-output" aria-live="polite">
+          <div class="panel-kicker panel-kicker--accent" data-i18n="toolsPanelOutput">LIVE OUTPUT · 实时测算</div>
+          <p id="reverse-error" class="tool-error" role="alert" hidden></p>
+          <div id="reverse-results"></div>
+        </div>
+      </div>
+
+      <div class="cagr-lab">
+        <div class="cagr-heading"><span class="section-code">CAGR / TWO-WAY CHECK</span><h3 data-i18n="cagrTitle">年复合增速正反速算</h3><p data-i18n="cagrIntro">左边由起点与终点反推 CAGR，右边用同一个起点和指定增速向前投影；两者共用年数，方便交叉检查。</p></div>
+        <form id="cagr-form" class="tool-form-grid tool-form-grid--four">
+          <label><span data-i18n="startValue">起点值</span><input id="cagr-start" type="number" value="100" min="0" step="any" inputmode="decimal"></label>
+          <label><span data-i18n="endValue">终点值</span><input id="cagr-end" type="number" value="250" min="0" step="any" inputmode="decimal"></label>
+          <label><span data-i18n="cagrYears">年数</span><input id="cagr-years" type="number" value="5" min="0" step="1" inputmode="numeric"></label>
+          <label><span data-i18n="projectionCagr">投影 CAGR（%）</span><input id="cagr-rate" type="number" value="20" step="0.1" inputmode="decimal"></label>
+        </form>
+        <p id="cagr-error" class="tool-error" role="alert" hidden></p>
+        <div id="cagr-results" aria-live="polite"></div>
+      </div>
+    </section>
+  </main>
+
+  <footer class="tools-footer"><p data-i18n="disclaimer">免责声明：本项目仅用于个人学术研究与数字作品展示，不构成任何投资建议或目标价承诺。</p><div class="tools-footer-links"><a href="mailto:hkyhugh@gmail.com">hkyhugh@gmail.com ↗</a><a href="../index.html" data-i18n="backToCollection">返回 HKYHUGH 作品收藏夹 ↑</a></div></footer>
+  <script type="module" src="../assets/js/ui/tools-page.js"></script>
+</body>
+</html>

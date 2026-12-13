@@ -11,44 +11,306 @@ const clone = (value) => JSON.parse(JSON.stringify(value));
 const last = (array) => Array.isArray(array) ? array.at(-1) : null;
 const finite = (value) => typeof value === "number" && Number.isFinite(value);
 const number = (value, digits = 1) => finite(value) ? value.toLocaleString(currentLanguage() === "zh" ? "zh-CN" : "en-US", { minimumFractionDigits: digits, maximumFractionDigits: digits }) : "—";
+const signedNumber = (value, digits = 0) => finite(value) ? `${value >= 0 ? "+" : ""}${number(value, digits)}` : "—";
 const signedPercent = (value, digits = 1) => finite(value) ? `${value >= 0 ? "+" : ""}${number(value, digits)}%` : "—";
 const percent = (value, digits = 1) => finite(value) ? `${number(value, digits)}%` : "—";
 const latestIndex = () => state.data.meta.fiscalYears.length - 1;
 
 const fieldLabels = {
-  revenueTotal: ["总收入", "Total revenue"], revenueMainland: ["中国内地收入", "Mainland China revenue"], revenueOverseasAndHKMT: ["港澳台及海外收入", "HK, Macao, Taiwan & overseas revenue"],
-  costOfSales: ["销售成本", "Cost of sales"], grossProfit: ["毛利", "Gross profit"], grossMarginPct: ["整体毛利率", "Gross margin"], grossMarginMainlandPct: ["内地毛利率", "Mainland gross margin"], grossMarginOverseasPct: ["港澳台及海外毛利率", "HKMT & overseas gross margin"],
-  sellingAndDistributionExp: ["销售及分销开支", "Selling & distribution expenses"], adminExp: ["行政开支", "Administrative expenses"], operatingProfitEBIT: ["经营利润 / EBIT", "Operating profit / EBIT"], operatingMarginPct: ["经营利润率", "Operating margin"],
-  netProfitIFRS: ["IFRS 净利润", "IFRS net profit"], netProfitNonIFRS: ["Non-IFRS 经调整净利润", "Non-IFRS adjusted net profit"], shareBasedCompensation: ["股份支付薪酬", "Share-based compensation"],
-  depreciationPPE: ["物业厂房设备折旧", "Depreciation of PP&E"], depreciationROUAssets_IFRS16: ["使用权资产折旧（IFRS 16）", "ROU depreciation (IFRS 16)"], amortizationIntangibles: ["无形资产摊销", "Intangible amortization"],
-  cashAndEquivalents: ["现金及现金等价物", "Cash & cash equivalents"], termDepositsAndShortTermInvestments: ["定期存款及短期投资", "Term deposits & short-term investments"], tradeReceivables: ["贸易应收款项", "Trade receivables"],
-  inventoryGross: ["存货原值", "Gross inventory"], inventoryProvision: ["存货跌价准备", "Inventory provision"], inventoryNet: ["存货净值", "Net inventory"], rightOfUseAssets_IFRS16: ["使用权资产", "Right-of-use assets"], intangibleAssets: ["无形资产", "Intangible assets"],
-  tradePayables: ["贸易应付款项", "Trade payables"], contractLiabilities: ["合同负债", "Contract liabilities"], bankBorrowingsTotal: ["银行借款总额", "Total bank borrowings"], leaseLiabilitiesTotal_IFRS16: ["租赁负债总额", "Total lease liabilities"], totalEquity: ["总权益", "Total equity"],
-  operatingCashFlow_IFRS: ["经营现金流（IFRS）", "Operating cash flow (IFRS)"], capexPPE: ["物业厂房设备资本开支", "PP&E capital expenditure"], capexIntangibles: ["无形资产资本开支", "Intangible capital expenditure"],
-  leasePrincipalAndInterestPaid_IFRS16: ["租赁本金及利息付款", "Lease principal & interest paid"], leaseAdjustedOCF: ["租赁还原后经营现金流", "Lease-adjusted OCF"], freeCashFlow_LeaseAdjusted: ["租赁还原后自由现金流", "Lease-adjusted free cash flow"], dividendsPaid: ["已付股利", "Dividends paid"], shareBuybacks: ["股份回购", "Share buybacks"],
-  registeredMembersMillion: ["注册会员（百万）", "Registered members (million)"], memberRepeatPurchaseRatePct: ["会员复购率", "Member repeat purchase rate"], proprietaryAndExclusiveIPRevenuePct: ["自主及独家 IP 收入占比", "Proprietary & exclusive IP revenue share"],
-  top1IPRevenuePct: ["Top 1 IP 收入占比", "Top 1 IP revenue share"], top5IPsRevenuePct: ["Top 5 IP 收入占比", "Top 5 IP revenue share"], mainlandRetailStores: ["中国内地零售门店", "Mainland China retail stores"], overseasRetailStores: ["港澳台及海外零售门店", "HKMT & overseas retail stores"],
-  inventoryGrowthPct: ["存货增速", "Inventory growth"], revenueGrowthPct: ["收入增速", "Revenue growth"], dioDays: ["存货周转天数", "Days inventory outstanding"], provisionRatePct: ["存货拨备率", "Inventory provision rate"],
-  nonIfrsGapPct: ["Non-IFRS 差异率", "Non-IFRS profit gap"], sbcToNetIfsPct: ["SBC / IFRS 净利润", "SBC / IFRS net profit"], receivablesGrowthPct: ["应收款增速", "Receivables growth"], overseasRevenueGrowthPct: ["海外收入增速", "Overseas revenue growth"], dsoDays: ["应收款周转天数", "Days sales outstanding"], leaseLiabilitiesToEbitX: ["租赁负债 / EBIT", "Lease liabilities / EBIT"],
-  incomeStatement: ["综合损益表出处", "Income statement citations"], balanceSheetAndNotes: ["资产负债表及附注出处", "Balance sheet & footnote citations"], cashFlowAndLeaseOutflow: ["现金流与租赁付款出处", "Cash flow & lease payment citations"], operationalKPIs: ["核心经营指标出处", "Operating KPI citations"]
-};
-const label = (key) => fieldLabels[key]?.[currentLanguage() === "zh" ? 0 : 1] || key;
-const statementFields = {
-  incomeStatement: ["revenueTotal", "revenueMainland", "revenueOverseasAndHKMT", "costOfSales", "grossProfit", "grossMarginPct", "grossMarginMainlandPct", "grossMarginOverseasPct", "sellingAndDistributionExp", "adminExp", "operatingProfitEBIT", "operatingMarginPct", "netProfitIFRS", "netProfitNonIFRS", "shareBasedCompensation", "depreciationPPE", "depreciationROUAssets_IFRS16", "amortizationIntangibles"],
-  balanceSheet: ["cashAndEquivalents", "termDepositsAndShortTermInvestments", "tradeReceivables", "inventoryGross", "inventoryProvision", "inventoryNet", "rightOfUseAssets_IFRS16", "intangibleAssets", "tradePayables", "contractLiabilities", "bankBorrowingsTotal", "leaseLiabilitiesTotal_IFRS16", "totalEquity"],
-  cashFlow: ["operatingCashFlow_IFRS", "capexPPE", "capexIntangibles", "leasePrincipalAndInterestPaid_IFRS16", "leaseAdjustedOCF", "freeCashFlow_LeaseAdjusted", "dividendsPaid", "shareBuybacks"],
-  operationalKPIs: ["registeredMembersMillion", "memberRepeatPurchaseRatePct", "proprietaryAndExclusiveIPRevenuePct", "top1IPRevenuePct", "top5IPsRevenuePct", "mainlandRetailStores", "overseasRetailStores"]
+  // 通用 / 消费零售 (IFRS)
+  revenueTotal: ["总收入", "Total revenue"],
+  revenueMainland: ["中国内地收入", "Mainland China revenue"],
+  revenueOverseasAndHKMT: ["港澳台及海外收入", "HK, Macao, Taiwan & overseas revenue"],
+  costOfSales: ["销售成本", "Cost of sales"],
+  grossProfit: ["毛利", "Gross profit"],
+  grossMarginPct: ["整体毛利率", "Gross margin"],
+  grossMarginMainlandPct: ["内地毛利率", "Mainland gross margin"],
+  grossMarginOverseasPct: ["港澳台及海外毛利率", "HKMT & overseas gross margin"],
+  sellingAndDistributionExp: ["销售及分销开支", "Selling & distribution expenses"],
+  adminExp: ["行政开支", "Administrative expenses"],
+  operatingProfitEBIT: ["经营利润 / EBIT", "Operating profit / EBIT"],
+  operatingMarginPct: ["经营利润率", "Operating margin"],
+  netProfitIFRS: ["IFRS 净利润", "IFRS net profit"],
+  netProfitNonIFRS: ["Non-IFRS 经调整净利润", "Non-IFRS adjusted net profit"],
+  shareBasedCompensation: ["股份支付薪酬 (SBC)", "Share-based compensation (SBC)"],
+  depreciationPPE: ["物业厂房设备折旧", "Depreciation of PP&E"],
+  depreciationROUAssets_IFRS16: ["使用权资产折旧（IFRS 16）", "ROU depreciation (IFRS 16)"],
+  amortizationIntangibles: ["无形资产摊销", "Intangible amortization"],
+
+  // 科技硬件与软件服务 (US GAAP / Apple)
+  revenueProducts: ["硬件产品收入 (Products)", "Products revenue"],
+  revenueServices: ["软件与服务收入 (Services)", "Services revenue"],
+  revenueGreaterChina: ["大中华区收入", "Greater China revenue"],
+  productsCostOfSales: ["硬件产品销售成本", "Products cost of sales"],
+  servicesCostOfSales: ["服务业务销售成本", "Services cost of sales"],
+  productsGrossProfit: ["硬件产品毛利", "Products gross profit"],
+  servicesGrossProfit: ["服务业务毛利", "Services gross profit"],
+  grossMarginProductsPct: ["硬件产品毛利率", "Products gross margin"],
+  grossMarginServicesPct: ["服务业务毛利率", "Services gross margin"],
+  servicesGrossMarginPct: ["服务业务毛利率", "Services gross margin"],
+  researchAndDevelopmentExp: ["研发开支 (R&D)", "Research & development (R&D)"],
+  sgaExp: ["销售、一般及行政开支 (SG&A)", "Selling, general & administrative (SG&A)"],
+  depreciationAndAmortization: ["折旧与摊销总额 (D&A)", "Depreciation & amortization (D&A)"],
+  currentMarketableSecurities: ["流动有价证券", "Current marketable securities"],
+  noncurrentMarketableSecurities: ["非流动有价证券", "Non-current marketable securities"],
+  vendorNonTradeReceivables: ["供应商非贸易应收款", "Vendor non-trade receivables"],
+  deferredRevenue: ["递延收入", "Deferred revenue"],
+  commercialPaper: ["商业票据", "Commercial paper"],
+  currentTermDebt: ["一年内到期定期债务", "Current term debt"],
+  noncurrentTermDebt: ["非流动定期债务", "Non-current term debt"],
+  operatingLeaseLiabilitiesCurrent: ["流动经营租赁负债", "Current operating lease liabilities"],
+  operatingLeaseLiabilitiesNoncurrent: ["非流动经营租赁负债", "Non-current operating lease liabilities"],
+  freeCashFlow: ["自由现金流 (FCF)", "Free cash flow (FCF)"],
+  servicesRevenueSharePct: ["Services 收入占比", "Services revenue share"],
+  servicesGrossProfitSharePct: ["Services 毛利占比", "Services gross-profit share"],
+  greaterChinaRevenueSharePct: ["大中华区收入占比", "Greater China revenue share"],
+  dilutedSharesMillion: ["加权平均摊薄股数（百万股）", "Weighted-avg diluted shares (M)"],
+  cashConversionCycleDays: ["现金转换周期 (CCC)", "Cash conversion cycle (CCC)"],
+  roePct: ["平均股东权益回报率 (ROE)", "Return on average equity (ROE)"],
+  averageInventory: ["平均存货", "Average inventory"],
+  averageTradeReceivables: ["平均贸易应收账款", "Average trade receivables"],
+  averageTradePayables: ["平均应付账款", "Average trade payables"],
+  dpoDays: ["应付账款周转天数 (DPO)", "Days payable outstanding (DPO)"],
+  sbcToNetIncomePct: ["SBC / 净利润", "SBC / Net income"],
+  sbcToBuybacksPct: ["SBC / 回购现金支出", "SBC / Share buybacks"],
+
+  // 资产负债表与现金流公共科目
+  cashAndEquivalents: ["现金及现金等价物", "Cash & cash equivalents"],
+  termDepositsAndShortTermInvestments: ["定期存款及有价证券投资", "Term deposits & marketable securities"],
+  tradeReceivables: ["贸易应收款项净额", "Trade receivables, net"],
+  inventoryGross: ["存货原值", "Gross inventory"],
+  inventoryProvision: ["存货跌价准备", "Inventory provision"],
+  inventoryNet: ["存货净值", "Net inventory"],
+  rightOfUseAssets_IFRS16: ["使用权资产", "Right-of-use assets"],
+  intangibleAssets: ["无形资产", "Intangible assets"],
+  tradePayables: ["贸易应付款项", "Trade payables"],
+  contractLiabilities: ["合同负债", "Contract liabilities"],
+  bankBorrowingsTotal: ["有息借款 / 债务总额", "Total debt & borrowings"],
+  leaseLiabilitiesTotal_IFRS16: ["租赁负债总额", "Total lease liabilities"],
+  totalEquity: ["股东权益总额", "Total shareholders' equity"],
+  operatingCashFlow_IFRS: ["经营现金流（IFRS）", "Operating cash flow (IFRS)"],
+  capexPPE: ["物业厂房设备资本开支 (CapEx)", "PP&E capital expenditure (CapEx)"],
+  capexIntangibles: ["无形资产资本开支", "Intangible capital expenditure"],
+  leasePrincipalAndInterestPaid_IFRS16: ["租赁本金及利息付款", "Lease principal & interest paid"],
+  leaseAdjustedOCF: ["租赁还原后经营现金流", "Lease-adjusted OCF"],
+  freeCashFlow_LeaseAdjusted: ["租赁还原后自由现金流", "Lease-adjusted free cash flow"],
+  dividendsPaid: ["已付股息", "Dividends paid"],
+  shareBuybacks: ["股份回购支出", "Share buybacks"],
+
+  // 消费零售 KPI 与排雷明细
+  registeredMembersMillion: ["注册会员（百万）", "Registered members (million)"],
+  memberRepeatPurchaseRatePct: ["会员复购率", "Member repeat purchase rate"],
+  proprietaryAndExclusiveIPRevenuePct: ["自主及独家 IP 收入占比", "Proprietary & exclusive IP revenue share"],
+  top1IPRevenuePct: ["Top 1 IP 收入占比", "Top 1 IP revenue share"],
+  top5IPsRevenuePct: ["Top 5 IP 收入占比", "Top 5 IP revenue share"],
+  mainlandRetailStores: ["中国内地零售门店", "Mainland China retail stores"],
+  overseasRetailStores: ["港澳台及海外零售门店", "HKMT & overseas retail stores"],
+  inventoryGrowthPct: ["存货增速", "Inventory growth"],
+  revenueGrowthPct: ["收入增速", "Revenue growth"],
+  dioDays: ["存货周转天数 (DIO)", "Days inventory outstanding (DIO)"],
+  provisionRatePct: ["存货拨备率", "Inventory provision rate"],
+  nonIfrsGapPct: ["Non-IFRS 差异率", "Non-IFRS profit gap"],
+  sbcToNetIfsPct: ["SBC / IFRS 净利润", "SBC / IFRS net profit"],
+  receivablesGrowthPct: ["应收款增速", "Receivables growth"],
+  overseasRevenueGrowthPct: ["海外收入增速", "Overseas revenue growth"],
+  dsoDays: ["应收款周转天数 (DSO)", "Days sales outstanding (DSO)"],
+  leaseLiabilitiesToEbitX: ["租赁负债 / EBIT", "Lease liabilities / EBIT"],
+
+  // 银行业 / 金融机构专有标准科目 (Commercial Banking / FIG)
+  netInterestIncome: ["净利息收入 (NII)", "Net interest income (NII)"],
+  nonInterestIncome: ["非利息净收入", "Non-interest income"],
+  feeAndCommissionIncome: ["手续费及佣金净收入", "Net fee & commission income"],
+  tradingAndInvestmentIncome: ["交易及投资净收益", "Trading & investment income"],
+  operatingExpensesTotal: ["业务及管理费 / 营业支出", "Total operating expenses"],
+  preProvisionOperatingProfit: ["拨备前营业利润 (PPOP)", "Pre-provision operating profit (PPOP)"],
+  creditImpairmentLosses: ["信用减值损失 / 贷款拨备 (ECL)", "Credit impairment charges (ECL)"],
+  profitBeforeTax: ["除税前利润", "Profit before tax"],
+  attributableOrdinaryProfit: ["归属普通股股东净利润", "Profit attributable to ordinary shareholders"],
+  netInterestMarginPct: ["净息差 (NIM)", "Net interest margin (NIM)"],
+  nonInterestIncomeSharePct: ["非息收入占比", "Non-interest income share"],
+  feeIncomeSharePct: ["手续费及佣金收入占比", "Fee & commission income share"],
+  costToIncomeRatioPct: ["成本收入比 (CIR)", "Cost-to-income ratio (CIR)"],
+  creditCostBps: ["信用成本（基点）", "Credit cost (bps)"],
+  loansAndAdvancesGross: ["客户贷款及垫款总额", "Gross loans & advances to customers"],
+  loanLossAllowance: ["贷款减值准备余额", "Loan-loss allowance"],
+  loansAndAdvancesNet: ["客户贷款及垫款净额", "Net loans & advances to customers"],
+  investmentSecuritiesTotal: ["金融投资证券总额", "Financial investment securities"],
+  interbankAssets: ["存放央行及同业款项", "Cash & balances at central banks / banks"],
+  totalAssets: ["资产总额", "Total assets"],
+  customerDeposits: ["客户存款总额", "Customer deposits"],
+  casaDepositRatioPct: ["活期存款占比 (CASA)", "CASA deposit ratio"],
+  totalLiabilities: ["负债总额", "Total liabilities"],
+  ordinaryShareholdersEquity: ["归属普通股股东权益", "Ordinary shareholders' equity"],
+  tangibleCommonEquity: ["有形普通股权益 (TCE)", "Tangible common equity (TCE)"],
+  riskWeightedAssets: ["风险加权资产 (RWA)", "Risk-weighted assets (RWA)"],
+  nplBalance: ["不良贷款余额", "Non-performing loans (NPL)"],
+  nplRatioPct: ["不良贷款率 (NPL Ratio)", "Non-performing loan (NPL) ratio"],
+  provisionCoverageRatioPct: ["不良贷款拨备覆盖率", "NPL provision coverage ratio"],
+  allowanceToLoansPct: ["拨贷比", "Loan-loss allowance / gross loans"],
+  cet1RatioPct: ["核心一级资本充足率 (CET1)", "CET1 capital ratio"],
+  tier1CapitalRatioPct: ["一级资本充足率", "Tier 1 capital ratio"],
+  totalCapitalAdequacyRatioPct: ["总资本充足率 (CAR)", "Total capital adequacy ratio"],
+  loanToDepositRatioPct: ["贷存比 (LDR)", "Loan-to-deposit ratio (LDR)"],
+  rotePct: ["平均有形普通股回报率 (ROTE)", "Return on tangible equity (ROTE)"],
+  roaPct: ["平均总资产收益率 (ROA)", "Return on average assets (ROA)"],
+  bvps: ["每股净资产 (BVPS)", "Book value per share (BVPS)"],
+  tbvps: ["每股有形净资产 (TBVPS)", "Tangible book value per share (TBVPS)"],
+  dps: ["每股派息 (DPS)", "Dividend per share (DPS)"],
+  payoutRatioPct: ["普通股分红派息率", "Dividend payout ratio"],
+
+  // 出处折叠面板标题
+  incomeStatement: ["损益表出处", "Income statement citations"],
+  balanceSheetAndNotes: ["资产负债表及附注出处", "Balance sheet & footnote citations"],
+  cashFlowAndLeaseOutflow: ["现金流与资本项出处", "Cash flow & capital citations"],
+  operationalKPIs: ["核心经营与监管指标出处", "Operating & regulatory KPI citations"],
+  statementConvention: ["报表口径与符号约定", "Statement conventions & basis"],
+  riskDetails: ["风险明细与兼容字段说明", "Risk details & compatibility notes"]
 };
 
-const state = { data: null, allCompanies: [], companies: [], assumptions: null, statement: "incomeStatement", chartMetric: "revenue", forensicFilter: "all", dcfResult: null };
+const canonicalStatementOrder = {
+  incomeStatement: [
+    "revenueTotal", "netInterestIncome", "nonInterestIncome", "feeAndCommissionIncome", "tradingAndInvestmentIncome",
+    "revenueMainland", "revenueOverseasAndHKMT", "revenueProducts", "revenueServices", "revenueGreaterChina",
+    "productsCostOfSales", "servicesCostOfSales", "costOfSales",
+    "productsGrossProfit", "servicesGrossProfit", "grossProfit",
+    "grossMarginPct", "grossMarginMainlandPct", "grossMarginOverseasPct", "grossMarginProductsPct", "grossMarginServicesPct",
+    "netInterestMarginPct", "costToIncomeRatioPct",
+    "researchAndDevelopmentExp", "sellingAndDistributionExp", "adminExp", "sgaExp", "operatingExpensesTotal",
+    "preProvisionOperatingProfit", "creditImpairmentLosses", "operatingProfitEBIT", "operatingMarginPct", "profitBeforeTax",
+    "netProfitIFRS", "attributableOrdinaryProfit", "netProfitNonIFRS",
+    "shareBasedCompensation", "depreciationAndAmortization", "depreciationPPE", "depreciationROUAssets_IFRS16", "amortizationIntangibles"
+  ],
+  balanceSheet: [
+    "cashAndEquivalents", "interbankAssets", "currentMarketableSecurities", "noncurrentMarketableSecurities", "termDepositsAndShortTermInvestments",
+    "investmentSecuritiesTotal", "loansAndAdvancesGross", "loanLossAllowance", "loansAndAdvancesNet",
+    "tradeReceivables", "vendorNonTradeReceivables", "inventoryGross", "inventoryProvision", "inventoryNet",
+    "rightOfUseAssets_IFRS16", "intangibleAssets", "totalAssets",
+    "customerDeposits", "tradePayables", "contractLiabilities", "deferredRevenue",
+    "commercialPaper", "currentTermDebt", "noncurrentTermDebt", "bankBorrowingsTotal",
+    "operatingLeaseLiabilitiesCurrent", "operatingLeaseLiabilitiesNoncurrent", "leaseLiabilitiesTotal_IFRS16", "totalLiabilities",
+    "ordinaryShareholdersEquity", "tangibleCommonEquity", "totalEquity", "riskWeightedAssets"
+  ],
+  cashFlow: [
+    "operatingCashFlow_IFRS", "capexPPE", "capexIntangibles", "freeCashFlow",
+    "leasePrincipalAndInterestPaid_IFRS16", "leaseAdjustedOCF", "freeCashFlow_LeaseAdjusted",
+    "dividendsPaid", "shareBuybacks"
+  ],
+  operationalKPIs: [
+    "registeredMembersMillion", "memberRepeatPurchaseRatePct", "proprietaryAndExclusiveIPRevenuePct", "top1IPRevenuePct", "top5IPsRevenuePct", "mainlandRetailStores", "overseasRetailStores",
+    "servicesRevenueSharePct", "servicesGrossProfitSharePct", "greaterChinaRevenueSharePct", "cashConversionCycleDays",
+    "netInterestMarginPct", "nonInterestIncomeSharePct", "feeIncomeSharePct", "costToIncomeRatioPct",
+    "nplRatioPct", "provisionCoverageRatioPct", "allowanceToLoansPct", "creditCostBps",
+    "cet1RatioPct", "tier1CapitalRatioPct", "totalCapitalAdequacyRatioPct", "loanToDepositRatioPct", "casaDepositRatioPct",
+    "rotePct", "roePct", "roaPct", "bvps", "tbvps", "dps", "payoutRatioPct", "dilutedSharesMillion"
+  ]
+};
+
+const defaultAuditTrails = {
+  "9992.HK": {
+    reportPath: "../research/raw-notes/popmart_psychology_and_audit_report.md",
+    jsonPath: "../data/companies/9992.HK.json",
+    validatorPath: "../research/scripts/validate_9992.py"
+  },
+  "AAPL.US": {
+    reportPath: "../research/raw-notes/apple_ecosystem_and_audit_report.md",
+    jsonPath: "../data/companies/AAPL.US.json",
+    validatorPath: "../research/scripts/validate_aapl.py"
+  },
+  "0005.HK": {
+    reportPath: "../research/raw-notes/hsbc_banking_and_audit_report.md",
+    jsonPath: "../data/companies/0005.HK.json",
+    validatorPath: "../research/scripts/validate_hsbc.py"
+  },
+  "6862.HK": {
+    reportPath: "../research/raw-notes/haidilao_dining_and_audit_report.md",
+    jsonPath: "../data/companies/6862.HK.json",
+    validatorPath: "../research/scripts/validate_haidilao.py"
+  }
+};
+
+const state = { data: null, activeCompanyMeta: null, allCompanies: [], companies: [], assumptions: null, statement: "incomeStatement", chartMetric: "revenue", forensicFilter: "all", dcfResult: null };
+
+const accountingStd = () => state.data?.meta?.accountingStandard || "IFRS";
+const tradingCurrency = () => state.data?.meta?.tradingCurrency || "HKD";
+const isBankModel = () => state.assumptions?.valuationModel === "residual_income" || state.data?.dcfAssumptionsBase?.valuationModel === "residual_income";
+
+function currencyPrefix(code = tradingCurrency()) {
+  const map = { HKD: "HK$", USD: "US$", RMB: "RMB ", CNY: "RMB ", EUR: "€", GBP: "£", JPY: "¥" };
+  return map[code] || `${code} `;
+}
+
+function formatSharePrice(value, digits = 2, compact = false) {
+  if (!finite(value)) return "—";
+  const prefix = currencyPrefix();
+  const formatted = number(value, digits);
+  if (compact && !prefix.endsWith(" ")) return `${prefix}${formatted}`;
+  return prefix.endsWith(" ") ? `${prefix}${formatted}` : `${prefix} ${formatted}`;
+}
+
+function reportingUnitShort() {
+  const unit = state.data?.meta?.unit || "";
+  const map = {
+    RMB_Million: "RMB mn",
+    USD_Million: "USD mn",
+    HKD_Million: "HKD mn",
+    RMB_Billion: "RMB bn",
+    USD_Billion: "USD bn",
+    HKD_Billion: "HKD bn"
+  };
+  if (map[unit]) return map[unit];
+  return `${state.data?.meta?.reportingCurrency || "RMB"} mn`;
+}
+
+function tradingCurrencyWord() {
+  const code = tradingCurrency();
+  const zhMap = { HKD: "港元", USD: "美元", RMB: "人民币", CNY: "人民币" };
+  return currentLanguage() === "zh" ? (zhMap[code] || code) : code;
+}
+
+function label(key) {
+  const custom = state.data?.historicalFinancials?.customFieldLabels?.[key];
+  if (custom) return localize(custom);
+  const std = accountingStd();
+  if (key === "netProfitIFRS" && std !== "IFRS") {
+    return currentLanguage() === "zh" ? `${std} 净利润` : `${std} net income`;
+  }
+  if (key === "operatingCashFlow_IFRS" && std !== "IFRS") {
+    return currentLanguage() === "zh" ? `经营现金流（${std}）` : `Operating cash flow (${std})`;
+  }
+  return fieldLabels[key]?.[currentLanguage() === "zh" ? 0 : 1] || key;
+}
+
+function resolveStatementFields(sectionName) {
+  const historical = state.data?.historicalFinancials || {};
+  const sectionObj = historical[sectionName] || {};
+  const customOrder = historical.statementOrder?.[sectionName];
+  if (Array.isArray(customOrder) && customOrder.length) {
+    return customOrder.filter((key) => Array.isArray(sectionObj[key]));
+  }
+  const availableKeys = Object.keys(sectionObj).filter((key) => Array.isArray(sectionObj[key]));
+  const canonical = (canonicalStatementOrder[sectionName] || []).filter((key) => availableKeys.includes(key));
+  const extras = availableKeys.filter((key) => !canonical.includes(key));
+  return [...canonical, ...extras];
+}
 
 function formatCell(key, value) {
   if (!finite(value)) return "—";
-  if (/Pct$/.test(key)) return percent(value);
+  if (key === "netInterestMarginPct" || key === "nplRatioPct" || key === "roaPct" || key === "allowanceToLoansPct") {
+    return percent(value, 2);
+  }
+  if (/Pct$/.test(key)) return percent(value, 1);
+  if (/Bps$/i.test(key)) {
+    const digits = Math.abs(value - Math.round(value)) > 0.01 ? 1 : 0;
+    return `${number(value, digits)} bps`;
+  }
   if (/Days$/.test(key)) return `${number(value, 1)} ${currentLanguage() === "zh" ? "天" : "days"}`;
-  if (key === "registeredMembersMillion") return number(value, 1);
-  if (/Stores$/.test(key)) return number(value, 0);
-  if (/ToEbitX$/.test(key)) return `${number(value, 2)}x`;
+  if (/Stores$|Count$/.test(key)) return number(value, 0);
+  if (/TurnoverRateX$/.test(key)) return `${number(value, 1)}x`;
+  if (/ToEbitX$|RatioX$|MultipleX$|RateX$/.test(key)) return `${number(value, 2)}x`;
+  if (/^(bvps|tbvps|dps|eps)$/i.test(key) || /PerShare[A-Za-z]*$/i.test(key)) {
+    const digits = Math.abs(value * 100 - Math.round(value * 100)) > 0.01 ? 3 : 2;
+    return number(value, digits);
+  }
   return number(value, 1);
 }
 
@@ -66,58 +328,165 @@ function renderCompanyOptions() {
   }
 }
 
+function buildOverviewKpis() {
+  const { data } = state;
+  const years = data.meta.fiscalYears;
+  const index = latestIndex();
+  const std = accountingStd();
+  const income = data.historicalFinancials.incomeStatement || {};
+  const cash = data.historicalFinancials.cashFlow || {};
+  const kpiData = data.historicalFinancials.operationalKPIs || {};
+
+  if (Array.isArray(data.meta.overviewKpis) && data.meta.overviewKpis.length) {
+    return data.meta.overviewKpis.map((item) => ({
+      name: localize(item.label),
+      value: item.displayValue ? localize(item.displayValue) : String(item.value ?? "—"),
+      note: localize(item.note)
+    }));
+  }
+
+  const revenue = income.revenueTotal?.[index];
+  const previousRevenue = income.revenueTotal?.[index - 1];
+  const yoy = finite(revenue) && finite(previousRevenue) && previousRevenue !== 0 ? (revenue / previousRevenue - 1) * 100 : null;
+  const netProfit = income.netProfitIFRS?.[index];
+
+  // Card 2: Gross Margin (消费/科技) 或 净息差 NIM (银行) 或 经营利润率
+  let marginCard;
+  if (Array.isArray(income.grossMarginPct) && finite(income.grossMarginPct[index])) {
+    marginCard = {
+      name: label("grossMarginPct"),
+      value: percent(income.grossMarginPct[index]),
+      note: `${years[index]} (${years[0]}: ${percent(income.grossMarginPct[0])})`
+    };
+  } else {
+    const nimSeries = income.netInterestMarginPct || kpiData.netInterestMarginPct;
+    if (Array.isArray(nimSeries) && finite(nimSeries[index])) {
+      marginCard = {
+        name: label("netInterestMarginPct"),
+        value: percent(nimSeries[index], 2),
+        note: `${years[index]} (${years[0]}: ${percent(nimSeries[0], 2)})`
+      };
+    } else {
+      marginCard = {
+        name: label("operatingMarginPct"),
+        value: percent(income.operatingMarginPct?.[index]),
+        note: `${years[index]}`
+      };
+    }
+  }
+
+  // Card 4: 租赁还原 OCF (泡泡玛特) / FCF (Apple) / CET1 & ROE (银行) / 常规 OCF
+  let fourthCard;
+  if (isBankModel() && Array.isArray(kpiData.cet1RatioPct) && finite(kpiData.cet1RatioPct[index])) {
+    const roeVal = kpiData.rotePct?.[index] ?? kpiData.roePct?.[index];
+    fourthCard = {
+      name: label("cet1RatioPct"),
+      value: percent(kpiData.cet1RatioPct[index], 1),
+      note: finite(roeVal) ? `${years[index]} · ROE ${percent(roeVal, 1)}` : years[index]
+    };
+  } else if (finite(cash.leaseAdjustedOCF?.[index])) {
+    const leaseOcf = cash.leaseAdjustedOCF[index];
+    const conv = finite(netProfit) && netProfit > 0 ? `${number(leaseOcf / netProfit, 2)}x OCF/NI` : years[index];
+    fourthCard = { name: t("operatingCashFlow"), value: number(leaseOcf), note: `${years[index]} · ${conv}` };
+  } else if (finite(cash.freeCashFlow?.[index])) {
+    const fcf = cash.freeCashFlow[index];
+    const conv = finite(netProfit) && netProfit > 0 ? `${number(fcf / netProfit, 2)}x FCF/NI` : years[index];
+    fourthCard = { name: t("freeCashFlowKpi"), value: number(fcf), note: `${years[index]} · ${conv}` };
+  } else {
+    const ocf = cash.operatingCashFlow_IFRS?.[index];
+    const conv = finite(ocf) && finite(netProfit) && netProfit > 0 ? `${number(ocf / netProfit, 2)}x OCF/NI` : years[index];
+    fourthCard = { name: t("operatingCashFlowPlain"), value: number(ocf), note: `${years[index]} · ${conv}` };
+  }
+
+  return [
+    { name: label("revenueTotal"), value: number(revenue), note: `${years[index]} · ${t("yoy")} ${signedPercent(yoy)}` },
+    marginCard,
+    { name: label("netProfitIFRS"), value: number(netProfit), note: `${years[index]} · ${std}` },
+    fourthCard
+  ];
+}
+
 function renderOverview() {
   const { data } = state;
   const years = data.meta.fiscalYears;
   const index = latestIndex();
   const income = data.historicalFinancials.incomeStatement;
-  const cash = data.historicalFinancials.cashFlow;
+  const std = accountingStd();
+  const marketPrefix = state.activeCompanyMeta?.market ? `${state.activeCompanyMeta.market} · ` : "";
+  const unitText = localize(data.meta.unitLabel) || data.meta.unit;
+
   $("#company-name").textContent = `${localize(data.meta.name)} · ${data.meta.ticker}`;
   $("#company-tagline").textContent = localize(data.meta.tagline);
   $("#nav-company-ticker").textContent = data.meta.ticker;
-  $("#nav-company-market").textContent = `${data.meta.accountingStandard || "IFRS"} / ${data.meta.tradingCurrency || "HKD"}`;
-  $("#badge-standard").textContent = data.meta.accountingStandard || "IFRS";
+  $("#nav-company-market").textContent = `${marketPrefix}${std} / ${tradingCurrency()}`;
+  $("#badge-standard").textContent = std;
   $("#badge-years").textContent = `${years[0]}—${years[index]}`;
-  $("#badge-unit").textContent = (localize(data.meta.unitLabel) || data.meta.unit).toUpperCase();
+  $("#badge-unit").textContent = unitText.toUpperCase();
+  $("#audited-annual-note").textContent = currentLanguage() === "zh"
+    ? `经审计年度数据 (${unitText})`
+    : `Audited annual figures (${unitText})`;
 
-  const revenue = income.revenueTotal[index];
-  const previousRevenue = income.revenueTotal[index - 1];
-  const yoy = finite(previousRevenue) && previousRevenue !== 0 ? (revenue / previousRevenue - 1) * 100 : null;
-  const netProfit = income.netProfitIFRS[index];
-  const leaseAdjOcf = finite(cash.leaseAdjustedOCF?.[index]) ? cash.leaseAdjustedOCF[index] : cash.operatingCashFlow_IFRS[index];
-  const cashConv = finite(leaseAdjOcf) && finite(netProfit) && netProfit > 0 ? `${number(leaseAdjOcf / netProfit, 2)}x OCF/NI` : years[index];
-
-  const kpis = [
-    { name: label("revenueTotal"), value: number(revenue), note: `${years[index]} · ${t("yoy")} ${signedPercent(yoy)}` },
-    { name: label("grossMarginPct"), value: percent(income.grossMarginPct[index]), note: `${years[index]} (${years[0]}: ${percent(income.grossMarginPct[0])})` },
-    { name: label("netProfitIFRS"), value: number(netProfit), note: `${years[index]} · IFRS` },
-    { name: t("operatingCashFlow"), value: number(leaseAdjOcf), note: `${years[index]} · ${cashConv}` }
-  ];
-  $("#overview-kpis").innerHTML = kpis.map((item) => `<div class="kpi-item"><span>${esc(item.name)}</span><strong>${esc(item.value)}</strong><small>${esc(item.note)}</small></div>`).join("");
-  $("#regional-year").textContent = years[index];
-  const regions = [
-    { name: t("mainlandRevenue"), value: income.revenueMainland[index] },
-    { name: t("overseasRevenue"), value: income.revenueOverseasAndHKMT[index] }
-  ];
-  $("#regional-mix").innerHTML = regions.map((region) => {
-    const share = finite(region.value) && finite(revenue) && revenue ? region.value / revenue * 100 : null;
-    return `<div class="region-row"><div><span>${esc(region.name)}</span><strong>${percent(share)}</strong></div><div class="region-track"><div class="region-fill" style="transform:scaleX(${Math.max(0, Math.min(1, (share || 0) / 100))})"></div></div><span>${number(region.value)} ${esc(localize(data.meta.unitLabel))}</span></div>`;
+  const kpis = buildOverviewKpis();
+  $("#overview-kpis").innerHTML = kpis.map((item) => {
+    const compact = String(item.value ?? "").length > 12 ? " kpi-item--compact" : "";
+    return `<div class="kpi-item${compact}"><span>${esc(item.name)}</span><strong>${esc(item.value)}</strong><small>${esc(item.note)}</small></div>`;
   }).join("");
+
+  $("#regional-year").textContent = years[index];
+  const revenue = income.revenueTotal?.[index];
+  const customMix = data.historicalFinancials.revenueMix;
+  let segments;
+  if (Array.isArray(customMix) && customMix.length) {
+    $("#regional-mix-title").textContent = data.historicalFinancials.revenueMixTitle
+      ? localize(data.historicalFinancials.revenueMixTitle)
+      : t("revenueMixBreakdown");
+    segments = customMix.map((item) => ({ name: localize(item.label), value: item.value }));
+  } else {
+    $("#regional-mix-title").textContent = t("regionalMix");
+    segments = [
+      { name: t("mainlandRevenue"), value: income.revenueMainland?.[index] },
+      { name: t("overseasRevenue"), value: income.revenueOverseasAndHKMT?.[index] }
+    ];
+  }
+  $("#regional-mix").innerHTML = segments.map((segment) => {
+    const share = finite(segment.value) && finite(revenue) && revenue ? (segment.value / revenue) * 100 : null;
+    return `<div class="region-row"><div><span>${esc(segment.name)}</span><strong>${percent(share)}</strong></div><div class="region-track"><div class="region-fill" style="transform:scaleX(${Math.max(0, Math.min(1, (share || 0) / 100))})"></div></div><span>${number(segment.value)} ${esc(unitText)}</span></div>`;
+  }).join("");
+
   renderMainChart();
 }
 
 function renderMainChart() {
-  const income = state.data.historicalFinancials.incomeStatement;
+  const income = state.data.historicalFinancials.incomeStatement || {};
+  const kpiData = state.data.historicalFinancials.operationalKPIs || {};
+  const hasGrossMargin = Array.isArray(income.grossMarginPct) && income.grossMarginPct.some(finite);
+  const nimSeries = income.netInterestMarginPct || kpiData.netInterestMarginPct;
+  const hasNim = !hasGrossMargin && Array.isArray(nimSeries) && nimSeries.some(finite);
+
+  const marginOptionLabel = hasGrossMargin
+    ? t("margin")
+    : hasNim
+      ? label("netInterestMarginPct")
+      : label("operatingMarginPct");
+  const marginSeries = hasGrossMargin
+    ? income.grossMarginPct
+    : hasNim
+      ? nimSeries
+      : (income.operatingMarginPct || []);
+  const marginDigits = hasNim ? 2 : 1;
+  const profitOptionLabel = label("netProfitIFRS");
+
   const config = {
-    revenue: { values: income.revenueTotal, title: t("revenue"), formatter: (v) => number(v, Math.abs(v) >= 1000 ? 0 : 1) },
-    profit: { values: income.netProfitIFRS, title: t("profit"), formatter: (v) => number(v, 0) },
-    margin: { values: income.grossMarginPct, title: t("margin"), formatter: (v) => percent(v, 1) }
+    revenue: { values: income.revenueTotal || [], title: t("revenue"), formatter: (v) => number(v, Math.abs(v) >= 1000 ? 0 : 1) },
+    profit: { values: income.netProfitIFRS || [], title: profitOptionLabel, formatter: (v) => number(v, 0) },
+    margin: { values: marginSeries, title: marginOptionLabel, formatter: (v) => percent(v, marginDigits) }
   }[state.chartMetric];
+
   $("#main-chart").innerHTML = lineChart({ labels: state.data.meta.fiscalYears, values: config.values, title: config.title, formatter: config.formatter });
   const select = $("#chart-metric");
   select.options[0].textContent = t("revenue");
-  select.options[1].textContent = t("profit");
-  select.options[2].textContent = t("margin");
+  select.options[1].textContent = profitOptionLabel;
+  select.options[2].textContent = marginOptionLabel;
   select.value = state.chartMetric;
 }
 
@@ -128,30 +497,78 @@ function renderBehavior() {
   $("#behavior-note").textContent = moatMeta?.note ? localize(moatMeta.note) : t("behaviorNote");
 
   const items = state.data.behavioralMoat || [];
-  $("#behavior-list").innerHTML = items.map((item, index) => `<article class="behavior-item"><span class="behavior-id">${String(index + 1).padStart(2, "0")}</span><h3>${esc(localize(item.title))}</h3><p class="behavior-logic">${esc(localize(item.psychologyLogic))}</p><p class="behavior-impact"><strong>${esc(t("financialImpact"))}</strong><br>${esc(localize(item.financialImpact))}</p><details><summary>${esc(t("evidence"))}</summary><p>${esc(localize(item.source))}</p></details></article>`).join("") || `<p class="empty-state">${esc(t("noData"))}</p>`;
+  $("#behavior-list").innerHTML = items.map((item, index) => `
+    <article class="behavior-item">
+      <header class="behavior-head">
+        <span class="behavior-id">${String(index + 1).padStart(2, "0")}</span>
+        <h3>${esc(localize(item.title))}</h3>
+      </header>
+      <div class="behavior-columns">
+        <div class="behavior-card behavior-logic-card">
+          <span class="behavior-card-label">${esc(t("psychology"))}</span>
+          <p class="behavior-logic">${esc(localize(item.psychologyLogic))}</p>
+        </div>
+        <div class="behavior-card behavior-impact">
+          <span class="behavior-card-label">${esc(t("financialImpact"))}</span>
+          <p>${esc(localize(item.financialImpact))}</p>
+        </div>
+      </div>
+      <details class="behavior-details"><summary>${esc(t("evidence"))}</summary><p>${esc(localize(item.source))}</p></details>
+    </article>
+  `).join("") || `<p class="empty-state">${esc(t("noData"))}</p>`;
 }
 
 function renderFinancials() {
   const historical = state.data.historicalFinancials;
-  const fields = statementFields[state.statement];
   const years = state.data.meta.fiscalYears;
+  const unitText = localize(state.data.meta.unitLabel) || state.data.meta.unit;
+
+  $("#financial-note").textContent = historical.financialNote
+    ? localize(historical.financialNote)
+    : (currentLanguage() === "zh"
+      ? `单位：${unitText}（百分比、天数、股数与每股指标除外），附注原页出处随表同步列示。`
+      : `Unit: ${unitText} (except percentages, days, share counts, and per-share metrics). Primary filing citations shown below.`);
+
+  const customTabs = historical.tabLabels || {};
+  const hasLeaseAdj = Array.isArray(historical.cashFlow?.leaseAdjustedOCF);
+  $("#tab-income").textContent = customTabs.incomeStatement ? localize(customTabs.incomeStatement) : t("incomeStatement");
+  $("#tab-balance").textContent = customTabs.balanceSheet ? localize(customTabs.balanceSheet) : t("balanceSheet");
+  $("#tab-cashflow").textContent = customTabs.cashFlow
+    ? localize(customTabs.cashFlow)
+    : (hasLeaseAdj ? t("cashFlow") : t("cashFlowPlain"));
+  $("#tab-kpis").textContent = customTabs.operationalKPIs ? localize(customTabs.operationalKPIs) : t("operationalKPIs");
+
+  const fields = resolveStatementFields(state.statement);
   $("#financial-head").innerHTML = `<tr><th>${esc(t("year"))}</th>${years.map((year) => `<th>${esc(year)}</th>`).join("")}</tr>`;
-  $("#financial-body").innerHTML = fields.map((key) => `<tr><td>${esc(label(key))}</td>${(historical[state.statement][key] || []).map((value) => `<td>${esc(formatCell(key, value))}</td>`).join("")}</tr>`).join("");
+  $("#financial-body").innerHTML = fields.map((key) => `<tr><td>${esc(label(key))}</td>${(historical[state.statement]?.[key] || []).map((value) => `<td>${esc(formatCell(key, value))}</td>`).join("")}</tr>`).join("");
   $$("#financial-tabs button").forEach((button) => button.classList.toggle("is-active", button.dataset.statement === state.statement));
   const citationKey = { incomeStatement: "incomeStatement", balanceSheet: "balanceSheetAndNotes", cashFlow: "cashFlowAndLeaseOutflow", operationalKPIs: "operationalKPIs" }[state.statement];
-  $("#financial-citation").textContent = `${t("source")}: ${localize(historical.citations[citationKey])}`;
+  const citationObj = historical.citations?.[citationKey] || state.data.citations?.statementConvention;
+  $("#financial-citation").textContent = citationObj ? `${t("source")}: ${localize(citationObj)}` : "";
+}
+
+function formatCheckUnitValue(unit, value) {
+  if (!finite(value)) return "—";
+  if (unit === "x") return `${number(value, 2)}x`;
+  if (unit === "pp") return `${value > 0 ? "+" : ""}${number(value, 1)} pp`;
+  if (unit === "bps") {
+    const digits = Math.abs(value - Math.round(value)) > 0.01 ? 1 : 0;
+    return `${number(value, digits)} bps`;
+  }
+  if (unit === "days") return `${number(value, 1)} ${currentLanguage() === "zh" ? "天" : "d"}`;
+  const pctDigits = Math.abs(value * 10 - Math.round(value * 10)) > 0.01 ? 2 : 1;
+  return percent(value, pctDigits);
 }
 
 function checkValue(check) {
-  if (!finite(check.latestValue)) return "—";
-  if (check.unit === "x") return `${number(check.latestValue, 2)}x`;
-  if (check.unit === "pp") return `${check.latestValue > 0 ? "+" : ""}${number(check.latestValue, 1)} pp`;
-  if (check.unit === "days") return `${number(check.latestValue, 1)} ${currentLanguage() === "zh" ? "天" : "d"}`;
-  return percent(check.latestValue);
+  return formatCheckUnitValue(check.unit, check.latestValue);
 }
 
 function renderForensics() {
   const checks = evaluateForensics(state.data.forensicChecks || []);
+  const years = state.data.meta.fiscalYears || [];
+  const latestYear = years[latestIndex()] || "";
+  const latestLabel = currentLanguage() === "zh" ? `${latestYear} 最新值` : `${latestYear} Latest`;
   const statuses = ["all", "green", "yellow", "red"];
   $("#forensic-summary").innerHTML = statuses.map((status) => {
     const count = status === "all" ? checks.length : checks.filter((check) => check.status === status).length;
@@ -159,26 +576,76 @@ function renderForensics() {
   }).join("");
   const visible = checks.filter((check) => state.forensicFilter === "all" || check.status === state.forensicFilter);
   $("#forensic-list").innerHTML = visible.map((check) => {
-    const metrics = Object.entries(check.metrics || {}).map(([key, values]) => `<div><dt>${esc(label(key))}</dt><dd>${esc(formatCell(key, last(values)))}</dd></div>`).join("");
-    return `<article class="forensic-item forensic-item--${esc(check.status)}"><div class="forensic-title"><span class="status-dot ${esc(check.status)}"></span><div><h3>${esc(localize(check.name))}</h3><p>${esc(check.formula)}</p></div></div><div class="forensic-value"><strong>${esc(checkValue(check))}</strong><span>${esc(t("latest"))}</span></div><p class="forensic-commentary">${esc(localize(check.cpaCommentary))}</p><details class="forensic-details"><summary>${esc(t("details"))}</summary><dl>${metrics}</dl><p class="forensic-source">${esc(localize(check.source))}</p></details></article>`;
+    const metrics = Object.entries(check.metrics || {}).map(([key, values]) => {
+      const seriesText = Array.isArray(values) && values.length > 1
+        ? values.map((v) => formatCell(key, v)).join(" → ")
+        : formatCell(key, last(values));
+      return `<div><dt>${esc(label(key))}</dt><dd>${esc(seriesText)}</dd></div>`;
+    }).join("");
+    const calcText = check.calculation ? localize(check.calculation) : check.formula;
+    const trendSeries = Array.isArray(check.valuesByYear) && check.valuesByYear.length
+      ? check.valuesByYear.map((v, idx) => `${years[idx] || `Y${idx + 1}`}: ${formatCheckUnitValue(check.unit, v)}`).join("  →  ")
+      : "";
+    return `<article class="forensic-item forensic-item--${esc(check.status)}"><div class="forensic-title"><span class="status-dot ${esc(check.status)}"></span><div><h3>${esc(localize(check.name))}</h3><p>${esc(check.formula)}</p></div></div><div class="forensic-value"><strong>${esc(checkValue(check))}</strong><span>${esc(latestLabel)}</span></div><p class="forensic-commentary">${esc(localize(check.cpaCommentary))}</p><details class="forensic-details"><summary>${esc(t("details"))}</summary><div class="forensic-calc-box"><div class="forensic-calc-row"><span>${esc(t("calculationBreakdown"))}</span><code>${esc(calcText)}</code></div>${trendSeries ? `<div class="forensic-calc-row"><span>${esc(t("threeYearTrend"))}</span><code>${esc(trendSeries)}</code></div>` : ""}</div>${metrics ? `<dl>${metrics}</dl>` : ""}<p class="forensic-source">${esc(t("source"))}: ${esc(localize(check.source))}</p></details></article>`;
   }).join("") || `<p class="empty-state">${esc(t("noData"))}</p>`;
 }
 
 function dcfInput() {
   const { data } = state;
   const i = latestIndex();
-  const income = data.historicalFinancials.incomeStatement;
-  const balance = data.historicalFinancials.balanceSheet;
-  const parts = [balance.cashAndEquivalents[i], balance.termDepositsAndShortTermInvestments[i], balance.bankBorrowingsTotal[i], balance.leaseLiabilitiesTotal_IFRS16[i]];
+  const income = data.historicalFinancials.incomeStatement || {};
+  const balance = data.historicalFinancials.balanceSheet || {};
+  const kpis = data.historicalFinancials.operationalKPIs || {};
+
+  if (isBankModel()) {
+    const baseBookValue = finite(state.assumptions.baseBookValue)
+      ? state.assumptions.baseBookValue
+      : (balance.tangibleCommonEquity?.[i] ?? balance.ordinaryShareholdersEquity?.[i] ?? balance.totalEquity?.[i]);
+    const baseRoePct = finite(state.assumptions.baseRoePct)
+      ? state.assumptions.baseRoePct
+      : (kpis.rotePct?.[i] ?? kpis.roePct?.[i] ?? state.assumptions.roeTargetPct);
+    if (!finite(baseBookValue)) throw new Error(t("noData"));
+    return {
+      baseBookValue,
+      baseRoePct,
+      assumptions: state.assumptions,
+      dilutedSharesMillion: data.meta.latestMarketSnapshot.dilutedSharesMillion,
+      fxRateRmbToHkd: data.meta.fxRateRmbToHkd
+    };
+  }
+
+  const parts = [balance.cashAndEquivalents?.[i], balance.termDepositsAndShortTermInvestments?.[i], balance.bankBorrowingsTotal?.[i], balance.leaseLiabilitiesTotal_IFRS16?.[i]];
   if (!parts.every(finite)) throw new Error(t("noData"));
   const netCash = parts[0] + parts[1] - parts[2] - parts[3];
   return {
-    baseRevenue: income.revenueTotal[i], baseEbitMarginPct: income.operatingMarginPct[i], assumptions: state.assumptions,
-    netCashRmbMillion: netCash, dilutedSharesMillion: data.meta.latestMarketSnapshot.dilutedSharesMillion, fxRateRmbToHkd: data.meta.fxRateRmbToHkd
+    baseRevenue: income.revenueTotal[i],
+    baseEbitMarginPct: income.operatingMarginPct[i],
+    assumptions: state.assumptions,
+    netCashRmbMillion: netCash,
+    dilutedSharesMillion: data.meta.latestMarketSnapshot.dilutedSharesMillion,
+    fxRateRmbToHkd: data.meta.fxRateRmbToHkd
   };
 }
 
 function syncDcfControls() {
+  const bankMode = isBankModel();
+  $("#fcff-control-set").hidden = bankMode;
+  $("#bank-ri-control-set").hidden = !bankMode;
+
+  if (bankMode) {
+    const bankMapping = {
+      roe: "roeTargetPct",
+      ke: "costOfEquityPct",
+      payout: "payoutRatioPct",
+      "bank-terminal": "terminalGrowthPct"
+    };
+    Object.entries(bankMapping).forEach(([id, key]) => {
+      $(`#${id}-slider`).value = state.assumptions[key];
+      $(`#${id}-output`).textContent = percent(state.assumptions[key], key === "payoutRatioPct" ? 0 : 1);
+    });
+    return;
+  }
+
   const mapping = { growth: "revenueCagr5YrBasePct", ebit: "ebitMarginTargetPct", wacc: "waccBasePct", terminal: "terminalGrowthPct" };
   Object.entries(mapping).forEach(([id, key]) => {
     $(`#${id}-slider`).value = state.assumptions[key];
@@ -190,10 +657,12 @@ function syncDcfControls() {
 
 function computeLatestEbitda() {
   const i = latestIndex();
-  const income = state.data.historicalFinancials.incomeStatement;
+  const income = state.data.historicalFinancials.incomeStatement || {};
   const ebit = income.operatingProfitEBIT?.[i];
   if (!finite(ebit)) return null;
-  const da = (income.depreciationPPE?.[i] || 0) + (income.depreciationROUAssets_IFRS16?.[i] || 0) + (income.amortizationIntangibles?.[i] || 0);
+  const da = finite(income.depreciationAndAmortization?.[i])
+    ? income.depreciationAndAmortization[i]
+    : (income.depreciationPPE?.[i] || 0) + (income.depreciationROUAssets_IFRS16?.[i] || 0) + (income.amortizationIntangibles?.[i] || 0);
   return ebit + da;
 }
 
@@ -203,25 +672,110 @@ function renderMultiplesFootballField(input, result) {
   const comp = state.data.dcfAssumptionsBase?.comparableMultiples;
   const i = latestIndex();
   const fy = state.data.meta.fiscalYears[i];
-  const netProfit = state.data.historicalFinancials.incomeStatement.netProfitIFRS?.[i];
-  const ebitda = computeLatestEbitda();
+  const std = accountingStd();
+  const income = state.data.historicalFinancials.incomeStatement || {};
+  const netProfit = income.attributableOrdinaryProfit?.[i] ?? income.netProfitIFRS?.[i];
   const refPrice = state.data.meta.latestMarketSnapshot?.referenceSharePriceHkd;
-  const { dilutedSharesMillion: shares, fxRateRmbToHkd: fx, netCashRmbMillion: netCash } = input;
-
-  const dcfPe = finite(netProfit) && netProfit > 0 ? result.equityValue / netProfit : null;
-  const dcfEvEbitda = finite(ebitda) && ebitda > 0 ? result.enterpriseValue / ebitda : null;
-  $("#implied-pe").textContent = finite(dcfPe) ? `${number(dcfPe, 1)}x` : "—";
-  $("#implied-ev-ebitda").textContent = finite(dcfEvEbitda) ? `${number(dcfEvEbitda, 1)}x` : "—";
+  const { dilutedSharesMillion: shares, fxRateRmbToHkd: fx } = input;
+  const bankMode = isBankModel();
 
   const deltaBadge = $("#ref-delta-badge");
   if (finite(refPrice) && refPrice > 0) {
     const deltaPct = (result.perShareHkd / refPrice - 1) * 100;
     deltaBadge.hidden = false;
     deltaBadge.className = `ref-delta-badge ${deltaPct >= 0 ? "is-upside" : "is-downside"}`;
-    deltaBadge.textContent = `${t("vsRefPrice")} HK$${number(refPrice, 1)}: ${signedPercent(deltaPct, 1)}`;
+    deltaBadge.textContent = `${t("vsRefPrice")} ${formatSharePrice(refPrice, 2, true)}: ${signedPercent(deltaPct, 1)}`;
   } else {
     deltaBadge.hidden = true;
   }
+
+  if (bankMode) {
+    const bookVal = input.baseBookValue;
+    const impliedPe = finite(netProfit) && netProfit > 0 ? result.equityValue / netProfit : null;
+    const impliedPb = result.impliedPb;
+    $("#implied-pe").textContent = finite(impliedPb) ? `${number(impliedPb, 2)}x` : "—";
+    $("#implied-ev-ebitda").textContent = finite(impliedPe) ? `${number(impliedPe, 1)}x` : "—";
+
+    if (!comp || !Array.isArray(comp.targetPBRange) || !Array.isArray(comp.targetPERange) || !finite(bookVal) || !finite(netProfit)) {
+      panel.hidden = true;
+      return;
+    }
+    panel.hidden = false;
+
+    const [pbLow, pbHigh] = comp.targetPBRange;
+    const [peLow, peHigh] = comp.targetPERange;
+    const pbPriceLow = ((pbLow * bookVal) / shares) * fx;
+    const pbPriceHigh = ((pbHigh * bookVal) / shares) * fx;
+    const pePriceLow = ((peLow * netProfit) / shares) * fx;
+    const pePriceHigh = ((peHigh * netProfit) / shares) * fx;
+
+    const maxCandidate = Math.max(result.perShareHkd, pbPriceHigh, pePriceHigh, finite(refPrice) ? refPrice : 0, 1);
+    const scaleMax = maxCandidate * 1.15;
+    const pos = (val) => Math.max(0, Math.min(100, (val / scaleMax) * 100));
+    const refLineHtml = finite(refPrice) && refPrice > 0
+      ? `<span class="ff-ref-line" style="left:${pos(refPrice).toFixed(2)}%" title="${esc(t("refPriceLabel"))}: ${esc(formatSharePrice(refPrice, 2))}"></span>`
+      : "";
+
+    const tceLatest = state.data.historicalFinancials.balanceSheet?.tangibleCommonEquity?.[i];
+    const isTangible = finite(tceLatest) && Math.abs(bookVal - tceLatest) < 1;
+    const pbLabel = isTangible ? "P/TBV" : "P/B";
+    const bvLabel = isTangible ? "TCE" : "BV";
+
+    let refImpliedText = "";
+    if (finite(refPrice) && refPrice > 0) {
+      const mktEquityReporting = (refPrice / fx) * shares;
+      const mktPb = mktEquityReporting / bookVal;
+      const mktPe = mktEquityReporting / netProfit;
+      refImpliedText = `${t("refPriceLabel")}: ${formatSharePrice(refPrice, 2)} (${fy} ${pbLabel} ${number(mktPb, 2)}x · P/E ${number(mktPe, 1)}x)`;
+    }
+    const peersList = Array.isArray(comp.peers) && comp.peers.length ? `${t("ffPeersLabel")}: ${comp.peers.join(" · ")}` : "";
+
+    container.innerHTML = `
+      <div class="ff-row">
+        <div class="ff-row-head">
+          <span>${esc(t("ffRiBar"))}</span>
+          <strong>${esc(formatSharePrice(result.perShareHkd, 2))} <small>(${fy} ${pbLabel} ${number(impliedPb, 2)}x · P/E ${number(impliedPe, 1)}x)</small></strong>
+        </div>
+        <div class="ff-track">
+          <span class="ff-range-bar" style="left:0%;width:${pos(result.perShareHkd).toFixed(2)}%;background:var(--accent)"></span>
+          <span class="ff-point-marker" style="left:${pos(result.perShareHkd).toFixed(2)}%"></span>
+          ${refLineHtml}
+        </div>
+      </div>
+      <div class="ff-row">
+        <div class="ff-row-head">
+          <span>${esc(t("ffPbBar"))} <small>(${number(pbLow, 2)}x–${number(pbHigh, 2)}x ${fy} ${bvLabel})</small></span>
+          <strong>${esc(formatSharePrice(pbPriceLow, 2))} – ${esc(number(pbPriceHigh, 2))}</strong>
+        </div>
+        <div class="ff-track">
+          <span class="ff-range-bar" style="left:${pos(pbPriceLow).toFixed(2)}%;width:${Math.max(1, pos(pbPriceHigh) - pos(pbPriceLow)).toFixed(2)}%"></span>
+          ${refLineHtml}
+        </div>
+      </div>
+      <div class="ff-row">
+        <div class="ff-row-head">
+          <span>${esc(t("ffPeBar"))} <small>(${number(peLow, 1)}x–${number(peHigh, 1)}x ${fy} ${std} NP)</small></span>
+          <strong>${esc(formatSharePrice(pePriceLow, 2))} – ${esc(number(pePriceHigh, 2))}</strong>
+        </div>
+        <div class="ff-track">
+          <span class="ff-range-bar" style="left:${pos(pePriceLow).toFixed(2)}%;width:${Math.max(1, pos(pePriceHigh) - pos(pePriceLow)).toFixed(2)}%"></span>
+          ${refLineHtml}
+        </div>
+      </div>
+      <div class="ff-meta-footer">
+        <span>${esc(peersList)}</span>
+        <span>${esc(refImpliedText)}</span>
+      </div>
+    `;
+    return;
+  }
+
+  const ebitda = computeLatestEbitda();
+  const netCash = input.netCashRmbMillion;
+  const dcfPe = finite(netProfit) && netProfit > 0 ? result.equityValue / netProfit : null;
+  const dcfEvEbitda = finite(ebitda) && ebitda > 0 ? result.enterpriseValue / ebitda : null;
+  $("#implied-pe").textContent = finite(dcfPe) ? `${number(dcfPe, 1)}x` : "—";
+  $("#implied-ev-ebitda").textContent = finite(dcfEvEbitda) ? `${number(dcfEvEbitda, 1)}x` : "—";
 
   if (!comp || !Array.isArray(comp.targetPERange) || !Array.isArray(comp.targetEvEbitdaRange) || !finite(netProfit) || !finite(ebitda)) {
     panel.hidden = true;
@@ -231,8 +785,8 @@ function renderMultiplesFootballField(input, result) {
 
   const [peLow, peHigh] = comp.targetPERange;
   const [evLow, evHigh] = comp.targetEvEbitdaRange;
-  const pePriceLow = (peLow * netProfit / shares) * fx;
-  const pePriceHigh = (peHigh * netProfit / shares) * fx;
+  const pePriceLow = ((peLow * netProfit) / shares) * fx;
+  const pePriceHigh = ((peHigh * netProfit) / shares) * fx;
   const evPriceLow = ((evLow * ebitda + netCash) / shares) * fx;
   const evPriceHigh = ((evHigh * ebitda + netCash) / shares) * fx;
 
@@ -240,16 +794,16 @@ function renderMultiplesFootballField(input, result) {
   const scaleMax = maxCandidate * 1.15;
   const pos = (val) => Math.max(0, Math.min(100, (val / scaleMax) * 100));
   const refLineHtml = finite(refPrice) && refPrice > 0
-    ? `<span class="ff-ref-line" style="left:${pos(refPrice).toFixed(2)}%" title="${esc(t("refPriceLabel"))}: HK$ ${number(refPrice, 2)}"></span>`
+    ? `<span class="ff-ref-line" style="left:${pos(refPrice).toFixed(2)}%" title="${esc(t("refPriceLabel"))}: ${esc(formatSharePrice(refPrice, 2))}"></span>`
     : "";
 
   let refImpliedText = "";
   if (finite(refPrice) && refPrice > 0) {
-    const mktEquityRmb = (refPrice / fx) * shares;
-    const mktEvRmb = mktEquityRmb - netCash;
-    const mktPe = mktEquityRmb / netProfit;
-    const mktEvEbitda = mktEvRmb / ebitda;
-    refImpliedText = `${t("refPriceLabel")}: HK$ ${number(refPrice, 1)} (${fy} P/E ${number(mktPe, 1)}x · EV/EBITDA ${number(mktEvEbitda, 1)}x)`;
+    const mktEquityReporting = (refPrice / fx) * shares;
+    const mktEvReporting = mktEquityReporting - netCash;
+    const mktPe = mktEquityReporting / netProfit;
+    const mktEvEbitda = mktEvReporting / ebitda;
+    refImpliedText = `${t("refPriceLabel")}: ${formatSharePrice(refPrice, 2)} (${fy} P/E ${number(mktPe, 1)}x · EV/EBITDA ${number(mktEvEbitda, 1)}x)`;
   }
 
   const peersList = Array.isArray(comp.peers) && comp.peers.length ? `${t("ffPeersLabel")}: ${comp.peers.join(" · ")}` : "";
@@ -258,7 +812,7 @@ function renderMultiplesFootballField(input, result) {
     <div class="ff-row">
       <div class="ff-row-head">
         <span>${esc(t("ffDcfBar"))}</span>
-        <strong>HK$ ${number(result.perShareHkd, 2)} <small>(${fy} P/E ${number(dcfPe, 1)}x · EV/EBITDA ${number(dcfEvEbitda, 1)}x)</small></strong>
+        <strong>${esc(formatSharePrice(result.perShareHkd, 2))} <small>(${fy} P/E ${number(dcfPe, 1)}x · EV/EBITDA ${number(dcfEvEbitda, 1)}x)</small></strong>
       </div>
       <div class="ff-track">
         <span class="ff-range-bar" style="left:0%;width:${pos(result.perShareHkd).toFixed(2)}%;background:var(--accent)"></span>
@@ -268,8 +822,8 @@ function renderMultiplesFootballField(input, result) {
     </div>
     <div class="ff-row">
       <div class="ff-row-head">
-        <span>${esc(t("ffPeBar"))} <small>(${number(peLow, 0)}x–${number(peHigh, 0)}x ${fy} IFRS NP)</small></span>
-        <strong>HK$ ${number(pePriceLow, 2)} – ${number(pePriceHigh, 2)}</strong>
+        <span>${esc(t("ffPeBar"))} <small>(${number(peLow, 0)}x–${number(peHigh, 0)}x ${fy} ${std} NP)</small></span>
+        <strong>${esc(formatSharePrice(pePriceLow, 2))} – ${esc(number(pePriceHigh, 2))}</strong>
       </div>
       <div class="ff-track">
         <span class="ff-range-bar" style="left:${pos(pePriceLow).toFixed(2)}%;width:${Math.max(1, pos(pePriceHigh) - pos(pePriceLow)).toFixed(2)}%"></span>
@@ -279,7 +833,7 @@ function renderMultiplesFootballField(input, result) {
     <div class="ff-row">
       <div class="ff-row-head">
         <span>${esc(t("ffEvEbitdaBar"))} <small>(${number(evLow, 0)}x–${number(evHigh, 0)}x ${fy} EBITDA + Net Cash)</small></span>
-        <strong>HK$ ${number(evPriceLow, 2)} – ${number(evPriceHigh, 2)}</strong>
+        <strong>${esc(formatSharePrice(evPriceLow, 2))} – ${esc(number(evPriceHigh, 2))}</strong>
       </div>
       <div class="ff-track">
         <span class="ff-range-bar" style="left:${pos(evPriceLow).toFixed(2)}%;width:${Math.max(1, pos(evPriceHigh) - pos(evPriceLow)).toFixed(2)}%"></span>
@@ -293,36 +847,92 @@ function renderMultiplesFootballField(input, result) {
   `;
 }
 
+function updateValuationStaticLabels() {
+  const bankMode = isBankModel();
+  const fy = state.data.meta.fiscalYears[latestIndex()];
+  const curWord = tradingCurrencyWord();
+  const hasLeaseAdj = Array.isArray(state.data.historicalFinancials?.cashFlow?.leaseAdjustedOCF);
+
+  $("#valuation-heading").textContent = bankMode ? t("valuationTitleBank") : t("valuationTitle");
+  $("#fair-value-unit").textContent = currentLanguage() === "zh"
+    ? `${curWord} / 股 · 动态情景测算（非投资建议）`
+    : `${curWord} / SHARE · SCENARIO OUTPUT (NOT INVESTMENT ADVICE)`;
+  $("#sensitivity-heading-title").textContent = bankMode ? t("sensitivityTitleBank") : t("sensitivityTitle");
+  $("#sensitivity-unit-label").textContent = currentLanguage() === "zh"
+    ? `每股价值（${curWord} / 股）`
+    : `Implied Value (${curWord} / Share)`;
+  $("#projection-heading-title").textContent = bankMode ? t("projectionTitleBank") : t("projectionTitle");
+  $("#projection-heading-note").textContent = bankMode
+    ? t("projectionNoteBank")
+    : (hasLeaseAdj ? t("projectionNote") : t("projectionNoteGeneric"));
+
+  if (bankMode) {
+    const tceLatest = state.data.historicalFinancials.balanceSheet?.tangibleCommonEquity?.[latestIndex()];
+    const isTangible = finite(tceLatest) && finite(state.assumptions?.baseBookValue) && Math.abs(state.assumptions.baseBookValue - tceLatest) < 1;
+    const pbMetric = isTangible ? "P/TBV" : "P/B";
+    $("#ev-card-label").textContent = isTangible
+      ? (currentLanguage() === "zh" ? "期初有形普通股权益 (TCE₀)" : "Opening Tangible Equity (TCE₀)")
+      : t("openingBookValue");
+    $("#eq-card-label").textContent = t("equityValue");
+    $("#tv-card-label").textContent = t("pvExcessReturns");
+    $("#implied-pe-label").textContent = currentLanguage() === "zh" ? `隐含 ${fy} 市净率 (${pbMetric})` : `Implied ${fy} ${pbMetric}`;
+    $("#implied-second-label").textContent = currentLanguage() === "zh" ? `隐含 ${fy} 市盈率 (P/E)` : `Implied ${fy} P/E`;
+  } else {
+    $("#ev-card-label").textContent = t("enterpriseValue");
+    $("#eq-card-label").textContent = t("equityValue");
+    $("#tv-card-label").textContent = t("terminalWeight");
+    $("#implied-pe-label").textContent = currentLanguage() === "zh" ? `隐含 ${fy} 市盈率 (P/E)` : `Implied ${fy} P/E`;
+    $("#implied-second-label").textContent = t("impliedEvEbitda");
+  }
+}
+
 function renderValuation(syncControls = false) {
   if (syncControls) syncDcfControls();
+  updateValuationStaticLabels();
+  const bankMode = isBankModel();
+  const unitShort = reportingUnitShort();
+
   try {
     const input = dcfInput();
     const result = runDCF(input);
     state.dcfResult = result;
     $("#dcf-error").hidden = true;
-    $("#fair-value").textContent = `HK$ ${number(result.perShareHkd, 2)}`;
-    $("#enterprise-value").textContent = `${number(result.enterpriseValue, 0)} RMB mn`;
-    $("#equity-value").textContent = `${number(result.equityValue, 0)} RMB mn`;
-    $("#terminal-weight").textContent = percent(result.terminalValuePct);
+    $("#fair-value").textContent = formatSharePrice(result.perShareHkd, 2);
+
+    if (bankMode) {
+      $("#enterprise-value").textContent = `${number(result.baseBookValue, 0)} ${unitShort}`;
+      $("#equity-value").textContent = `${number(result.equityValue, 0)} ${unitShort}`;
+      $("#terminal-weight").textContent = `${signedNumber(result.totalExcessPv, 0)} ${unitShort}`;
+    } else {
+      $("#enterprise-value").textContent = `${number(result.enterpriseValue, 0)} ${unitShort}`;
+      $("#equity-value").textContent = `${number(result.equityValue, 0)} ${unitShort}`;
+      $("#terminal-weight").textContent = percent(result.terminalValuePct);
+    }
+
     $("#download-assumptions").disabled = false;
     renderMultiplesFootballField(input, result);
 
-    const waccBase = state.assumptions.waccBasePct;
+    const discountBase = bankMode ? state.assumptions.costOfEquityPct : state.assumptions.waccBasePct;
     const growthBase = state.assumptions.terminalGrowthPct;
-    const waccValues = [-2, -1, 0, 1, 2].map((delta) => Number((waccBase + delta).toFixed(1)));
+    const discountValues = [-2, -1, 0, 1, 2].map((delta) => Number((discountBase + delta).toFixed(1)));
     const growthValues = [-1, -.5, 0, .5, 1].map((delta) => Math.max(0, Number((growthBase + delta).toFixed(1))));
     const uniqueGrowth = [...new Set(growthValues)];
-    const matrix = buildSensitivityMatrix(input, waccValues, uniqueGrowth);
-    $("#sensitivity-head").innerHTML = `<tr><th>${esc(t("wacc"))} ↓ / ${esc(t("terminalG"))} →</th>${uniqueGrowth.map((value) => `<th>${percent(value)}</th>`).join("")}</tr>`;
-    $("#sensitivity-body").innerHTML = matrix.map((row, rowIndex) => `<tr><th>${percent(waccValues[rowIndex])}</th>${row.map((cell) => {
-      const base = Math.abs(cell.waccPct - waccBase) < .01 && Math.abs(cell.terminalGrowthPct - growthBase) < .01;
+    const matrix = buildSensitivityMatrix(input, discountValues, uniqueGrowth);
+    const discountHeader = bankMode ? "Ke" : t("wacc");
+    $("#sensitivity-head").innerHTML = `<tr><th>${esc(discountHeader)} ↓ / ${esc(t("terminalG"))} →</th>${uniqueGrowth.map((value) => `<th>${percent(value)}</th>`).join("")}</tr>`;
+    $("#sensitivity-body").innerHTML = matrix.map((row, rowIndex) => `<tr><th>${percent(discountValues[rowIndex])}</th>${row.map((cell) => {
+      const base = Math.abs(cell.waccPct - discountBase) < .01 && Math.abs(cell.terminalGrowthPct - growthBase) < .01;
       return `<td class="${base ? "is-base" : ""}" title="${cell.error ? esc(cell.error) : ""}">${cell.status === "ok" ? number(cell.perShareHkd, 2) : "—"}</td>`;
     }).join("")}</tr>`).join("");
-    $("#projection-chart").innerHTML = projectionChart(result.yearlyProjection, (value) => number(value, 0));
+    $("#projection-chart").innerHTML = projectionChart(
+      result.yearlyProjection,
+      (value) => number(value, 0),
+      bankMode ? t("projectionTitleBank") : t("projectionTitle")
+    );
   } catch (error) {
     state.dcfResult = null;
     $("#dcf-error").hidden = false;
-    $("#dcf-error").textContent = `${t("invalidDcf")} (${error.message})`;
+    $("#dcf-error").textContent = `${bankMode ? t("invalidRi") : t("invalidDcf")} (${error.message})`;
     $("#fair-value").textContent = "—";
     $("#enterprise-value").textContent = "—";
     $("#equity-value").textContent = "—";
@@ -343,15 +953,39 @@ function renderCredibility() {
   const result = calculateCredibility(promises.map((promise) => ({ ...promise, ratio: finite(promise.achievementRatioPct) ? promise.achievementRatioPct / 100 : null })));
   $("#credibility-score").textContent = number(result.overallScorePct, 1);
   $("#credibility-verdict").textContent = localize(state.data.managementCredibility?.verdict);
-  const statusLabel = (status) => t(`status${status.charAt(0).toUpperCase()}${status.slice(1)}`);
+  const statusLabel = (status) => {
+    const raw = String(status || "unknown");
+    return t(`status${raw.charAt(0).toUpperCase()}${raw.slice(1)}`);
+  };
   $("#promise-list").innerHTML = promises.map((promise) => `<article class="promise-item"><div class="promise-meta"><span>${esc(localize(promise.dateOrReportMade))}</span><span>${esc(localize(promise.executive))}</span><span class="promise-status ${esc(promise.status)}">${esc(statusLabel(promise.status))}</span></div><h3>${esc(localize(promise.promiseStatement))}</h3><div class="promise-result"><div><span>${esc(t("target"))} · ${esc(localize(promise.targetPeriod))}</span><p>${esc(localize(promise.targetMetric))}</p></div><div><span>${esc(t("actual"))}${finite(promise.achievementRatioPct) ? ` · ${esc(t("achievement"))} ${percent(promise.achievementRatioPct)}` : ""}</span><p>${esc(localize(promise.actualResult))}</p></div></div><details class="promise-sources"><summary>${esc(t("promiseSources"))}</summary><p>${esc(localize(promise.sourcePromise))}</p><p>${esc(localize(promise.sourceActual))}</p></details></article>`).join("") || `<p class="empty-state">${esc(t("noData"))}</p>`;
 }
 
 function renderSources() {
-  const citations = state.data.historicalFinancials.citations;
+  const ticker = state.data.meta.ticker;
+  const trail = state.data.meta.auditTrail || state.activeCompanyMeta?.auditTrail || defaultAuditTrails[ticker] || {
+    jsonPath: `../data/companies/${ticker}.json`
+  };
+  const reportLink = $("#audit-report-link");
+  const jsonLink = $("#audit-json-link");
+  const validatorLink = $("#audit-validator-link");
+  if (reportLink) {
+    reportLink.hidden = !trail.reportPath;
+    if (trail.reportPath) reportLink.href = trail.reportPath;
+  }
+  if (jsonLink) {
+    jsonLink.hidden = !trail.jsonPath;
+    if (trail.jsonPath) jsonLink.href = trail.jsonPath;
+  }
+  if (validatorLink) {
+    validatorLink.hidden = !trail.validatorPath;
+    if (trail.validatorPath) validatorLink.href = trail.validatorPath;
+  }
+
+  const citations = { ...(state.data.historicalFinancials.citations || {}), ...(state.data.citations || {}) };
   const citationHtml = Object.entries(citations).map(([key, value]) => `<details><summary>${esc(label(key) || key)}</summary><p>${esc(localize(value))}</p></details>`).join("");
   const official = (state.data.evidenceSources || []).map((source) => `<details><summary>${esc(localize(source.title))}</summary><p>${esc(localize(source.scope))}</p><p><a href="${esc(source.url)}" target="_blank" rel="noopener noreferrer">${esc(source.url)}</a></p></details>`).join("");
-  $("#source-register").innerHTML = `<p class="citation-line">${esc(t("sourcesIntro"))}</p>${official}${citationHtml}`;
+  const introText = state.data.meta.sourcesIntro ? localize(state.data.meta.sourcesIntro) : t("sourcesIntro");
+  $("#source-register").innerHTML = `<p class="citation-line">${esc(introText)}</p>${official}${citationHtml}`;
 }
 
 function renderAll() {
@@ -365,22 +999,37 @@ function renderAll() {
   renderSources();
 }
 
-async function loadCompany(ticker) {
+async function loadCompany(ticker, useQueryPrice = false) {
   $("#loading-state").hidden = false;
   $("#error-state").hidden = true;
   $("#workbench-content").hidden = true;
   try {
     const company = state.companies.find((item) => item.ticker === ticker) || state.companies[0];
     if (!company) throw new Error("No live company in index");
-    const response = await fetch(company.dataPath);
+    state.activeCompanyMeta = company;
+    const response = await fetch(company.dataPath, { cache: "no-cache" });
     if (!response.ok) throw new Error(`${response.status} ${response.statusText}`);
     state.data = await response.json();
     state.assumptions = clone(state.data.dcfAssumptionsBase);
     state.statement = "incomeStatement";
     state.forensicFilter = "all";
+    const queryPrice = useQueryPrice ? Number(new URLSearchParams(location.search).get("mktPrice")) : NaN;
+    if (finite(queryPrice) && queryPrice > 0) {
+      state.data.meta.latestMarketSnapshot.referenceSharePriceHkd = queryPrice;
+    }
     renderAll();
     $("#loading-state").hidden = true;
     $("#workbench-content").hidden = false;
+    requestAnimationFrame(updateActiveNav);
+    if (!(finite(queryPrice) && queryPrice > 0)) {
+      fetch("../data/market-pulse.json", { cache: "no-cache" }).then((res) => res.ok ? res.json() : null).then((pulse) => {
+        const price = pulse?.equities?.[company.ticker]?.price;
+        if (finite(price) && price > 0 && state.data?.meta.ticker === company.ticker) {
+          state.data.meta.latestMarketSnapshot.referenceSharePriceHkd = price;
+          renderValuation(false);
+        }
+      }).catch(() => {});
+    }
   } catch (error) {
     $("#loading-state").hidden = true;
     $("#error-state").hidden = false;
@@ -396,14 +1045,16 @@ function closeMenu() {
 async function init() {
   initI18n();
   try {
-    const response = await fetch("../data/companies.json");
+    const response = await fetch("../data/companies.json", { cache: "no-cache" });
     if (!response.ok) throw new Error(`${response.status} ${response.statusText}`);
     const index = await response.json();
     state.allCompanies = index.companies || [];
     state.companies = state.allCompanies.filter((company) => company.status === "live");
     renderCompanyOptions();
-    $("#company-select").value = index.defaultTicker;
-    await loadCompany(index.defaultTicker);
+    const requestedTicker = new URLSearchParams(location.search).get("ticker");
+    const initialTicker = state.companies.some((company) => company.ticker === requestedTicker) ? requestedTicker : index.defaultTicker;
+    $("#company-select").value = initialTicker;
+    await loadCompany(initialTicker, true);
   } catch (error) {
     $("#loading-state").hidden = true;
     $("#error-state").hidden = false;
@@ -411,7 +1062,14 @@ async function init() {
   }
 }
 
-$("#company-select").addEventListener("change", (event) => loadCompany(event.target.value));
+$("#company-select").addEventListener("change", (event) => {
+  const nextTicker = event.target.value;
+  const nextUrl = new URL(location.href);
+  nextUrl.searchParams.set("ticker", nextTicker);
+  nextUrl.searchParams.delete("mktPrice");
+  history.replaceState(null, "", nextUrl);
+  loadCompany(nextTicker);
+});
 $("#chart-metric").addEventListener("change", (event) => { state.chartMetric = event.target.value; renderMainChart(); });
 $("#financial-tabs").addEventListener("click", (event) => {
   const button = event.target.closest("[data-statement]");
@@ -428,9 +1086,12 @@ $("#forensic-summary").addEventListener("click", (event) => {
 $("#dcf-controls").addEventListener("input", (event) => {
   const input = event.target.closest("[data-dcf-key]");
   if (!input || !finite(input.valueAsNumber)) return;
-  state.assumptions[input.dataset.dcfKey] = input.valueAsNumber;
+  const key = input.dataset.dcfKey;
+  state.assumptions[key] = input.valueAsNumber;
   renderValuation(false);
-  if (input.type === "range") input.closest(".control-group").querySelector("output").textContent = percent(input.valueAsNumber);
+  if (input.type === "range") {
+    input.closest(".control-group").querySelector("output").textContent = percent(input.valueAsNumber, key === "payoutRatioPct" ? 0 : 1);
+  }
 });
 $("#reset-dcf").addEventListener("click", () => { state.assumptions = clone(state.data.dcfAssumptionsBase); renderValuation(true); });
 $("#download-assumptions").addEventListener("click", () => {
@@ -439,7 +1100,7 @@ $("#download-assumptions").addEventListener("click", () => {
   const url = URL.createObjectURL(new Blob([JSON.stringify(payload, null, 2)], { type: "application/json" }));
   const anchor = document.createElement("a");
   anchor.href = url;
-  anchor.download = `${state.data.meta.ticker.replace(".", "-")}-dcf-assumptions.json`;
+  anchor.download = `${state.data.meta.ticker.replace(".", "-")}-valuation-scenario.json`;
   anchor.click();
   setTimeout(() => URL.revokeObjectURL(url), 1000);
 });
@@ -447,19 +1108,60 @@ $("#menu-toggle").addEventListener("click", () => {
   const open = document.body.classList.toggle("nav-open");
   $("#menu-toggle").setAttribute("aria-expanded", String(open));
 });
+let navScrollTicking = false;
+
+function setActiveNav(id) {
+  if (!id) return;
+  $$(".research-nav nav a").forEach((anchor) => {
+    anchor.classList.toggle("is-active", anchor.getAttribute("href") === `#${id}`);
+  });
+}
+
+function updateActiveNav() {
+  navScrollTicking = false;
+  const sections = $$(".research-section");
+  if (!sections.length || $("#workbench-content")?.hidden) return;
+  if (window.scrollY <= 40) {
+    setActiveNav(sections[0].id);
+    return;
+  }
+  const atBottom = window.innerHeight + window.scrollY >= document.documentElement.scrollHeight - 24;
+  if (atBottom) {
+    setActiveNav(sections[sections.length - 1].id);
+    return;
+  }
+  const headerHeight = parseFloat(getComputedStyle(document.documentElement).getPropertyValue("--header-height")) || 78;
+  const anchorY = headerHeight + 90;
+  let current = sections[0].id;
+  for (const section of sections) {
+    if (section.getBoundingClientRect().top <= anchorY) {
+      current = section.id;
+    } else {
+      break;
+    }
+  }
+  setActiveNav(current);
+}
+
+function scheduleActiveNav() {
+  if (!navScrollTicking) {
+    navScrollTicking = true;
+    requestAnimationFrame(updateActiveNav);
+  }
+}
+
 $("#nav-backdrop").addEventListener("click", closeMenu);
-$$(".research-nav a").forEach((anchor) => anchor.addEventListener("click", closeMenu));
+$$(".research-nav a").forEach((anchor) => anchor.addEventListener("click", () => {
+  const targetId = anchor.getAttribute("href")?.replace(/^#/, "");
+  if (targetId) setActiveNav(targetId);
+  closeMenu();
+}));
 document.addEventListener("keydown", (event) => { if (event.key === "Escape") closeMenu(); });
 document.addEventListener("cool01:language", () => {
   renderCompanyOptions();
   if (state.data) renderAll();
 });
-
-const observer = new IntersectionObserver((entries) => {
-  const visible = entries.filter((entry) => entry.isIntersecting).sort((a, b) => b.intersectionRatio - a.intersectionRatio)[0];
-  if (!visible) return;
-  $$(".research-nav nav a").forEach((anchor) => anchor.classList.toggle("is-active", anchor.getAttribute("href") === `#${visible.target.id}`));
-}, { rootMargin: "-20% 0px -60%", threshold: [0, .1, .4] });
-$$(".research-section").forEach((section) => observer.observe(section));
+window.addEventListener("scroll", scheduleActiveNav, { passive: true });
+window.addEventListener("resize", scheduleActiveNav, { passive: true });
 
 init();

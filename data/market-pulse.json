@@ -1,0 +1,126 @@
+{
+  "schemaVersion": "1.0",
+  "updatedAtUtc": "2026-12-12T08:30:00Z",
+  "updatedAtHkt": "2026-12-12 16:30 HKT",
+  "marketStatus": {
+    "code": "closed",
+    "label": {
+      "zh": "休市快照 · 最近收盘数据",
+      "en": "Market Closed · Latest Close"
+    }
+  },
+  "sourceNote": {
+    "zh": "公开市场延迟行情（Yahoo Finance / Open FX），仅供估值锚点参考",
+    "en": "Delayed public market data (Yahoo Finance / Open FX) for valuation reference"
+  },
+  "fxRatesToUsd": {
+    "USD": 1.0,
+    "HKD": 7.7785,
+    "RMB": 7.245,
+    "JPY": 152.4
+  },
+  "macroAnchors": [
+    {
+      "id": "us10y",
+      "symbol": "^TNX",
+      "name": { "zh": "10Y 美债收益率", "en": "US 10Y Treasury" },
+      "roleNote": {
+        "zh": "DCF 无风险利率定价地基",
+        "en": "Global risk-free rate anchor for DCF"
+      },
+      "value": 4.28,
+      "displayValue": "4.28%",
+      "changeAbs": 0.04,
+      "changePct": null,
+      "changeDisplay": "+4.0 bps",
+      "direction": "up"
+    },
+    {
+      "id": "hsi",
+      "symbol": "^HSI",
+      "name": { "zh": "恒生指数 HSI", "en": "Hang Seng Index" },
+      "roleNote": {
+        "zh": "港股市场整体水位基准",
+        "en": "HK equity market benchmark"
+      },
+      "value": 20380.6,
+      "displayValue": "20,380.6",
+      "changeAbs": 185.4,
+      "changePct": 0.92,
+      "changeDisplay": "+0.92%",
+      "direction": "up"
+    },
+    {
+      "id": "sp500",
+      "symbol": "^GSPC",
+      "name": { "zh": "标普 500 指数", "en": "S&P 500 Index" },
+      "roleNote": {
+        "zh": "美股大型股定价基准",
+        "en": "US large-cap equity benchmark"
+      },
+      "value": 6051.1,
+      "displayValue": "6,051.1",
+      "changeAbs": -12.3,
+      "changePct": -0.2,
+      "changeDisplay": "-0.20%",
+      "direction": "down"
+    },
+    {
+      "id": "fx_cross",
+      "symbol": "HKD=X / CNY=X",
+      "name": { "zh": "USD/HKD · RMB/HKD", "en": "USD/HKD · RMB/HKD" },
+      "roleNote": {
+        "zh": "跨市场财报与港股市值折算锚",
+        "en": "Cross-border filing & HKD market-cap bridge"
+      },
+      "value": 7.7785,
+      "secondaryValue": 1.0736,
+      "displayValue": "7.78 / 1.074",
+      "changeAbs": 0.0015,
+      "changePct": 0.02,
+      "changeDisplay": "+0.02%",
+      "direction": "flat"
+    },
+    {
+      "id": "vix",
+      "symbol": "^VIX",
+      "name": { "zh": "VIX 恐慌指数", "en": "CBOE VIX Index" },
+      "roleNote": {
+        "zh": "市场风险偏好与波动温度计",
+        "en": "Implied volatility & risk-appetite gauge"
+      },
+      "value": 13.85,
+      "displayValue": "13.85",
+      "changeAbs": -0.42,
+      "changePct": -2.94,
+      "changeDisplay": "-2.94%",
+      "direction": "down"
+    }
+  ],
+  "equities": {
+    "9992.HK": {
+      "ticker": "9992.HK",
+      "yfinanceSymbol": "9992.HK",
+      "currency": "HKD",
+      "price": 134.5,
+      "changePct": 1.89,
+      "updatedAtHkt": "2026-12-12 16:08 HKT"
+    },
+    "AAPL.US": {
+      "ticker": "AAPL.US",
+      "yfinanceSymbol": "AAPL",
+      "currency": "USD",
+      "price": 247.9,
+      "changePct": 0.45,
+      "updatedAtHkt": "2026-12-12 05:00 HKT"
+    },
+    "6862.HK": {
+      "ticker": "6862.HK",
+      "yfinanceSymbol": "6862.HK",
+      "currency": "HKD",
+      "price": 16.24,
+      "changePct": -0.73,
+      "updatedAtHkt": "2026-12-12 16:08 HKT"
+    }
+  }
+}

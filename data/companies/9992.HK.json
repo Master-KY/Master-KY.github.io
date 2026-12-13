@@ -1205,6 +1205,32 @@
         "yellow": 0.7
       },
       "status": "green",
+      "metrics": {
+        "operatingCashFlow_IFRS": [
+          891.0,
+          1990.6,
+          4954.2
+        ],
+        "leasePrincipalAndInterestPaid_IFRS16": [
+          323.0,
+          385.0,
+          505.1
+        ],
+        "leaseAdjustedOCF": [
+          568.0,
+          1605.6,
+          4449.1
+        ],
+        "netProfitIFRS": [
+          475.8,
+          1088.8,
+          3308.3
+        ]
+      },
+      "calculation": {
+        "zh": "FY2024：(经营现金流 4,954.2 − 租赁本息付款 505.1) ÷ IFRS 净利润 3,308.3 = 4,449.1 ÷ 3,308.3 = 1.34x",
+        "en": "FY2024: (OCF 4,954.2 − Lease Outflows 505.1) ÷ IFRS Net Profit 3,308.3 = 4,449.1 ÷ 3,308.3 = 1.34x"
+      },
       "cpaCommentary": {
         "zh": "IFRS 16 将大部分门店租赁本金付款列入融资活动，单看 OCF 会高估零售连锁可自由支配现金。扣除租赁付款后，FY2024 现金含金量为 1.34x；FY2022–FY2024 均高于 1.0x，但这不等于剔除全部短租及可变租金后的经济自由现金流。",
         "en": "IFRS 16 classifies most store lease principal payments as financing, so unadjusted OCF overstates discretionary cash for a retail chain. After deducting total lease payments, FY2024 cash conversion is 1.34x; all three years exceed 1.0x. This still does not remove every short-term or variable lease outflow."
@@ -1255,6 +1281,10 @@
           2.0
         ]
       },
+      "calculation": {
+        "zh": "FY2024 背离度：68.5% − 106.9% = -38.4 pp｜DIO：((904.7 + 1,524.5) ÷ 2) ÷ 4,330.0 × 365 = 102.4 天｜拨备率：31.5 ÷ 1,556.0 = 2.0%",
+        "en": "FY2024 Divergence: 68.5% − 106.9% = -38.4 pp | DIO: ((904.7 + 1,524.5) ÷ 2) ÷ 4,330.0 × 365 = 102.4d | Provision: 31.5 ÷ 1,556.0 = 2.0%"
+      },
       "cpaCommentary": {
         "zh": "FY2024 存货净值增长 68.5%，低于收入增速 106.9%，背离度 -38.4pp；DIO 由 FY2023 的 132.7 天降至 102.4 天。但期末拨备率由 1.9% 升至 2.0%，仍需按 IP 与账龄检查是否充分，而不能只看总量。",
         "en": "FY2024 net inventory grew 68.5%, below revenue growth of 106.9%, a -38.4pp divergence. DIO fell from 132.7 to 102.4 days. However, the closing provision rate rose from 1.9% to 2.0%; IP-level aging and adequacy still require review."
@@ -1295,6 +1325,10 @@
           65.3
         ]
       },
+      "calculation": {
+        "zh": "FY2024 Top 1 (THE MONSTERS)：3,040.7 ÷ 13,037.7 = 23.3%｜Top 5 IP 合计：8,516.7 ÷ 13,037.7 = 65.3%",
+        "en": "FY2024 Top 1 (THE MONSTERS): 3,040.7 ÷ 13,037.7 = 23.3% | Top 5 Sum: 8,516.7 ÷ 13,037.7 = 65.3%"
+      },
       "cpaCommentary": {
         "zh": "FY2024 第一大 IP（THE MONSTERS）单年收入暴增 726.6%，占总营收比重由 16.3% 跳升至 23.3%，突破 20% 单一爆款审慎线并触发黄灯关注；前五大 IP 集中度同步升至 65.3%。超级爆款拉动业绩跳升的同时，也放大了后续潮流周期波动对补货备货、存货可变现净值及单店坪效的敏感度，估值下行测试应对头部 IP 单独折价。",
         "en": "In FY2024, Top 1 IP (THE MONSTERS) surged 726.6% YoY, lifting its revenue share from 16.3% to 23.3%—crossing the 20% single-IP watch threshold (Yellow)—while Top 5 concentration rose to 65.3%. Breakout IP momentum accelerates operating leverage, but heightens sensitivity to trend cyclicality, inventory NRV provisioning, and store productivity in downside scenarios."
@@ -1334,6 +1368,10 @@
           9.3,
           2.9
         ]
+      },
+      "calculation": {
+        "zh": "FY2024 差异率：(3,403.2 ÷ 3,308.3 − 1) × 100% = 2.9%｜SBC 占比：94.8 ÷ 3,308.3 = 2.9%",
+        "en": "FY2024 Gap: (3,403.2 ÷ 3,308.3 − 1) × 100% = 2.9% | SBC / IFRS NP: 94.8 ÷ 3,308.3 = 2.9%"
       },
       "cpaCommentary": {
         "zh": "三年 Non-IFRS 调整均仅加回股份支付。FY2024 差异率降至 2.9%，SBC 为 94.8 百万元；差异不大，但股份支付仍是真实股东摊薄成本，估值时不应把 Non-IFRS 利润直接当作可分配现金利润。",
@@ -1380,6 +1418,10 @@
           11.2
         ]
       },
+      "calculation": {
+        "zh": "FY2024 DSO：((321.3 + 477.7) ÷ 2) ÷ 13,037.7 × 365 = 11.2 天｜应收增速 48.7% vs. 海外收入增速 375.2%",
+        "en": "FY2024 DSO: ((321.3 + 477.7) ÷ 2) ÷ 13,037.7 × 365 = 11.2d | AR Growth 48.7% vs. Overseas Rev 375.2%"
+      },
       "cpaCommentary": {
         "zh": "FY2024 应收款增长 48.7%，远低于海外收入增速 375.2%，DSO 为 11.2 天，未见总量压货信号。但 DSO 以集团总收入为分母，可能受 DTC 占比高而稀释，批发渠道账龄、期后回款和退货仍需单查。",
         "en": "FY2024 receivables grew 48.7%, far below overseas revenue growth of 375.2%, and DSO was 11.2 days. No aggregate stuffing signal is visible. However, group-revenue DSO is diluted by high DTC mix; wholesale aging, subsequent cash collection and returns still require separate testing."
@@ -1414,6 +1456,10 @@
           0.63,
           0.23
         ]
+      },
+      "calculation": {
+        "zh": "FY2024：期末租赁负债总额 964.6 ÷ 当年经营利润 EBIT 4,154.3 = 0.23x",
+        "en": "FY2024: Total Lease Liabilities 964.6 ÷ Operating Profit (EBIT) 4,154.3 = 0.23x"
       },
       "cpaCommentary": {
         "zh": "FY2024 租赁负债为 964.6 百万元，仅为 EBIT 的 0.23x，低于 1.0x 绿灯阈值。比例改善部分源于 EBIT 高增长，并不代表核心商圈租约可灵活退出；仍需关注租期、续租租金、闭店减值和海外固定成本承诺。",

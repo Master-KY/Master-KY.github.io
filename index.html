@@ -6,6 +6,7 @@
   <meta name="description" content="HKYHUGH 的数字作品收藏夹：《看懂一家公司》交互拆解合集、《模拟开店人生》文字小游戏、商业冷知识数据库与大白话科普短片。">
   <title>HKYHUGH — Cool Stuff 数字作品收藏夹</title>
   <link rel="stylesheet" href="./assets/css/main.css">
+  <link rel="stylesheet" href="./assets/css/desk-widgets.css">
 </head>
 <body class="portfolio-page">
   <header class="site-header site-header--light">
@@ -18,6 +19,7 @@
       <a href="#profile" data-i18n="navProfile">关于我</a>
     </nav>
     <div class="header-actions">
+      <a class="header-ext-link" href="mailto:hkyhugh@gmail.com">Email ↗</a>
       <a class="header-ext-link" href="https://www.linkedin.com/in/hugh-hon" target="_blank" rel="noopener noreferrer">LinkedIn ↗</a>
       <div class="language-control" role="group" aria-label="Language">
         <button type="button" data-set-language="zh" class="is-active">中文</button>
@@ -37,17 +39,22 @@
 
     <section id="collections" class="collection-shelf-section">
       <div class="collection-shelf-inner">
+        <div class="collection-desk-grid">
+          <div class="collection-primary">
         <div class="shelf-toolbar">
           <div>
             <h2 data-i18n="collectionHeading">系列收藏夹</h2>
             <p data-i18n="collectionSubnote">每个系列都是一个独立主题抽屉，点开卡片按键就能进入或抢先试玩。</p>
           </div>
-          <div id="category-filters" class="category-filters" role="group" aria-label="Filter collections">
-            <button type="button" data-category="all" class="is-active" data-i18n="filterAll">全部系列 (04)</button>
-            <button type="button" data-category="research" data-i18n="filterResearch">看懂一家公司</button>
-            <button type="button" data-category="game" data-i18n="filterGame">文字模拟小游戏</button>
-            <button type="button" data-category="data" data-i18n="filterData">数据库</button>
-            <button type="button" data-category="video" data-i18n="filterVideo">知识讲解影片</button>
+          <div class="shelf-toolbar-actions">
+            <div id="category-filters" class="category-filters" role="group" aria-label="Filter collections">
+              <button type="button" data-category="all" class="is-active" data-i18n="filterAll">全部系列 (04)</button>
+              <button type="button" data-category="research" data-i18n="filterResearch">看懂一家公司</button>
+              <button type="button" data-category="game" data-i18n="filterGame">文字模拟小游戏</button>
+              <button type="button" data-category="data" data-i18n="filterData">数据库</button>
+              <button type="button" data-category="video" data-i18n="filterVideo">知识讲解影片</button>
+            </div>
+            <a class="toolkit-quick-link" href="./tools/" data-i18n="toolkitQuickLink">口袋算账工具箱 ↗</a>
           </div>
         </div>
 
@@ -71,27 +78,34 @@
               <div class="folder-roster-box">
                 <span class="roster-label" data-i18n="s1InsideLabel">本系列收录公司（点击已上线公司可直接进入）：</span>
                 <div class="roster-list">
-                  <a class="roster-item roster-item--live" href="./workbench/">
+                  <a class="roster-item roster-item--live" href="./workbench/?ticker=9992.HK">
                     <div>
                       <strong data-i18n="s1Co1Name">9992.HK 泡泡玛特</strong>
                       <small data-i18n="s1Co1Note">盲盒心理学 × 66.8% 毛利与门店租金排雷</small>
                     </div>
                     <em data-i18n="s1Co1Badge">已上线 ↗</em>
                   </a>
-                  <div class="roster-item roster-item--queued">
+                  <a class="roster-item roster-item--live" href="./workbench/?ticker=AAPL.US">
                     <div>
-                      <strong data-i18n="s1Co2Name">AAPL Apple 苹果</strong>
-                      <small data-i18n="s1Co2Note">软硬件生态粘性 × 现金流与回购机器</small>
+                      <strong data-i18n="s1Co2Name">AAPL.US Apple 苹果</strong>
+                      <small data-i18n="s1Co2Note">22 亿设备生态 × 负现金周期与巨额回购拆解</small>
                     </div>
-                    <em data-i18n="s1Co2Badge">排队中</em>
-                  </div>
-                  <div class="roster-item roster-item--queued">
+                    <em data-i18n="s1Co2Badge">已上线 ↗</em>
+                  </a>
+                  <a class="roster-item roster-item--live" href="./workbench/?ticker=0005.HK">
+                    <div>
+                      <strong data-i18n="s1Co4Name">0005.HK 汇丰控股</strong>
+                      <small data-i18n="s1Co4Note">银行超额收益估值 × 香港 CRE 不良与 CET1 排雷</small>
+                    </div>
+                    <em data-i18n="s1Co4Badge">已上线 ↗</em>
+                  </a>
+                  <a class="roster-item roster-item--live" href="./workbench/?ticker=6862.HK">
                     <div>
                       <strong data-i18n="s1Co3Name">6862.HK 海底捞</strong>
-                      <small data-i18n="s1Co3Note">翻台率滑块 × 啄木鸟计划核验</small>
+                      <small data-i18n="s1Co3Note">翻台率 3.9 次杠杆 × 租赁还原 FCF 与 86% 派息排雷</small>
                     </div>
-                    <em data-i18n="s1Co3Badge">排队中</em>
-                  </div>
+                    <em data-i18n="s1Co3Badge">已上线 ↗</em>
+                  </a>
                 </div>
                 <p class="roster-more" data-i18n="s1More">+ 更多好奇的公司持续装入中…</p>
               </div>
@@ -152,6 +166,9 @@
             </div>
           </article>
         </div>
+          </div>
+          <aside id="market-pulse-rail" class="market-pulse-rail" aria-label="Market Pulse and Desk Tools"></aside>
+        </div>
       </div>
     </section>
 
@@ -163,7 +180,10 @@
       <div class="section-body profile-grid">
         <div class="profile-bio-col">
           <p class="statement" data-i18n="profileStatement">你好，我是 Hugh，目前就读于香港科技大学商学院（HKUST Business School），在此之前就读于香港专业教育学院（IVE）。建这个网站的初衷很简单：想把平时脑子里冒出来觉得好玩的公司研究、文字模拟小游戏、数据整理和知识讲解短片一件件动手做出来，存进这个随时能打开和大家分享的收藏夹里。</p>
-          <a class="profile-linkedin-link" href="https://www.linkedin.com/in/hugh-hon" target="_blank" rel="noopener noreferrer" data-i18n="profileLinkedinBtn">在 LinkedIn 找我交流 (hugh-hon) ↗</a>
+          <div class="profile-contact-links">
+            <a class="profile-linkedin-link" href="https://www.linkedin.com/in/hugh-hon" target="_blank" rel="noopener noreferrer" data-i18n="profileLinkedinBtn">在 LinkedIn 找我交流 (hugh-hon) ↗</a>
+            <a class="profile-linkedin-link profile-email-link" href="mailto:hkyhugh@gmail.com" data-i18n="profileEmailBtn">发邮件联系 (hkyhugh@gmail.com) ↗</a>
+          </div>
         </div>
         <dl class="profile-facts">
           <div><dt data-i18n="factSchool">当前就读</dt><dd data-i18n="factSchoolVal">HKUST Business School</dd></div>
@@ -171,6 +191,7 @@
           <div><dt data-i18n="factIveGpa">过往学业 (IVE HD)</dt><dd data-i18n="factIveGpaVal">CGPA 3.95+</dd></div>
           <div><dt data-i18n="factBase">实务与专业背景</dt><dd data-i18n="factBaseVal">CPA 背景 / 财务顾问实习</dd></div>
           <div><dt data-i18n="factTools">常用工具</dt><dd data-i18n="factToolsVal">Excel · Python · SQL</dd></div>
+          <div><dt data-i18n="factEmail">联络电邮</dt><dd><a href="mailto:hkyhugh@gmail.com">hkyhugh@gmail.com</a></dd></div>
         </dl>
       </div>
     </section>
@@ -203,6 +224,7 @@
       <div class="footer-links">
         <a class="text-link text-link--light" href="./workbench/" data-i18n="footerCta">进入系列 01：看懂一家公司 ↗</a>
         <a class="text-link text-link--light" href="https://www.linkedin.com/in/hugh-hon" target="_blank" rel="noopener noreferrer" data-i18n="footerLinkedin">LinkedIn: hugh-hon ↗</a>
+        <a class="text-link text-link--light" href="mailto:hkyhugh@gmail.com">Email: hkyhugh@gmail.com ↗</a>
       </div>
     </div>
     <div class="footer-legal">
@@ -210,5 +232,6 @@
     </div>
   </footer>
   <script type="module" src="./assets/js/ui/portfolio.js"></script>
+  <script type="module" src="./assets/js/ui/market-pulse.js"></script>
 </body>
 </html>

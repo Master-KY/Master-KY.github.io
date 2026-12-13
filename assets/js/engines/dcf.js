@@ -1,12 +1,14 @@
 /**
- * 零依赖 FCFF DCF 引擎。金额单位为人民币百万元，股数单位为百万股。
- * Zero-dependency FCFF DCF engine. Money is RMB million; shares are million.
+ * 零依赖跨行业双模估值引擎：
+ * 1) 实体企业默认模式（FCFF DCF）：自由现金流折现 + 净现金桥（消费、零售、科技、制造等）。
+ * 2) 金融机构专有模式（Residual Income / Excess Return）：剩余收益（超额收益）折现模型（商业银行、保险等），
+ *    满足 V0 = BV0 + Σ PV((ROE_t - Ke) × BV_{t-1}) + PV(TV_N)，稳态下严格收敛至 Gordon P/B = (ROE - g)/(Ke - g)。
  *
- * 折现约定：显性期 FCFF 与终值均采用年末折现（year-end discounting）。
- * Both explicit-period FCFF and terminal value use year-end discounting.
+ * 折现约定：显性期与终值均采用年末折现（year-end discounting）。
+ * Both explicit-period flows and terminal value use year-end discounting.
  */
 
-const ASSUMPTION_FIELDS = [
+const FCFF_ASSUMPTION_FIELDS = [
   "projectionYears",
   "revenueCagr5YrBasePct",
   "grossMarginTargetPct",
@@ -16,6 +18,14 @@ const ASSUMPTION_FIELDS = [
   "daPctOfRevenue",
   "nwcChangePctOfRevenueDelta",
   "waccBasePct",
+  "terminalGrowthPct",
+];
+
+const RESIDUAL_INCOME_FIELDS = [
+  "projectionYears",
+  "roeTargetPct",
+  "costOfEquityPct",
+  "payoutRatioPct",
   "terminalGrowthPct",
 ];
 
@@ -37,22 +47,163 @@ function assertRange(value, name, min, max, minExclusive = false) {
   }
 }
 
-function terminalSpreadError(wacc, growth) {
+function terminalSpreadError(discountRate, growth, label = "WACC") {
   const error = new Error(
-    `WACC (${wacc}%) 必须大于永续增长率 g (${growth}%)，否则终值无意义。/ ` +
-      `WACC (${wacc}%) must be greater than terminal growth g (${growth}%); otherwise terminal value is undefined.`,
+    `${label} (${discountRate}%) 必须大于永续增长率 g (${growth}%)，否则终值无意义。/ ` +
+      `${label} (${discountRate}%) must be greater than terminal growth g (${growth}%); otherwise terminal value is undefined.`,
   );
   error.code = "INVALID_TERMINAL_SPREAD";
   return error;
 }
 
 /**
+ * 银行业 / 金融机构剩余收益（Excess Return / Residual Income）估值模型。
+ * 公式：Equity Value = BV0 + Σ [ (ROE_t - Ke) × BV_{t-1} / (1 + Ke)^t ] + [ ((ROE_N - Ke) × BV_N) / (Ke - g) ] / (1 + Ke)^N
+ */
+export function runResidualIncome(input) {
+  if (!input || typeof input !== "object" || Array.isArray(input)) {
+    throw new Error("Residual Income 输入必须是对象。/ Residual Income input must be an object.");
+  }
+
+  const {
+    assumptions,
+    dilutedSharesMillion,
+    fxRateRmbToHkd,
+  } = input;
+
+  if (!assumptions || typeof assumptions !== "object" || Array.isArray(assumptions)) {
+    throw new Error("assumptions 必须是对象。/ assumptions must be an object.");
+  }
+
+  for (const field of RESIDUAL_INCOME_FIELDS) {
+    assertFiniteNumber(assumptions[field], `assumptions.${field}`);
+  }
+
+  const baseBookValue = Number.isFinite(input.baseBookValue)
+    ? input.baseBookValue
+    : assumptions.baseBookValue;
+  assertRange(baseBookValue, "baseBookValue / 期初归母普通股净资产", 0, undefined, true);
+  assertRange(dilutedSharesMillion, "dilutedSharesMillion / 摊薄股数", 0, undefined, true);
+  assertRange(fxRateRmbToHkd, "fxRateRmbToHkd / 报表币种兑交易币种汇率", 0, undefined, true);
+
+  const years = assumptions.projectionYears;
+  if (!Number.isInteger(years) || years < 1) {
+    throw new Error(
+      "projectionYears 必须是至少为 1 的整数。/ projectionYears must be an integer of at least 1.",
+    );
+  }
+
+  const baseRoePct = Number.isFinite(input.baseRoePct)
+    ? input.baseRoePct
+    : Number.isFinite(assumptions.baseRoePct)
+      ? assumptions.baseRoePct
+      : assumptions.roeTargetPct;
+
+  assertRange(baseRoePct, "baseRoePct / 基期 ROE", -50, 100);
+  assertRange(assumptions.roeTargetPct, "roeTargetPct / 目标可持续 ROE", -50, 100);
+  assertRange(assumptions.costOfEquityPct, "costOfEquityPct / 股权成本 Ke", 0, undefined, true);
+  assertRange(assumptions.payoutRatioPct, "payoutRatioPct / 分红派息率", 0, 100);
+  assertRange(assumptions.terminalGrowthPct, "terminalGrowthPct / 永续增长率", -50, undefined, true);
+
+  const ke = assumptions.costOfEquityPct / 100;
+  const payout = assumptions.payoutRatioPct / 100;
+  const terminalGrowth = assumptions.terminalGrowthPct / 100;
+
+  if (ke <= terminalGrowth) {
+    throw terminalSpreadError(assumptions.costOfEquityPct, assumptions.terminalGrowthPct, "Ke");
+  }
+
+  const yearlyProjection = [];
+  let openingBv = baseBookValue;
+  let explicitPeriodPv = 0;
+
+  for (let year = 1; year <= years; year += 1) {
+    const roePct = baseRoePct + (assumptions.roeTargetPct - baseRoePct) * (year / years);
+    const roe = roePct / 100;
+    const netIncome = openingBv * roe;
+    const dividends = Math.max(0, netIncome * payout);
+    const retainedEarnings = netIncome - dividends;
+    const closingBv = openingBv + retainedEarnings;
+    const capitalCharge = openingBv * ke;
+    const residualIncome = netIncome - capitalCharge;
+    const discountFactor = 1 / (1 + ke) ** year;
+    const pvResidualIncome = residualIncome * discountFactor;
+
+    const calculated = [
+      openingBv, roePct, netIncome, dividends, closingBv, capitalCharge, residualIncome, discountFactor, pvResidualIncome,
+    ];
+    if (!calculated.every(Number.isFinite)) {
+      throw new Error(
+        `第 ${year} 年出现非有限剩余收益计算结果。/ Year ${year} produced a non-finite residual income result.`,
+      );
+    }
+
+    yearlyProjection.push({
+      year,
+      openingBookValue: openingBv,
+      roePct,
+      netIncome,
+      dividends,
+      closingBookValue: closingBv,
+      capitalCharge,
+      residualIncome,
+      fcff: residualIncome,
+      discountFactor,
+      pvResidualIncome,
+      pvFcff: pvResidualIncome,
+    });
+
+    explicitPeriodPv += pvResidualIncome;
+    openingBv = closingBv;
+  }
+
+  const lastYear = yearlyProjection[yearlyProjection.length - 1];
+  const terminalRoe = assumptions.roeTargetPct / 100;
+  // 第 N+1 年超额收益基于第 N 年末净资产 BV_N 产生：(ROE_target - Ke) × BV_N。
+  const nextResidualIncome = (terminalRoe - ke) * lastYear.closingBookValue;
+  const terminalValue = nextResidualIncome / (ke - terminalGrowth);
+  const pvTerminalValue = terminalValue * lastYear.discountFactor;
+  const totalExcessPv = explicitPeriodPv + pvTerminalValue;
+  const rawEquityValue = baseBookValue + totalExcessPv;
+  const equityValue = Math.max(0, rawEquityValue);
+  const perShareHkd = (equityValue / dilutedSharesMillion) * fxRateRmbToHkd;
+  const impliedPb = baseBookValue > 0 ? equityValue / baseBookValue : null;
+  const terminalValuePct = equityValue === 0 ? null : (pvTerminalValue / equityValue) * 100;
+
+  if (![terminalValue, pvTerminalValue, rawEquityValue, equityValue, perShareHkd].every(Number.isFinite)) {
+    throw new Error(
+      "Residual Income 出现非有限估值结果，请检查输入。/ Residual Income produced a non-finite valuation result.",
+    );
+  }
+
+  return {
+    modelType: "residual_income",
+    discountConvention: "year_end",
+    baseBookValue,
+    yearlyProjection,
+    explicitPeriodPv,
+    terminalValue,
+    pvTerminalValue,
+    totalExcessPv,
+    enterpriseValue: equityValue,
+    equityValue,
+    perShareHkd,
+    impliedPb,
+    terminalValuePct,
+  };
+}
+
+/**
  * @param {object} input
- * @returns {object} DCF 结果；terminalValuePct 为终值现值占企业价值的百分比。
+ * @returns {object} DCF 或 Residual Income 结果；与首页 market-pulse.js 零改动兼容。
  */
 export function runDCF(input) {
   if (!input || typeof input !== "object" || Array.isArray(input)) {
     throw new Error("DCF 输入必须是对象。/ DCF input must be an object.");
+  }
+
+  if (input.assumptions && input.assumptions.valuationModel === "residual_income") {
+    return runResidualIncome(input);
   }
 
   const {
@@ -73,7 +224,7 @@ export function runDCF(input) {
   if (!assumptions || typeof assumptions !== "object" || Array.isArray(assumptions)) {
     throw new Error("assumptions 必须是对象。/ assumptions must be an object.");
   }
-  for (const field of ASSUMPTION_FIELDS) {
+  for (const field of FCFF_ASSUMPTION_FIELDS) {
     assertFiniteNumber(assumptions[field], `assumptions.${field}`);
   }
 
@@ -112,7 +263,7 @@ export function runDCF(input) {
   const terminalGrowth = assumptions.terminalGrowthPct / 100;
 
   if (wacc <= terminalGrowth) {
-    throw terminalSpreadError(assumptions.waccBasePct, assumptions.terminalGrowthPct);
+    throw terminalSpreadError(assumptions.waccBasePct, assumptions.terminalGrowthPct, "WACC");
   }
 
   const yearlyProjection = [];
@@ -191,8 +342,8 @@ export function runDCF(input) {
 }
 
 /**
- * 构建 WACC × 永续增长率的二维矩阵（行=WACC，列=g）。
- * 每个有效单元格包含完整 DCF 结果；WACC<=g 的单元格返回可识别错误，不产生 Infinity。
+ * 构建折现率（WACC 或 Ke）× 永续增长率 g 的二维矩阵（行=折现率，列=g）。
+ * 每个有效单元格包含完整估值结果；折现率<=g 的单元格返回可识别错误，不产生 Infinity。
  */
 export function buildSensitivityMatrix(baseInput, waccValues, terminalGrowthValues) {
   if (!Array.isArray(waccValues) || waccValues.length === 0) {
@@ -210,17 +361,26 @@ export function buildSensitivityMatrix(baseInput, waccValues, terminalGrowthValu
   waccValues.forEach((value) => assertFiniteNumber(value, "waccValues 元素 / entry"));
   terminalGrowthValues.forEach((value) => assertFiniteNumber(value, "terminalGrowthValues 元素 / entry"));
 
+  const isResidualIncome = baseInput.assumptions.valuationModel === "residual_income";
+
   return waccValues.map((waccPct) =>
     terminalGrowthValues.map((terminalGrowthPct) => {
       const cellBase = { waccPct, terminalGrowthPct };
       try {
+        const nextAssumptions = isResidualIncome
+          ? {
+              ...baseInput.assumptions,
+              costOfEquityPct: waccPct,
+              terminalGrowthPct,
+            }
+          : {
+              ...baseInput.assumptions,
+              waccBasePct: waccPct,
+              terminalGrowthPct,
+            };
         const result = runDCF({
           ...baseInput,
-          assumptions: {
-            ...baseInput.assumptions,
-            waccBasePct: waccPct,
-            terminalGrowthPct,
-          },
+          assumptions: nextAssumptions,
         });
         return { status: "ok", ...cellBase, ...result, error: null, code: null };
       } catch (error) {

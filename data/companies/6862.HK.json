@@ -1,0 +1,2871 @@
+{
+  "meta": {
+    "schemaVersion": "2.0",
+    "ticker": "6862.HK",
+    "name": {
+      "zh": "海底捞",
+      "en": "Haidilao International"
+    },
+    "sector": {
+      "zh": "可选消费 · 连锁餐饮零售",
+      "en": "Consumer Discretionary · Chain Dining Retail"
+    },
+    "tagline": {
+      "zh": "翻台率经营杠杆 × 啄木鸟止血 × 高派息现金牛",
+      "en": "Turnover operating leverage × Woodpecker repair × high-payout cash generation"
+    },
+    "moatSection": {
+      "nav": {
+        "zh": "单店经济与杠杆",
+        "en": "Unit Economics"
+      },
+      "title": {
+        "zh": "火锅巨头的翻台率自救与第二曲线边界",
+        "en": "Turnover-led Repair and the Limits of New Growth Curves"
+      },
+      "note": {
+        "zh": "门店数、翻台率与客单价决定收入，但人工、折旧与多年租约决定利润弹性；IFRS 16 租金还原后，才看得见真实现金牛。",
+        "en": "Stores, turnover and spending drive revenue, while labor, depreciation and multi-year leases drive profit elasticity. True cash generation emerges only after reversing IFRS 16 rent presentation."
+      }
+    },
+    "accountingStandard": "IFRS",
+    "reportingCurrency": "RMB",
+    "tradingCurrency": "HKD",
+    "fxRateRmbToHkd": 1.169399,
+    "unit": "RMB_Million",
+    "unitLabel": {
+      "zh": "百万元人民币",
+      "en": "RMB Million"
+    },
+    "fiscalYears": [
+      "FY2023",
+      "FY2024",
+      "FY2025"
+    ],
+    "overviewKpis": [
+      {
+        "label": {
+          "zh": "营业总收入与同比",
+          "en": "Revenue and YoY"
+        },
+        "displayValue": {
+          "zh": "RMB 43,225.4m｜同比 +1.1%",
+          "en": "RMB 43,225.4m | YoY +1.1%"
+        },
+        "note": {
+          "zh": "FY2025 总收入仅增 1.1%，主品牌餐厅收入同比下降，增长主要由外卖及其他餐厅贡献。",
+          "en": "FY2025 revenue grew only 1.1%; core restaurant revenue declined while delivery and other restaurants drove growth."
+        }
+      },
+      {
+        "label": {
+          "zh": "平均翻台率与客单价",
+          "en": "Table Turnover and Spending"
+        },
+        "displayValue": {
+          "zh": "3.9 次／天｜RMB 97.7／位",
+          "en": "3.9x/day | RMB 97.7/guest"
+        },
+        "note": {
+          "zh": "翻台率由 4.1 回落至 3.9；客单价微升 0.2 元，并未以明显降价换量。",
+          "en": "Turnover fell from 4.1 to 3.9; spending per guest edged up RMB0.2, so the latest year was not a simple price-for-volume trade."
+        }
+      },
+      {
+        "label": {
+          "zh": "IFRS 净利润与净利率",
+          "en": "IFRS Net Profit and Margin"
+        },
+        "displayValue": {
+          "zh": "RMB 4,041.9m｜9.4%",
+          "en": "RMB 4,041.9m | 9.4%"
+        },
+        "note": {
+          "zh": "归母净利润 RMB4,049.8m；利润回落体现收入结构与刚性成本压力。",
+          "en": "Attributable profit was RMB4,049.8m; lower profit reflects revenue mix and rigid costs."
+        }
+      },
+      {
+        "label": {
+          "zh": "租赁还原 OCF／FCF 与派息",
+          "en": "Lease-adjusted OCF / FCF and Payout"
+        },
+        "displayValue": {
+          "zh": "RMB 4,640.4m／2,953.5m｜86.0%",
+          "en": "RMB 4,640.4m / 2,953.5m | 86.0%"
+        },
+        "note": {
+          "zh": "派息率降至 86.0% 仍为黄灯；FY2025 实际股息付款高于当年租赁还原 FCF。",
+          "en": "Payout fell to 86.0% but remains yellow; FY2025 cash dividends exceeded lease-adjusted FCF."
+        }
+      }
+    ],
+    "latestMarketSnapshot": {
+      "dilutedSharesMillion": 5415.08,
+      "referenceSharePriceHkd": 9.99,
+      "source": {
+        "zh": "股价 HK$9.99 为 2026-12-11 港股收盘，MarketWatch 延迟报价并由 Wind 交叉核对；摊薄股数取 FY2025 年报附注 15 加权平均 5,415.080 百万股；RMB→HKD 1.169399 取 Open FX 2026-12-13 00:02:32 UTC。",
+        "en": "HK$9.99 is the 11 December 2026 Hong Kong close from MarketWatch, cross-checked with Wind; diluted shares are the FY2025 Annual Report Note 15 weighted average of 5,415.080 million; RMB/HKD 1.169399 is from Open FX at 00:02:32 UTC on 13 December 2026."
+      }
+    },
+    "auditTrail": {
+      "reportPath": "../research/raw-notes/haidilao_dining_and_audit_report.md",
+      "jsonPath": "../data/companies/6862.HK.json",
+      "validatorPath": "../research/scripts/validate_haidilao.py"
+    }
+  },
+  "behavioralMoat": [
+    {
+      "title": {
+        "zh": "单店经济铁三角：门店数 × 翻台率 × 客单价",
+        "en": "Unit-economics Triangle: Stores × Turnover × Spending"
+      },
+      "psychologyLogic": {
+        "zh": "火锅是强场景、强服务的即时消费。门店一开，员工、PPE 折旧与商场租约已在短期内相对固定；翻台率就像产能利用率。多翻一桌在扣除食材后形成贡献，用于摊薄固定成本，但额外服务人工、水电与变动租金意味着它并非全部变成净利润。FY2024 翻台率由 3.8 升至 4.1、客单价由 RMB99.1 降至 RMB97.5，体现以价换量；FY2025 翻台率回落至 3.9，客单价微升至 RMB97.7，说明流量压力不能简单归因于价格。",
+        "en": "Hot pot is immediate, service-heavy consumption. Once a store opens, labor, PPE depreciation and mall leases are largely fixed in the short run, making turnover the capacity-utilisation gauge. An extra table turn contributes after food cost and spreads fixed costs, but incremental service labor, utilities and variable rent mean not all of it becomes net profit. In FY2024 turnover rose from 3.8 to 4.1 while spending fell from RMB99.1 to RMB97.5, showing price-for-volume. In FY2025 turnover fell to 3.9 while spending edged up to RMB97.7, so traffic pressure cannot be explained by price alone."
+      },
+      "financialImpact": {
+        "zh": "FY2025 主品牌餐厅收入 RMB37,543.0m，同比下降约 7.1%；集团 EBIT 率由 16.1% 降至 14.0%。静态敏感度假设门店数、营业天数、客单价和成本结构不变，翻台率每变动 ±0.2 次／天，主品牌收入约变动 ±RMB1,925.3m；按食材毛利率 59.5% 计算，食材后贡献约 ±RMB1,145.5m。这是未扣增量人工、水电、租金和税的上限式敏感度，不是盈利预测。",
+        "en": "FY2025 core restaurant revenue was RMB37,543.0m, down about 7.1%, while group EBIT margin fell from 16.1% to 14.0%. Holding stores, days, guest spending and cost structure constant, ±0.2 daily table turns implies roughly ±RMB1,925.3m core revenue. At the 59.5% food-cost gross margin, post-food contribution is about ±RMB1,145.5m. This upper-bound sensitivity excludes incremental labor, utilities, rent and tax and is not an earnings forecast."
+      },
+      "source": {
+        "zh": "FY2023–FY2025 年报经营回顾及附注 5、8；FY2025 年报印刷 pp.17–24、151–152、199、206。",
+        "en": "FY2023–FY2025 Annual Report operating reviews and Notes 5 and 8; FY2025 Annual Report printed pp.17–24, 151–152, 199 and 206."
+      }
+    },
+    {
+      "title": {
+        "zh": "啄木鸟 → 硬骨头 → 加盟与红石榴：止血后的边界",
+        "en": "Woodpecker to Hard Bone, Franchising and Pomegranate: Life after Repair"
+      },
+      "psychologyLogic": {
+        "zh": "2021 年盲目扩店后，啄木鸟计划先把持续亏损变成一次性闭店与减值代价，换取未来经营止血；硬骨头计划只重开经重新评估的门店。加盟把部分资本开支和经营风险转给加盟商，但增加食品安全、服务一致性与品牌控制难题。红石榴计划提供多品牌期权，却不等于第二曲线已经验证：其他餐厅经营收入还包含露营火锅、企业火锅等场景，不能全部归为独立副牌。",
+        "en": "After aggressive 2021 expansion, the Woodpecker Plan converted ongoing losses into one-off closure and impairment costs to stop future bleeding; Hard Bone reopened only reassessed sites. Franchising shifts some capital and operating risk to franchisees but adds food-safety, service-consistency and brand-control challenges. Pomegranate creates a multi-brand option, not a proven second curve: other restaurant revenue also includes camping and corporate hot pot formats and cannot all be assigned to stand-alone sub-brands."
+      },
+      "financialImpact": {
+        "zh": "FY2025 海底捞总门店 1,383 家，其中加盟 79 家；自营店由 1,355 降至 1,304，年内 45 家自营转加盟。副牌由 11 个／74 家增至 20 个／207 家，其他餐厅收入由 RMB483.3m 升至 RMB1,520.6m，但仅占总收入约 3.5%。FY2025 PPE＋ROU 净减值仅 RMB19.4m，占 EBIT 0.3%，说明旧店减值得以控制；与此同时 CapEx 升至 RMB1,672.6m，需警惕多品牌试错重新抬高资本强度。",
+        "en": "FY2025 ended with 1,383 Haidilao restaurants, including 79 franchised outlets. Self-operated stores fell from 1,355 to 1,304, with 45 conversions. Other brands expanded from 11 brands/74 stores to 20/207, and other restaurant revenue rose from RMB483.3m to RMB1,520.6m, still only about 3.5% of total revenue. FY2025 net PPE+ROU impairment was just RMB19.4m, or 0.3% of EBIT, indicating contained legacy-store impairment; however, CapEx rose to RMB1,672.6m, so multi-brand experimentation may raise capital intensity again."
+      },
+      "source": {
+        "zh": "2021-11-05 啄木鸟公告 pp.1–2；2022 中期业绩公告 p.2；2024-03-04 加盟公告 pp.1–2；FY2025 年报印刷 pp.17–24、206、210。",
+        "en": "Woodpecker announcement dated 5 November 2021, pp.1–2; 2022 interim results p.2; franchise announcement dated 4 March 2024, pp.1–2; FY2025 Annual Report printed pp.17–24, 206 and 210."
+      }
+    },
+    {
+      "title": {
+        "zh": "现款现货与供应商账期：高派息必须过租赁现金流这一关",
+        "en": "Immediate Receipts and Supplier Terms: Dividends Must Survive Lease-adjusted Cash Flow"
+      },
+      "psychologyLogic": {
+        "zh": "到店消费即时收现、食材高频周转和供应商账期天然压低营运资金；但 IFRS 16 把大部分门店租金付款移到融资活动，使报表 OCF 看起来比餐厅真实现金创造更高。扩店放缓后，维护型 CapEx 下降可释放现金，高派息是成熟现金牛的选择，也可能反映主品牌增长机会减少。",
+        "en": "Immediate customer receipts, fast food inventory turnover and supplier terms naturally depress working capital. IFRS 16, however, moves much store-rent payment into financing and makes reported OCF look stronger than underlying restaurant cash generation. Slower expansion and maintenance-level CapEx release cash; high dividends fit a mature cash cow but may also signal fewer core-brand reinvestment opportunities."
+      },
+      "financialImpact": {
+        "zh": "FY2025 报表 OCF RMB5,664.2m，扣除租赁本金及利息 RMB1,023.8m 后为 RMB4,640.4m；再扣 PPE 与无形 CapEx 后 FCF 为 RMB2,953.5m。批准日口径年度股息 RMB3,482.6m、派息率 86.0%，而现金流量表实际派息 RMB4,133.3m 已高于当年 FCF。高派息由存量净现金缓冲，但不能无限超过内生 FCF。",
+        "en": "FY2025 reported OCF was RMB5,664.2m; after RMB1,023.8m of lease principal and interest, lease-adjusted OCF was RMB4,640.4m. After PPE and intangible CapEx, FCF was RMB2,953.5m. Approval-date dividends attributable to the year were RMB3,482.6m with an 86.0% payout ratio, while actual cash dividends of RMB4,133.3m exceeded annual FCF. Existing net cash provides a buffer, but distributions cannot indefinitely exceed internally generated FCF."
+      },
+      "source": {
+        "zh": "FY2025 年报综合现金流量表印刷 pp.158–160、附注 17 pp.222–223、附注 14 pp.215–216；2026 中期业绩公告附注 9 pp.24–25。",
+        "en": "FY2025 Annual Report cash flow statement printed pp.158–160, Note 17 pp.222–223 and Note 14 pp.215–216; 2026 interim results Note 9, pp.24–25."
+      }
+    }
+  ],
+  "historicalFinancials": {
+    "revenueMix": [
+      {
+        "label": {
+          "zh": "海底捞主品牌餐厅经营",
+          "en": "Haidilao core restaurant operations"
+        },
+        "value": 37543.0
+      },
+      {
+        "label": {
+          "zh": "外卖、其他餐厅、调味品、加盟及其他",
+          "en": "Delivery, other restaurants, condiments, franchise and others"
+        },
+        "value": 5682.4
+      }
+    ],
+    "revenueMixTitle": {
+      "zh": "收入结构：主品牌餐厅 vs. 外卖与副牌等",
+      "en": "Revenue Mix: Core Restaurants vs. Delivery, New Brands and Others"
+    },
+    "incomeStatement": {
+      "revenueTotal": [
+        41453.3,
+        42754.7,
+        43225.4
+      ],
+      "revenueCoreRestaurants": [
+        39266.6,
+        40397.6,
+        37543.0
+      ],
+      "revenueDeliveryAndOther": [
+        2186.7,
+        2357.1,
+        5682.4
+      ],
+      "costOfSales": [
+        16946.2,
+        16211.1,
+        17526.2
+      ],
+      "grossProfit": [
+        24507.1,
+        26543.6,
+        25699.2
+      ],
+      "grossMarginPct": [
+        59.1,
+        62.1,
+        59.5
+      ],
+      "employeeCosts": [
+        13039.8,
+        14113.3,
+        14073.0
+      ],
+      "propertyRentalsAndRelatedExp": [
+        361.9,
+        425.5,
+        428.6
+      ],
+      "depreciationPPE": [
+        2178.2,
+        1808.1,
+        1422.3
+      ],
+      "depreciationROUAssets_IFRS16": [
+        730.6,
+        726.6,
+        742.7
+      ],
+      "amortizationIntangibles": [
+        36.6,
+        23.8,
+        17.1
+      ],
+      "depreciationAndAmortization": [
+        2945.4,
+        2558.5,
+        2182.1
+      ],
+      "impairmentLossesPPEAndROU": [
+        -12.1,
+        12.9,
+        19.4
+      ],
+      "operatingProfitEBIT": [
+        6184.5,
+        6898.7,
+        6049.9
+      ],
+      "operatingMarginPct": [
+        14.9,
+        16.1,
+        14.0
+      ],
+      "profitBeforeTax": [
+        5833.1,
+        6624.1,
+        5811.7
+      ],
+      "financeCosts": [
+        351.4,
+        274.7,
+        238.2
+      ],
+      "incomeTaxExpense": [
+        1337.7,
+        1923.8,
+        1769.8
+      ],
+      "netProfitIFRS": [
+        4495.4,
+        4700.3,
+        4041.9
+      ],
+      "attributableProfit": [
+        4499.1,
+        4708.1,
+        4049.8
+      ],
+      "minorityInterestProfit": [
+        -3.7,
+        -7.8,
+        -7.9
+      ]
+    },
+    "balanceSheet": {
+      "cashAndEquivalents": [
+        6475.5,
+        6406.9,
+        3950.9
+      ],
+      "bankDepositsOverThreeMonths": [
+        2854.5,
+        1067.9,
+        2651.4
+      ],
+      "otherDebtFinancialAssets": [
+        2202.6,
+        2946.2,
+        3539.7
+      ],
+      "fvtplFinancialAssets": [
+        792.2,
+        1157.2,
+        1286.3
+      ],
+      "fvtociListedEquitySecurities": [
+        149.9,
+        323.9,
+        182.7
+      ],
+      "termDepositsAndShortTermInvestments": [
+        5999.1,
+        5495.3,
+        7660.0
+      ],
+      "bankAndOtherBorrowings": [
+        635.9,
+        97.5,
+        399.2
+      ],
+      "bondsPayable": [
+        2120.3,
+        2073.2,
+        2028.9
+      ],
+      "bankBorrowingsTotal": [
+        2756.2,
+        2170.7,
+        2428.1
+      ],
+      "leaseLiabilitiesTotal_IFRS16": [
+        4547.8,
+        3997.5,
+        3506.5
+      ],
+      "tradeReceivables": [
+        412.0,
+        346.3,
+        448.2
+      ],
+      "inventoryNet": [
+        1074.6,
+        1060.6,
+        1076.9
+      ],
+      "rightOfUseAssets_IFRS16": [
+        3461.3,
+        3018.8,
+        2867.7
+      ],
+      "tradePayables": [
+        1859.4,
+        1796.4,
+        1910.7
+      ],
+      "totalEquity": [
+        11516.9,
+        10417.5,
+        10005.1
+      ]
+    },
+    "cashFlow": {
+      "operatingCashFlow_IFRS": [
+        9000.4,
+        7634.5,
+        5664.2
+      ],
+      "capexPPE": [
+        452.4,
+        1299.0,
+        1672.6
+      ],
+      "capexIntangibles": [
+        8.2,
+        10.1,
+        14.3
+      ],
+      "leasePrincipalAndInterestPaid_IFRS16": [
+        880.6,
+        891.8,
+        1023.8
+      ],
+      "leaseAdjustedOCF": [
+        8119.8,
+        6742.7,
+        4640.4
+      ],
+      "freeCashFlow_LeaseAdjusted": [
+        7659.2,
+        5433.6,
+        2953.5
+      ],
+      "dividendsPaid": [
+        553.8,
+        6071.5,
+        4133.3
+      ],
+      "shareBuybacks": [
+        0.0,
+        0.0,
+        50.2
+      ]
+    },
+    "operationalKPIs": {
+      "avgTableTurnoverRateX": [
+        3.8,
+        4.1,
+        3.9
+      ],
+      "sameStoreTableTurnoverRateX": [
+        3.9,
+        4.1,
+        3.9
+      ],
+      "avgSpendingPerGuestRmb": [
+        99.1,
+        97.5,
+        97.7
+      ],
+      "customerVisitsMillion": [
+        397.0,
+        415.0,
+        383.9
+      ],
+      "totalHaidilaoStores": [
+        1374,
+        1368,
+        1383
+      ],
+      "selfOperatedStores": [
+        1374,
+        1355,
+        1304
+      ],
+      "franchiseStores": [
+        0,
+        13,
+        79
+      ],
+      "newStores": [
+        9,
+        62,
+        100
+      ],
+      "reopenedStores": [
+        26,
+        2,
+        null
+      ],
+      "closedOrRelocatedStores": [
+        null,
+        70,
+        85
+      ],
+      "otherBrandCount": [
+        null,
+        11,
+        20
+      ],
+      "otherBrandStores": [
+        null,
+        74,
+        207
+      ],
+      "otherRestaurantRevenue": [
+        346.2,
+        483.3,
+        1520.6
+      ],
+      "deliveryRevenue": [
+        1041.5,
+        1253.9,
+        2657.6
+      ],
+      "laborAndRentRatioPct": [
+        34.1,
+        35.7,
+        35.3
+      ],
+      "declaredDividendsTotal": [
+        4061.5,
+        4459.7,
+        3482.6
+      ],
+      "declaredDividendPerShareHkd": [
+        0.824,
+        0.898,
+        0.722
+      ],
+      "payoutRatioPct": [
+        90.3,
+        94.7,
+        86.0
+      ],
+      "dilutedSharesMillion": [
+        5415.0,
+        5415.0,
+        5415.1
+      ]
+    },
+    "customFieldLabels": {
+      "revenueTotal": {
+        "zh": "营业总收入",
+        "en": "Total revenue"
+      },
+      "revenueCoreRestaurants": {
+        "zh": "海底捞主品牌餐厅经营收入",
+        "en": "Haidilao core restaurant revenue"
+      },
+      "revenueDeliveryAndOther": {
+        "zh": "外卖、其他餐厅、调味品、加盟及其他收入",
+        "en": "Delivery, other restaurants, condiments, franchise and other revenue"
+      },
+      "costOfSales": {
+        "zh": "原材料及易耗品成本（食材毛利口径）",
+        "en": "Raw materials and consumables (food-cost gross-profit basis)"
+      },
+      "grossProfit": {
+        "zh": "食材毛利（收入减原材料及易耗品）",
+        "en": "Food-cost gross profit (revenue less raw materials and consumables)"
+      },
+      "grossMarginPct": {
+        "zh": "食材毛利率",
+        "en": "Food-cost gross margin"
+      },
+      "employeeCosts": {
+        "zh": "员工成本",
+        "en": "Employee costs"
+      },
+      "propertyRentalsAndRelatedExp": {
+        "zh": "物业租金及相关开支",
+        "en": "Property rentals and related expenses"
+      },
+      "depreciationPPE": {
+        "zh": "物业厂房及设备折旧",
+        "en": "Depreciation of property, plant and equipment"
+      },
+      "depreciationROUAssets_IFRS16": {
+        "zh": "IFRS 16 使用权资产折旧",
+        "en": "IFRS 16 right-of-use asset depreciation"
+      },
+      "amortizationIntangibles": {
+        "zh": "其他无形资产摊销",
+        "en": "Amortisation of other intangible assets"
+      },
+      "depreciationAndAmortization": {
+        "zh": "折旧及摊销合计",
+        "en": "Total depreciation and amortisation"
+      },
+      "impairmentLossesPPEAndROU": {
+        "zh": "PPE＋ROU 减值净损失／（拨回）",
+        "en": "Net PPE and ROU impairment losses / (reversals)"
+      },
+      "operatingProfitEBIT": {
+        "zh": "经营利润 EBIT（除税前利润＋财务成本）",
+        "en": "Operating profit EBIT (profit before tax plus finance costs)"
+      },
+      "operatingMarginPct": {
+        "zh": "经营利润率",
+        "en": "Operating margin"
+      },
+      "profitBeforeTax": {
+        "zh": "除税前利润",
+        "en": "Profit before tax"
+      },
+      "financeCosts": {
+        "zh": "财务成本",
+        "en": "Finance costs"
+      },
+      "incomeTaxExpense": {
+        "zh": "所得税开支",
+        "en": "Income tax expense"
+      },
+      "netProfitIFRS": {
+        "zh": "IFRS 年内净利润",
+        "en": "IFRS profit for the year"
+      },
+      "attributableProfit": {
+        "zh": "归母净利润",
+        "en": "Profit attributable to owners"
+      },
+      "minorityInterestProfit": {
+        "zh": "非控股权益应占利润／（亏损）",
+        "en": "Profit / (loss) attributable to non-controlling interests"
+      },
+      "cashAndEquivalents": {
+        "zh": "现金及现金等价物",
+        "en": "Cash and cash equivalents"
+      },
+      "bankDepositsOverThreeMonths": {
+        "zh": "原到期日超过三个月的银行存款（不重复计入现金）",
+        "en": "Bank deposits with original maturity over three months (excluded from cash)"
+      },
+      "otherDebtFinancialAssets": {
+        "zh": "存款证、票据、结构性存款及其他债务工具",
+        "en": "Certificates of deposit, notes, structured deposits and other debt instruments"
+      },
+      "fvtplFinancialAssets": {
+        "zh": "按公允价值计入损益的金融资产",
+        "en": "Financial assets at FVTPL"
+      },
+      "fvtociListedEquitySecurities": {
+        "zh": "按公允价值计入其他全面收益的上市股本证券",
+        "en": "Listed equity securities at FVTOCI"
+      },
+      "termDepositsAndShortTermInvestments": {
+        "zh": "广义定期存款及金融投资",
+        "en": "Broad term deposits and financial investments"
+      },
+      "bankAndOtherBorrowings": {
+        "zh": "银行及其他借款",
+        "en": "Bank and other borrowings"
+      },
+      "bondsPayable": {
+        "zh": "长期债券（流动＋非流动）",
+        "en": "Long-term bonds (current plus non-current)"
+      },
+      "bankBorrowingsTotal": {
+        "zh": "计息借款及债券总额",
+        "en": "Total interest-bearing borrowings and bonds"
+      },
+      "leaseLiabilitiesTotal_IFRS16": {
+        "zh": "IFRS 16 租赁负债总额",
+        "en": "Total IFRS 16 lease liabilities"
+      },
+      "tradeReceivables": {
+        "zh": "贸易应收款项净额",
+        "en": "Net trade receivables"
+      },
+      "inventoryNet": {
+        "zh": "存货",
+        "en": "Inventories"
+      },
+      "rightOfUseAssets_IFRS16": {
+        "zh": "IFRS 16 使用权资产",
+        "en": "IFRS 16 right-of-use assets"
+      },
+      "tradePayables": {
+        "zh": "贸易应付款项",
+        "en": "Trade payables"
+      },
+      "totalEquity": {
+        "zh": "总权益",
+        "en": "Total equity"
+      },
+      "operatingCashFlow_IFRS": {
+        "zh": "IFRS 经营活动现金流净额",
+        "en": "IFRS net operating cash flow"
+      },
+      "capexPPE": {
+        "zh": "购置物业厂房及设备",
+        "en": "Purchases of property, plant and equipment"
+      },
+      "capexIntangibles": {
+        "zh": "购置其他无形资产",
+        "en": "Purchases of other intangible assets"
+      },
+      "leasePrincipalAndInterestPaid_IFRS16": {
+        "zh": "偿还租赁负债本金及利息",
+        "en": "Lease liability principal and interest paid"
+      },
+      "leaseAdjustedOCF": {
+        "zh": "租赁还原后经营现金流",
+        "en": "Lease-adjusted operating cash flow"
+      },
+      "freeCashFlow_LeaseAdjusted": {
+        "zh": "租赁还原后自由现金流",
+        "en": "Lease-adjusted free cash flow"
+      },
+      "dividendsPaid": {
+        "zh": "现金流量表实际股息付款",
+        "en": "Dividends paid per cash flow statement"
+      },
+      "shareBuybacks": {
+        "zh": "股份回购现金付款",
+        "en": "Cash paid for share buybacks"
+      },
+      "avgTableTurnoverRateX": {
+        "zh": "自营海底捞餐厅平均翻台率（次／天）",
+        "en": "Average table turnover at self-operated Haidilao restaurants (times/day)"
+      },
+      "sameStoreTableTurnoverRateX": {
+        "zh": "同店平均翻台率（次／天）",
+        "en": "Same-store average table turnover (times/day)"
+      },
+      "avgSpendingPerGuestRmb": {
+        "zh": "自营餐厅顾客人均消费（人民币元）",
+        "en": "Average spending per guest at self-operated restaurants (RMB)"
+      },
+      "customerVisitsMillion": {
+        "zh": "顾客人次（百万；FY2023 为超过）",
+        "en": "Customer visits (million; FY2023 exceeds stated figure)"
+      },
+      "totalHaidilaoStores": {
+        "zh": "海底捞餐厅总数（自营＋加盟）",
+        "en": "Total Haidilao restaurants (self-operated plus franchised)"
+      },
+      "selfOperatedStores": {
+        "zh": "自营海底捞餐厅数",
+        "en": "Self-operated Haidilao restaurants"
+      },
+      "franchiseStores": {
+        "zh": "加盟海底捞餐厅数",
+        "en": "Franchised Haidilao restaurants"
+      },
+      "newStores": {
+        "zh": "年内新开餐厅数（自营＋加盟）",
+        "en": "New restaurants opened (self-operated plus franchised)"
+      },
+      "reopenedStores": {
+        "zh": "年内硬骨头重开餐厅数",
+        "en": "Restaurants reopened under Hard Bone plan"
+      },
+      "closedOrRelocatedStores": {
+        "zh": "年内关闭或搬迁餐厅数",
+        "en": "Restaurants closed or relocated"
+      },
+      "otherBrandCount": {
+        "zh": "其他餐饮副牌品牌数",
+        "en": "Other restaurant brand count"
+      },
+      "otherBrandStores": {
+        "zh": "其他／红石榴副牌门店数",
+        "en": "Other / Pomegranate Plan brand stores"
+      },
+      "otherRestaurantRevenue": {
+        "zh": "其他餐厅经营收入",
+        "en": "Other restaurant operation revenue"
+      },
+      "deliveryRevenue": {
+        "zh": "外卖业务收入",
+        "en": "Delivery business revenue"
+      },
+      "laborAndRentRatioPct": {
+        "zh": "人工＋门店租金刚性费用率",
+        "en": "Labor and store-rent rigidity ratio"
+      },
+      "declaredDividendsTotal": {
+        "zh": "归属财年股息总额（批准日人民币等值）",
+        "en": "Dividends attributable to fiscal year (approval-date RMB equivalent)"
+      },
+      "declaredDividendPerShareHkd": {
+        "zh": "归属财年每股股息（港元）",
+        "en": "Dividend per share attributable to fiscal year (HKD)"
+      },
+      "payoutRatioPct": {
+        "zh": "宣派派息率（批准日口径）",
+        "en": "Declared payout ratio (approval-date basis)"
+      },
+      "dilutedSharesMillion": {
+        "zh": "加权平均摊薄股数（百万股）",
+        "en": "Weighted-average diluted shares (million)"
+      }
+    },
+    "statementOrder": {
+      "incomeStatement": [
+        "revenueTotal",
+        "revenueCoreRestaurants",
+        "revenueDeliveryAndOther",
+        "costOfSales",
+        "grossProfit",
+        "grossMarginPct",
+        "employeeCosts",
+        "propertyRentalsAndRelatedExp",
+        "depreciationPPE",
+        "depreciationROUAssets_IFRS16",
+        "amortizationIntangibles",
+        "depreciationAndAmortization",
+        "impairmentLossesPPEAndROU",
+        "operatingProfitEBIT",
+        "operatingMarginPct",
+        "profitBeforeTax",
+        "financeCosts",
+        "incomeTaxExpense",
+        "netProfitIFRS",
+        "attributableProfit",
+        "minorityInterestProfit"
+      ],
+      "balanceSheet": [
+        "cashAndEquivalents",
+        "bankDepositsOverThreeMonths",
+        "otherDebtFinancialAssets",
+        "fvtplFinancialAssets",
+        "fvtociListedEquitySecurities",
+        "termDepositsAndShortTermInvestments",
+        "bankAndOtherBorrowings",
+        "bondsPayable",
+        "bankBorrowingsTotal",
+        "leaseLiabilitiesTotal_IFRS16",
+        "tradeReceivables",
+        "inventoryNet",
+        "rightOfUseAssets_IFRS16",
+        "tradePayables",
+        "totalEquity"
+      ],
+      "cashFlow": [
+        "operatingCashFlow_IFRS",
+        "capexPPE",
+        "capexIntangibles",
+        "leasePrincipalAndInterestPaid_IFRS16",
+        "leaseAdjustedOCF",
+        "freeCashFlow_LeaseAdjusted",
+        "dividendsPaid",
+        "shareBuybacks"
+      ],
+      "operationalKPIs": [
+        "avgTableTurnoverRateX",
+        "sameStoreTableTurnoverRateX",
+        "avgSpendingPerGuestRmb",
+        "customerVisitsMillion",
+        "totalHaidilaoStores",
+        "selfOperatedStores",
+        "franchiseStores",
+        "newStores",
+        "reopenedStores",
+        "closedOrRelocatedStores",
+        "otherBrandCount",
+        "otherBrandStores",
+        "otherRestaurantRevenue",
+        "deliveryRevenue",
+        "laborAndRentRatioPct",
+        "declaredDividendsTotal",
+        "declaredDividendPerShareHkd",
+        "payoutRatioPct",
+        "dilutedSharesMillion"
+      ]
+    },
+    "financialNote": {
+      "zh": "所有金额为 RMB 百万元，由年报 RMB'000 除以 1,000 并四舍五入至 1 位；费用与现金流出以正数存储，净拨回及非控股权益亏损保留负号。其他业务收入按总额减主品牌收入列示，以吸收 0.1 的换算尾差。EBIT＝除税前利润＋财务成本，包含利息收入、联营／合营结果及其他收益亏损，不等于公司 non-IFRS 核心经营利润。广义金融投资包含定期存款、债务工具、FVTPL 与上市 FVTOCI，未作流动性折价；计息债务包含长期债券。派息主序列采用归属财年的后续批准日人民币等值，现金实际派息另列。FY2023 副牌品牌及门店数未完整披露，保留 null。",
+      "en": "All amounts are RMB million, converted from reported RMB'000 by dividing by 1,000 and rounding to one decimal. Expenses and outflows are positive, while net reversals and NCI losses retain negative signs. Other revenue is total less core restaurant revenue to absorb a 0.1 conversion residual. EBIT equals profit before tax plus finance costs and includes interest income, associates/JV results and other gains/losses; it is not the company's non-IFRS core operating profit. Broad financial investments include deposits, debt instruments, FVTPL and listed FVTOCI without liquidity haircuts; interest-bearing debt includes bonds. The dividend series uses subsequent approval-date RMB equivalents attributable to each fiscal year, with cash dividends shown separately. FY2023 other-brand counts remain null because complete figures were not disclosed."
+    },
+    "citations": {
+      "incomeStatement": {
+        "zh": "FY2023 取 FY2024 年报比较列 pp.141–142 并与 FY2023 年报 pp.277–278 交叉核对；FY2024–FY2025 取 FY2025 年报 pp.151–152。收入附注 5（FY2025 p.199），费用附注 8（p.206），减值附注 11（p.210），EPS 附注 15（p.217）。原表 RMB'000÷1,000；EBIT＝PBT＋财务成本。",
+        "en": "FY2023 uses FY2024 Annual Report comparatives pp.141–142, cross-checked to FY2023 Annual Report pp.277–278; FY2024–FY2025 use FY2025 Annual Report pp.151–152. Revenue Note 5 (FY2025 p.199), expenses Note 8 (p.206), impairment Note 11 (p.210), EPS Note 15 (p.217). Reported RMB'000 is divided by 1,000; EBIT equals PBT plus finance costs."
+      },
+      "balanceSheetAndNotes": {
+        "zh": "FY2024 年报 pp.143–145、附注 17、21–31 pp.210–231；FY2025 年报 pp.153–155、附注 17、21–31 pp.222–243。现金等价物与超过三个月存款严格分开，金融投资不含已抵押存款；计息债务为银行及其他借款加长期债券，租赁负债单列。",
+        "en": "FY2024 Annual Report pp.143–145 and Notes 17, 21–31 pp.210–231; FY2025 Annual Report pp.153–155 and Notes 17, 21–31 pp.222–243. Cash equivalents are separated from deposits over three months, pledged deposits are excluded from investments, interest-bearing debt includes bank/other borrowings plus bonds, and leases are separate."
+      },
+      "cashFlowAndLeaseOutflow": {
+        "zh": "FY2023 年报 pp.284–286；FY2024 年报 pp.148–150、附注 17 pp.210–211；FY2025 年报 pp.158–160、附注 17 pp.222–223。偿还租赁负债已含本金及利息，年报未进一步拆现金本金与利息；不得把全部已付利息或损益租赁利息当作租赁现金付款。",
+        "en": "FY2023 Annual Report pp.284–286; FY2024 Annual Report pp.148–150 and Note 17 pp.210–211; FY2025 Annual Report pp.158–160 and Note 17 pp.222–223. Lease-liability repayment includes principal and interest without a further cash split; neither total interest paid nor P&L lease interest may be substituted."
+      },
+      "operationalKPIs": {
+        "zh": "FY2023 年报及业绩公告 pp.15–25；FY2024 经审计业绩公告 pp.2–9、34；FY2025 年报 pp.17–27。翻台率、客单价及同店为自营餐厅口径，总门店含加盟。股息取 FY2023–FY2025 年报附注 14、FY2024 中期报告附注 10 与 2026 中期业绩公告附注 9 的批准日等值。",
+        "en": "FY2023 Annual Report/results pp.15–25; FY2024 audited results pp.2–9 and 34; FY2025 Annual Report pp.17–27. Turnover, guest spending and same-store KPIs cover self-operated restaurants, while total stores include franchises. Dividends use approval-date equivalents from Annual Report Note 14, FY2024 Interim Note 10 and 2026 interim results Note 9."
+      }
+    }
+  },
+  "fieldSources": {
+    "incomeStatement": {
+      "revenueTotal": [
+        {
+          "zh": "FY2024 年报 FY2023 比较列，印刷 pp.141–142；附注 5–11，pp.187–210",
+          "en": "FY2024 Annual Report FY2023 comparatives, printed pp.141–142; Notes 5–11, pp.187–210"
+        },
+        {
+          "zh": "FY2025 年报 FY2024 比较列，印刷 pp.151–152；附注 5–11，pp.199–210",
+          "en": "FY2025 Annual Report FY2024 comparatives, printed pp.151–152; Notes 5–11, pp.199–210"
+        },
+        {
+          "zh": "FY2025 年报，印刷 pp.151–152；附注 5–11，pp.199–210",
+          "en": "FY2025 Annual Report, printed pp.151–152; Notes 5–11, pp.199–210"
+        }
+      ],
+      "revenueCoreRestaurants": [
+        {
+          "zh": "FY2024 年报 FY2023 比较列，印刷 pp.141–142；附注 5–11，pp.187–210",
+          "en": "FY2024 Annual Report FY2023 comparatives, printed pp.141–142; Notes 5–11, pp.187–210"
+        },
+        {
+          "zh": "FY2025 年报 FY2024 比较列，印刷 pp.151–152；附注 5–11，pp.199–210",
+          "en": "FY2025 Annual Report FY2024 comparatives, printed pp.151–152; Notes 5–11, pp.199–210"
+        },
+        {
+          "zh": "FY2025 年报，印刷 pp.151–152；附注 5–11，pp.199–210",
+          "en": "FY2025 Annual Report, printed pp.151–152; Notes 5–11, pp.199–210"
+        }
+      ],
+      "revenueDeliveryAndOther": [
+        {
+          "zh": "FY2024 年报 FY2023 比较列，印刷 pp.141–142；附注 5–11，pp.187–210；本字段按披露原数及入库百万元口径复算，四舍五入差不超过 RMB0.1m",
+          "en": "FY2024 Annual Report FY2023 comparatives, printed pp.141–142; Notes 5–11, pp.187–210; derived from disclosed inputs in RMB million, with rounding differences no greater than RMB0.1m"
+        },
+        {
+          "zh": "FY2025 年报 FY2024 比较列，印刷 pp.151–152；附注 5–11，pp.199–210；本字段按披露原数及入库百万元口径复算，四舍五入差不超过 RMB0.1m",
+          "en": "FY2025 Annual Report FY2024 comparatives, printed pp.151–152; Notes 5–11, pp.199–210; derived from disclosed inputs in RMB million, with rounding differences no greater than RMB0.1m"
+        },
+        {
+          "zh": "FY2025 年报，印刷 pp.151–152；附注 5–11，pp.199–210；本字段按披露原数及入库百万元口径复算，四舍五入差不超过 RMB0.1m",
+          "en": "FY2025 Annual Report, printed pp.151–152; Notes 5–11, pp.199–210; derived from disclosed inputs in RMB million, with rounding differences no greater than RMB0.1m"
+        }
+      ],
+      "costOfSales": [
+        {
+          "zh": "FY2024 年报 FY2023 比较列，印刷 pp.141–142；附注 5–11，pp.187–210",
+          "en": "FY2024 Annual Report FY2023 comparatives, printed pp.141–142; Notes 5–11, pp.187–210"
+        },
+        {
+          "zh": "FY2025 年报 FY2024 比较列，印刷 pp.151–152；附注 5–11，pp.199–210",
+          "en": "FY2025 Annual Report FY2024 comparatives, printed pp.151–152; Notes 5–11, pp.199–210"
+        },
+        {
+          "zh": "FY2025 年报，印刷 pp.151–152；附注 5–11，pp.199–210",
+          "en": "FY2025 Annual Report, printed pp.151–152; Notes 5–11, pp.199–210"
+        }
+      ],
+      "grossProfit": [
+        {
+          "zh": "FY2024 年报 FY2023 比较列，印刷 pp.141–142；附注 5–11，pp.187–210；本字段按披露原数及入库百万元口径复算，四舍五入差不超过 RMB0.1m",
+          "en": "FY2024 Annual Report FY2023 comparatives, printed pp.141–142; Notes 5–11, pp.187–210; derived from disclosed inputs in RMB million, with rounding differences no greater than RMB0.1m"
+        },
+        {
+          "zh": "FY2025 年报 FY2024 比较列，印刷 pp.151–152；附注 5–11，pp.199–210；本字段按披露原数及入库百万元口径复算，四舍五入差不超过 RMB0.1m",
+          "en": "FY2025 Annual Report FY2024 comparatives, printed pp.151–152; Notes 5–11, pp.199–210; derived from disclosed inputs in RMB million, with rounding differences no greater than RMB0.1m"
+        },
+        {
+          "zh": "FY2025 年报，印刷 pp.151–152；附注 5–11，pp.199–210；本字段按披露原数及入库百万元口径复算，四舍五入差不超过 RMB0.1m",
+          "en": "FY2025 Annual Report, printed pp.151–152; Notes 5–11, pp.199–210; derived from disclosed inputs in RMB million, with rounding differences no greater than RMB0.1m"
+        }
+      ],
+      "grossMarginPct": [
+        {
+          "zh": "FY2024 年报 FY2023 比较列，印刷 pp.141–142；附注 5–11，pp.187–210；本字段按披露原数及入库百万元口径复算，四舍五入差不超过 RMB0.1m",
+          "en": "FY2024 Annual Report FY2023 comparatives, printed pp.141–142; Notes 5–11, pp.187–210; derived from disclosed inputs in RMB million, with rounding differences no greater than RMB0.1m"
+        },
+        {
+          "zh": "FY2025 年报 FY2024 比较列，印刷 pp.151–152；附注 5–11，pp.199–210；本字段按披露原数及入库百万元口径复算，四舍五入差不超过 RMB0.1m",
+          "en": "FY2025 Annual Report FY2024 comparatives, printed pp.151–152; Notes 5–11, pp.199–210; derived from disclosed inputs in RMB million, with rounding differences no greater than RMB0.1m"
+        },
+        {
+          "zh": "FY2025 年报，印刷 pp.151–152；附注 5–11，pp.199–210；本字段按披露原数及入库百万元口径复算，四舍五入差不超过 RMB0.1m",
+          "en": "FY2025 Annual Report, printed pp.151–152; Notes 5–11, pp.199–210; derived from disclosed inputs in RMB million, with rounding differences no greater than RMB0.1m"
+        }
+      ],
+      "employeeCosts": [
+        {
+          "zh": "FY2024 年报 FY2023 比较列，印刷 pp.141–142；附注 5–11，pp.187–210",
+          "en": "FY2024 Annual Report FY2023 comparatives, printed pp.141–142; Notes 5–11, pp.187–210"
+        },
+        {
+          "zh": "FY2025 年报 FY2024 比较列，印刷 pp.151–152；附注 5–11，pp.199–210",
+          "en": "FY2025 Annual Report FY2024 comparatives, printed pp.151–152; Notes 5–11, pp.199–210"
+        },
+        {
+          "zh": "FY2025 年报，印刷 pp.151–152；附注 5–11，pp.199–210",
+          "en": "FY2025 Annual Report, printed pp.151–152; Notes 5–11, pp.199–210"
+        }
+      ],
+      "propertyRentalsAndRelatedExp": [
+        {
+          "zh": "FY2024 年报 FY2023 比较列，印刷 pp.141–142；附注 5–11，pp.187–210",
+          "en": "FY2024 Annual Report FY2023 comparatives, printed pp.141–142; Notes 5–11, pp.187–210"
+        },
+        {
+          "zh": "FY2025 年报 FY2024 比较列，印刷 pp.151–152；附注 5–11，pp.199–210",
+          "en": "FY2025 Annual Report FY2024 comparatives, printed pp.151–152; Notes 5–11, pp.199–210"
+        },
+        {
+          "zh": "FY2025 年报，印刷 pp.151–152；附注 5–11，pp.199–210",
+          "en": "FY2025 Annual Report, printed pp.151–152; Notes 5–11, pp.199–210"
+        }
+      ],
+      "depreciationPPE": [
+        {
+          "zh": "FY2024 年报 FY2023 比较列，印刷 pp.141–142；附注 5–11，pp.187–210；折旧摊销及减值取附注 8、11",
+          "en": "FY2024 Annual Report FY2023 comparatives, printed pp.141–142; Notes 5–11, pp.187–210; depreciation, amortisation and impairment from Notes 8 and 11"
+        },
+        {
+          "zh": "FY2025 年报 FY2024 比较列，印刷 pp.151–152；附注 5–11，pp.199–210；折旧摊销及减值取附注 8、11",
+          "en": "FY2025 Annual Report FY2024 comparatives, printed pp.151–152; Notes 5–11, pp.199–210; depreciation, amortisation and impairment from Notes 8 and 11"
+        },
+        {
+          "zh": "FY2025 年报，印刷 pp.151–152；附注 5–11，pp.199–210；折旧摊销及减值取附注 8、11",
+          "en": "FY2025 Annual Report, printed pp.151–152; Notes 5–11, pp.199–210; depreciation, amortisation and impairment from Notes 8 and 11"
+        }
+      ],
+      "depreciationROUAssets_IFRS16": [
+        {
+          "zh": "FY2024 年报 FY2023 比较列，印刷 pp.141–142；附注 5–11，pp.187–210；折旧摊销及减值取附注 8、11",
+          "en": "FY2024 Annual Report FY2023 comparatives, printed pp.141–142; Notes 5–11, pp.187–210; depreciation, amortisation and impairment from Notes 8 and 11"
+        },
+        {
+          "zh": "FY2025 年报 FY2024 比较列，印刷 pp.151–152；附注 5–11，pp.199–210；折旧摊销及减值取附注 8、11",
+          "en": "FY2025 Annual Report FY2024 comparatives, printed pp.151–152; Notes 5–11, pp.199–210; depreciation, amortisation and impairment from Notes 8 and 11"
+        },
+        {
+          "zh": "FY2025 年报，印刷 pp.151–152；附注 5–11，pp.199–210；折旧摊销及减值取附注 8、11",
+          "en": "FY2025 Annual Report, printed pp.151–152; Notes 5–11, pp.199–210; depreciation, amortisation and impairment from Notes 8 and 11"
+        }
+      ],
+      "amortizationIntangibles": [
+        {
+          "zh": "FY2024 年报 FY2023 比较列，印刷 pp.141–142；附注 5–11，pp.187–210；折旧摊销及减值取附注 8、11",
+          "en": "FY2024 Annual Report FY2023 comparatives, printed pp.141–142; Notes 5–11, pp.187–210; depreciation, amortisation and impairment from Notes 8 and 11"
+        },
+        {
+          "zh": "FY2025 年报 FY2024 比较列，印刷 pp.151–152；附注 5–11，pp.199–210；折旧摊销及减值取附注 8、11",
+          "en": "FY2025 Annual Report FY2024 comparatives, printed pp.151–152; Notes 5–11, pp.199–210; depreciation, amortisation and impairment from Notes 8 and 11"
+        },
+        {
+          "zh": "FY2025 年报，印刷 pp.151–152；附注 5–11，pp.199–210；折旧摊销及减值取附注 8、11",
+          "en": "FY2025 Annual Report, printed pp.151–152; Notes 5–11, pp.199–210; depreciation, amortisation and impairment from Notes 8 and 11"
+        }
+      ],
+      "depreciationAndAmortization": [
+        {
+          "zh": "FY2024 年报 FY2023 比较列，印刷 pp.141–142；附注 5–11，pp.187–210；折旧摊销及减值取附注 8、11",
+          "en": "FY2024 Annual Report FY2023 comparatives, printed pp.141–142; Notes 5–11, pp.187–210; depreciation, amortisation and impairment from Notes 8 and 11"
+        },
+        {
+          "zh": "FY2025 年报 FY2024 比较列，印刷 pp.151–152；附注 5–11，pp.199–210；折旧摊销及减值取附注 8、11",
+          "en": "FY2025 Annual Report FY2024 comparatives, printed pp.151–152; Notes 5–11, pp.199–210; depreciation, amortisation and impairment from Notes 8 and 11"
+        },
+        {
+          "zh": "FY2025 年报，印刷 pp.151–152；附注 5–11，pp.199–210；折旧摊销及减值取附注 8、11",
+          "en": "FY2025 Annual Report, printed pp.151–152; Notes 5–11, pp.199–210; depreciation, amortisation and impairment from Notes 8 and 11"
+        }
+      ],
+      "impairmentLossesPPEAndROU": [
+        {
+          "zh": "FY2024 年报 FY2023 比较列，印刷 pp.141–142；附注 5–11，pp.187–210；折旧摊销及减值取附注 8、11",
+          "en": "FY2024 Annual Report FY2023 comparatives, printed pp.141–142; Notes 5–11, pp.187–210; depreciation, amortisation and impairment from Notes 8 and 11"
+        },
+        {
+          "zh": "FY2025 年报 FY2024 比较列，印刷 pp.151–152；附注 5–11，pp.199–210；折旧摊销及减值取附注 8、11",
+          "en": "FY2025 Annual Report FY2024 comparatives, printed pp.151–152; Notes 5–11, pp.199–210; depreciation, amortisation and impairment from Notes 8 and 11"
+        },
+        {
+          "zh": "FY2025 年报，印刷 pp.151–152；附注 5–11，pp.199–210；折旧摊销及减值取附注 8、11",
+          "en": "FY2025 Annual Report, printed pp.151–152; Notes 5–11, pp.199–210; depreciation, amortisation and impairment from Notes 8 and 11"
+        }
+      ],
+      "operatingProfitEBIT": [
+        {
+          "zh": "FY2024 年报 FY2023 比较列，印刷 pp.141–142；附注 5–11，pp.187–210",
+          "en": "FY2024 Annual Report FY2023 comparatives, printed pp.141–142; Notes 5–11, pp.187–210"
+        },
+        {
+          "zh": "FY2025 年报 FY2024 比较列，印刷 pp.151–152；附注 5–11，pp.199–210",
+          "en": "FY2025 Annual Report FY2024 comparatives, printed pp.151–152; Notes 5–11, pp.199–210"
+        },
+        {
+          "zh": "FY2025 年报，印刷 pp.151–152；附注 5–11，pp.199–210",
+          "en": "FY2025 Annual Report, printed pp.151–152; Notes 5–11, pp.199–210"
+        }
+      ],
+      "operatingMarginPct": [
+        {
+          "zh": "FY2024 年报 FY2023 比较列，印刷 pp.141–142；附注 5–11，pp.187–210；本字段按披露原数及入库百万元口径复算，四舍五入差不超过 RMB0.1m",
+          "en": "FY2024 Annual Report FY2023 comparatives, printed pp.141–142; Notes 5–11, pp.187–210; derived from disclosed inputs in RMB million, with rounding differences no greater than RMB0.1m"
+        },
+        {
+          "zh": "FY2025 年报 FY2024 比较列，印刷 pp.151–152；附注 5–11，pp.199–210；本字段按披露原数及入库百万元口径复算，四舍五入差不超过 RMB0.1m",
+          "en": "FY2025 Annual Report FY2024 comparatives, printed pp.151–152; Notes 5–11, pp.199–210; derived from disclosed inputs in RMB million, with rounding differences no greater than RMB0.1m"
+        },
+        {
+          "zh": "FY2025 年报，印刷 pp.151–152；附注 5–11，pp.199–210；本字段按披露原数及入库百万元口径复算，四舍五入差不超过 RMB0.1m",
+          "en": "FY2025 Annual Report, printed pp.151–152; Notes 5–11, pp.199–210; derived from disclosed inputs in RMB million, with rounding differences no greater than RMB0.1m"
+        }
+      ],
+      "profitBeforeTax": [
+        {
+          "zh": "FY2024 年报 FY2023 比较列，印刷 pp.141–142；附注 5–11，pp.187–210",
+          "en": "FY2024 Annual Report FY2023 comparatives, printed pp.141–142; Notes 5–11, pp.187–210"
+        },
+        {
+          "zh": "FY2025 年报 FY2024 比较列，印刷 pp.151–152；附注 5–11，pp.199–210",
+          "en": "FY2025 Annual Report FY2024 comparatives, printed pp.151–152; Notes 5–11, pp.199–210"
+        },
+        {
+          "zh": "FY2025 年报，印刷 pp.151–152；附注 5–11，pp.199–210",
+          "en": "FY2025 Annual Report, printed pp.151–152; Notes 5–11, pp.199–210"
+        }
+      ],
+      "financeCosts": [
+        {
+          "zh": "FY2024 年报 FY2023 比较列，印刷 pp.141–142；附注 5–11，pp.187–210",
+          "en": "FY2024 Annual Report FY2023 comparatives, printed pp.141–142; Notes 5–11, pp.187–210"
+        },
+        {
+          "zh": "FY2025 年报 FY2024 比较列，印刷 pp.151–152；附注 5–11，pp.199–210",
+          "en": "FY2025 Annual Report FY2024 comparatives, printed pp.151–152; Notes 5–11, pp.199–210"
+        },
+        {
+          "zh": "FY2025 年报，印刷 pp.151–152；附注 5–11，pp.199–210",
+          "en": "FY2025 Annual Report, printed pp.151–152; Notes 5–11, pp.199–210"
+        }
+      ],
+      "incomeTaxExpense": [
+        {
+          "zh": "FY2024 年报 FY2023 比较列，印刷 pp.141–142；附注 5–11，pp.187–210",
+          "en": "FY2024 Annual Report FY2023 comparatives, printed pp.141–142; Notes 5–11, pp.187–210"
+        },
+        {
+          "zh": "FY2025 年报 FY2024 比较列，印刷 pp.151–152；附注 5–11，pp.199–210",
+          "en": "FY2025 Annual Report FY2024 comparatives, printed pp.151–152; Notes 5–11, pp.199–210"
+        },
+        {
+          "zh": "FY2025 年报，印刷 pp.151–152；附注 5–11，pp.199–210",
+          "en": "FY2025 Annual Report, printed pp.151–152; Notes 5–11, pp.199–210"
+        }
+      ],
+      "netProfitIFRS": [
+        {
+          "zh": "FY2024 年报 FY2023 比较列，印刷 pp.141–142；附注 5–11，pp.187–210",
+          "en": "FY2024 Annual Report FY2023 comparatives, printed pp.141–142; Notes 5–11, pp.187–210"
+        },
+        {
+          "zh": "FY2025 年报 FY2024 比较列，印刷 pp.151–152；附注 5–11，pp.199–210",
+          "en": "FY2025 Annual Report FY2024 comparatives, printed pp.151–152; Notes 5–11, pp.199–210"
+        },
+        {
+          "zh": "FY2025 年报，印刷 pp.151–152；附注 5–11，pp.199–210",
+          "en": "FY2025 Annual Report, printed pp.151–152; Notes 5–11, pp.199–210"
+        }
+      ],
+      "attributableProfit": [
+        {
+          "zh": "FY2024 年报 FY2023 比较列，印刷 pp.141–142；附注 5–11，pp.187–210",
+          "en": "FY2024 Annual Report FY2023 comparatives, printed pp.141–142; Notes 5–11, pp.187–210"
+        },
+        {
+          "zh": "FY2025 年报 FY2024 比较列，印刷 pp.151–152；附注 5–11，pp.199–210",
+          "en": "FY2025 Annual Report FY2024 comparatives, printed pp.151–152; Notes 5–11, pp.199–210"
+        },
+        {
+          "zh": "FY2025 年报，印刷 pp.151–152；附注 5–11，pp.199–210",
+          "en": "FY2025 Annual Report, printed pp.151–152; Notes 5–11, pp.199–210"
+        }
+      ],
+      "minorityInterestProfit": [
+        {
+          "zh": "FY2024 年报 FY2023 比较列，印刷 pp.141–142；附注 5–11，pp.187–210",
+          "en": "FY2024 Annual Report FY2023 comparatives, printed pp.141–142; Notes 5–11, pp.187–210"
+        },
+        {
+          "zh": "FY2025 年报 FY2024 比较列，印刷 pp.151–152；附注 5–11，pp.199–210",
+          "en": "FY2025 Annual Report FY2024 comparatives, printed pp.151–152; Notes 5–11, pp.199–210"
+        },
+        {
+          "zh": "FY2025 年报，印刷 pp.151–152；附注 5–11，pp.199–210",
+          "en": "FY2025 Annual Report, printed pp.151–152; Notes 5–11, pp.199–210"
+        }
+      ]
+    },
+    "balanceSheet": {
+      "cashAndEquivalents": [
+        {
+          "zh": "FY2024 年报 FY2023 比较列，印刷 pp.143–145；附注 17、21–31，pp.210–231",
+          "en": "FY2024 Annual Report FY2023 comparatives, printed pp.143–145; Notes 17 and 21–31, pp.210–231"
+        },
+        {
+          "zh": "FY2025 年报 FY2024 比较列，印刷 pp.153–155；附注 17、21–31，pp.222–243",
+          "en": "FY2025 Annual Report FY2024 comparatives, printed pp.153–155; Notes 17 and 21–31, pp.222–243"
+        },
+        {
+          "zh": "FY2025 年报，印刷 pp.153–155；附注 17、21–31，pp.222–243",
+          "en": "FY2025 Annual Report, printed pp.153–155; Notes 17 and 21–31, pp.222–243"
+        }
+      ],
+      "bankDepositsOverThreeMonths": [
+        {
+          "zh": "FY2024 年报 FY2023 比较列，印刷 pp.143–145；附注 17、21–31，pp.210–231",
+          "en": "FY2024 Annual Report FY2023 comparatives, printed pp.143–145; Notes 17 and 21–31, pp.210–231"
+        },
+        {
+          "zh": "FY2025 年报 FY2024 比较列，印刷 pp.153–155；附注 17、21–31，pp.222–243",
+          "en": "FY2025 Annual Report FY2024 comparatives, printed pp.153–155; Notes 17 and 21–31, pp.222–243"
+        },
+        {
+          "zh": "FY2025 年报，印刷 pp.153–155；附注 17、21–31，pp.222–243",
+          "en": "FY2025 Annual Report, printed pp.153–155; Notes 17 and 21–31, pp.222–243"
+        }
+      ],
+      "otherDebtFinancialAssets": [
+        {
+          "zh": "FY2024 年报 FY2023 比较列，印刷 pp.143–145；附注 17、21–31，pp.210–231",
+          "en": "FY2024 Annual Report FY2023 comparatives, printed pp.143–145; Notes 17 and 21–31, pp.210–231"
+        },
+        {
+          "zh": "FY2025 年报 FY2024 比较列，印刷 pp.153–155；附注 17、21–31，pp.222–243",
+          "en": "FY2025 Annual Report FY2024 comparatives, printed pp.153–155; Notes 17 and 21–31, pp.222–243"
+        },
+        {
+          "zh": "FY2025 年报，印刷 pp.153–155；附注 17、21–31，pp.222–243",
+          "en": "FY2025 Annual Report, printed pp.153–155; Notes 17 and 21–31, pp.222–243"
+        }
+      ],
+      "fvtplFinancialAssets": [
+        {
+          "zh": "FY2024 年报 FY2023 比较列，印刷 pp.143–145；附注 17、21–31，pp.210–231",
+          "en": "FY2024 Annual Report FY2023 comparatives, printed pp.143–145; Notes 17 and 21–31, pp.210–231"
+        },
+        {
+          "zh": "FY2025 年报 FY2024 比较列，印刷 pp.153–155；附注 17、21–31，pp.222–243",
+          "en": "FY2025 Annual Report FY2024 comparatives, printed pp.153–155; Notes 17 and 21–31, pp.222–243"
+        },
+        {
+          "zh": "FY2025 年报，印刷 pp.153–155；附注 17、21–31，pp.222–243",
+          "en": "FY2025 Annual Report, printed pp.153–155; Notes 17 and 21–31, pp.222–243"
+        }
+      ],
+      "fvtociListedEquitySecurities": [
+        {
+          "zh": "FY2024 年报 FY2023 比较列，印刷 pp.143–145；附注 17、21–31，pp.210–231",
+          "en": "FY2024 Annual Report FY2023 comparatives, printed pp.143–145; Notes 17 and 21–31, pp.210–231"
+        },
+        {
+          "zh": "FY2025 年报 FY2024 比较列，印刷 pp.153–155；附注 17、21–31，pp.222–243",
+          "en": "FY2025 Annual Report FY2024 comparatives, printed pp.153–155; Notes 17 and 21–31, pp.222–243"
+        },
+        {
+          "zh": "FY2025 年报，印刷 pp.153–155；附注 17、21–31，pp.222–243",
+          "en": "FY2025 Annual Report, printed pp.153–155; Notes 17 and 21–31, pp.222–243"
+        }
+      ],
+      "termDepositsAndShortTermInvestments": [
+        {
+          "zh": "FY2024 年报 FY2023 比较列，印刷 pp.143–145；附注 17、21–31，pp.210–231；本字段按披露原数及入库百万元口径复算，四舍五入差不超过 RMB0.1m",
+          "en": "FY2024 Annual Report FY2023 comparatives, printed pp.143–145; Notes 17 and 21–31, pp.210–231; derived from disclosed inputs in RMB million, with rounding differences no greater than RMB0.1m"
+        },
+        {
+          "zh": "FY2025 年报 FY2024 比较列，印刷 pp.153–155；附注 17、21–31，pp.222–243；本字段按披露原数及入库百万元口径复算，四舍五入差不超过 RMB0.1m",
+          "en": "FY2025 Annual Report FY2024 comparatives, printed pp.153–155; Notes 17 and 21–31, pp.222–243; derived from disclosed inputs in RMB million, with rounding differences no greater than RMB0.1m"
+        },
+        {
+          "zh": "FY2025 年报，印刷 pp.153–155；附注 17、21–31，pp.222–243；本字段按披露原数及入库百万元口径复算，四舍五入差不超过 RMB0.1m",
+          "en": "FY2025 Annual Report, printed pp.153–155; Notes 17 and 21–31, pp.222–243; derived from disclosed inputs in RMB million, with rounding differences no greater than RMB0.1m"
+        }
+      ],
+      "bankAndOtherBorrowings": [
+        {
+          "zh": "FY2024 年报 FY2023 比较列，印刷 pp.143–145；附注 17、21–31，pp.210–231",
+          "en": "FY2024 Annual Report FY2023 comparatives, printed pp.143–145; Notes 17 and 21–31, pp.210–231"
+        },
+        {
+          "zh": "FY2025 年报 FY2024 比较列，印刷 pp.153–155；附注 17、21–31，pp.222–243",
+          "en": "FY2025 Annual Report FY2024 comparatives, printed pp.153–155; Notes 17 and 21–31, pp.222–243"
+        },
+        {
+          "zh": "FY2025 年报，印刷 pp.153–155；附注 17、21–31，pp.222–243",
+          "en": "FY2025 Annual Report, printed pp.153–155; Notes 17 and 21–31, pp.222–243"
+        }
+      ],
+      "bondsPayable": [
+        {
+          "zh": "FY2024 年报 FY2023 比较列，印刷 pp.143–145；附注 17、21–31，pp.210–231",
+          "en": "FY2024 Annual Report FY2023 comparatives, printed pp.143–145; Notes 17 and 21–31, pp.210–231"
+        },
+        {
+          "zh": "FY2025 年报 FY2024 比较列，印刷 pp.153–155；附注 17、21–31，pp.222–243",
+          "en": "FY2025 Annual Report FY2024 comparatives, printed pp.153–155; Notes 17 and 21–31, pp.222–243"
+        },
+        {
+          "zh": "FY2025 年报，印刷 pp.153–155；附注 17、21–31，pp.222–243",
+          "en": "FY2025 Annual Report, printed pp.153–155; Notes 17 and 21–31, pp.222–243"
+        }
+      ],
+      "bankBorrowingsTotal": [
+        {
+          "zh": "FY2024 年报 FY2023 比较列，印刷 pp.143–145；附注 17、21–31，pp.210–231；本字段按披露原数及入库百万元口径复算，四舍五入差不超过 RMB0.1m",
+          "en": "FY2024 Annual Report FY2023 comparatives, printed pp.143–145; Notes 17 and 21–31, pp.210–231; derived from disclosed inputs in RMB million, with rounding differences no greater than RMB0.1m"
+        },
+        {
+          "zh": "FY2025 年报 FY2024 比较列，印刷 pp.153–155；附注 17、21–31，pp.222–243；本字段按披露原数及入库百万元口径复算，四舍五入差不超过 RMB0.1m",
+          "en": "FY2025 Annual Report FY2024 comparatives, printed pp.153–155; Notes 17 and 21–31, pp.222–243; derived from disclosed inputs in RMB million, with rounding differences no greater than RMB0.1m"
+        },
+        {
+          "zh": "FY2025 年报，印刷 pp.153–155；附注 17、21–31，pp.222–243；本字段按披露原数及入库百万元口径复算，四舍五入差不超过 RMB0.1m",
+          "en": "FY2025 Annual Report, printed pp.153–155; Notes 17 and 21–31, pp.222–243; derived from disclosed inputs in RMB million, with rounding differences no greater than RMB0.1m"
+        }
+      ],
+      "leaseLiabilitiesTotal_IFRS16": [
+        {
+          "zh": "FY2024 年报 FY2023 比较列，印刷 pp.143–145；附注 17、21–31，pp.210–231",
+          "en": "FY2024 Annual Report FY2023 comparatives, printed pp.143–145; Notes 17 and 21–31, pp.210–231"
+        },
+        {
+          "zh": "FY2025 年报 FY2024 比较列，印刷 pp.153–155；附注 17、21–31，pp.222–243",
+          "en": "FY2025 Annual Report FY2024 comparatives, printed pp.153–155; Notes 17 and 21–31, pp.222–243"
+        },
+        {
+          "zh": "FY2025 年报，印刷 pp.153–155；附注 17、21–31，pp.222–243",
+          "en": "FY2025 Annual Report, printed pp.153–155; Notes 17 and 21–31, pp.222–243"
+        }
+      ],
+      "tradeReceivables": [
+        {
+          "zh": "FY2024 年报 FY2023 比较列，印刷 pp.143–145；附注 17、21–31，pp.210–231",
+          "en": "FY2024 Annual Report FY2023 comparatives, printed pp.143–145; Notes 17 and 21–31, pp.210–231"
+        },
+        {
+          "zh": "FY2025 年报 FY2024 比较列，印刷 pp.153–155；附注 17、21–31，pp.222–243",
+          "en": "FY2025 Annual Report FY2024 comparatives, printed pp.153–155; Notes 17 and 21–31, pp.222–243"
+        },
+        {
+          "zh": "FY2025 年报，印刷 pp.153–155；附注 17、21–31，pp.222–243",
+          "en": "FY2025 Annual Report, printed pp.153–155; Notes 17 and 21–31, pp.222–243"
+        }
+      ],
+      "inventoryNet": [
+        {
+          "zh": "FY2024 年报 FY2023 比较列，印刷 pp.143–145；附注 17、21–31，pp.210–231",
+          "en": "FY2024 Annual Report FY2023 comparatives, printed pp.143–145; Notes 17 and 21–31, pp.210–231"
+        },
+        {
+          "zh": "FY2025 年报 FY2024 比较列，印刷 pp.153–155；附注 17、21–31，pp.222–243",
+          "en": "FY2025 Annual Report FY2024 comparatives, printed pp.153–155; Notes 17 and 21–31, pp.222–243"
+        },
+        {
+          "zh": "FY2025 年报，印刷 pp.153–155；附注 17、21–31，pp.222–243",
+          "en": "FY2025 Annual Report, printed pp.153–155; Notes 17 and 21–31, pp.222–243"
+        }
+      ],
+      "rightOfUseAssets_IFRS16": [
+        {
+          "zh": "FY2024 年报 FY2023 比较列，印刷 pp.143–145；附注 17、21–31，pp.210–231",
+          "en": "FY2024 Annual Report FY2023 comparatives, printed pp.143–145; Notes 17 and 21–31, pp.210–231"
+        },
+        {
+          "zh": "FY2025 年报 FY2024 比较列，印刷 pp.153–155；附注 17、21–31，pp.222–243",
+          "en": "FY2025 Annual Report FY2024 comparatives, printed pp.153–155; Notes 17 and 21–31, pp.222–243"
+        },
+        {
+          "zh": "FY2025 年报，印刷 pp.153–155；附注 17、21–31，pp.222–243",
+          "en": "FY2025 Annual Report, printed pp.153–155; Notes 17 and 21–31, pp.222–243"
+        }
+      ],
+      "tradePayables": [
+        {
+          "zh": "FY2024 年报 FY2023 比较列，印刷 pp.143–145；附注 17、21–31，pp.210–231",
+          "en": "FY2024 Annual Report FY2023 comparatives, printed pp.143–145; Notes 17 and 21–31, pp.210–231"
+        },
+        {
+          "zh": "FY2025 年报 FY2024 比较列，印刷 pp.153–155；附注 17、21–31，pp.222–243",
+          "en": "FY2025 Annual Report FY2024 comparatives, printed pp.153–155; Notes 17 and 21–31, pp.222–243"
+        },
+        {
+          "zh": "FY2025 年报，印刷 pp.153–155；附注 17、21–31，pp.222–243",
+          "en": "FY2025 Annual Report, printed pp.153–155; Notes 17 and 21–31, pp.222–243"
+        }
+      ],
+      "totalEquity": [
+        {
+          "zh": "FY2024 年报 FY2023 比较列，印刷 pp.143–145；附注 17、21–31，pp.210–231",
+          "en": "FY2024 Annual Report FY2023 comparatives, printed pp.143–145; Notes 17 and 21–31, pp.210–231"
+        },
+        {
+          "zh": "FY2025 年报 FY2024 比较列，印刷 pp.153–155；附注 17、21–31，pp.222–243",
+          "en": "FY2025 Annual Report FY2024 comparatives, printed pp.153–155; Notes 17 and 21–31, pp.222–243"
+        },
+        {
+          "zh": "FY2025 年报，印刷 pp.153–155；附注 17、21–31，pp.222–243",
+          "en": "FY2025 Annual Report, printed pp.153–155; Notes 17 and 21–31, pp.222–243"
+        }
+      ]
+    },
+    "cashFlow": {
+      "operatingCashFlow_IFRS": [
+        {
+          "zh": "FY2024 年报 FY2023 比较列，印刷 pp.148–150；附注 9、17，pp.195、210–211",
+          "en": "FY2024 Annual Report FY2023 comparatives, printed pp.148–150; Notes 9 and 17, pp.195 and 210–211"
+        },
+        {
+          "zh": "FY2025 年报 FY2024 比较列，印刷 pp.158–160；附注 9、17，pp.207、222–223",
+          "en": "FY2025 Annual Report FY2024 comparatives, printed pp.158–160; Notes 9 and 17, pp.207 and 222–223"
+        },
+        {
+          "zh": "FY2025 年报，印刷 pp.158–160；附注 9、17，pp.207、222–223",
+          "en": "FY2025 Annual Report, printed pp.158–160; Notes 9 and 17, pp.207 and 222–223"
+        }
+      ],
+      "capexPPE": [
+        {
+          "zh": "FY2024 年报 FY2023 比较列，印刷 pp.148–150；附注 9、17，pp.195、210–211",
+          "en": "FY2024 Annual Report FY2023 comparatives, printed pp.148–150; Notes 9 and 17, pp.195 and 210–211"
+        },
+        {
+          "zh": "FY2025 年报 FY2024 比较列，印刷 pp.158–160；附注 9、17，pp.207、222–223",
+          "en": "FY2025 Annual Report FY2024 comparatives, printed pp.158–160; Notes 9 and 17, pp.207 and 222–223"
+        },
+        {
+          "zh": "FY2025 年报，印刷 pp.158–160；附注 9、17，pp.207、222–223",
+          "en": "FY2025 Annual Report, printed pp.158–160; Notes 9 and 17, pp.207 and 222–223"
+        }
+      ],
+      "capexIntangibles": [
+        {
+          "zh": "FY2024 年报 FY2023 比较列，印刷 pp.148–150；附注 9、17，pp.195、210–211",
+          "en": "FY2024 Annual Report FY2023 comparatives, printed pp.148–150; Notes 9 and 17, pp.195 and 210–211"
+        },
+        {
+          "zh": "FY2025 年报 FY2024 比较列，印刷 pp.158–160；附注 9、17，pp.207、222–223",
+          "en": "FY2025 Annual Report FY2024 comparatives, printed pp.158–160; Notes 9 and 17, pp.207 and 222–223"
+        },
+        {
+          "zh": "FY2025 年报，印刷 pp.158–160；附注 9、17，pp.207、222–223",
+          "en": "FY2025 Annual Report, printed pp.158–160; Notes 9 and 17, pp.207 and 222–223"
+        }
+      ],
+      "leasePrincipalAndInterestPaid_IFRS16": [
+        {
+          "zh": "FY2024 年报 FY2023 比较列，印刷 pp.148–150；附注 9、17，pp.195、210–211",
+          "en": "FY2024 Annual Report FY2023 comparatives, printed pp.148–150; Notes 9 and 17, pp.195 and 210–211"
+        },
+        {
+          "zh": "FY2025 年报 FY2024 比较列，印刷 pp.158–160；附注 9、17，pp.207、222–223",
+          "en": "FY2025 Annual Report FY2024 comparatives, printed pp.158–160; Notes 9 and 17, pp.207 and 222–223"
+        },
+        {
+          "zh": "FY2025 年报，印刷 pp.158–160；附注 9、17，pp.207、222–223",
+          "en": "FY2025 Annual Report, printed pp.158–160; Notes 9 and 17, pp.207 and 222–223"
+        }
+      ],
+      "leaseAdjustedOCF": [
+        {
+          "zh": "FY2024 年报 FY2023 比较列，印刷 pp.148–150；附注 9、17，pp.195、210–211；本字段按披露原数及入库百万元口径复算，四舍五入差不超过 RMB0.1m",
+          "en": "FY2024 Annual Report FY2023 comparatives, printed pp.148–150; Notes 9 and 17, pp.195 and 210–211; derived from disclosed inputs in RMB million, with rounding differences no greater than RMB0.1m"
+        },
+        {
+          "zh": "FY2025 年报 FY2024 比较列，印刷 pp.158–160；附注 9、17，pp.207、222–223；本字段按披露原数及入库百万元口径复算，四舍五入差不超过 RMB0.1m",
+          "en": "FY2025 Annual Report FY2024 comparatives, printed pp.158–160; Notes 9 and 17, pp.207 and 222–223; derived from disclosed inputs in RMB million, with rounding differences no greater than RMB0.1m"
+        },
+        {
+          "zh": "FY2025 年报，印刷 pp.158–160；附注 9、17，pp.207、222–223；本字段按披露原数及入库百万元口径复算，四舍五入差不超过 RMB0.1m",
+          "en": "FY2025 Annual Report, printed pp.158–160; Notes 9 and 17, pp.207 and 222–223; derived from disclosed inputs in RMB million, with rounding differences no greater than RMB0.1m"
+        }
+      ],
+      "freeCashFlow_LeaseAdjusted": [
+        {
+          "zh": "FY2024 年报 FY2023 比较列，印刷 pp.148–150；附注 9、17，pp.195、210–211；本字段按披露原数及入库百万元口径复算，四舍五入差不超过 RMB0.1m",
+          "en": "FY2024 Annual Report FY2023 comparatives, printed pp.148–150; Notes 9 and 17, pp.195 and 210–211; derived from disclosed inputs in RMB million, with rounding differences no greater than RMB0.1m"
+        },
+        {
+          "zh": "FY2025 年报 FY2024 比较列，印刷 pp.158–160；附注 9、17，pp.207、222–223；本字段按披露原数及入库百万元口径复算，四舍五入差不超过 RMB0.1m",
+          "en": "FY2025 Annual Report FY2024 comparatives, printed pp.158–160; Notes 9 and 17, pp.207 and 222–223; derived from disclosed inputs in RMB million, with rounding differences no greater than RMB0.1m"
+        },
+        {
+          "zh": "FY2025 年报，印刷 pp.158–160；附注 9、17，pp.207、222–223；本字段按披露原数及入库百万元口径复算，四舍五入差不超过 RMB0.1m",
+          "en": "FY2025 Annual Report, printed pp.158–160; Notes 9 and 17, pp.207 and 222–223; derived from disclosed inputs in RMB million, with rounding differences no greater than RMB0.1m"
+        }
+      ],
+      "dividendsPaid": [
+        {
+          "zh": "FY2024 年报 FY2023 比较列，印刷 pp.148–150；附注 9、17，pp.195、210–211",
+          "en": "FY2024 Annual Report FY2023 comparatives, printed pp.148–150; Notes 9 and 17, pp.195 and 210–211"
+        },
+        {
+          "zh": "FY2025 年报 FY2024 比较列，印刷 pp.158–160；附注 9、17，pp.207、222–223",
+          "en": "FY2025 Annual Report FY2024 comparatives, printed pp.158–160; Notes 9 and 17, pp.207 and 222–223"
+        },
+        {
+          "zh": "FY2025 年报，印刷 pp.158–160；附注 9、17，pp.207、222–223",
+          "en": "FY2025 Annual Report, printed pp.158–160; Notes 9 and 17, pp.207 and 222–223"
+        }
+      ],
+      "shareBuybacks": [
+        {
+          "zh": "FY2023 年报董事会报告印刷 p.122、综合权益变动表 pp.282–283、现金流量表 p.286：除优先票据赎回外无上市证券购买、赎回或出售，股份回购及现金付款为零",
+          "en": "FY2023 Annual Report Directors' Report printed p.122, equity statement pp.282–283 and cash flow p.286: no listed-security purchase, redemption or sale other than the note redemption; share buybacks and cash paid are zero"
+        },
+        {
+          "zh": "FY2025 年报 FY2024 比较列，印刷 pp.158–160；附注 9、17，pp.207、222–223",
+          "en": "FY2025 Annual Report FY2024 comparatives, printed pp.158–160; Notes 9 and 17, pp.207 and 222–223"
+        },
+        {
+          "zh": "FY2025 年报，印刷 pp.158–160；附注 9、17，pp.207、222–223",
+          "en": "FY2025 Annual Report, printed pp.158–160; Notes 9 and 17, pp.207 and 222–223"
+        }
+      ]
+    },
+    "operationalKPIs": {
+      "avgTableTurnoverRateX": [
+        {
+          "zh": "FY2023 年报及全年业绩公告，印刷 pp.15–25；FY2024 中期报告附注 10，p.65",
+          "en": "FY2023 Annual Report and results announcement, printed pp.15–25; FY2024 Interim Report Note 10, p.65"
+        },
+        {
+          "zh": "FY2024 经审计全年业绩公告 pp.2–9、34；FY2025 年报股息附注 pp.215–216",
+          "en": "FY2024 audited annual results announcement pp.2–9 and 34; FY2025 Annual Report dividend notes, pp.215–216"
+        },
+        {
+          "zh": "FY2025 年报，印刷 pp.17–27、156、215–217；2026 中期业绩公告附注 9，pp.24–25",
+          "en": "FY2025 Annual Report, printed pp.17–27, 156 and 215–217; 2026 interim results Note 9, pp.24–25"
+        }
+      ],
+      "sameStoreTableTurnoverRateX": [
+        {
+          "zh": "FY2023 年报及全年业绩公告，印刷 pp.15–25；FY2024 中期报告附注 10，p.65",
+          "en": "FY2023 Annual Report and results announcement, printed pp.15–25; FY2024 Interim Report Note 10, p.65"
+        },
+        {
+          "zh": "FY2024 经审计全年业绩公告 pp.2–9、34；FY2025 年报股息附注 pp.215–216",
+          "en": "FY2024 audited annual results announcement pp.2–9 and 34; FY2025 Annual Report dividend notes, pp.215–216"
+        },
+        {
+          "zh": "FY2025 年报，印刷 pp.17–27、156、215–217；2026 中期业绩公告附注 9，pp.24–25",
+          "en": "FY2025 Annual Report, printed pp.17–27, 156 and 215–217; 2026 interim results Note 9, pp.24–25"
+        }
+      ],
+      "avgSpendingPerGuestRmb": [
+        {
+          "zh": "FY2023 年报及全年业绩公告，印刷 pp.15–25；FY2024 中期报告附注 10，p.65",
+          "en": "FY2023 Annual Report and results announcement, printed pp.15–25; FY2024 Interim Report Note 10, p.65"
+        },
+        {
+          "zh": "FY2024 经审计全年业绩公告 pp.2–9、34；FY2025 年报股息附注 pp.215–216",
+          "en": "FY2024 audited annual results announcement pp.2–9 and 34; FY2025 Annual Report dividend notes, pp.215–216"
+        },
+        {
+          "zh": "FY2025 年报，印刷 pp.17–27、156、215–217；2026 中期业绩公告附注 9，pp.24–25",
+          "en": "FY2025 Annual Report, printed pp.17–27, 156 and 215–217; 2026 interim results Note 9, pp.24–25"
+        }
+      ],
+      "customerVisitsMillion": [
+        {
+          "zh": "FY2023 年报及全年业绩公告，印刷 pp.15–25；FY2024 中期报告附注 10，p.65",
+          "en": "FY2023 Annual Report and results announcement, printed pp.15–25; FY2024 Interim Report Note 10, p.65"
+        },
+        {
+          "zh": "FY2024 经审计全年业绩公告 pp.2–9、34；FY2025 年报股息附注 pp.215–216",
+          "en": "FY2024 audited annual results announcement pp.2–9 and 34; FY2025 Annual Report dividend notes, pp.215–216"
+        },
+        {
+          "zh": "FY2025 年报，印刷 pp.17–27、156、215–217；2026 中期业绩公告附注 9，pp.24–25",
+          "en": "FY2025 Annual Report, printed pp.17–27, 156 and 215–217; 2026 interim results Note 9, pp.24–25"
+        }
+      ],
+      "totalHaidilaoStores": [
+        {
+          "zh": "FY2023 年报及全年业绩公告，印刷 pp.15–25；FY2024 中期报告附注 10，p.65",
+          "en": "FY2023 Annual Report and results announcement, printed pp.15–25; FY2024 Interim Report Note 10, p.65"
+        },
+        {
+          "zh": "FY2024 经审计全年业绩公告 pp.2–9、34；FY2025 年报股息附注 pp.215–216",
+          "en": "FY2024 audited annual results announcement pp.2–9 and 34; FY2025 Annual Report dividend notes, pp.215–216"
+        },
+        {
+          "zh": "FY2025 年报，印刷 pp.17–27、156、215–217；2026 中期业绩公告附注 9，pp.24–25",
+          "en": "FY2025 Annual Report, printed pp.17–27, 156 and 215–217; 2026 interim results Note 9, pp.24–25"
+        }
+      ],
+      "selfOperatedStores": [
+        {
+          "zh": "FY2023 年报及全年业绩公告，印刷 pp.15–25；FY2024 中期报告附注 10，p.65",
+          "en": "FY2023 Annual Report and results announcement, printed pp.15–25; FY2024 Interim Report Note 10, p.65"
+        },
+        {
+          "zh": "FY2024 经审计全年业绩公告 pp.2–9、34；FY2025 年报股息附注 pp.215–216",
+          "en": "FY2024 audited annual results announcement pp.2–9 and 34; FY2025 Annual Report dividend notes, pp.215–216"
+        },
+        {
+          "zh": "FY2025 年报，印刷 pp.17–27、156、215–217；2026 中期业绩公告附注 9，pp.24–25",
+          "en": "FY2025 Annual Report, printed pp.17–27, 156 and 215–217; 2026 interim results Note 9, pp.24–25"
+        }
+      ],
+      "franchiseStores": [
+        {
+          "zh": "FY2023 年报及全年业绩公告，印刷 pp.15–25；FY2024 中期报告附注 10，p.65",
+          "en": "FY2023 Annual Report and results announcement, printed pp.15–25; FY2024 Interim Report Note 10, p.65"
+        },
+        {
+          "zh": "FY2024 经审计全年业绩公告 pp.2–9、34；FY2025 年报股息附注 pp.215–216",
+          "en": "FY2024 audited annual results announcement pp.2–9 and 34; FY2025 Annual Report dividend notes, pp.215–216"
+        },
+        {
+          "zh": "FY2025 年报，印刷 pp.17–27、156、215–217；2026 中期业绩公告附注 9，pp.24–25",
+          "en": "FY2025 Annual Report, printed pp.17–27, 156 and 215–217; 2026 interim results Note 9, pp.24–25"
+        }
+      ],
+      "newStores": [
+        {
+          "zh": "FY2023 年报及全年业绩公告，印刷 pp.15–25；FY2024 中期报告附注 10，p.65",
+          "en": "FY2023 Annual Report and results announcement, printed pp.15–25; FY2024 Interim Report Note 10, p.65"
+        },
+        {
+          "zh": "FY2024 经审计全年业绩公告 pp.2–9、34；FY2025 年报股息附注 pp.215–216",
+          "en": "FY2024 audited annual results announcement pp.2–9 and 34; FY2025 Annual Report dividend notes, pp.215–216"
+        },
+        {
+          "zh": "FY2025 年报，印刷 pp.17–27、156、215–217；2026 中期业绩公告附注 9，pp.24–25",
+          "en": "FY2025 Annual Report, printed pp.17–27, 156 and 215–217; 2026 interim results Note 9, pp.24–25"
+        }
+      ],
+      "reopenedStores": [
+        {
+          "zh": "FY2023 年报及全年业绩公告，印刷 pp.15–25；FY2024 中期报告附注 10，p.65",
+          "en": "FY2023 Annual Report and results announcement, printed pp.15–25; FY2024 Interim Report Note 10, p.65"
+        },
+        {
+          "zh": "FY2024 经审计全年业绩公告 pp.2–9、34；FY2025 年报股息附注 pp.215–216",
+          "en": "FY2024 audited annual results announcement pp.2–9 and 34; FY2025 Annual Report dividend notes, pp.215–216"
+        },
+        {
+          "zh": "FY2025 年报，印刷 pp.17–27、156、215–217；2026 中期业绩公告附注 9，pp.24–25",
+          "en": "FY2025 Annual Report, printed pp.17–27, 156 and 215–217; 2026 interim results Note 9, pp.24–25"
+        }
+      ],
+      "closedOrRelocatedStores": [
+        {
+          "zh": "FY2023 年报及全年业绩公告，印刷 pp.15–25；FY2024 中期报告附注 10，p.65",
+          "en": "FY2023 Annual Report and results announcement, printed pp.15–25; FY2024 Interim Report Note 10, p.65"
+        },
+        {
+          "zh": "FY2024 经审计全年业绩公告 pp.2–9、34；FY2025 年报股息附注 pp.215–216",
+          "en": "FY2024 audited annual results announcement pp.2–9 and 34; FY2025 Annual Report dividend notes, pp.215–216"
+        },
+        {
+          "zh": "FY2025 年报，印刷 pp.17–27、156、215–217；2026 中期业绩公告附注 9，pp.24–25",
+          "en": "FY2025 Annual Report, printed pp.17–27, 156 and 215–217; 2026 interim results Note 9, pp.24–25"
+        }
+      ],
+      "otherBrandCount": [
+        {
+          "zh": "FY2023 年报及全年业绩公告，印刷 pp.15–25；FY2024 中期报告附注 10，p.65",
+          "en": "FY2023 Annual Report and results announcement, printed pp.15–25; FY2024 Interim Report Note 10, p.65"
+        },
+        {
+          "zh": "FY2024 经审计全年业绩公告 pp.2–9、34；FY2025 年报股息附注 pp.215–216",
+          "en": "FY2024 audited annual results announcement pp.2–9 and 34; FY2025 Annual Report dividend notes, pp.215–216"
+        },
+        {
+          "zh": "FY2025 年报，印刷 pp.17–27、156、215–217；2026 中期业绩公告附注 9，pp.24–25",
+          "en": "FY2025 Annual Report, printed pp.17–27, 156 and 215–217; 2026 interim results Note 9, pp.24–25"
+        }
+      ],
+      "otherBrandStores": [
+        {
+          "zh": "FY2023 年报及全年业绩公告，印刷 pp.15–25；FY2024 中期报告附注 10，p.65",
+          "en": "FY2023 Annual Report and results announcement, printed pp.15–25; FY2024 Interim Report Note 10, p.65"
+        },
+        {
+          "zh": "FY2024 经审计全年业绩公告 pp.2–9、34；FY2025 年报股息附注 pp.215–216",
+          "en": "FY2024 audited annual results announcement pp.2–9 and 34; FY2025 Annual Report dividend notes, pp.215–216"
+        },
+        {
+          "zh": "FY2025 年报，印刷 pp.17–27、156、215–217；2026 中期业绩公告附注 9，pp.24–25",
+          "en": "FY2025 Annual Report, printed pp.17–27, 156 and 215–217; 2026 interim results Note 9, pp.24–25"
+        }
+      ],
+      "otherRestaurantRevenue": [
+        {
+          "zh": "FY2023 年报及全年业绩公告，印刷 pp.15–25；FY2024 中期报告附注 10，p.65",
+          "en": "FY2023 Annual Report and results announcement, printed pp.15–25; FY2024 Interim Report Note 10, p.65"
+        },
+        {
+          "zh": "FY2024 经审计全年业绩公告 pp.2–9、34；FY2025 年报股息附注 pp.215–216",
+          "en": "FY2024 audited annual results announcement pp.2–9 and 34; FY2025 Annual Report dividend notes, pp.215–216"
+        },
+        {
+          "zh": "FY2025 年报，印刷 pp.17–27、156、215–217；2026 中期业绩公告附注 9，pp.24–25",
+          "en": "FY2025 Annual Report, printed pp.17–27, 156 and 215–217; 2026 interim results Note 9, pp.24–25"
+        }
+      ],
+      "deliveryRevenue": [
+        {
+          "zh": "FY2023 年报及全年业绩公告，印刷 pp.15–25；FY2024 中期报告附注 10，p.65",
+          "en": "FY2023 Annual Report and results announcement, printed pp.15–25; FY2024 Interim Report Note 10, p.65"
+        },
+        {
+          "zh": "FY2024 经审计全年业绩公告 pp.2–9、34；FY2025 年报股息附注 pp.215–216",
+          "en": "FY2024 audited annual results announcement pp.2–9 and 34; FY2025 Annual Report dividend notes, pp.215–216"
+        },
+        {
+          "zh": "FY2025 年报，印刷 pp.17–27、156、215–217；2026 中期业绩公告附注 9，pp.24–25",
+          "en": "FY2025 Annual Report, printed pp.17–27, 156 and 215–217; 2026 interim results Note 9, pp.24–25"
+        }
+      ],
+      "laborAndRentRatioPct": [
+        {
+          "zh": "FY2023 年报及全年业绩公告，印刷 pp.15–25；FY2024 中期报告附注 10，p.65；本字段按披露原数及入库百万元口径复算，四舍五入差不超过 RMB0.1m",
+          "en": "FY2023 Annual Report and results announcement, printed pp.15–25; FY2024 Interim Report Note 10, p.65; derived from disclosed inputs in RMB million, with rounding differences no greater than RMB0.1m"
+        },
+        {
+          "zh": "FY2024 经审计全年业绩公告 pp.2–9、34；FY2025 年报股息附注 pp.215–216；本字段按披露原数及入库百万元口径复算，四舍五入差不超过 RMB0.1m",
+          "en": "FY2024 audited annual results announcement pp.2–9 and 34; FY2025 Annual Report dividend notes, pp.215–216; derived from disclosed inputs in RMB million, with rounding differences no greater than RMB0.1m"
+        },
+        {
+          "zh": "FY2025 年报，印刷 pp.17–27、156、215–217；2026 中期业绩公告附注 9，pp.24–25；本字段按披露原数及入库百万元口径复算，四舍五入差不超过 RMB0.1m",
+          "en": "FY2025 Annual Report, printed pp.17–27, 156 and 215–217; 2026 interim results Note 9, pp.24–25; derived from disclosed inputs in RMB million, with rounding differences no greater than RMB0.1m"
+        }
+      ],
+      "declaredDividendsTotal": [
+        {
+          "zh": "FY2023 年报及全年业绩公告，印刷 pp.15–25；FY2024 中期报告附注 10，p.65；主序列采用后续股东会批准日人民币等值，非现金实际付款",
+          "en": "FY2023 Annual Report and results announcement, printed pp.15–25; FY2024 Interim Report Note 10, p.65; primary series uses subsequent shareholder-approval-date RMB equivalents, not cash payment timing"
+        },
+        {
+          "zh": "FY2024 经审计全年业绩公告 pp.2–9、34；FY2025 年报股息附注 pp.215–216；主序列采用后续股东会批准日人民币等值，非现金实际付款",
+          "en": "FY2024 audited annual results announcement pp.2–9 and 34; FY2025 Annual Report dividend notes, pp.215–216; primary series uses subsequent shareholder-approval-date RMB equivalents, not cash payment timing"
+        },
+        {
+          "zh": "FY2025 年报，印刷 pp.17–27、156、215–217；2026 中期业绩公告附注 9，pp.24–25；主序列采用后续股东会批准日人民币等值，非现金实际付款",
+          "en": "FY2025 Annual Report, printed pp.17–27, 156 and 215–217; 2026 interim results Note 9, pp.24–25; primary series uses subsequent shareholder-approval-date RMB equivalents, not cash payment timing"
+        }
+      ],
+      "declaredDividendPerShareHkd": [
+        {
+          "zh": "FY2023 年报及全年业绩公告，印刷 pp.15–25；FY2024 中期报告附注 10，p.65；主序列采用后续股东会批准日人民币等值，非现金实际付款",
+          "en": "FY2023 Annual Report and results announcement, printed pp.15–25; FY2024 Interim Report Note 10, p.65; primary series uses subsequent shareholder-approval-date RMB equivalents, not cash payment timing"
+        },
+        {
+          "zh": "FY2024 经审计全年业绩公告 pp.2–9、34；FY2025 年报股息附注 pp.215–216；主序列采用后续股东会批准日人民币等值，非现金实际付款",
+          "en": "FY2024 audited annual results announcement pp.2–9 and 34; FY2025 Annual Report dividend notes, pp.215–216; primary series uses subsequent shareholder-approval-date RMB equivalents, not cash payment timing"
+        },
+        {
+          "zh": "FY2025 年报，印刷 pp.17–27、156、215–217；2026 中期业绩公告附注 9，pp.24–25；主序列采用后续股东会批准日人民币等值，非现金实际付款",
+          "en": "FY2025 Annual Report, printed pp.17–27, 156 and 215–217; 2026 interim results Note 9, pp.24–25; primary series uses subsequent shareholder-approval-date RMB equivalents, not cash payment timing"
+        }
+      ],
+      "payoutRatioPct": [
+        {
+          "zh": "FY2023 年报及全年业绩公告，印刷 pp.15–25；FY2024 中期报告附注 10，p.65；主序列采用后续股东会批准日人民币等值，非现金实际付款；本字段按披露原数及入库百万元口径复算，四舍五入差不超过 RMB0.1m",
+          "en": "FY2023 Annual Report and results announcement, printed pp.15–25; FY2024 Interim Report Note 10, p.65; primary series uses subsequent shareholder-approval-date RMB equivalents, not cash payment timing; derived from disclosed inputs in RMB million, with rounding differences no greater than RMB0.1m"
+        },
+        {
+          "zh": "FY2024 经审计全年业绩公告 pp.2–9、34；FY2025 年报股息附注 pp.215–216；主序列采用后续股东会批准日人民币等值，非现金实际付款；本字段按披露原数及入库百万元口径复算，四舍五入差不超过 RMB0.1m",
+          "en": "FY2024 audited annual results announcement pp.2–9 and 34; FY2025 Annual Report dividend notes, pp.215–216; primary series uses subsequent shareholder-approval-date RMB equivalents, not cash payment timing; derived from disclosed inputs in RMB million, with rounding differences no greater than RMB0.1m"
+        },
+        {
+          "zh": "FY2025 年报，印刷 pp.17–27、156、215–217；2026 中期业绩公告附注 9，pp.24–25；主序列采用后续股东会批准日人民币等值，非现金实际付款；本字段按披露原数及入库百万元口径复算，四舍五入差不超过 RMB0.1m",
+          "en": "FY2025 Annual Report, printed pp.17–27, 156 and 215–217; 2026 interim results Note 9, pp.24–25; primary series uses subsequent shareholder-approval-date RMB equivalents, not cash payment timing; derived from disclosed inputs in RMB million, with rounding differences no greater than RMB0.1m"
+        }
+      ],
+      "dilutedSharesMillion": [
+        {
+          "zh": "FY2023 年报及全年业绩公告，印刷 pp.15–25；FY2024 中期报告附注 10，p.65；每股收益附注 15，三年无潜在摊薄普通股",
+          "en": "FY2023 Annual Report and results announcement, printed pp.15–25; FY2024 Interim Report Note 10, p.65; EPS Note 15, with no potentially dilutive ordinary shares in all three years"
+        },
+        {
+          "zh": "FY2024 经审计全年业绩公告 pp.2–9、34；FY2025 年报股息附注 pp.215–216；每股收益附注 15，三年无潜在摊薄普通股",
+          "en": "FY2024 audited annual results announcement pp.2–9 and 34; FY2025 Annual Report dividend notes, pp.215–216; EPS Note 15, with no potentially dilutive ordinary shares in all three years"
+        },
+        {
+          "zh": "FY2025 年报，印刷 pp.17–27、156、215–217；2026 中期业绩公告附注 9，pp.24–25；每股收益附注 15，三年无潜在摊薄普通股",
+          "en": "FY2025 Annual Report, printed pp.17–27, 156 and 215–217; 2026 interim results Note 9, pp.24–25; EPS Note 15, with no potentially dilutive ordinary shares in all three years"
+        }
+      ]
+    }
+  },
+  "forensicChecks": [
+    {
+      "id": "hdl_lease_adjusted_cash_quality",
+      "name": {
+        "zh": "IFRS 16 租金还原后真实现金含金量",
+        "en": "Lease-adjusted Cash Earnings Quality"
+      },
+      "formula": "(operatingCashFlow_IFRS - leasePrincipalAndInterestPaid_IFRS16) / netProfitIFRS",
+      "direction": "higher",
+      "unit": "x",
+      "valuesByYear": [
+        1.81,
+        1.43,
+        1.15
+      ],
+      "latestValue": 1.15,
+      "thresholds": {
+        "green": 1.0,
+        "yellow": 0.75
+      },
+      "status": "green",
+      "metrics": {
+        "operatingCashFlow_IFRS": [
+          9000.4,
+          7634.5,
+          5664.2
+        ],
+        "leasePrincipalAndInterestPaid_IFRS16": [
+          880.6,
+          891.8,
+          1023.8
+        ],
+        "netProfitIFRS": [
+          4495.4,
+          4700.3,
+          4041.9
+        ]
+      },
+      "calculation": {
+        "zh": "FY2025：(RMB5,664.2m − RMB1,023.8m) ÷ RMB4,041.9m = 1.15x。",
+        "en": "FY2025: (RMB5,664.2m − RMB1,023.8m) ÷ RMB4,041.9m = 1.15x."
+      },
+      "cpaCommentary": {
+        "zh": "高于 1.0x 表示扣除租赁负债现金付款后，现金利润仍覆盖 IFRS 净利润；但比率由 FY2023 高位下降，且现金转化并不等于可全额分红，还须扣 CapEx。压力测试应同步下调翻台率并维持租赁现金付款刚性。",
+        "en": "Above 1.0x means cash earnings after lease-liability payments cover IFRS profit. The ratio has declined from FY2023, and cash conversion does not make the whole amount distributable because CapEx remains. Stress tests should lower turnover while keeping lease cash payments rigid."
+      },
+      "source": {
+        "zh": "FY2023–FY2025 综合现金流量表及附注 17；FY2025 年报印刷 pp.158–160、222–223。",
+        "en": "FY2023–FY2025 consolidated cash flow statements and Note 17; FY2025 Annual Report printed pp.158–160 and 222–223."
+      }
+    },
+    {
+      "id": "hdl_table_turnover_health",
+      "name": {
+        "zh": "核心翻台率生死线",
+        "en": "Core Table-turnover Health"
+      },
+      "formula": "avgTableTurnoverRateX",
+      "direction": "higher",
+      "unit": "x",
+      "valuesByYear": [
+        3.8,
+        4.1,
+        3.9
+      ],
+      "latestValue": 3.9,
+      "thresholds": {
+        "green": 3.8,
+        "yellow": 3.2
+      },
+      "status": "green",
+      "metrics": {
+        "avgTableTurnoverRateX": [
+          3.8,
+          4.1,
+          3.9
+        ],
+        "sameStoreTableTurnoverRateX": [
+          3.9,
+          4.1,
+          3.9
+        ],
+        "avgSpendingPerGuestRmb": [
+          99.1,
+          97.5,
+          97.7
+        ],
+        "totalHaidilaoStores": [
+          1374,
+          1368,
+          1383
+        ]
+      },
+      "calculation": {
+        "zh": "FY2025 平均翻台率 3.9 次／天；同店 3.9 次／天，客单价 RMB97.7，期末总门店 1,383 家。3.9 ≥ 3.8，故为绿灯。",
+        "en": "FY2025 average turnover was 3.9x/day; same-store turnover was 3.9x, guest spending RMB97.7 and 1,383 total restaurants. Since 3.9 ≥ 3.8, status is green."
+      },
+      "cpaCommentary": {
+        "zh": "绿灯不代表无压力：FY2025 翻台率低于 FY2024 的 4.1，顾客人次由 415.0m 降至 383.9m。同店池按各年当期披露口径使用，不能把 FY2024 的 1,222 家与 FY2025 重列的 1,135 家比较池拼接。压力测试重点为 3.8 以下的固定成本反噬。",
+        "en": "Green does not mean pressure is absent: FY2025 turnover fell from 4.1 and customer visits fell from 415.0m to 383.9m. Same-store cohorts use each year's contemporaneous disclosure; FY2024's 1,222-store cohort must not be spliced with FY2025's recast 1,135-store comparator. The key stress case is fixed-cost reverse leverage below 3.8x."
+      },
+      "source": {
+        "zh": "FY2023 年报印刷 pp.15–16、23；FY2024 全年业绩公告 pp.2、7；FY2025 年报印刷 pp.17、23–25。",
+        "en": "FY2023 Annual Report printed pp.15–16 and 23; FY2024 annual results pp.2 and 7; FY2025 Annual Report printed pp.17 and 23–25."
+      }
+    },
+    {
+      "id": "hdl_labor_and_rent_rigidity",
+      "name": {
+        "zh": "员工成本＋门店租金刚性费用率",
+        "en": "Labor and Store-rent Rigidity"
+      },
+      "formula": "(employeeCosts + depreciationROUAssets_IFRS16 + propertyRentalsAndRelatedExp) / revenueTotal * 100",
+      "direction": "lower",
+      "unit": "pct",
+      "valuesByYear": [
+        34.1,
+        35.7,
+        35.3
+      ],
+      "latestValue": 35.3,
+      "thresholds": {
+        "green": 36.0,
+        "yellow": 42.0
+      },
+      "status": "green",
+      "metrics": {
+        "employeeCosts": [
+          13039.8,
+          14113.3,
+          14073.0
+        ],
+        "depreciationROUAssets_IFRS16": [
+          730.6,
+          726.6,
+          742.7
+        ],
+        "propertyRentalsAndRelatedExp": [
+          361.9,
+          425.5,
+          428.6
+        ],
+        "revenueTotal": [
+          41453.3,
+          42754.7,
+          43225.4
+        ]
+      },
+      "calculation": {
+        "zh": "FY2025：(RMB14,073.0m＋RMB742.7m＋RMB428.6m) ÷ RMB43,225.4m ×100 = 35.3%。",
+        "en": "FY2025: (RMB14,073.0m + RMB742.7m + RMB428.6m) ÷ RMB43,225.4m ×100 = 35.3%."
+      },
+      "cpaCommentary": {
+        "zh": "该口径把 IFRS 16 折旧化固定租金与当期物业租金合并，避免只看租金行低估门店负担。FY2025 低于 36% 绿灯线但缓冲不足 1 个百分点；收入下滑而人工及 ROU 折旧刚性时，利润率会迅速承压。",
+        "en": "This combines IFRS 16 depreciation-based fixed rent with current property rentals, avoiding an understated occupancy burden from the rent line alone. FY2025 is below the 36% green threshold but with less than one percentage point of headroom; rigid labor and ROU depreciation can compress margins quickly when revenue falls."
+      },
+      "source": {
+        "zh": "FY2023–FY2025 年报综合损益表、附注 8；FY2025 年报印刷 pp.151–152、206。",
+        "en": "FY2023–FY2025 Annual Report income statements and Note 8; FY2025 Annual Report printed pp.151–152 and 206."
+      }
+    },
+    {
+      "id": "hdl_store_impairment_ratio",
+      "name": {
+        "zh": "闭店与单店资产减值侵蚀率",
+        "en": "Store-closure and Asset-impairment Erosion"
+      },
+      "formula": "impairmentLossesPPEAndROU / operatingProfitEBIT * 100",
+      "direction": "lower",
+      "unit": "pct",
+      "valuesByYear": [
+        -0.2,
+        0.2,
+        0.3
+      ],
+      "latestValue": 0.3,
+      "thresholds": {
+        "green": 3.0,
+        "yellow": 8.0
+      },
+      "status": "green",
+      "metrics": {
+        "impairmentLossesPPEAndROU": [
+          -12.1,
+          12.9,
+          19.4
+        ],
+        "operatingProfitEBIT": [
+          6184.5,
+          6898.7,
+          6049.9
+        ]
+      },
+      "calculation": {
+        "zh": "FY2025：PPE 减值 RMB16.3m＋ROU 减值 RMB3.1m＝RMB19.4m；÷ EBIT RMB6,049.9m ×100 = 0.3%。",
+        "en": "FY2025: PPE impairment RMB16.3m plus ROU impairment RMB3.1m equals RMB19.4m; divided by EBIT of RMB6,049.9m ×100 = 0.3%."
+      },
+      "cpaCommentary": {
+        "zh": "FY2023 为净拨回 RMB12.1m，因此比率保留负号，不改写成减值费用。FY2025 仅 0.3% 表明历史闭店减值未明显复燃，但 85 家关闭或搬迁与 207 家副牌门店仍需跟踪租约退出成本、装修回收期及副牌资产可收回金额。",
+        "en": "FY2023 was a net reversal of RMB12.1m, so the ratio retains its negative sign rather than being presented as an expense. FY2025's 0.3% indicates no major recurrence of legacy closure impairment, but 85 closures or relocations and 207 sub-brand stores still require monitoring of lease-exit costs, fit-out payback and recoverable amounts."
+      },
+      "source": {
+        "zh": "FY2023–FY2025 年报附注 8、11；FY2025 年报印刷 pp.206、210。",
+        "en": "FY2023–FY2025 Annual Report Notes 8 and 11; FY2025 Annual Report printed pp.206 and 210."
+      }
+    },
+    {
+      "id": "hdl_lease_leverage_rigidity",
+      "name": {
+        "zh": "门店租约刚性杠杆",
+        "en": "Store-lease Rigidity Leverage"
+      },
+      "formula": "leaseLiabilitiesTotal_IFRS16 / operatingProfitEBIT",
+      "direction": "lower",
+      "unit": "x",
+      "valuesByYear": [
+        0.74,
+        0.58,
+        0.58
+      ],
+      "latestValue": 0.58,
+      "thresholds": {
+        "green": 1.2,
+        "yellow": 2.2
+      },
+      "status": "green",
+      "metrics": {
+        "leaseLiabilitiesTotal_IFRS16": [
+          4547.8,
+          3997.5,
+          3506.5
+        ],
+        "operatingProfitEBIT": [
+          6184.5,
+          6898.7,
+          6049.9
+        ]
+      },
+      "calculation": {
+        "zh": "FY2025：(流动 RMB856.8m＋非流动 RMB2,649.7m) ÷ EBIT RMB6,049.9m = 0.58x。",
+        "en": "FY2025: (current RMB856.8m + non-current RMB2,649.7m) ÷ EBIT of RMB6,049.9m = 0.58x."
+      },
+      "cpaCommentary": {
+        "zh": "租赁负债相对 EBIT 较低且三年下降，是绿灯；但租赁付款是合同现金义务，不能因倍数低就在压力测试中同步缩减。门店关闭也不等于租赁负债立即消失，须核查解约、转租与拨备。",
+        "en": "Lease liabilities are low relative to EBIT and declined over three years, supporting green status. Lease payments remain contractual cash obligations and cannot be assumed to fall with sales in stress cases. Store closure does not immediately extinguish lease liabilities; terminations, subleases and provisions require review."
+      },
+      "source": {
+        "zh": "FY2023–FY2025 年报附注 17、31；FY2025 年报印刷 pp.153–155、222–223、243。",
+        "en": "FY2023–FY2025 Annual Report Notes 17 and 31; FY2025 Annual Report printed pp.153–155, 222–223 and 243."
+      }
+    },
+    {
+      "id": "hdl_payout_sustainability",
+      "name": {
+        "zh": "超高派息率与现金留存边界",
+        "en": "High Payout and Cash-retention Boundary"
+      },
+      "formula": "declaredDividendsTotal / attributableProfit * 100",
+      "direction": "lower",
+      "unit": "pct",
+      "valuesByYear": [
+        90.3,
+        94.7,
+        86.0
+      ],
+      "latestValue": 86.0,
+      "thresholds": {
+        "green": 70.0,
+        "yellow": 90.0
+      },
+      "status": "yellow",
+      "metrics": {
+        "declaredDividendsTotal": [
+          4061.5,
+          4459.7,
+          3482.6
+        ],
+        "attributableProfit": [
+          4499.1,
+          4708.1,
+          4049.8
+        ],
+        "dividendsPaid": [
+          553.8,
+          6071.5,
+          4133.3
+        ],
+        "freeCashFlow_LeaseAdjusted": [
+          7659.2,
+          5433.6,
+          2953.5
+        ]
+      },
+      "calculation": {
+        "zh": "FY2025：中期 RMB1,666.8m＋末期批准日等值 RMB1,815.8m＝RMB3,482.6m；÷ 归母净利润 RMB4,049.8m ×100 = 86.0%。70% < 86.0% ≤ 90%，故为黄灯。",
+        "en": "FY2025: interim RMB1,666.8m plus final approval-date equivalent RMB1,815.8m equals RMB3,482.6m; divided by attributable profit of RMB4,049.8m ×100 = 86.0%. Since 70% < 86.0% ≤ 90%, status is yellow."
+      },
+      "cpaCommentary": {
+        "zh": "主序列采用后续批准日人民币等值，FY2023–FY2025 分别为 RMB4,061.5m、RMB4,459.7m、RMB3,482.6m，避免把现金付款年份错配到利润年份。FY2025 派息率由 94.7% 降至 86.0%，但年度股息仍高于租赁还原 FCF RMB2,953.5m，实际现金派息 RMB4,133.3m 更高。存量净现金可缓冲，持续超额分配会削弱副牌与门店改造安全边际。",
+        "en": "The primary series uses subsequent approval-date RMB equivalents: RMB4,061.5m, RMB4,459.7m and RMB3,482.6m for FY2023–FY2025, avoiding a mismatch between cash-payment and profit years. FY2025 payout fell from 94.7% to 86.0%, but annual dividends still exceeded lease-adjusted FCF of RMB2,953.5m, and actual cash dividends were higher at RMB4,133.3m. Net cash offers a buffer, but persistent distributions above FCF erode the margin of safety for new brands and store upgrades."
+      },
+      "source": {
+        "zh": "FY2023–FY2025 年报附注 14、15；FY2024 中期报告附注 10 p.65；2026 中期业绩公告附注 9 pp.24–25。",
+        "en": "FY2023–FY2025 Annual Report Notes 14 and 15; FY2024 Interim Report Note 10 p.65; 2026 interim results Note 9, pp.24–25."
+      }
+    }
+  ],
+  "dcfAssumptionsBase": {
+    "projectionYears": 5,
+    "revenueCagr5YrBasePct": 4.0,
+    "grossMarginTargetPct": 59.5,
+    "ebitMarginTargetPct": 13.0,
+    "effectiveTaxRatePct": 27.0,
+    "capexPctOfRevenue": 4.0,
+    "daPctOfRevenue": 5.5,
+    "nwcChangePctOfRevenueDelta": 0.0,
+    "waccBasePct": 9.5,
+    "terminalGrowthPct": 2.0,
+    "comparableMultiples": {
+      "peers": [
+        "Yum China (9987.HK)",
+        "Jiumaojiu (9922.HK)",
+        "Super Hi (9658.HK)",
+        "Darden Restaurants (DRI)"
+      ],
+      "targetPERange": [
+        12,
+        18
+      ],
+      "targetEvEbitdaRange": [
+        6,
+        10
+      ]
+    },
+    "baseCaseValuation": {
+      "enterpriseValueRmbMillion": 70905.3,
+      "netCashRmbMillion": 5676.3,
+      "equityValueRmbMillion": 76581.6,
+      "perShareHkd": 16.54,
+      "referenceSharePriceHkd": 9.99,
+      "upsideDownsidePct": 65.5
+    },
+    "rationale": {
+      "zh": "基准情景以 FY2025 收入 RMB43,225.4m 为基数，收入五年 CAGR 4.0%，低于外卖与副牌早期增速，避免把第二曲线直接资本化；EBIT 率由 14.0% 线性回归 13.0%，反映翻台率回落、主题店改造和多品牌投入。CapEx／收入 4.0% 接近 FY2025 实际，D&A／收入 5.5% 含 ROU 折旧；NWC 增量设为零，不永久资本化供应商融资。WACC 9.5%、永续增长 2.0%。按五年年末折现、净现金 RMB5,676.3m、摊薄股数 5,415.08m 及 RMB→HKD 1.169399，得每股 HK$16.54，相对 2026-12-11 收盘价 HK$9.99 为 +65.5%。广义净现金含私募基金等非现金等价金融资产，未作流动性折价；审慎估值应另做折价与翻台率下行情景。本结果仅为研究复算，不构成投资建议。",
+      "en": "The base case starts from FY2025 revenue of RMB43,225.4m and applies a 4.0% five-year CAGR, deliberately below early delivery and new-brand growth. EBIT margin fades linearly from 14.0% to 13.0% for lower turnover, themed-store upgrades and multi-brand investment. CapEx/revenue of 4.0% is close to FY2025 actual, D&A/revenue of 5.5% includes ROU depreciation, and incremental NWC is zero so supplier financing is not permanently capitalised. With 9.5% WACC, 2.0% terminal growth, year-end discounting, net cash of RMB5,676.3m, 5,415.08m diluted shares and RMB/HKD conversion at 1.169399, value is HK$16.54 per share, +65.5% versus the HK$9.99 close on 11 December 2026. Broad net cash includes non-cash-equivalent assets such as private funds without a liquidity haircut; downside cases should apply haircuts and weaker turnover. This is a research calculation, not investment advice."
+    }
+  },
+  "managementCredibility": {
+    "overallScorePct": 100.0,
+    "verdict": {
+      "zh": "样本内 8 项已到期承诺均为 met／exceeded，状态法得分 100.0；另有 4 项 ongoing 剔除分母。100 分不代表经营无风险，也不代表已穷尽管理层全部公开表态；2025 年开店数值超标尤其不等于翻台率或盈利质量超预期。",
+      "en": "All 8 scored commitments in this sample are met/exceeded, giving 100.0 under status scoring; 4 ongoing items are excluded. A score of 100 does not eliminate operating risk or imply exhaustive coverage of every management statement; faster-than-guided 2025 openings in particular do not imply superior turnover or earnings quality."
+    },
+    "promises": [
+      {
+        "id": "woodpecker_store_closures_2021",
+        "dateOrReportMade": {
+          "zh": "2021 年 11 月 5 日",
+          "en": "5 November 2021"
+        },
+        "executive": {
+          "zh": "董事会及管理层",
+          "en": "Board and management"
+        },
+        "category": {
+          "zh": "啄木鸟止血",
+          "en": "Woodpecker repair"
+        },
+        "promiseStatement": {
+          "zh": "2021 年末前逐步关停约 300 家客流较低、经营不如预期的门店，部分可暂时休整并择机重开。",
+          "en": "Gradually close or suspend about 300 low-traffic, underperforming restaurants by end-2021, with some eligible for reopening."
+        },
+        "targetPeriod": {
+          "zh": "2021 年 12 月 31 日前",
+          "en": "By 31 December 2021"
+        },
+        "targetMetric": {
+          "zh": "约 300 家关停或暂停",
+          "en": "About 300 closures or suspensions"
+        },
+        "actualResult": {
+          "zh": "2021 年末永久关闭 260 家、暂时停业 32 家，合计 292 家，相当于名义目标 97.3%；因目标为‘约 300 家’，判为 met。",
+          "en": "By year-end, 260 permanent closures and 32 temporary suspensions totalled 292, or 97.3% of the nominal target. Because the target was approximate, status is met."
+        },
+        "achievementRatioPct": null,
+        "status": "met",
+        "sourcePromise": {
+          "zh": "2021-11-05 自愿公告 pp.1–2：https://www1.hkexnews.hk/listedco/listconews/sehk/2021/1105/2021110501209.pdf",
+          "en": "Voluntary announcement dated 5 November 2021, pp.1–2: https://www1.hkexnews.hk/listedco/listconews/sehk/2021/1105/2021110501209.pdf"
+        },
+        "sourceActual": {
+          "zh": "FY2021 全年业绩公告 p.3：https://www1.hkexnews.hk/listedco/listconews/sehk/2022/0323/2022032301012_c.pdf",
+          "en": "FY2021 annual results p.3: https://www1.hkexnews.hk/listedco/listconews/sehk/2022/0323/2022032301012_c.pdf"
+        },
+        "evidenceTier": "T1",
+        "verificationNote": {
+          "zh": "目标为约数，因此不以 292÷300 的比率覆盖状态分。",
+          "en": "The target was approximate, so the 292/300 ratio does not override status scoring."
+        },
+        "scoringMethod": {
+          "zh": "状态法评分，achievementRatioPct 留空；met／exceeded 计 100，partial 计 50，missed／delayed 计 0，ongoing／pending 剔除。",
+          "en": "Status-based scoring with achievementRatioPct blank: met/exceeded 100, partial 50, missed/delayed 0; ongoing/pending excluded."
+        }
+      },
+      {
+        "id": "turnover_linked_expansion_discipline",
+        "dateOrReportMade": {
+          "zh": "2021 年 11 月 5 日",
+          "en": "5 November 2021"
+        },
+        "executive": {
+          "zh": "董事会及管理层",
+          "en": "Board and management"
+        },
+        "category": {
+          "zh": "扩店纪律",
+          "en": "Expansion discipline"
+        },
+        "promiseStatement": {
+          "zh": "平均翻台率低于 4.0 次／天时，原则上不规模化开设新店。",
+          "en": "In principle, do not open restaurants on a large scale when average turnover is below 4.0x/day."
+        },
+        "targetPeriod": {
+          "zh": "持续有效，无固定终止日",
+          "en": "Open-ended"
+        },
+        "targetMetric": {
+          "zh": "翻台率与规模化扩店联动",
+          "en": "Turnover-linked large-scale expansion"
+        },
+        "actualResult": {
+          "zh": "2022–2025 年翻台率为 3.0、3.8、4.1、3.9，新开店为 24、9、62、100 家。2023 年低翻台率仅开 9 家；2025 年回落至 3.9 而毛新开 100 家，需持续观察。",
+          "en": "Turnover in 2022–2025 was 3.0, 3.8, 4.1 and 3.9, with 24, 9, 62 and 100 openings. Only nine opened in low-turnover 2023; 100 opened in 2025 after turnover fell to 3.9, requiring continued monitoring."
+        },
+        "achievementRatioPct": null,
+        "status": "ongoing",
+        "sourcePromise": {
+          "zh": "2021-11-05 自愿公告 p.2：https://www1.hkexnews.hk/listedco/listconews/sehk/2021/1105/2021110501209.pdf",
+          "en": "Voluntary announcement dated 5 November 2021, p.2: https://www1.hkexnews.hk/listedco/listconews/sehk/2021/1105/2021110501209.pdf"
+        },
+        "sourceActual": {
+          "zh": "FY2023 年报 pp.15–16、23；FY2024 业绩公告 pp.2、7；FY2025 年报 pp.17、25。",
+          "en": "FY2023 Annual Report pp.15–16 and 23; FY2024 results pp.2 and 7; FY2025 Annual Report pp.17 and 25."
+        },
+        "evidenceTier": "T1",
+        "verificationNote": {
+          "zh": "‘规模化’没有公开数量定义，且原则无到期日，不机械判 missed。",
+          "en": "Large-scale has no disclosed numerical definition and the principle has no expiry, so a mechanical missed rating is inappropriate."
+        },
+        "scoringMethod": {
+          "zh": "状态法评分，achievementRatioPct 留空；met／exceeded 计 100，partial 计 50，missed／delayed 计 0，ongoing／pending 剔除。",
+          "en": "Status-based scoring with achievementRatioPct blank: met/exceeded 100, partial 50, missed/delayed 0; ongoing/pending excluded."
+        }
+      },
+      {
+        "id": "hard_bone_reopening_plan",
+        "dateOrReportMade": {
+          "zh": "2022 年 8 月 30 日",
+          "en": "30 August 2022"
+        },
+        "executive": {
+          "zh": "董事会及管理层",
+          "en": "Board and management"
+        },
+        "category": {
+          "zh": "硬骨头重开",
+          "en": "Hard Bone reopening"
+        },
+        "promiseStatement": {
+          "zh": "择机重开此前关停或暂停门店，并重新评估选址、物业、人员、面积和改善潜力。",
+          "en": "Selectively reopen previously closed or suspended restaurants after reassessing site, property, staffing, scale and improvement potential."
+        },
+        "targetPeriod": {
+          "zh": "2022 年起择机实施",
+          "en": "From 2022 when appropriate"
+        },
+        "targetMetric": {
+          "zh": "计划实施与选择性重开",
+          "en": "Implementation and selective reopening"
+        },
+        "actualResult": {
+          "zh": "2022、2023、2024 年分别重开 48、26、2 家，累计 76 家；原计划无公开总数量目标。",
+          "en": "Reopenings were 48, 26 and two in 2022, 2023 and 2024, totalling 76; no aggregate numerical target was disclosed."
+        },
+        "achievementRatioPct": null,
+        "status": "met",
+        "sourcePromise": {
+          "zh": "2022 中期业绩公告 p.2：https://www1.hkexnews.hk/listedco/listconews/sehk/2022/0830/2022083001558.pdf",
+          "en": "2022 interim results p.2: https://www1.hkexnews.hk/listedco/listconews/sehk/2022/0830/2022083001558.pdf"
+        },
+        "sourceActual": {
+          "zh": "FY2023 年报 p.16；FY2024 业绩公告 p.2；2022 年 48 家由中国经济网 T2 报道补充。",
+          "en": "FY2023 Annual Report p.16; FY2024 results p.2; 48 reopenings in 2022 corroborated by a T2 China Economic Net report."
+        },
+        "evidenceTier": "T1/T2",
+        "verificationNote": {
+          "zh": "只核验计划是否实施，不编造总重开完成率。",
+          "en": "Only implementation is verified; no aggregate completion rate is invented."
+        },
+        "scoringMethod": {
+          "zh": "状态法评分，achievementRatioPct 留空；met／exceeded 计 100，partial 计 50，missed／delayed 计 0，ongoing／pending 剔除。",
+          "en": "Status-based scoring with achievementRatioPct blank: met/exceeded 100, partial 50, missed/delayed 0; ongoing/pending excluded."
+        }
+      },
+      {
+        "id": "fy2023_profitability_and_slower_expansion",
+        "dateOrReportMade": {
+          "zh": "FY2023 年度经营重点",
+          "en": "FY2023 annual priority"
+        },
+        "executive": {
+          "zh": "董事会及管理层",
+          "en": "Board and management"
+        },
+        "category": {
+          "zh": "盈利与慢扩张",
+          "en": "Profitability and slower expansion"
+        },
+        "promiseStatement": {
+          "zh": "提高在营门店盈利能力与运营效率，同时放缓餐厅网络扩张。",
+          "en": "Prioritise profitability and operating efficiency at existing restaurants while slowing network expansion."
+        },
+        "targetPeriod": {
+          "zh": "FY2023",
+          "en": "FY2023"
+        },
+        "targetMetric": {
+          "zh": "盈利改善与放缓开店",
+          "en": "Profit improvement and slower openings"
+        },
+        "actualResult": {
+          "zh": "持续经营利润由 FY2022 RMB1,637.3m 升至 FY2023 RMB4,495.4m；全年仅新开 9 家，年末门店净增 3 家。",
+          "en": "Continuing-operations profit rose from RMB1,637.3m in FY2022 to RMB4,495.4m in FY2023; only nine new stores opened and the network increased by three."
+        },
+        "achievementRatioPct": null,
+        "status": "met",
+        "sourcePromise": {
+          "zh": "FY2023 年报印刷 pp.15–16：https://www1.hkexnews.hk/listedco/listconews/sehk/2024/0425/2024042501638.pdf",
+          "en": "FY2023 Annual Report printed pp.15–16: https://www1.hkexnews.hk/listedco/listconews/sehk/2024/0425/2024042501638.pdf"
+        },
+        "sourceActual": {
+          "zh": "FY2023 经审计全年业绩公告 pp.1、3–4：https://www1.hkexnews.hk/listedco/listconews/sehk/2024/0326/2024032601043.pdf",
+          "en": "FY2023 audited annual results pp.1 and 3–4: https://www1.hkexnews.hk/listedco/listconews/sehk/2024/0326/2024032601043.pdf"
+        },
+        "evidenceTier": "T1",
+        "verificationNote": {
+          "zh": "属于年度经营重点回顾，不是独立事前量化指引。",
+          "en": "This is an annual-priority review rather than independent ex-ante quantitative guidance."
+        },
+        "scoringMethod": {
+          "zh": "状态法评分，achievementRatioPct 留空；met／exceeded 计 100，partial 计 50，missed／delayed 计 0，ongoing／pending 剔除。",
+          "en": "Status-based scoring with achievementRatioPct blank: met/exceeded 100, partial 50, missed/delayed 0; ongoing/pending excluded."
+        }
+      },
+      {
+        "id": "delivery_segmentation_2023",
+        "dateOrReportMade": {
+          "zh": "FY2023 年报",
+          "en": "FY2023 Annual Report"
+        },
+        "executive": {
+          "zh": "董事会及管理层",
+          "en": "Board and management"
+        },
+        "category": {
+          "zh": "外卖分层",
+          "en": "Delivery segmentation"
+        },
+        "promiseStatement": {
+          "zh": "发展欢乐宴定制宴会与下饭火锅菜一人食两条业务线。",
+          "en": "Develop banquet delivery and single-serving hot pot dishes as two distinct business lines."
+        },
+        "targetPeriod": {
+          "zh": "FY2023 起",
+          "en": "From FY2023"
+        },
+        "targetMetric": {
+          "zh": "两条业务线落地",
+          "en": "Two business lines implemented"
+        },
+        "actualResult": {
+          "zh": "两条业务线于 2023 年落地；外卖收入 2023–2025 年为 RMB1,041.5m、RMB1,253.9m、RMB2,657.6m，2025 年末外卖网点超过 1,200 个。",
+          "en": "Both lines launched in 2023. Delivery revenue was RMB1,041.5m, RMB1,253.9m and RMB2,657.6m in 2023–2025, with over 1,200 delivery networks at end-2025."
+        },
+        "achievementRatioPct": null,
+        "status": "met",
+        "sourcePromise": {
+          "zh": "FY2023 年报印刷 pp.18–19：https://www1.hkexnews.hk/listedco/listconews/sehk/2024/0425/2024042501638.pdf",
+          "en": "FY2023 Annual Report printed pp.18–19: https://www1.hkexnews.hk/listedco/listconews/sehk/2024/0425/2024042501638.pdf"
+        },
+        "sourceActual": {
+          "zh": "FY2024 业绩公告 p.6；FY2025 年报 pp.19、23–24。",
+          "en": "FY2024 results p.6; FY2025 Annual Report pp.19 and 23–24."
+        },
+        "evidenceTier": "T1",
+        "verificationNote": {
+          "zh": "met 仅指业务线落地，原声明未承诺上述收入或网点数量。",
+          "en": "Met refers only to implementation; the original statement did not promise these revenue or network outcomes."
+        },
+        "scoringMethod": {
+          "zh": "状态法评分，achievementRatioPct 留空；met／exceeded 计 100，partial 计 50，missed／delayed 计 0，ongoing／pending 剔除。",
+          "en": "Status-based scoring with achievementRatioPct blank: met/exceeded 100, partial 50, missed/delayed 0; ongoing/pending excluded."
+        }
+      },
+      {
+        "id": "franchise_model_launch",
+        "dateOrReportMade": {
+          "zh": "2024 年 3 月 4 日",
+          "en": "4 March 2024"
+        },
+        "executive": {
+          "zh": "董事会及管理层",
+          "en": "Board and management"
+        },
+        "category": {
+          "zh": "加盟启动",
+          "en": "Franchise launch"
+        },
+        "promiseStatement": {
+          "zh": "以直营为主适时引入加盟，建立加盟商甄选、统一营运品质和中后台支持体系。",
+          "en": "Introduce franchising while remaining primarily self-operated, with franchisee screening, unified quality and central support."
+        },
+        "targetPeriod": {
+          "zh": "2024 年起",
+          "en": "From 2024"
+        },
+        "targetMetric": {
+          "zh": "加盟模式实际落地",
+          "en": "Franchise model implemented"
+        },
+        "actualResult": {
+          "zh": "2024 年末 13 家加盟店，其中 3 家新开、10 家自营转加盟；2025 年末增至 79 家，年内新开 21 家、转换 45 家。",
+          "en": "There were 13 franchised outlets at end-2024, comprising three openings and ten conversions; the network reached 79 at end-2025, including 21 openings and 45 conversions."
+        },
+        "achievementRatioPct": null,
+        "status": "met",
+        "sourcePromise": {
+          "zh": "2024-03-04 自愿公告 pp.1–2：https://www1.hkexnews.hk/listedco/listconews/sehk/2024/0304/2024030401724_c.pdf",
+          "en": "Voluntary announcement dated 4 March 2024, pp.1–2: https://www1.hkexnews.hk/listedco/listconews/sehk/2024/0304/2024030401724_c.pdf"
+        },
+        "sourceActual": {
+          "zh": "FY2024 业绩公告 pp.2、5；FY2025 年报 p.17；2024 年 10 家转换由 36 氪业绩会报道并与门店滚动勾稽。",
+          "en": "FY2024 results pp.2 and 5; FY2025 Annual Report p.17; ten 2024 conversions are from a 36Kr results-meeting report and reconcile to the store roll-forward."
+        },
+        "evidenceTier": "T1/T2",
+        "verificationNote": {
+          "zh": "启动承诺已兑现；后续扩张仍属持续战略，不虚构门店目标。",
+          "en": "The launch commitment was fulfilled; further expansion remains ongoing and no store target is invented."
+        },
+        "scoringMethod": {
+          "zh": "状态法评分，achievementRatioPct 留空；met／exceeded 计 100，partial 计 50，missed／delayed 计 0，ongoing／pending 剔除。",
+          "en": "Status-based scoring with achievementRatioPct blank: met/exceeded 100, partial 50, missed/delayed 0; ongoing/pending excluded."
+        }
+      },
+      {
+        "id": "fy2024_new_store_guidance",
+        "dateOrReportMade": {
+          "zh": "2024 年 8 月 29 日",
+          "en": "29 August 2024"
+        },
+        "executive": {
+          "zh": "董事会及管理层",
+          "en": "Board and management"
+        },
+        "category": {
+          "zh": "年度开店指引",
+          "en": "Annual opening guidance"
+        },
+        "promiseStatement": {
+          "zh": "预计 2024 年新开门店数量实现中单位数比例增长。",
+          "en": "Target mid-single-digit percentage growth in new store openings for 2024."
+        },
+        "targetPeriod": {
+          "zh": "FY2024",
+          "en": "FY2024"
+        },
+        "targetMetric": {
+          "zh": "毛新开／期初门店中单位数",
+          "en": "Mid-single-digit gross openings/opening base"
+        },
+        "actualResult": {
+          "zh": "全年毛新开 62 家（59 自营＋3 加盟），相对期初 1,374 家为 4.5%，另重开 2 家不计入。",
+          "en": "Gross openings were 62 (59 self-operated and three franchised), or 4.5% of the 1,374 opening base; two reopenings are excluded."
+        },
+        "achievementRatioPct": null,
+        "status": "met",
+        "sourcePromise": {
+          "zh": "大华继显 2024 年中期业绩点评：https://equitiesresearch.uobkayhian.com/Research/EquitiesItem?id=4b751998-3cc2-431e-a392-e335ec42b1ba",
+          "en": "UOB Kay Hian 1H24 review: https://equitiesresearch.uobkayhian.com/Research/EquitiesItem?id=4b751998-3cc2-431e-a392-e335ec42b1ba"
+        },
+        "sourceActual": {
+          "zh": "FY2024 经审计全年业绩公告 p.2：https://www1.hkexnews.hk/listedco/listconews/sehk/2025/0325/2025032501303.pdf",
+          "en": "FY2024 audited annual results p.2: https://www1.hkexnews.hk/listedco/listconews/sehk/2025/0325/2025032501303.pdf"
+        },
+        "evidenceTier": "T1/T2",
+        "verificationNote": {
+          "zh": "毛新开口径排除硬骨头重开，避免重复计数。",
+          "en": "Gross openings exclude Hard Bone reopenings to avoid double counting."
+        },
+        "scoringMethod": {
+          "zh": "状态法评分，achievementRatioPct 留空；met／exceeded 计 100，partial 计 50，missed／delayed 计 0，ongoing／pending 剔除。",
+          "en": "Status-based scoring with achievementRatioPct blank: met/exceeded 100, partial 50, missed/delayed 0; ongoing/pending excluded."
+        }
+      },
+      {
+        "id": "fy2025_new_store_guidance",
+        "dateOrReportMade": {
+          "zh": "2025 年 3 月 26 日",
+          "en": "26 March 2025"
+        },
+        "executive": {
+          "zh": "董事会及管理层",
+          "en": "Board and management"
+        },
+        "category": {
+          "zh": "年度开店指引",
+          "en": "Annual opening guidance"
+        },
+        "promiseStatement": {
+          "zh": "2025 年新店（含加盟）预计以中单位数比例增加，但不把开店数量列为强考核目标。",
+          "en": "New stores including franchised outlets were expected to grow at a mid-single-digit rate, without a rigid store-count assessment target."
+        },
+        "targetPeriod": {
+          "zh": "FY2025",
+          "en": "FY2025"
+        },
+        "targetMetric": {
+          "zh": "含加盟毛新开／期初总门店",
+          "en": "Gross openings including franchise/opening total stores"
+        },
+        "actualResult": {
+          "zh": "全年毛新开 100 家（79 自营＋21 加盟），相对期初 1,368 家为 7.3%，数值上高于中单位数指引。",
+          "en": "Gross openings were 100 (79 self-operated and 21 franchised), or 7.3% of the 1,368 opening base, numerically above mid-single-digit guidance."
+        },
+        "achievementRatioPct": null,
+        "status": "exceeded",
+        "sourcePromise": {
+          "zh": "36 氪 FY2024 业绩会报道：https://www.36kr.com/p/3223850582779143；财联社：https://www.cls.cn/detail/1984672",
+          "en": "36Kr FY2024 results-meeting report: https://www.36kr.com/p/3223850582779143; CLS: https://www.cls.cn/detail/1984672"
+        },
+        "sourceActual": {
+          "zh": "FY2025 年报印刷 p.17：https://www1.hkexnews.hk/listedco/listconews/sehk/2026/0424/2026042401134.pdf",
+          "en": "FY2025 Annual Report printed p.17: https://www1.hkexnews.hk/listedco/listconews/sehk/2026/0424/2026042401134.pdf"
+        },
+        "evidenceTier": "T1/T2",
+        "verificationNote": {
+          "zh": "exceeded 只表示开店速度高于指引，不代表经营质量更好。",
+          "en": "Exceeded denotes faster opening growth only, not superior operating quality."
+        },
+        "scoringMethod": {
+          "zh": "状态法评分，achievementRatioPct 留空；met／exceeded 计 100，partial 计 50，missed／delayed 计 0，ongoing／pending 剔除。",
+          "en": "Status-based scoring with achievementRatioPct blank: met/exceeded 100, partial 50, missed/delayed 0; ongoing/pending excluded."
+        }
+      },
+      {
+        "id": "pomegranate_plan_multibrand",
+        "dateOrReportMade": {
+          "zh": "FY2024",
+          "en": "FY2024"
+        },
+        "executive": {
+          "zh": "董事会及管理层",
+          "en": "Board and management"
+        },
+        "category": {
+          "zh": "红石榴多品牌",
+          "en": "Pomegranate multi-brand plan"
+        },
+        "promiseStatement": {
+          "zh": "孵化更多餐饮品牌并推动服务创新，同时接受市场检验。",
+          "en": "Incubate more restaurant brands and service innovation while remaining subject to market validation."
+        },
+        "targetPeriod": {
+          "zh": "持续推进",
+          "en": "Ongoing"
+        },
+        "targetMetric": {
+          "zh": "品牌、门店与收入验证",
+          "en": "Brand, store and revenue validation"
+        },
+        "actualResult": {
+          "zh": "2024 年末 11 个副牌、74 家；2025 年末 20 个、207 家，其他餐厅收入由 RMB483.3m 增至 RMB1,520.6m。",
+          "en": "The portfolio grew from 11 brands and 74 stores at end-2024 to 20 and 207 at end-2025; other restaurant revenue rose from RMB483.3m to RMB1,520.6m."
+        },
+        "achievementRatioPct": null,
+        "status": "ongoing",
+        "sourcePromise": {
+          "zh": "FY2024 业绩公告 pp.3–4：https://www1.hkexnews.hk/listedco/listconews/sehk/2025/0325/2025032501303.pdf",
+          "en": "FY2024 results pp.3–4: https://www1.hkexnews.hk/listedco/listconews/sehk/2025/0325/2025032501303.pdf"
+        },
+        "sourceActual": {
+          "zh": "FY2025 年报 pp.19、22–24：https://www1.hkexnews.hk/listedco/listconews/sehk/2026/0424/2026042401134.pdf",
+          "en": "FY2025 Annual Report pp.19 and 22–24: https://www1.hkexnews.hk/listedco/listconews/sehk/2026/0424/2026042401134.pdf"
+        },
+        "evidenceTier": "T1",
+        "verificationNote": {
+          "zh": "原承诺无数量目标，且其他餐厅收入并非全为独立副牌，故不判 exceeded。",
+          "en": "No numerical target was set and other restaurant revenue is not wholly stand-alone sub-brands, so exceeded is inappropriate."
+        },
+        "scoringMethod": {
+          "zh": "状态法评分，achievementRatioPct 留空；met／exceeded 计 100，partial 计 50，missed／delayed 计 0，ongoing／pending 剔除。",
+          "en": "Status-based scoring with achievementRatioPct blank: met/exceeded 100, partial 50, missed/delayed 0; ongoing/pending excluded."
+        }
+      },
+      {
+        "id": "different_haidilao_2025_execution",
+        "dateOrReportMade": {
+          "zh": "2025 年 3 月 25 日",
+          "en": "25 March 2025"
+        },
+        "executive": {
+          "zh": "董事会及管理层",
+          "en": "Board and management"
+        },
+        "category": {
+          "zh": "差异化门店",
+          "en": "Differentiated stores"
+        },
+        "promiseStatement": {
+          "zh": "深化‘不一样的海底捞’，落地鲜切产品、主题餐厅与差异化定价。",
+          "en": "Deepen Different Haidilao through fresh-cut products, themed restaurants and differentiated pricing."
+        },
+        "targetPeriod": {
+          "zh": "FY2025",
+          "en": "FY2025"
+        },
+        "targetMetric": {
+          "zh": "主题店与产品部署",
+          "en": "Themed-store and product deployment"
+        },
+        "actualResult": {
+          "zh": "2025 年末累计改造超过 200 家主题餐厅，推出多类鲜切产品，区域特色产品累计超过 100 种。",
+          "en": "By end-2025, over 200 themed restaurants had been renovated, multiple fresh-cut lines launched and regional specialty products exceeded 100 types."
+        },
+        "achievementRatioPct": null,
+        "status": "met",
+        "sourcePromise": {
+          "zh": "FY2024 业绩公告 p.3：https://www1.hkexnews.hk/listedco/listconews/sehk/2025/0325/2025032501303.pdf",
+          "en": "FY2024 results p.3: https://www1.hkexnews.hk/listedco/listconews/sehk/2025/0325/2025032501303.pdf"
+        },
+        "sourceActual": {
+          "zh": "FY2025 年报印刷 p.18：https://www1.hkexnews.hk/listedco/listconews/sehk/2026/0424/2026042401134.pdf",
+          "en": "FY2025 Annual Report printed p.18: https://www1.hkexnews.hk/listedco/listconews/sehk/2026/0424/2026042401134.pdf"
+        },
+        "evidenceTier": "T1",
+        "verificationNote": {
+          "zh": "核验主要可观察部署，不把实施等同于单店盈利改善。",
+          "en": "Observable deployment is verified; implementation is not equated with better unit profitability."
+        },
+        "scoringMethod": {
+          "zh": "状态法评分，achievementRatioPct 留空；met／exceeded 计 100，partial 计 50，missed／delayed 计 0，ongoing／pending 剔除。",
+          "en": "Status-based scoring with achievementRatioPct blank: met/exceeded 100, partial 50, missed/delayed 0; ongoing/pending excluded."
+        }
+      },
+      {
+        "id": "balanced_shareholder_return_policy",
+        "dateOrReportMade": {
+          "zh": "2025 年 3 月 26 日",
+          "en": "26 March 2025"
+        },
+        "executive": {
+          "zh": "董事会及管理层",
+          "en": "Board and management"
+        },
+        "category": {
+          "zh": "股东回报政策",
+          "en": "Shareholder-return policy"
+        },
+        "promiseStatement": {
+          "zh": "满足经营及发展资本需求后给予合理回报，可通过降低派息率平衡现金开支。",
+          "en": "Provide reasonable returns after funding operating and development needs, potentially lowering payout to balance cash expenditure."
+        },
+        "targetPeriod": {
+          "zh": "持续有效",
+          "en": "Ongoing"
+        },
+        "targetMetric": {
+          "zh": "合理回报而非固定高派息",
+          "en": "Reasonable rather than fixed high payout"
+        },
+        "actualResult": {
+          "zh": "FY2025 每股股息由 HK$0.898 降至 HK$0.722，批准日派息率由 94.7% 降至 86.0%，同期多品牌扩张加速。",
+          "en": "FY2025 DPS fell from HK$0.898 to HK$0.722 and approval-date payout fell from 94.7% to 86.0% as multi-brand expansion accelerated."
+        },
+        "achievementRatioPct": null,
+        "status": "ongoing",
+        "sourcePromise": {
+          "zh": "36 氪业绩会管理层分红政策引述：https://www.36kr.com/p/3223850582779143",
+          "en": "36Kr report quoting management's dividend policy: https://www.36kr.com/p/3223850582779143"
+        },
+        "sourceActual": {
+          "zh": "FY2025 年报附注 14 pp.215–216；2026 中期业绩公告附注 9 pp.24–25。",
+          "en": "FY2025 Annual Report Note 14, pp.215–216; 2026 interim results Note 9, pp.24–25."
+        },
+        "evidenceTier": "T1/T2",
+        "verificationNote": {
+          "zh": "方向与政策一致，但数据不能证明派息下降的唯一原因。",
+          "en": "The direction is consistent with policy, but the figures do not prove the sole cause of lower payout."
+        },
+        "scoringMethod": {
+          "zh": "状态法评分，achievementRatioPct 留空；met／exceeded 计 100，partial 计 50，missed／delayed 计 0，ongoing／pending 剔除。",
+          "en": "Status-based scoring with achievementRatioPct blank: met/exceeded 100, partial 50, missed/delayed 0; ongoing/pending excluded."
+        }
+      },
+      {
+        "id": "ai_systems_and_intelligent_middle_office",
+        "dateOrReportMade": {
+          "zh": "2025 年 3 月 25 日",
+          "en": "25 March 2025"
+        },
+        "executive": {
+          "zh": "董事会及管理层",
+          "en": "Board and management"
+        },
+        "category": {
+          "zh": "数字化与 AI",
+          "en": "Digitalisation and AI"
+        },
+        "promiseStatement": {
+          "zh": "在 AI 赋能下对现有工作系统进行全面升级。",
+          "en": "Comprehensively upgrade existing working systems through AI enablement."
+        },
+        "targetPeriod": {
+          "zh": "持续推进",
+          "en": "Ongoing"
+        },
+        "targetMetric": {
+          "zh": "智能中台及系统升级",
+          "en": "Intelligent middle office and system upgrades"
+        },
+        "actualResult": {
+          "zh": "2025 年初步实现自动排班、智能要货和精准库存管理，并建立选址、营销及供应链支持；年报仍承诺持续投入。",
+          "en": "Automatic scheduling, intelligent ordering and precise inventory management were preliminarily enabled in 2025, alongside site-selection, marketing and supply-chain support; further investment remains committed."
+        },
+        "achievementRatioPct": null,
+        "status": "ongoing",
+        "sourcePromise": {
+          "zh": "FY2024 业绩公告 p.5：https://www1.hkexnews.hk/listedco/listconews/sehk/2025/0325/2025032501303.pdf",
+          "en": "FY2024 results p.5: https://www1.hkexnews.hk/listedco/listconews/sehk/2025/0325/2025032501303.pdf"
+        },
+        "sourceActual": {
+          "zh": "FY2025 年报 pp.20–22：https://www1.hkexnews.hk/listedco/listconews/sehk/2026/0424/2026042401134.pdf",
+          "en": "FY2025 Annual Report pp.20–22: https://www1.hkexnews.hk/listedco/listconews/sehk/2026/0424/2026042401134.pdf"
+        },
+        "evidenceTier": "T1",
+        "verificationNote": {
+          "zh": "全面升级尚无完成节点，保持 ongoing 并剔除评分。",
+          "en": "The comprehensive upgrade has no completion point, so it remains ongoing and is excluded from scoring."
+        },
+        "scoringMethod": {
+          "zh": "状态法评分，achievementRatioPct 留空；met／exceeded 计 100，partial 计 50，missed／delayed 计 0，ongoing／pending 剔除。",
+          "en": "Status-based scoring with achievementRatioPct blank: met/exceeded 100, partial 50, missed/delayed 0; ongoing/pending excluded."
+        }
+      }
+    ]
+  },
+  "evidenceSources": [
+    {
+      "title": {
+        "zh": "海底捞 FY2023 年报",
+        "en": "Haidilao FY2023 Annual Report"
+      },
+      "url": "https://www1.hkexnews.hk/listedco/listconews/sehk/2024/0425/2024042501638.pdf",
+      "scope": {
+        "zh": "持续经营口径、FY2023 门店 KPI、战略、财务报表及回购声明。",
+        "en": "Continuing-operations perimeter, FY2023 store KPIs, strategy, financial statements and buyback statement."
+      }
+    },
+    {
+      "title": {
+        "zh": "海底捞 FY2024 年报",
+        "en": "Haidilao FY2024 Annual Report"
+      },
+      "url": "https://www.hkexnews.hk/listedco/listconews/sehk/2025/0424/2025042400828.pdf",
+      "scope": {
+        "zh": "FY2023 比较列与 FY2024 三表、附注和股息。",
+        "en": "FY2023 comparatives and FY2024 statements, notes and dividends."
+      }
+    },
+    {
+      "title": {
+        "zh": "海底捞 FY2025 年报",
+        "en": "Haidilao FY2025 Annual Report"
+      },
+      "url": "https://www1.hkexnews.hk/listedco/listconews/sehk/2026/0424/2026042401134.pdf",
+      "scope": {
+        "zh": "FY2024–FY2025 三表、附注、全部经营 KPI、战略执行及摊薄股数。",
+        "en": "FY2024–FY2025 statements, notes, operating KPIs, strategy execution and diluted shares."
+      }
+    },
+    {
+      "title": {
+        "zh": "海底捞 FY2023 经审计全年业绩公告",
+        "en": "Haidilao FY2023 Audited Annual Results"
+      },
+      "url": "https://www1.hkexnews.hk/listedco/listconews/sehk/2024/0326/2024032601043.pdf",
+      "scope": {
+        "zh": "FY2023 持续经营利润与经营回顾。",
+        "en": "FY2023 continuing-operations profit and operating review."
+      }
+    },
+    {
+      "title": {
+        "zh": "海底捞 FY2024 经审计全年业绩公告",
+        "en": "Haidilao FY2024 Audited Annual Results"
+      },
+      "url": "https://www1.hkexnews.hk/listedco/listconews/sehk/2025/0325/2025032501303.pdf",
+      "scope": {
+        "zh": "FY2024 门店、同店、加盟、红石榴与 2025 部署。",
+        "en": "FY2024 stores, same-store data, franchising, Pomegranate Plan and 2025 initiatives."
+      }
+    },
+    {
+      "title": {
+        "zh": "海底捞 2026 年中期业绩公告",
+        "en": "Haidilao 2026 Interim Results"
+      },
+      "url": "https://www1.hkexnews.hk/listedco/listconews/sehk/2026/0825/2026082501119.pdf",
+      "scope": {
+        "zh": "FY2025 末期股息于 2026-05-19 批准的人民币等值 RMB1,815.816m。",
+        "en": "FY2025 final dividend approval-date RMB equivalent of RMB1,815.816m on 19 May 2026."
+      }
+    },
+    {
+      "title": {
+        "zh": "啄木鸟计划自愿公告",
+        "en": "Woodpecker Plan Voluntary Announcement"
+      },
+      "url": "https://www1.hkexnews.hk/listedco/listconews/sehk/2021/1105/2021110501209.pdf",
+      "scope": {
+        "zh": "约 300 家关停目标与 4.0 次／天扩店纪律。",
+        "en": "Approximately 300 closures and 4.0x/day expansion discipline."
+      }
+    },
+    {
+      "title": {
+        "zh": "FY2021 全年业绩公告",
+        "en": "FY2021 Annual Results Announcement"
+      },
+      "url": "https://www1.hkexnews.hk/listedco/listconews/sehk/2022/0323/2022032301012_c.pdf",
+      "scope": {
+        "zh": "260 家永久关闭及 32 家暂时停业。",
+        "en": "260 permanent closures and 32 temporary suspensions."
+      }
+    },
+    {
+      "title": {
+        "zh": "2022 年中期业绩公告",
+        "en": "2022 Interim Results Announcement"
+      },
+      "url": "https://www1.hkexnews.hk/listedco/listconews/sehk/2022/0830/2022083001558.pdf",
+      "scope": {
+        "zh": "硬骨头计划原始重开原则。",
+        "en": "Original Hard Bone reopening principles."
+      }
+    },
+    {
+      "title": {
+        "zh": "引入加盟特许经营模式自愿公告",
+        "en": "Voluntary Announcement on Franchise Model"
+      },
+      "url": "https://www1.hkexnews.hk/listedco/listconews/sehk/2024/0304/2024030401724_c.pdf",
+      "scope": {
+        "zh": "加盟启动、筛选与统一品质标准。",
+        "en": "Franchise launch, screening and unified quality standards."
+      }
+    },
+    {
+      "title": {
+        "zh": "36 氪 FY2024 业绩会报道",
+        "en": "36Kr FY2024 Results-meeting Report"
+      },
+      "url": "https://www.36kr.com/p/3223850582779143",
+      "scope": {
+        "zh": "T2：2024 自营转加盟、2025 开店指引与平衡派息政策。",
+        "en": "T2: 2024 conversions, 2025 opening guidance and balanced dividend policy."
+      }
+    },
+    {
+      "title": {
+        "zh": "大华继显 1H24 业绩点评",
+        "en": "UOB Kay Hian 1H24 Results Review"
+      },
+      "url": "https://equitiesresearch.uobkayhian.com/Research/EquitiesItem?id=4b751998-3cc2-431e-a392-e335ec42b1ba",
+      "scope": {
+        "zh": "T2：FY2024 中单位数比例开店指引。",
+        "en": "T2: FY2024 mid-single-digit opening guidance."
+      }
+    },
+    {
+      "title": {
+        "zh": "MarketWatch 6862 行情",
+        "en": "MarketWatch 6862 Quote"
+      },
+      "url": "https://www.marketwatch.com/investing/stock/6862?countrycode=hk",
+      "scope": {
+        "zh": "2026-12-11 延迟收盘价 HK$9.99；Wind 交叉核对。",
+        "en": "Delayed close of HK$9.99 on 11 December 2026; cross-checked with Wind."
+      }
+    },
+    {
+      "title": {
+        "zh": "Open FX 人民币即期汇率接口",
+        "en": "Open FX CNY Spot Rate API"
+      },
+      "url": "https://open.er-api.com/v6/latest/CNY",
+      "scope": {
+        "zh": "2026-12-13 00:02:32 UTC，1 CNY = 1.169399 HKD。",
+        "en": "At 00:02:32 UTC on 13 December 2026, 1 CNY = 1.169399 HKD."
+      }
+    }
+  ]
+}
