@@ -1,0 +1,195 @@
+<!DOCTYPE html>
+<html lang="zh-CN">
+<head>
+  <meta charset="UTF-8" />
+  <meta name="viewport" content="width=device-width, initial-scale=1.0" />
+  <title>城市之王 · King of the City | HKYHUGH</title>
+  <meta name="description" content="《城市之王 · King of the City》—— 跨越真实香港 18 区 54 铺、联动深圳四大口岸的黑色幽默商业连锁经营游戏。" />
+  <link rel="stylesheet" href="./css/game.css" />
+</head>
+<body>
+  <!-- 1. Top Masthead Bar -->
+  <header class="top-masthead">
+    <div class="brand-cluster">
+      <a class="back-hub-link" id="back-hub-link" href="../index.html">← 返回作品收藏夹</a>
+      <div class="title-block">
+        <h1 class="game-title" id="game-title">城市之王</h1>
+        <span class="game-subtitle" id="game-subtitle">从深水埗一间小铺，做到称霸香港 18 区</span>
+      </div>
+      <span class="cool04-pill" id="cool04-teaser">🕹️ Cool04 游乐场筹备中，迟点见</span>
+    </div>
+
+    <div class="masthead-controls">
+      <div class="lang-segmented" role="group" aria-label="Language Switcher">
+        <button type="button" class="lang-btn" data-lang="sc">简</button>
+        <button type="button" class="lang-btn" data-lang="tc">繁</button>
+        <button type="button" class="lang-btn" data-lang="en">EN</button>
+      </div>
+      <button type="button" class="icon-pill-btn" id="btn-sound-toggle">🔊 音效开</button>
+      <button type="button" class="icon-pill-btn" id="btn-save-code">💾 存档码</button>
+      <button type="button" class="icon-pill-btn danger-subtle" id="btn-reset-save">🗑️ 重来</button>
+    </div>
+  </header>
+
+  <!-- 2. High-Dopamine Tycoon HUD: Hero Black-Gold Vault + Rival Chase Bar + Clock -->
+  <section class="hud-deck" aria-label="Business Dashboard">
+    <div class="hud-top-row">
+      <!-- C-Spot Hero Cash Vault -->
+      <div class="vault-hero-card" id="hud-vault-card">
+        <div class="vault-top-line">
+          <span class="vault-label" id="lbl-cash">💰 钱包现金</span>
+          <span class="vault-profit-pill" id="sub-daily-profit">日净 HK$0</span>
+        </div>
+        <div class="vault-amount" id="val-cash">HK$180,000</div>
+      </div>
+
+      <!-- Compact Core KPI Cluster -->
+      <div class="hud-mini-grid">
+        <div class="hud-metric">
+          <div class="hud-label"><span id="lbl-day">营业日程</span></div>
+          <div class="hud-value" id="val-day">第 1 天</div>
+          <div class="hud-sub" id="sub-env-short">☀️ 风和日丽</div>
+        </div>
+
+        <div class="hud-metric">
+          <div class="hud-label"><span id="lbl-networth">总身家</span></div>
+          <div class="hud-value" id="val-networth">HK$18.00万</div>
+          <div class="hud-sub" id="sub-rank">第 #10 名 · 第 1 幕</div>
+        </div>
+
+        <div class="hud-metric">
+          <div class="hud-label"><span id="lbl-rep">全城口碑</span></div>
+          <div class="hud-value" id="val-rep">78 / 100</div>
+          <div class="hud-sub" id="sub-rep-status">✨ 街坊好评如潮</div>
+        </div>
+
+        <div class="hud-metric">
+          <div class="hud-label"><span id="lbl-stores">门店版图</span></div>
+          <div class="hud-value" id="val-stores">0 / 54</div>
+          <div class="hud-sub" id="sub-monopolies">👑 称霸: 0 / 18 区</div>
+        </div>
+      </div>
+
+      <!-- Calibrated Clock & Milestones Cluster -->
+      <div class="clock-cluster">
+        <div class="speed-buttons">
+          <button type="button" class="speed-btn active" data-speed="0" id="btn-speed-0">⏸ 暂停</button>
+          <button type="button" class="speed-btn" data-speed="1" id="btn-speed-1">▶ 1x</button>
+          <button type="button" class="speed-btn" data-speed="2" id="btn-speed-2">▶▶ 2x</button>
+          <button type="button" class="speed-btn" data-speed="4" id="btn-speed-4">⚡ 4x</button>
+          <button type="button" class="step-day-btn" id="btn-step-day">+1 天</button>
+        </div>
+        <div class="automation-strip">
+          <span class="auto-chip" id="chip-auto-restock">🔒 5 店自动补货</span>
+          <span class="auto-chip" id="chip-hq-butler">🔒 15 店大管家</span>
+        </div>
+      </div>
+    </div>
+
+    <!-- Persistent Live Rival Chase Progress Strip + Trophy Perks -->
+    <div class="rival-chase-bar" id="hud-rival-chase">
+      <div class="chase-track-wrap">
+        <div class="chase-header">
+          <span class="chase-target-label" id="chase-target-label">🎯 下一位目标：#9 旺角鱼蛋强</span>
+          <span class="chase-gap-text" id="chase-gap-text">还差 HK$57.00万</span>
+        </div>
+        <div class="chase-progress-track">
+          <div class="chase-progress-fill" id="chase-progress-fill" style="width: 24%;"></div>
+        </div>
+      </div>
+      <div class="trophy-strip" id="trophy-strip"></div>
+    </div>
+  </section>
+
+  <!-- 3. Main Split Workspace: Neon Night 18-District Map + Right Control Dock -->
+  <main class="workspace-grid">
+    <!-- Left Column: Hong Kong Neon Night Map Stage -->
+    <section class="map-stage-card" aria-label="Hong Kong 18-District Map">
+      <div class="map-toolbar">
+        <div class="district-chips-scroll" id="district-filter-bar"></div>
+        <div class="zoom-controls">
+          <button type="button" class="zoom-btn" id="btn-zoom-in" title="Zoom In">＋</button>
+          <button type="button" class="zoom-btn" id="btn-zoom-out" title="Zoom Out">－</button>
+          <button type="button" class="zoom-btn" id="btn-zoom-reset">复位视图</button>
+        </div>
+      </div>
+
+      <div class="env-live-bar">
+        <span class="env-name" id="env-banner-name">☀️ 风和日丽，正常搞钱</span>
+        <span class="env-desc" id="env-banner-desc">不冷不热，街坊照常出门，老板照常数钱。</span>
+      </div>
+
+      <div class="map-canvas-wrap" id="map-canvas-wrap">
+        <div id="hk-svg-mount" style="width:100%;height:100%;"></div>
+
+        <!-- Floating Side-Screen Live Event Bubble Queue Rail -->
+        <aside class="bubble-queue-rail" id="bubble-queue-rail" aria-label="Active Event Bubbles"></aside>
+
+        <div class="map-tooltip" id="map-tooltip"></div>
+        <div class="map-celebration-toast" id="map-celebration-toast"></div>
+      </div>
+
+      <div class="map-footer-bar">
+        <span id="map-hint-text">💡 开局贴士：先点【深水埗】或【观塘】的亮绿铺位开第一家冰室！</span>
+        <button type="button" class="icon-pill-btn" id="btn-restock-all" style="display:none;"></button>
+      </div>
+
+      <!-- Bottom Slow-Scroll HK Street Wire News Marquee -->
+      <div class="news-ticker-bar">
+        <div class="news-badge" id="news-badge-label">📰 全港商业快报</div>
+        <div class="news-marquee-viewport">
+          <div class="news-marquee-track" id="news-marquee-track"></div>
+        </div>
+      </div>
+    </section>
+
+    <!-- Right Column: Tabbed Control Dock -->
+    <aside class="control-dock" aria-label="Management Control Dock">
+      <nav class="dock-tabs" id="dock-tabs">
+        <button type="button" class="dock-tab-btn active" data-tab="map" id="tab-btn-map">🗺️ 全港地图</button>
+        <button type="button" class="dock-tab-btn" data-tab="managers" id="tab-btn-managers">🧢 店长猎头</button>
+        <button type="button" class="dock-tab-btn" data-tab="universities" id="tab-btn-universities">🎓 高校演讲</button>
+        <button type="button" class="dock-tab-btn" data-tab="leaderboard" id="tab-btn-leaderboard">🏆 首富榜</button>
+        <button type="button" class="dock-tab-btn" data-tab="wardrobe" id="tab-btn-wardrobe">👔 衣柜预告</button>
+      </nav>
+
+      <div class="dock-body" id="dock-body"></div>
+    </aside>
+  </main>
+
+  <!-- 4. Click-to-Inspect Bubble Incident Modal (Never auto-interrupts gameplay!) -->
+  <div class="event-modal-backdrop" id="event-modal-backdrop" role="dialog" aria-modal="true">
+    <div class="event-modal-card">
+      <div class="event-modal-top">
+        <span id="event-modal-badge">⚡ 门店气泡详情 · 时间已暂停</span>
+        <div class="event-modal-top-right">
+          <span id="event-modal-day">DAY 2</span>
+          <button type="button" class="modal-close-x" id="btn-close-event-modal" aria-label="Close">✕</button>
+        </div>
+      </div>
+      <div class="event-modal-body" id="event-modal-body"></div>
+    </div>
+  </div>
+
+  <!-- 5. Cross-Device Save Code Export/Import Modal -->
+  <div class="event-modal-backdrop" id="savecode-modal-backdrop" role="dialog" aria-modal="true">
+    <div class="event-modal-card savecode-modal-card">
+      <div class="event-modal-top">
+        <span id="savecode-modal-title">💾 零成本跨设备存档码</span>
+        <button type="button" class="modal-close-x" id="btn-close-savecode-modal" aria-label="Close">✕</button>
+      </div>
+      <div class="event-modal-body">
+        <p class="savecode-desc" id="savecode-desc"></p>
+        <textarea class="savecode-textarea" id="savecode-textarea" rows="5" spellcheck="false"></textarea>
+        <div class="savecode-actions">
+          <button type="button" class="primary-action-btn" id="btn-copy-savecode">📋 一键复制存档码</button>
+          <button type="button" class="secondary-action-btn" id="btn-import-savecode">📥 读取这串存档码</button>
+        </div>
+        <div class="savecode-feedback" id="savecode-feedback"></div>
+      </div>
+    </div>
+  </div>
+
+  <script type="module" src="./js/main.js"></script>
+</body>
+</html>
