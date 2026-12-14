@@ -1,0 +1,1562 @@
+{
+  "mapViewBox": {
+    "width": 1100,
+    "height": 760
+  },
+  "unlockActs": [
+    {
+      "act": 1,
+      "unlockNetWorthHkd": 0,
+      "title": {
+        "sc": "第一幕：草根起家",
+        "tc": "第一幕：草根起家",
+        "en": "Act I: Street Hustle"
+      },
+      "desc": {
+        "sc": "从五区十五铺起步，靠奶茶、夜宵和街坊口碑攒下第一桶金；先把排队的人喂饱，再谈征服全港。",
+        "tc": "由五區十五間舖起家，靠奶茶、宵夜同街坊口碑搵第一桶金；先餵飽排長龍嘅客，再諗點樣威盡全港。",
+        "en": "Fifteen shops, five districts, one heroic till. Feed the queues, charm the regulars, and turn loose change into an empire."
+      }
+    },
+    {
+      "act": 2,
+      "unlockNetWorthHkd": 3800000,
+      "title": {
+        "sc": "第二幕：新市镇与深港通关潮",
+        "tc": "第二幕：新市鎮與深港通關潮",
+        "en": "Act II: New Towns & Border Boom"
+      },
+      "desc": {
+        "sc": "新市镇商场与深港口岸一起开门，拖箱客、单车党和扫货大军轮番上门；跟对人潮，小店也能忙成总站。",
+        "tc": "新市鎮商場同深港口岸一齊開閘，拖篋客、單車友同掃貨大軍輪住殺到；跟準人潮，細舖都可以忙到變總站。",
+        "en": "Malls, bike lanes, and suitcase brigades join the party. Catch the right crowd and your tiny shop becomes a border crossing with snacks."
+      }
+    },
+    {
+      "act": 3,
+      "unlockNetWorthHkd": 30000000,
+      "title": {
+        "sc": "第三幕：九龙激战与山海秘境",
+        "tc": "第三幕：九龍激戰與山海秘境",
+        "en": "Act III: Neon Core & Coastal Secrets"
+      },
+      "desc": {
+        "sc": "霓虹核心、演唱会散场潮与离岛海景同时开卷；白天服务游客，深夜招待山和海，偶尔还要给不明飞行客留座。",
+        "tc": "霓虹核心、演唱會散場潮同離島海景一齊開戰；日頭招呼遊客，深宵招待山同海，間中仲要留張枱俾不明飛行客。",
+        "en": "Neon crowds, concert stampedes, and island views enter the chat. Serve tourists by day, the coastline by night, and keep a stool for the UFO."
+      }
+    },
+    {
+      "act": 4,
+      "unlockNetWorthHkd": 195000000,
+      "title": {
+        "sc": "第四幕：港岛豪门终局战",
+        "tc": "第四幕：港島豪門終局戰",
+        "en": "Act IV: Island Tycoon Showdown"
+      },
+      "desc": {
+        "sc": "浅水湾的阳光、铜锣湾的人潮和中环的电梯都已就位；拿下最后九铺，让全港知道谁才是真正的城市之王。",
+        "tc": "淺水灣嘅陽光、銅鑼灣嘅人潮同中環嘅𨋢全部就位；攞埋最後九間舖，等全港知道邊個先係真正嘅城市之王。",
+        "en": "Beach money, shopping stampedes, and very serious elevators await. Claim the final nine plots and give the skyline a new landlord."
+      }
+    }
+  ],
+  "districts": [
+    {
+      "id": "d01_sham_shui_po",
+      "region": "kowloon",
+      "unlockTier": 1,
+      "unlockNetWorthHkd": 0,
+      "plotCount": 3,
+      "capexMult": 1.0,
+      "revenueTierMult": 1.0,
+      "preferredShops": ["tea_cafe", "retro_arcade"],
+      "mismatchedShops": ["stock_lounge"],
+      "name": {
+        "sc": "深水埗区",
+        "tc": "深水埗區",
+        "en": "Sham Shui Po"
+      },
+      "customerProfile": {
+        "sc": "脑场极客 · 街坊寻宝客",
+        "tc": "腦場機友 · 街坊尋寶客",
+        "en": "Gadget Geeks & Bargain Uncles"
+      },
+      "vibe": {
+        "sc": "零件摊和旧楼挤在一起，砍价声比电玩音效还密；这里不问出身，只问你能不能多送一颗螺丝。",
+        "tc": "零件檔同舊樓逼埋一齊，講價聲密過打機音效；呢度唔問你出身，淨係問你可唔可以多送粒螺絲。",
+        "en": "Circuit boards, walk-ups, and haggling in surround sound. Nobody cares who you are until you forget the free screw."
+      },
+      "monopolyBonus": {
+        "rentDiscountPct": 15,
+        "trafficBoostPct": 25,
+        "bannerText": {
+          "sc": "深水埗三铺全拿下！鸭寮街档主集体起立，封你做脑场大当家！",
+          "tc": "深水埗三間舖攞晒！鴨寮街檔主齊齊起身，封你做腦場大當家！",
+          "en": "All three Sham Shui Po plots claimed! Apliu Street has unanimously promoted you to Chief Cable Wrangler."
+        }
+      }
+    },
+    {
+      "id": "d02_wong_tai_sin",
+      "region": "kowloon",
+      "unlockTier": 1,
+      "unlockNetWorthHkd": 0,
+      "plotCount": 3,
+      "capexMult": 1.05,
+      "revenueTierMult": 1.04,
+      "preferredShops": ["tea_cafe", "night_hotpot"],
+      "mismatchedShops": ["stock_lounge"],
+      "name": {
+        "sc": "黄大仙区",
+        "tc": "黃大仙區",
+        "en": "Wong Tai Sin"
+      },
+      "customerProfile": {
+        "sc": "祈福街坊 · 屋邨家庭客",
+        "tc": "求籤街坊 · 邨屋一家大細",
+        "en": "Fortune Seekers & Estate Families"
+      },
+      "vibe": {
+        "sc": "早上求签，下午打卡彩虹邨，晚上全家吃火锅；神明负责指点迷津，你负责把下一句变成招牌推荐。",
+        "tc": "朝早求籤，下晝去彩虹邨打卡，夜晚一家大細打邊爐；神明負責指點迷津，你負責將下一句變成招牌推介。",
+        "en": "Fortunes in the morning, rainbow selfies at noon, hotpot by night. Destiny handles the prophecy; you handle the combo meal."
+      },
+      "monopolyBonus": {
+        "rentDiscountPct": 15,
+        "trafficBoostPct": 25,
+        "bannerText": {
+          "sc": "黄大仙三铺归你！签文写着同一句话：今日宜帮衬，忌空手走！",
+          "tc": "黃大仙三間舖歸你！支籤寫住同一句：今日宜幫襯，最忌空手走！",
+          "en": "Wong Tai Sin is yours! Every fortune now reads: excellent luck ahead, especially if you buy the large size."
+        }
+      }
+    },
+    {
+      "id": "d03_kwun_tong",
+      "region": "kowloon",
+      "unlockTier": 1,
+      "unlockNetWorthHkd": 0,
+      "plotCount": 3,
+      "capexMult": 1.18,
+      "revenueTierMult": 1.15,
+      "preferredShops": ["coffee_lab", "tea_cafe"],
+      "mismatchedShops": ["neon_retail"],
+      "name": {
+        "sc": "观塘区",
+        "tc": "觀塘區",
+        "en": "Kwun Tong"
+      },
+      "customerProfile": {
+        "sc": "工厦干饭人 · 咖啡续命队",
+        "tc": "工廈醫肚兵團 · 咖啡續命友",
+        "en": "Lunch Sprinters & Espresso Survivors"
+      },
+      "vibe": {
+        "sc": "午休铃一响，工厦准时吐出全城最饿的人；咖啡负责开机，海风负责下班，迟到负责提供运动量。",
+        "tc": "食飯鐘一響，工廈準時吐出全城最肚餓嘅人；咖啡負責開機，海風負責放工，遲到負責送埋運動量。",
+        "en": "At noon, every industrial building ejects a hungry workforce. Coffee boots them up, sea air shuts them down, and lateness counts as cardio."
+      },
+      "monopolyBonus": {
+        "rentDiscountPct": 15,
+        "trafficBoostPct": 25,
+        "bannerText": {
+          "sc": "观塘三铺全收！午市队伍统一转向，连货梯都知道先去你家！",
+          "tc": "觀塘三間舖收晒！午市人龍統一轉彎，連貨𨋢都識得先去你度！",
+          "en": "Kwun Tong conquered! Every lunch queue now turns your way, and even the freight lifts know the fastest route to your counter."
+        }
+      }
+    },
+    {
+      "id": "d04_tuen_mun",
+      "region": "nt",
+      "unlockTier": 1,
+      "unlockNetWorthHkd": 0,
+      "plotCount": 3,
+      "capexMult": 1.0,
+      "revenueTierMult": 1.02,
+      "preferredShops": ["tea_cafe", "blind_box"],
+      "mismatchedShops": ["stock_lounge"],
+      "name": {
+        "sc": "屯门区",
+        "tc": "屯門區",
+        "en": "Tuen Mun"
+      },
+      "customerProfile": {
+        "sc": "轻铁熟客 · 深圳湾扫货团",
+        "tc": "輕鐵街坊 · 深圳灣掃貨團",
+        "en": "Light Rail Regulars & Bay Shoppers"
+      },
+      "vibe": {
+        "sc": "轻铁一路叮叮，海风一路送货；街坊买完菜，游客拖着箱，所有人都在巴士开出前假装还有五分钟。",
+        "tc": "輕鐵一路叮叮，海風一路送貨；街坊買完餸，遊客拖住篋，個個都喺巴士開出前扮仲有五分鐘。",
+        "en": "The Light Rail dings, the sea breeze delivers, and everyone discovers five extra minutes exactly when their bus is leaving."
+      },
+      "monopolyBonus": {
+        "rentDiscountPct": 15,
+        "trafficBoostPct": 25,
+        "bannerText": {
+          "sc": "屯门三铺点亮！轻铁沿线集体报站：下一站，全都到你店！",
+          "tc": "屯門三間舖著晒燈！輕鐵沿線一齊報站：下一站，全部去你間店！",
+          "en": "Tuen Mun secured! The Light Rail has added a new announcement: next stop, your checkout, mind the shopping bags."
+        }
+      }
+    },
+    {
+      "id": "d05_kwai_tsing",
+      "region": "nt",
+      "unlockTier": 1,
+      "unlockNetWorthHkd": 0,
+      "plotCount": 3,
+      "capexMult": 1.12,
+      "revenueTierMult": 1.1,
+      "preferredShops": ["retro_arcade", "night_hotpot"],
+      "mismatchedShops": ["stock_lounge"],
+      "name": {
+        "sc": "葵青区",
+        "tc": "葵青區",
+        "en": "Kwai Tsing"
+      },
+      "customerProfile": {
+        "sc": "扫街学生党 · 码头夜班人",
+        "tc": "掃街學生哥 · 碼頭夜班友",
+        "en": "Snack-Crawling Students & Night-Shift Crews"
+      },
+      "vibe": {
+        "sc": "白天是学生扫街迷宫，深夜是货柜码头补给站；这里的时间表分两班，但饥饿从不交班。",
+        "tc": "日頭係學生掃街迷宮，深宵係貨櫃碼頭補給站；呢度時間表分兩更，不過肚餅從來唔使交更。",
+        "en": "Students run the snack maze by day; dock crews refuel after dark. Two shifts, one immortal appetite."
+      },
+      "monopolyBonus": {
+        "rentDiscountPct": 15,
+        "trafficBoostPct": 25,
+        "bannerText": {
+          "sc": "葵青三铺拿下！扫街路线与码头夜宵正式合并成你的专属地图！",
+          "tc": "葵青三間舖攞掂！掃街路線同碼頭宵夜正式合併做你嘅專屬地圖！",
+          "en": "Kwai Tsing claimed! The student snack crawl and dockside supper run now share one official map: yours."
+        }
+      }
+    },
+    {
+      "id": "d06_tsuen_wan",
+      "region": "nt",
+      "unlockTier": 2,
+      "unlockNetWorthHkd": 3800000,
+      "plotCount": 3,
+      "capexMult": 2.6,
+      "revenueTierMult": 2.25,
+      "preferredShops": ["blind_box", "tea_cafe"],
+      "mismatchedShops": ["stock_lounge"],
+      "name": {
+        "sc": "荃湾区",
+        "tc": "荃灣區",
+        "en": "Tsuen Wan"
+      },
+      "customerProfile": {
+        "sc": "天桥逛客 · 文创毛孩家庭",
+        "tc": "天橋行街友 · 文創毛孩家庭",
+        "en": "Skywalk Shoppers & Crafty Pet Parents"
+      },
+      "vibe": {
+        "sc": "商场靠天桥连成一座离地城市，八号风球只负责换条排队路线；出了闸机，烧鹅和纱厂又各香一边。",
+        "tc": "商場靠天橋連成一座離地城市，八號風球只係幫人龍換條路線；出咗閘機，燒鵝同紗廠又各自香一邊。",
+        "en": "Skywalks stitch the malls into a weatherproof city. Typhoons merely reroute the queue; roast goose and craft fairs handle the rest."
+      },
+      "monopolyBonus": {
+        "rentDiscountPct": 15,
+        "trafficBoostPct": 25,
+        "bannerText": {
+          "sc": "荃湾三铺称霸！整座天桥城开始自动导航，终点全是你的收银台！",
+          "tc": "荃灣三間舖稱霸！成座天橋城自動導航，終點全部係你嘅收銀枱！",
+          "en": "Tsuen Wan dominated! Every skywalk now reroutes pedestrians to your till, with convenient stops for roast goose."
+        }
+      }
+    },
+    {
+      "id": "d07_sha_tin",
+      "region": "nt",
+      "unlockTier": 2,
+      "unlockNetWorthHkd": 3800000,
+      "plotCount": 3,
+      "capexMult": 3.2,
+      "revenueTierMult": 2.75,
+      "preferredShops": ["blind_box", "coffee_lab"],
+      "mismatchedShops": ["night_hotpot"],
+      "name": {
+        "sc": "沙田区",
+        "tc": "沙田區",
+        "en": "Sha Tin"
+      },
+      "customerProfile": {
+        "sc": "商场家庭客 · 马场与单车玩家",
+        "tc": "商場家庭客 · 馬場同單車玩家",
+        "en": "Mall Families & Lycra-Clad Race Fans"
+      },
+      "vibe": {
+        "sc": "一边扶手电梯直达钱包，一边单车沿海追到日落；赛马日人人自称懂马，散场后全都只懂找吃的。",
+        "tc": "一邊扶手電梯直達銀包，一邊踩單車沿海追日落；賽馬日個個扮晒識馬，散場之後全部淨係識搵嘢食。",
+        "en": "Escalators empty wallets while cyclists chase the sunset. On race day everyone knows horses; afterward, everyone knows snacks."
+      },
+      "monopolyBonus": {
+        "rentDiscountPct": 15,
+        "trafficBoostPct": 25,
+        "bannerText": {
+          "sc": "沙田三铺封王！商场、马场和海岸线一起广播：今天只往你家冲！",
+          "tc": "沙田三間舖封王！商場、馬場同海岸線一齊廣播：今日淨係衝你度！",
+          "en": "Sha Tin crowned! Malls, racegoers, and the entire waterfront have received the same tip: bet everything on your shops."
+        }
+      }
+    },
+    {
+      "id": "d08_tai_po",
+      "region": "nt",
+      "unlockTier": 2,
+      "unlockNetWorthHkd": 3800000,
+      "plotCount": 3,
+      "capexMult": 2.5,
+      "revenueTierMult": 2.18,
+      "preferredShops": ["tea_cafe", "night_hotpot"],
+      "mismatchedShops": ["stock_lounge"],
+      "name": {
+        "sc": "大埔区",
+        "tc": "大埔區",
+        "en": "Tai Po"
+      },
+      "customerProfile": {
+        "sc": "街坊家庭 · 许愿与骑行客",
+        "tc": "街坊家庭 · 許願同踩車客",
+        "en": "Neighborhood Families & Wishful Cyclists"
+      },
+      "vibe": {
+        "sc": "宝牒往树上飞，单车往水坝冲，师奶在商场精准折返；愿望灵不灵不知道，饿了一定会来找你。",
+        "tc": "寶牒飛上樹，單車衝去水壩，師奶喺商場精準迴旋；願望靈唔靈唔知，肚餓就一定會嚟搵你。",
+        "en": "Wishes hit trees, cyclists hit the dam, and shoppers execute perfect mall U-turns. Luck is uncertain; hunger is extremely reliable."
+      },
+      "monopolyBonus": {
+        "rentDiscountPct": 15,
+        "trafficBoostPct": 25,
+        "bannerText": {
+          "sc": "大埔三铺到手！林村最新爆款愿望曝光：每天都能顺路帮衬你！",
+          "tc": "大埔三間舖到手！林村最新爆款願望曝光：日日都可以順路幫襯你！",
+          "en": "Tai Po secured! The wishing tree reports record demand for one miracle: conveniently passing your shop every day."
+        }
+      }
+    },
+    {
+      "id": "d09_yuen_long",
+      "region": "nt",
+      "unlockTier": 2,
+      "unlockNetWorthHkd": 3800000,
+      "plotCount": 3,
+      "capexMult": 2.85,
+      "revenueTierMult": 2.45,
+      "preferredShops": ["night_hotpot", "neon_retail"],
+      "mismatchedShops": ["coffee_lab"],
+      "name": {
+        "sc": "元朗区",
+        "tc": "元朗區",
+        "en": "Yuen Long"
+      },
+      "customerProfile": {
+        "sc": "大马路吃货 · 跨境手信客",
+        "tc": "大馬路食家 · 跨境手信客",
+        "en": "Main-Road Foodies & Souvenir Smugglers"
+      },
+      "vibe": {
+        "sc": "老婆饼香气负责封路，小巴喇叭负责伴奏；左手街坊夜宵，右手口岸手信，行李箱永远比人多一个。",
+        "tc": "老婆餅香到封路，小巴響咹負責伴奏；左手街坊宵夜，右手口岸手信，行李篋永遠多過人一個。",
+        "en": "Wife cakes perfume the road, minibuses provide the soundtrack, and every traveler owns one more suitcase than legally advisable."
+      },
+      "monopolyBonus": {
+        "rentDiscountPct": 15,
+        "trafficBoostPct": 25,
+        "bannerText": {
+          "sc": "元朗三铺全收！老婆饼、夜宵和手信路线统一盖章：你的地头！",
+          "tc": "元朗三間舖收晒！老婆餅、宵夜同手信路線統一蓋印：你嘅地頭！",
+          "en": "Yuen Long is yours! Cakes, suppers, and souvenir routes now carry one official stamp: property of the new boss."
+        }
+      }
+    },
+    {
+      "id": "d10_north",
+      "region": "nt",
+      "unlockTier": 2,
+      "unlockNetWorthHkd": 3800000,
+      "plotCount": 3,
+      "capexMult": 3.4,
+      "revenueTierMult": 2.95,
+      "preferredShops": ["neon_retail", "blind_box"],
+      "mismatchedShops": ["retro_arcade"],
+      "name": {
+        "sc": "北区·口岸圈",
+        "tc": "北區·口岸圈",
+        "en": "North District · Border Belt"
+      },
+      "customerProfile": {
+        "sc": "拖箱扫货客 · 联和墟老街坊",
+        "tc": "拖篋掃貨客 · 聯和墟老街坊",
+        "en": "Suitcase Raiders & Old-Market Regulars"
+      },
+      "vibe": {
+        "sc": "一边是百年骑楼慢慢聊，一边是口岸闸机快快冲；拖箱轮子滚滚响，整条街都听得见购物欲过境。",
+        "tc": "一邊百年騎樓慢慢傾，一邊口岸閘機快快衝；拖篋辘辘聲響到成條街都聽見購物慾過境。",
+        "en": "Century-old arcades gossip at walking speed while border gates launch shoppers at full sprint. You can hear the luggage wheels spending."
+      },
+      "monopolyBonus": {
+        "rentDiscountPct": 15,
+        "trafficBoostPct": 25,
+        "bannerText": {
+          "sc": "北区三铺通关！从今天起，扫货团只认你的招牌当集合点！",
+          "tc": "北區三間舖通關！由今日起，掃貨團淨係認你個招牌做集合點！",
+          "en": "North District cleared! Every shopping tour now lists your storefront as the official meeting point and secondary baggage zone."
+        }
+      }
+    },
+    {
+      "id": "d11_kowloon_city",
+      "region": "kowloon",
+      "unlockTier": 3,
+      "unlockNetWorthHkd": 30000000,
+      "plotCount": 3,
+      "capexMult": 7.5,
+      "revenueTierMult": 5.8,
+      "preferredShops": ["night_hotpot", "tea_cafe"],
+      "mismatchedShops": ["stock_lounge"],
+      "name": {
+        "sc": "九龙城区",
+        "tc": "九龍城區",
+        "en": "Kowloon City"
+      },
+      "customerProfile": {
+        "sc": "小曼谷食家 · 演唱会散场军",
+        "tc": "小曼谷食家 · 演唱會散場軍",
+        "en": "Thai-Food Devotees & Encore Refugees"
+      },
+      "vibe": {
+        "sc": "泰香料先在九龙城开嗓，红馆与启德再把几万饿人送出来；这里的安可曲，通常是再加一锅。",
+        "tc": "泰國香料先喺九龍城開嗓，紅館同啟德再送幾萬個餓人出嚟；呢度嘅安可曲，通常係再叫多一鑊。",
+        "en": "Thai spices warm up the crowd before stadiums release thousands of hungry fans. The encore is usually another pot."
+      },
+      "monopolyBonus": {
+        "rentDiscountPct": 15,
+        "trafficBoostPct": 25,
+        "bannerText": {
+          "sc": "九龙城三铺称霸！食街与两大场馆共同宣布：散场只往你家走！",
+          "tc": "九龍城三間舖稱霸！食街同兩大場館一齊宣佈：散場淨係行你度！",
+          "en": "Kowloon City conquered! Food Street and both stadiums agree: every encore now ends at your front door."
+        }
+      }
+    },
+    {
+      "id": "d12_yau_tsim_mong",
+      "region": "kowloon",
+      "unlockTier": 3,
+      "unlockNetWorthHkd": 30000000,
+      "plotCount": 3,
+      "capexMult": 9.5,
+      "revenueTierMult": 7.4,
+      "preferredShops": ["blind_box", "neon_retail", "night_hotpot"],
+      "mismatchedShops": ["coffee_lab"],
+      "name": {
+        "sc": "油尖旺区",
+        "tc": "油尖旺區",
+        "en": "Yau Tsim Mong"
+      },
+      "customerProfile": {
+        "sc": "霓虹潮人 · 游客与夜宵猎手",
+        "tc": "霓虹潮人 · 遊客同宵夜獵手",
+        "en": "Neon Influencers & Midnight Snack Hunters"
+      },
+      "vibe": {
+        "sc": "人多到空气都要取号，霓虹亮到月亮想收加班费；从庙街到海港，每张自拍都可能顺手带走一袋。",
+        "tc": "人多到空氣都要攞籌，霓虹光到月亮想收加班費；由廟街行到海港，每張自拍都可能順手帶走一袋。",
+        "en": "Even oxygen needs a queue ticket and the moon wants overtime. From Temple Street to the harbour, every selfie comes with a shopping bag."
+      },
+      "monopolyBonus": {
+        "rentDiscountPct": 15,
+        "trafficBoostPct": 25,
+        "bannerText": {
+          "sc": "油尖旺三铺封王！人潮自动分流，所有霓虹只照你的招牌！",
+          "tc": "油尖旺三間舖封王！人潮自動分流，全部霓虹齋照你個招牌！",
+          "en": "Yau Tsim Mong crowned! Crowds reroute automatically and every neon sign has agreed to flatter your logo."
+        }
+      }
+    },
+    {
+      "id": "d13_eastern",
+      "region": "hk_island",
+      "unlockTier": 3,
+      "unlockNetWorthHkd": 30000000,
+      "plotCount": 3,
+      "capexMult": 7.0,
+      "revenueTierMult": 5.5,
+      "preferredShops": ["coffee_lab", "retro_arcade"],
+      "mismatchedShops": ["night_hotpot"],
+      "name": {
+        "sc": "东区",
+        "tc": "東區",
+        "en": "Eastern District"
+      },
+      "customerProfile": {
+        "sc": "商场家庭 · 电车街坊与鱼蛋粉",
+        "tc": "商場家庭 · 電車街坊同魚蛋粉",
+        "en": "Mall Families & Fishball-Loving Tram Fans"
+      },
+      "vibe": {
+        "sc": "太古城负责体面，春秧街负责让电车穿过菜篮，筲箕湾负责用鱼蛋收尾；东区的日常很有嚼劲。",
+        "tc": "太古城負責體面，春秧街負責畀電車穿過菜籃，筲箕灣負責用魚蛋收尾；東區嘅日常真係好有咬口。",
+        "en": "Taikoo does polished, Chun Yeung Street drives a tram through the groceries, and Shau Kei Wan adds fishballs. District texture: excellent."
+      },
+      "monopolyBonus": {
+        "rentDiscountPct": 15,
+        "trafficBoostPct": 25,
+        "bannerText": {
+          "sc": "东区三铺拿下！叮叮车沿途报站，鱼蛋档都替你喊客！",
+          "tc": "東區三間舖攞晒！叮叮沿途幫你報站，魚蛋檔都幫你嗌客！",
+          "en": "Eastern District secured! The trams announce your shops and the fishball stalls have joined your street team."
+        }
+      }
+    },
+    {
+      "id": "d14_sai_kung",
+      "region": "nt",
+      "unlockTier": 3,
+      "unlockNetWorthHkd": 30000000,
+      "plotCount": 3,
+      "capexMult": 6.8,
+      "revenueTierMult": 5.3,
+      "preferredShops": ["coffee_lab", "night_hotpot"],
+      "mismatchedShops": ["neon_retail"],
+      "name": {
+        "sc": "西贡区",
+        "tc": "西貢區",
+        "en": "Sai Kung"
+      },
+      "customerProfile": {
+        "sc": "科大海景学霸 · 海边狗狗与游客",
+        "tc": "科大海景學霸 · 海邊狗狗同遊客",
+        "en": "Sea-View Scholars & Seaside Dog People"
+      },
+      "vibe": {
+        "sc": "白天是咖啡、单车和无敌海景，入夜是海鲜、码头和不明闪光；这里的狗狗会巡店，星星会等外卖。",
+        "tc": "日頭有咖啡、單車同無敵海景，入黑有海鮮、碼頭同不明閃光；呢度狗狗會巡舖，星星會等外賣。",
+        "en": "Coffee, cycling, and sea views by day; seafood and suspicious lights after dark. Dogs inspect the shops while stars await delivery."
+      },
+      "monopolyBonus": {
+        "rentDiscountPct": 15,
+        "trafficBoostPct": 25,
+        "bannerText": {
+          "sc": "西贡三铺点亮！科大学生、海边狗狗和飞碟都把你设为常去地点！",
+          "tc": "西貢三間舖著燈！科大學生、海邊狗狗同飛碟都加咗你做常去地點！",
+          "en": "Sai Kung unlocked! Students, seaside dogs, and one unidentified craft have all saved your shops as favorites."
+        }
+      }
+    },
+    {
+      "id": "d15_islands",
+      "region": "nt",
+      "unlockTier": 3,
+      "unlockNetWorthHkd": 30000000,
+      "plotCount": 3,
+      "capexMult": 7.2,
+      "revenueTierMult": 5.6,
+      "preferredShops": ["neon_retail", "tea_cafe"],
+      "mismatchedShops": ["stock_lounge"],
+      "name": {
+        "sc": "离岛区",
+        "tc": "離島區",
+        "en": "Islands District"
+      },
+      "customerProfile": {
+        "sc": "机场购物客 · 缆车游客与岛民",
+        "tc": "機場購物客 · 纜車遊客同島民",
+        "en": "Airport Spenders & Ferry-Loving Wanderers"
+      },
+      "vibe": {
+        "sc": "飞机、缆车、渡轮轮流送人上门，时间总差十分钟，购物欲总能准点；长洲鱼蛋负责把游客留在陆地。",
+        "tc": "飛機、纜車、渡輪輪住送人上門，時間永遠爭十分鐘，購物慾就次次準時；長洲魚蛋負責留遊客喺陸地。",
+        "en": "Planes, cable cars, and ferries deliver customers ten minutes early or late. Their shopping impulses, however, are always on schedule."
+      },
+      "monopolyBonus": {
+        "rentDiscountPct": 15,
+        "trafficBoostPct": 25,
+        "bannerText": {
+          "sc": "离岛三铺全收！机场、昂坪和长洲统一航程：下站就是你店！",
+          "tc": "離島三間舖收晒！機場、昂坪同長洲統一航程：下一站就係你間店！",
+          "en": "Islands District claimed! Every plane, cable car, and ferry now lists your shop as the final destination."
+        }
+      }
+    },
+    {
+      "id": "d16_southern",
+      "region": "hk_island",
+      "unlockTier": 4,
+      "unlockNetWorthHkd": 195000000,
+      "plotCount": 3,
+      "capexMult": 18.0,
+      "revenueTierMult": 13.2,
+      "preferredShops": ["coffee_lab", "blind_box"],
+      "mismatchedShops": ["retro_arcade", "night_hotpot"],
+      "name": {
+        "sc": "南区",
+        "tc": "南區",
+        "en": "Southern District"
+      },
+      "customerProfile": {
+        "sc": "乐园家庭 · 豪宅沙滩客",
+        "tc": "樂園家庭 · 豪宅沙灘客",
+        "en": "Theme-Park Families & Beachfront Big Spenders"
+      },
+      "vibe": {
+        "sc": "过山车在左边尖叫，豪宅在右边晒太阳，赤柱负责把海风端上桌；连拖鞋都可能比你全身行头贵。",
+        "tc": "過山車喺左邊尖叫，豪宅喺右邊曬太陽，赤柱負責將海風送上枱；連對拖鞋都可能貴過你全身行頭。",
+        "en": "Roller coasters scream on the left, mansions sunbathe on the right, and Stanley serves sea air with a view surcharge."
+      },
+      "monopolyBonus": {
+        "rentDiscountPct": 15,
+        "trafficBoostPct": 25,
+        "bannerText": {
+          "sc": "南区三铺封王！乐园出口、浅水湾和赤柱都把快乐账单寄给你！",
+          "tc": "南區三間舖封王！樂園出口、淺水灣同赤柱都將快樂賬單寄晒俾你！",
+          "en": "Southern District crowned! The theme park, Repulse Bay, and Stanley now forward every billable moment of happiness to you."
+        }
+      }
+    },
+    {
+      "id": "d17_wan_chai",
+      "region": "hk_island",
+      "unlockTier": 4,
+      "unlockNetWorthHkd": 195000000,
+      "plotCount": 3,
+      "capexMult": 22.0,
+      "revenueTierMult": 16.0,
+      "preferredShops": ["neon_retail", "blind_box", "stock_lounge"],
+      "mismatchedShops": ["retro_arcade"],
+      "name": {
+        "sc": "湾仔区·含铜锣湾",
+        "tc": "灣仔區·含銅鑼灣",
+        "en": "Wan Chai · Causeway Bay Included"
+      },
+      "customerProfile": {
+        "sc": "潮购尖兵 · 会展精英与马场豪客",
+        "tc": "潮購尖兵 · 會展精英同馬場豪客",
+        "en": "Hype Shoppers & Champagne-Adjacent Executives"
+      },
+      "vibe": {
+        "sc": "铜锣湾橱窗每三秒换个潮流，会展天桥每分钟换个口音，跑马地每声欢呼都自带香槟味。",
+        "tc": "銅鑼灣櫥窗三秒轉一次潮流，會展天橋每分鐘轉一種口音，跑馬地每聲歡呼都自帶香檳味。",
+        "en": "Causeway Bay trends expire mid-selfie, convention badges change accents by the minute, and Happy Valley cheers smell faintly of champagne."
+      },
+      "monopolyBonus": {
+        "rentDiscountPct": 15,
+        "trafficBoostPct": 25,
+        "bannerText": {
+          "sc": "湾仔三铺双冠到手！购物街、会展与马场一起为你开香槟！",
+          "tc": "灣仔三間舖雙冠到手！購物街、會展同馬場一齊為你開香檳！",
+          "en": "Wan Chai conquered! The shopping strip, convention centre, and racecourse have opened champagne in your honor."
+        }
+      }
+    },
+    {
+      "id": "d18_central_western",
+      "region": "hk_island",
+      "unlockTier": 4,
+      "unlockNetWorthHkd": 195000000,
+      "plotCount": 3,
+      "capexMult": 26.0,
+      "revenueTierMult": 19.2,
+      "preferredShops": ["stock_lounge", "coffee_lab"],
+      "mismatchedShops": ["night_hotpot", "retro_arcade"],
+      "name": {
+        "sc": "中西区·中环金融核",
+        "tc": "中西區·中環金融核",
+        "en": "Central & Western · The Money Core"
+      },
+      "customerProfile": {
+        "sc": "西装飞人 · 扶梯夜生活玩家",
+        "tc": "西裝飛人 · 扶梯夜生活玩家",
+        "en": "Power-Suit Sprinters & Escalator Nocturnals"
+      },
+      "vibe": {
+        "sc": "电梯里人人谈大计划，扶梯上人人找下一杯；兰桂坊负责微醺，坚尼地城负责日落，租金负责保持礼貌。",
+        "tc": "𨋢入面個個傾大計，扶梯上面個個搵下一杯；蘭桂坊負責微醺，堅尼地城負責日落，舖租負責保持禮貌。",
+        "en": "Big plans ride the lifts, bigger caffeine needs ride the escalator, and the rent remains devastatingly polite throughout."
+      },
+      "monopolyBonus": {
+        "rentDiscountPct": 15,
+        "trafficBoostPct": 25,
+        "bannerText": {
+          "sc": "中环终局三铺到手！电梯门一开，全城精英排队给你送钱！",
+          "tc": "中環終局三間舖到手！𨋢門一開，全城精英排隊嚟俾錢你！",
+          "en": "The final Central plots are yours! Every lift now opens onto impeccably dressed people waiting to hand you money."
+        }
+      }
+    }
+  ],
+  "plots": [
+    {
+      "id": "p01",
+      "districtId": "d01_sham_shui_po",
+      "x": 590.2,
+      "y": 442.4,
+      "isIndoor": false,
+      "specialTag": null,
+      "baseRentDaily": 1450,
+      "trafficMultiplier": 0.96,
+      "name": { "sc": "鸭寮街黄金脑场角", "tc": "鴨寮街黃金腦場角", "en": "Apliu & Golden Arcade Corner" },
+      "flavor": {
+        "sc": "左边阿叔卖二手键盘，右边少年找绝版显卡；你的招牌负责让两种人都顺手买杯冻饮。",
+        "tc": "左邊阿叔賣二手鍵盤，右邊後生仔搵絕版顯示卡；你個招牌負責令兩邊人都順手買杯凍嘢。",
+        "en": "Vintage keyboards left, rare graphics cards right, cold drinks in the middle. Finally, a balanced technology ecosystem."
+      }
+    },
+    {
+      "id": "p02",
+      "districtId": "d01_sham_shui_po",
+      "x": 570.2,
+      "y": 433.1,
+      "isIndoor": true,
+      "specialTag": null,
+      "baseRentDaily": 1680,
+      "trafficMultiplier": 1.1,
+      "name": { "sc": "荔枝角D2文创工厦口", "tc": "荔枝角D2文創工廈口", "en": "D2 Place Creative Lift Lobby" },
+      "flavor": {
+        "sc": "看展的人说只逛十分钟，买手作的人说只带一件；电梯门再开时，两边手里都多了你的袋子。",
+        "tc": "睇展嘅人話行十分鐘，買手作嘅人話淨係帶一件；𨋢門再開嗰陣，兩邊人手都多咗你個袋。",
+        "en": "Gallery visitors pop in for ten minutes and leave with three tote bags. Yours is the one holding the impulsive extras."
+      }
+    },
+    {
+      "id": "p03",
+      "districtId": "d01_sham_shui_po",
+      "x": 576.9,
+      "y": 448.1,
+      "isIndoor": true,
+      "specialTag": null,
+      "baseRentDaily": 1960,
+      "trafficMultiplier": 1.24,
+      "name": { "sc": "南昌海滨汇宠物长廊旁", "tc": "南昌海濱匯毛孩長廊旁", "en": "Nam Cheong Paws & Promenade" },
+      "flavor": {
+        "sc": "狗狗看海，主人看你，婴儿车和宠物车在门口开交通会议；你只需负责供应快乐与纸巾。",
+        "tc": "狗狗睇海，主人睇你，嬰兒車同寵物車喺門口開交通會議；你淨係負責供應快樂同紙巾。",
+        "en": "Dogs supervise the harbour while strollers negotiate right of way. You provide snacks, napkins, and absolutely no traffic solutions."
+      }
+    },
+    {
+      "id": "p04",
+      "districtId": "d02_wong_tai_sin",
+      "x": 626.6,
+      "y": 424.2,
+      "isIndoor": false,
+      "specialTag": null,
+      "baseRentDaily": 1380,
+      "trafficMultiplier": 0.95,
+      "name": { "sc": "黄大仙祠签文茶座口", "tc": "黃大仙祠求籤茶座口", "en": "Wong Tai Sin Fortune Tea Stop" },
+      "flavor": {
+        "sc": "有人求事业，有人求姻缘，更多人求完先发现口渴；你这杯招牌茶，准确率一直很稳定。",
+        "tc": "有人求事業，有人求姻緣，更多人求完先發現頸渴；你呢杯招牌茶，準成度一向好穩定。",
+        "en": "Some seek career guidance, others romance, and nearly everyone discovers thirst. Your signature tea has an impressive prediction rate."
+      }
+    },
+    {
+      "id": "p05",
+      "districtId": "d02_wong_tai_sin",
+      "x": 666.8,
+      "y": 432.3,
+      "isIndoor": false,
+      "specialTag": null,
+      "baseRentDaily": 1720,
+      "trafficMultiplier": 1.08,
+      "name": { "sc": "彩虹邨篮球场打卡口", "tc": "彩虹邨籃球場打卡位", "en": "Choi Hung Rainbow Court Corner" },
+      "flavor": {
+        "sc": "每张照片都说自然随手拍，每个摄影师都趴了二十分钟；你负责给这堂姿势课提供补给。",
+        "tc": "張張相都話自然隨手影，個個攝影師都趴咗二十分鐘；你負責為呢堂姿勢課提供補給。",
+        "en": "Every photo is candid after twenty minutes of floor-based choreography. Your shop sponsors the intermission."
+      }
+    },
+    {
+      "id": "p06",
+      "districtId": "d02_wong_tai_sin",
+      "x": 647.5,
+      "y": 413.0,
+      "isIndoor": true,
+      "specialTag": null,
+      "baseRentDaily": 2050,
+      "trafficMultiplier": 1.21,
+      "name": { "sc": "钻石山荷里活冷气中庭", "tc": "鑽石山荷里活冷氣中庭", "en": "Plaza Hollywood Arctic Atrium" },
+      "flavor": {
+        "sc": "外面出太阳，大家进来蹭冷气；外面下暴雨，大家进来等雨停。天气怎么变，你都不缺观众。",
+        "tc": "出面曬到燶，大家入嚟蹭冷氣；出面落狗屎，大家入嚟等雨停。天氣點變，你都唔缺觀眾。",
+        "en": "Sunshine brings AC refugees, rain brings shelter seekers. The forecast changes; your captive audience does not."
+      }
+    },
+    {
+      "id": "p07",
+      "districtId": "d03_kwun_tong",
+      "x": 684.6,
+      "y": 473.3,
+      "isIndoor": false,
+      "specialTag": null,
+      "baseRentDaily": 1650,
+      "trafficMultiplier": 1.02,
+      "name": { "sc": "骏业街午饭冲锋口", "tc": "駿業街午飯衝鋒口", "en": "Tsun Yip Lunch Stampede" },
+      "flavor": {
+        "sc": "十二点整，全街同时进入竞走决赛；你的出餐速度，决定多少人能体面地回办公室。",
+        "tc": "十二點正，成條街同時進入競步決賽；你出餐快唔快，決定幾多人可以體面咁返寫字樓。",
+        "en": "At noon, the street becomes a competitive walking final. Your serving speed determines who returns to work with dignity."
+      }
+    },
+    {
+      "id": "p08",
+      "districtId": "d03_kwun_tong",
+      "x": 666.8,
+      "y": 455.9,
+      "isIndoor": true,
+      "specialTag": null,
+      "baseRentDaily": 1900,
+      "trafficMultiplier": 1.18,
+      "name": { "sc": "九龙湾企业广场天桥位", "tc": "九龍灣企業廣場天橋位", "en": "Enterprise Square Skybridge Slot" },
+      "flavor": {
+        "sc": "天桥上每个人都步伐坚定，只有闻到你的招牌才突然思考人生；三秒后，队伍多一个人。",
+        "tc": "天橋上面個個都行得好堅定，淨係聞到你招牌先突然思考人生；三秒之後，條龍多一個人。",
+        "en": "Everyone crosses with corporate purpose until your aroma introduces an unscheduled strategic review."
+      }
+    },
+    {
+      "id": "p09",
+      "districtId": "d03_kwun_tong",
+      "x": 702.5,
+      "y": 495.0,
+      "isIndoor": false,
+      "specialTag": null,
+      "baseRentDaily": 2200,
+      "trafficMultiplier": 1.3,
+      "name": { "sc": "油塘鲤鱼门海风夕阳档", "tc": "油塘鯉魚門海風夕陽檔", "en": "Lei Yue Mun Sunset Breeze Stall" },
+      "flavor": {
+        "sc": "夕阳负责免费布景，海风负责掀菜单，游客负责说浪漫；你负责在纸巾飞走前完成下单。",
+        "tc": "夕陽負責免費布景，海風負責揭餐牌，遊客負責話浪漫；你負責喺紙巾飛走前落好單。",
+        "en": "The sunset supplies ambience, the wind redesigns your menu, and tourists call it charming before chasing their napkins."
+      }
+    },
+    {
+      "id": "p10",
+      "districtId": "d04_tuen_mun",
+      "x": 314.2,
+      "y": 342.7,
+      "isIndoor": true,
+      "specialTag": "border_port",
+      "baseRentDaily": 1320,
+      "trafficMultiplier": 0.94,
+      "name": { "sc": "屯门市广场深圳湾巴士口", "tc": "屯門市廣場深圳灣巴士口", "en": "Tuen Mun Shenzhen Bay Bus Bay" },
+      "flavor": {
+        "sc": "拖箱客下车先看行李额，再看你的店；巴士司机按一声喇叭，全场立刻进入最后冲刺。",
+        "tc": "拖篋客落車先睇行李限額，再睇你間店；巴士司機響一聲咹，全場即刻進入最後衝刺。",
+        "en": "Shoppers check their baggage allowance, then ignore it at your counter. One bus horn turns the mall into a sprint final."
+      }
+    },
+    {
+      "id": "p11",
+      "districtId": "d04_tuen_mun",
+      "x": 299.3,
+      "y": 373.9,
+      "isIndoor": false,
+      "specialTag": null,
+      "baseRentDaily": 1580,
+      "trafficMultiplier": 1.06,
+      "name": { "sc": "屯门码头轻铁海风廊", "tc": "屯門碼頭輕鐵海風廊", "en": "Tuen Mun Ferry Light-Rail Promenade" },
+      "flavor": {
+        "sc": "船到一班，轻铁到一列，海风吹来第三波客人；你的排队线比换乘指示还容易理解。",
+        "tc": "船到一班，輕鐵到一列，海風再吹第三班客過嚟；你條人龍易明過轉車指示。",
+        "en": "Ferries deliver one wave, trams another, and the sea breeze supplies walk-ins. Your queue is clearer than the transit map."
+      }
+    },
+    {
+      "id": "p12",
+      "districtId": "d04_tuen_mun",
+      "x": 339.5,
+      "y": 372.8,
+      "isIndoor": false,
+      "specialTag": null,
+      "baseRentDaily": 1880,
+      "trafficMultiplier": 1.16,
+      "name": { "sc": "黄金海岸棕榈慢活径", "tc": "黃金海岸棕櫚慢活徑", "en": "Gold Coast Slow-Living Shortcut" },
+      "flavor": {
+        "sc": "人人说来慢活，见到日落却走得比谁都快；你把座位摆在最后一百米，专门接住浪漫与腿酸。",
+        "tc": "個個話嚟慢活，見到日落就行得快過鬼；你將座位放喺最後一百米，專門接住浪漫同腳軟。",
+        "en": "Everyone practices slow living until sunset starts without them. Your seats catch romance and tired calves at the finish line."
+      }
+    },
+    {
+      "id": "p13",
+      "districtId": "d05_kwai_tsing",
+      "x": 539.3,
+      "y": 399.6,
+      "isIndoor": true,
+      "specialTag": null,
+      "baseRentDaily": 1550,
+      "trafficMultiplier": 1.04,
+      "name": { "sc": "葵涌广场扫街迷宫王座", "tc": "葵涌廣場掃街迷宮王座", "en": "Kwai Chung Plaza Snack-Maze Throne" },
+      "flavor": {
+        "sc": "学生说只吃一家，结果在迷宫里完成全层巡礼；你的王座负责为这场假装克制收尾。",
+        "tc": "學生話齋食一間，點知喺迷宮完成全層巡禮；你呢個王座負責為呢場扮克制收尾。",
+        "en": "Students promise one snack, then complete a full-floor pilgrimage. Your throne hosts the final act of fictional restraint."
+      }
+    },
+    {
+      "id": "p14",
+      "districtId": "d05_kwai_tsing",
+      "x": 507.6,
+      "y": 398.2,
+      "isIndoor": true,
+      "specialTag": null,
+      "baseRentDaily": 1850,
+      "trafficMultiplier": 1.2,
+      "name": { "sc": "青衣城机场快线接驳闸", "tc": "青衣城機場快綫接駁閘", "en": "Maritime Square Airport Express Gate" },
+      "flavor": {
+        "sc": "有人飞东京，有人飞台北，更多人只是在商场换乘；你的袋子让每段普通通勤都像即将起飞。",
+        "tc": "有人飛東京，有人飛台北，更多人只係喺商場轉車；你個袋令每段普通通勤都似準備起飛。",
+        "en": "Some passengers fly to Tokyo, others merely change trains. Your shopping bag gives both journeys unnecessary boarding glamour."
+      }
+    },
+    {
+      "id": "p15",
+      "districtId": "d05_kwai_tsing",
+      "x": 534.3,
+      "y": 425.9,
+      "isIndoor": false,
+      "specialTag": null,
+      "baseRentDaily": 2150,
+      "trafficMultiplier": 1.34,
+      "name": { "sc": "葵涌货柜码头通宵补给档", "tc": "葵涌貨櫃碼頭通宵補給檔", "en": "Container Port Midnight Refuelling" },
+      "flavor": {
+        "sc": "货柜排队出海，司机排队加餐；凌晨三点的订单不讲花哨，只讲热、快和能不能再来一份。",
+        "tc": "貨櫃排隊出海，司機排隊加餐；凌晨三點嘅order唔講花巧，淨係講熱、快同可唔可以添多份。",
+        "en": "Containers queue for ships while drivers queue for seconds. At 3 AM, the only branding that matters is hot and fast."
+      }
+    },
+    {
+      "id": "p16",
+      "districtId": "d06_tsuen_wan",
+      "x": 518.8,
+      "y": 378.1,
+      "isIndoor": true,
+      "specialTag": null,
+      "baseRentDaily": 3900,
+      "trafficMultiplier": 0.98,
+      "name": { "sc": "荃湾天桥网核心交汇铺", "tc": "荃灣天橋網核心交匯舖", "en": "Tsuen Wan Skywalk Nexus" },
+      "flavor": {
+        "sc": "每座天桥都像通往你的店，路人走着走着就忘了原本去哪；城市规划突然变得很会做生意。",
+        "tc": "條條天橋都似通去你間店，路人行行下就唔記得原本去邊；城市規劃突然變得好識做生意。",
+        "en": "Every footbridge mysteriously leads to your counter. Pedestrians forget their destinations; urban planning discovers merchandising."
+      }
+    },
+    {
+      "id": "p17",
+      "districtId": "d06_tsuen_wan",
+      "x": 438.4,
+      "y": 383.2,
+      "isIndoor": false,
+      "specialTag": null,
+      "baseRentDaily": 4750,
+      "trafficMultiplier": 1.14,
+      "name": { "sc": "深井烧鹅青马海景口", "tc": "深井燒鵝青馬海景口", "en": "Sham Tseng Goose & Bridge View" },
+      "flavor": {
+        "sc": "烧鹅香先过桥，游客随后到岸；有人为海景来，有人为鹅腿来，最后都在你门口统一立场。",
+        "tc": "燒鵝香先過橋，遊客跟住到岸；有人為海景嚟，有人為鵝髀嚟，最後都喺你門口統一立場。",
+        "en": "Roast-goose aroma crosses the bridge before the tourists do. Sea-view guests and drumstick loyalists unite at your door."
+      }
+    },
+    {
+      "id": "p18",
+      "districtId": "d06_tsuen_wan",
+      "x": 490.5,
+      "y": 360.7,
+      "isIndoor": true,
+      "specialTag": null,
+      "baseRentDaily": 5700,
+      "trafficMultiplier": 1.27,
+      "name": { "sc": "南丰纱厂文青毛孩聚点", "tc": "南豐紗廠文青毛孩聚腳點", "en": "The Mills Hipster Pet Assembly" },
+      "flavor": {
+        "sc": "主人挑帆布袋，狗狗挑晒太阳的位置；两边都说随便看看，最后都不肯空手走。",
+        "tc": "主人揀帆布袋，狗狗揀曬太陽嘅位；兩邊都話隨便睇睇，最後都唔肯空手走。",
+        "en": "Humans browse tote bags while dogs select premium sunbeams. Both claim to be just looking; neither leaves empty-pawed."
+      }
+    },
+    {
+      "id": "p19",
+      "districtId": "d07_sha_tin",
+      "x": 629.6,
+      "y": 360.7,
+      "isIndoor": true,
+      "specialTag": "tourist_hub",
+      "baseRentDaily": 4800,
+      "trafficMultiplier": 1.08,
+      "name": { "sc": "沙田新城市喷泉旧址位", "tc": "沙田新城市噴泉舊址位", "en": "New Town Plaza Fountain Memory Spot" },
+      "flavor": {
+        "sc": "老沙田人还在说当年喷泉，新游客已经拍完三轮；你站在这里，收割两代人的怀旧与口渴。",
+        "tc": "老沙田人仲講緊當年個噴泉，新遊客已經影咗三輪；你企喺度，一次過收割兩代人嘅懷舊同口渴。",
+        "en": "Locals reminisce about the fountain while tourists complete three photo sessions. You monetize nostalgia and thirst across generations."
+      }
+    },
+    {
+      "id": "p20",
+      "districtId": "d07_sha_tin",
+      "x": 654.9,
+      "y": 330.9,
+      "isIndoor": false,
+      "specialTag": null,
+      "baseRentDaily": 5900,
+      "trafficMultiplier": 1.25,
+      "name": { "sc": "沙田马场吐露港单车驿站", "tc": "沙田馬場吐露港單車驛站", "en": "Racecourse-to-Tolo Cyclist Pit Stop" },
+      "flavor": {
+        "sc": "骑士下车先擦汗，再研究刚才到底骑了二十公里还是两公里；你的补给负责让故事继续升级。",
+        "tc": "騎士落車先抹汗，再研究頭先踩咗二十公里定兩公里；你嘅補給負責令個故事繼續升級。",
+        "en": "Cyclists arrive unsure whether they rode twenty kilometres or two. Your refreshments support further creative exaggeration."
+      }
+    },
+    {
+      "id": "p21",
+      "districtId": "d07_sha_tin",
+      "x": 693.6,
+      "y": 292.3,
+      "isIndoor": true,
+      "specialTag": null,
+      "baseRentDaily": 6800,
+      "trafficMultiplier": 1.38,
+      "name": { "sc": "马鞍山乌溪沙日落铺", "tc": "馬鞍山烏溪沙日落舖", "en": "Wu Kai Sha Sunset Hideout" },
+      "flavor": {
+        "sc": "太阳一落，所有人同时举起手机；你在最佳取景位旁边，专门接住拍累的手和等饿的人。",
+        "tc": "太陽一落，所有人同一時間舉手機；你喺最佳取景位隔籬，專門接住影到攰嘅手同等到餓嘅人。",
+        "en": "At sunset, every phone rises in formation. Your counter catches tired arms and hungry photographers just off camera."
+      }
+    },
+    {
+      "id": "p22",
+      "districtId": "d08_tai_po",
+      "x": 600.6,
+      "y": 249.7,
+      "isIndoor": true,
+      "specialTag": null,
+      "baseRentDaily": 3800,
+      "trafficMultiplier": 0.96,
+      "name": { "sc": "大埔超级城冷气回旋处", "tc": "大埔超級城冷氣迴旋處", "en": "Tai Po Mega Mall AC Roundabout" },
+      "flavor": {
+        "sc": "一家人绕商场三圈仍说马上走，孩子准确停在玩具店，大人准确停在你门口；分工明确。",
+        "tc": "一家大細繞商場三個圈都話即刻走，細路準確停喺玩具店，大人準確停喺你門口；分工非常明確。",
+        "en": "Families orbit the mall while insisting they are leaving. Children locate toys; adults locate your counter. Efficient teamwork."
+      }
+    },
+    {
+      "id": "p23",
+      "districtId": "d08_tai_po",
+      "x": 564.9,
+      "y": 242.4,
+      "isIndoor": false,
+      "specialTag": null,
+      "baseRentDaily": 4600,
+      "trafficMultiplier": 1.1,
+      "name": { "sc": "林村许愿树宝牒市集位", "tc": "林村許願樹寶牒市集位", "en": "Lam Tsuen Wishing Market Pitch" },
+      "flavor": {
+        "sc": "宝牒挂不挂得上要看技术，挂完要不要庆祝只看心情；你的店为两种结果都准备了套餐。",
+        "tc": "寶牒掛唔掛得上要睇技術，掛完使唔使慶祝就睇心情；你間店為兩種結果都準備咗套餐。",
+        "en": "Landing a wish takes technique; celebrating one takes appetite. You offer combos for both triumph and graceful failure."
+      }
+    },
+    {
+      "id": "p24",
+      "districtId": "d08_tai_po",
+      "x": 698.8,
+      "y": 215.9,
+      "isIndoor": false,
+      "specialTag": null,
+      "baseRentDaily": 5500,
+      "trafficMultiplier": 1.23,
+      "name": { "sc": "大美督水坝单车终点档", "tc": "大美督水壩單車終點檔", "en": "Plover Cove Dam Finish Line" },
+      "flavor": {
+        "sc": "骑到终点的人先拍水坝，再拍腿，最后拍你的招牌；没有奖牌，就用一杯冰饮宣布完赛。",
+        "tc": "踩到終點嘅人先影水壩，再影對腳，最後影你個招牌；冇獎牌，就用一杯凍嘢宣佈完賽。",
+        "en": "Finishers photograph the dam, their legs, then your sign. No medal ceremony, just an iced drink and heroic self-reporting."
+      }
+    },
+    {
+      "id": "p25",
+      "districtId": "d09_yuen_long",
+      "x": 391.5,
+      "y": 260.1,
+      "isIndoor": false,
+      "specialTag": null,
+      "baseRentDaily": 4200,
+      "trafficMultiplier": 1.0,
+      "name": { "sc": "元朗大马路老婆饼香角", "tc": "元朗大馬路老婆餅香角", "en": "Yuen Long Wife-Cake Aroma Corner" },
+      "flavor": {
+        "sc": "游客本来只买一盒，听见街坊说这家才地道，立刻改买六盒；你在旁边负责接住追加的手信。",
+        "tc": "遊客本來齋買一盒，聽到街坊話呢間先地道，即刻改買六盒；你喺隔籬負責接住追加嘅手信。",
+        "en": "Tourists plan one cake box until a local whispers authenticity. Six boxes later, your counter handles the encore."
+      }
+    },
+    {
+      "id": "p26",
+      "districtId": "d09_yuen_long",
+      "x": 352.1,
+      "y": 232.0,
+      "isIndoor": false,
+      "specialTag": null,
+      "baseRentDaily": 5200,
+      "trafficMultiplier": 1.16,
+      "name": { "sc": "天水围新北江街坊夜市口", "tc": "天水圍新北江街坊夜市口", "en": "Tin Shui Wai Neighbourhood Night Gate" },
+      "flavor": {
+        "sc": "街坊穿着拖鞋来，拖着小吃袋走；这里没有游客攻略，只有谁家门口排队最诚实。",
+        "tc": "街坊著拖鞋落嚟，拖住小食袋返去；呢度冇遊客攻略，淨係睇邊間門口條龍最誠實。",
+        "en": "Locals arrive in slippers and leave with snack bags. No travel guides here, only the brutal honesty of a long queue."
+      }
+    },
+    {
+      "id": "p27",
+      "districtId": "d09_yuen_long",
+      "x": 445.9,
+      "y": 195.0,
+      "isIndoor": true,
+      "specialTag": "border_port",
+      "baseRentDaily": 6300,
+      "trafficMultiplier": 1.3,
+      "name": { "sc": "落马洲福田通关抢货站", "tc": "落馬洲福田通關搶貨站", "en": "Lok Ma Chau First-Bag Border Stop" },
+      "flavor": {
+        "sc": "闸机一响，拖箱军团自动分成扫货与补货两队；你站在第一圈，专收那些说只停五分钟的人。",
+        "tc": "閘機一響，拖篋軍團自動分成掃貨同補貨兩隊；你企喺第一圈，專收啲話齋停五分鐘嘅人。",
+        "en": "The gates open and suitcase squads split into shoppers and restockers. You intercept everyone promising a five-minute stop."
+      }
+    },
+    {
+      "id": "p28",
+      "districtId": "d10_north",
+      "x": 539.6,
+      "y": 168.4,
+      "isIndoor": true,
+      "specialTag": "border_port",
+      "baseRentDaily": 5100,
+      "trafficMultiplier": 1.12,
+      "name": { "sc": "上水广场拖箱扫货黄金角", "tc": "上水廣場拖篋掃貨黃金角", "en": "Sheung Shui Suitcase Gold Corner" },
+      "flavor": {
+        "sc": "每只行李箱都声称已经装满，每位主人都还能再腾一格；你的货架负责见证空间奇迹。",
+        "tc": "每個行李篋都聲稱已經裝滿，每位主人都可以再逼一格；你嘅貨架負責見證空間奇蹟。",
+        "en": "Every suitcase is officially full and somehow accepts one more purchase. Your shelf is a witness to spatial miracles."
+      }
+    },
+    {
+      "id": "p29",
+      "districtId": "d10_north",
+      "x": 561.2,
+      "y": 182.9,
+      "isIndoor": false,
+      "specialTag": null,
+      "baseRentDaily": 6100,
+      "trafficMultiplier": 1.28,
+      "name": { "sc": "粉岭联和墟百年骑楼转角", "tc": "粉嶺聯和墟百年騎樓轉角", "en": "Luen Wo Hui Arcade Turn" },
+      "flavor": {
+        "sc": "老街坊在骑楼下讲古，年轻人举手机找角度；百年砖瓦负责气氛，你负责让故事有点味道。",
+        "tc": "老街坊喺騎樓底講古，後生仔舉手機搵角度；百年磚瓦負責氣氛，你負責令個故事有啲味道。",
+        "en": "Old-timers trade stories under century-old arcades while teenagers hunt angles. The bricks set the mood; you add flavour."
+      }
+    },
+    {
+      "id": "p30",
+      "districtId": "d10_north",
+      "x": 579.8,
+      "y": 119.4,
+      "isIndoor": true,
+      "specialTag": "border_port",
+      "baseRentDaily": 6800,
+      "trafficMultiplier": 1.42,
+      "name": { "sc": "罗湖香园围跨境免税门", "tc": "羅湖香園圍跨境免稅門", "en": "Lo Wu–Heung Yuen Wai Duty Dash" },
+      "flavor": {
+        "sc": "旅行团在这里最后一次清点人数，也第一次清点战利品；你的收银台听得懂三种语言和同一种加单。",
+        "tc": "旅行團喺度最後一次點人數，亦第一次點戰利品；你個收銀枱聽得明三種語言，同埋全球通用嘅加單。",
+        "en": "Tour groups count heads, then trophies. Your register speaks three languages and one universal dialect: another round."
+      }
+    },
+    {
+      "id": "p31",
+      "districtId": "d11_kowloon_city",
+      "x": 634.1,
+      "y": 444.7,
+      "isIndoor": false,
+      "specialTag": null,
+      "baseRentDaily": 11200,
+      "trafficMultiplier": 1.0,
+      "name": { "sc": "九龙城小曼谷泰香食街位", "tc": "九龍城小曼谷泰香食街位", "en": "Little Bangkok Lemongrass Frontage" },
+      "flavor": {
+        "sc": "香茅先抓住路人，辣椒再负责留客；每个说不太辣的人，最后都真诚地点了第三杯冰饮。",
+        "tc": "香茅先捉住路人，辣椒再負責留客；個個話唔算好辣，最後都好真誠咁叫第三杯凍嘢。",
+        "en": "Lemongrass hooks pedestrians and chilli keeps them seated. Everyone says it is mild before ordering a sincere third iced drink."
+      }
+    },
+    {
+      "id": "p32",
+      "districtId": "d11_kowloon_city",
+      "x": 644.3,
+      "y": 459.4,
+      "isIndoor": true,
+      "specialTag": "tourist_hub",
+      "baseRentDaily": 14800,
+      "trafficMultiplier": 1.18,
+      "name": { "sc": "启德体育园五万人正门位", "tc": "啟德體育園五萬人正門位", "en": "Kai Tak Stadium Fifty-Thousand-Fan Gate" },
+      "flavor": {
+        "sc": "比赛结束只是人群转移赛场，五万人同时寻找夜宵；你的店门口，才是今晚真正的加时赛。",
+        "tc": "比賽完只係人群轉賽場，五萬人同時搵宵夜；你間店門口，先係今晚真正嘅加時賽。",
+        "en": "The final whistle merely relocates fifty thousand hungry fans. Your doorway now hosts the evening's real extra time."
+      }
+    },
+    {
+      "id": "p33",
+      "districtId": "d11_kowloon_city",
+      "x": 624.2,
+      "y": 483.8,
+      "isIndoor": false,
+      "specialTag": "tourist_hub",
+      "baseRentDaily": 19000,
+      "trafficMultiplier": 1.34,
+      "name": { "sc": "红磡体育馆安可夜宵口", "tc": "紅磡體育館安可宵夜口", "en": "Hong Kong Coliseum Encore Supper Exit" },
+      "flavor": {
+        "sc": "歌迷嗓子已经下班，胃口刚刚返场；万人走音合唱一路飘到你店，点单倒是非常齐整。",
+        "tc": "歌迷把聲已經收工，胃口啱啱返場；萬人走音大合唱飄到你間店，落單反而齊整到驚人。",
+        "en": "Voices clock out, appetites return for an encore, and ten thousand off-key fans somehow order in perfect harmony."
+      }
+    },
+    {
+      "id": "p34",
+      "districtId": "d12_yau_tsim_mong",
+      "x": 601.8,
+      "y": 461.2,
+      "isIndoor": false,
+      "specialTag": "tourist_hub",
+      "baseRentDaily": 14500,
+      "trafficMultiplier": 1.16,
+      "name": { "sc": "旺角西洋菜南街霓虹人潮核", "tc": "旺角西洋菜南街霓虹人龍核", "en": "Sai Yeung Choi Neon Crowd Reactor" },
+      "flavor": {
+        "sc": "潮物更新快过手机发烫，人群密过晚高峰；你的招牌若能让路人停半秒，已经算交通奇迹。",
+        "tc": "潮物更新快過手機發燙，人群逼過放工高峰；你個招牌令路人停到半秒，已經係交通奇蹟。",
+        "en": "Trends refresh faster than phones overheat. If your sign stops this crowd for half a second, alert traffic control."
+      }
+    },
+    {
+      "id": "p35",
+      "districtId": "d12_yau_tsim_mong",
+      "x": 602.4,
+      "y": 482.2,
+      "isIndoor": false,
+      "specialTag": null,
+      "baseRentDaily": 18500,
+      "trafficMultiplier": 1.32,
+      "name": { "sc": "油麻地庙街算命排档口", "tc": "油麻地廟街算命排檔口", "en": "Temple Street Fortune & Wok Gate" },
+      "flavor": {
+        "sc": "师傅刚说今晚有口福，客人抬头就看见你；命理准不准不知道，夜宵的位置安排得非常准。",
+        "tc": "師傅啱啱話今晚有口福，客人一抬頭就見到你；命理準唔準唔知，宵夜個位就擺得非常準。",
+        "en": "A fortune-teller predicts dinner, the customer looks up, and your sign completes the prophecy with suspicious efficiency."
+      }
+    },
+    {
+      "id": "p36",
+      "districtId": "d12_yau_tsim_mong",
+      "x": 604.3,
+      "y": 499.9,
+      "isIndoor": true,
+      "specialTag": "tourist_hub",
+      "baseRentDaily": 22000,
+      "trafficMultiplier": 1.42,
+      "name": { "sc": "尖沙咀星光大道游轮角", "tc": "尖沙咀星光大道郵輪角", "en": "Avenue of Stars Cruise-Bag Corner" },
+      "flavor": {
+        "sc": "游客下船拖一个箱，上船拖三个箱；维港负责风景，你负责为行李增加合理的剧情。",
+        "tc": "遊客落船拖一個篋，上船拖三個篋；維港負責風景，你負責為行李加啲合理劇情。",
+        "en": "Cruise guests arrive with one suitcase and board with three. The harbour provides scenery; you provide luggage-based side quests."
+      }
+    },
+    {
+      "id": "p37",
+      "districtId": "d13_eastern",
+      "x": 672.0,
+      "y": 514.8,
+      "isIndoor": true,
+      "specialTag": null,
+      "baseRentDaily": 11000,
+      "trafficMultiplier": 0.98,
+      "name": { "sc": "太古城真冰溜冰场旁", "tc": "太古城真冰溜冰場旁", "en": "Cityplaza Real-Ice Sideline" },
+      "flavor": {
+        "sc": "孩子摔了七次仍说再来一圈，家长站了半小时只想再来一杯；你负责场外最稳定的掌声。",
+        "tc": "細路跌咗七次都話再兜一個圈，家長企咗半個鐘只想再嚟一杯；你負責場外最穩定嘅掌聲。",
+        "en": "Children fall seven times and demand another lap. Parents stand for thirty minutes and demand another drink. You support both."
+      }
+    },
+    {
+      "id": "p38",
+      "districtId": "d13_eastern",
+      "x": 646.0,
+      "y": 507.4,
+      "isIndoor": false,
+      "specialTag": null,
+      "baseRentDaily": 14000,
+      "trafficMultiplier": 1.12,
+      "name": { "sc": "北角春秧街叮叮穿市位", "tc": "北角春秧街叮叮穿墟位", "en": "Chun Yeung Street Tram-Through-Market Slot" },
+      "flavor": {
+        "sc": "菜篮往左，电车往前，游客往镜头里挤；全香港最有秩序的临时混乱，就发生在你门口。",
+        "tc": "菜籃讓左，電車向前，遊客逼入鏡頭；全香港最有秩序嘅臨時混亂，就喺你門口上演。",
+        "en": "Vegetable baskets shift left, the tram rolls through, and tourists lean into frame. Organised chaos, conveniently outside your shop."
+      }
+    },
+    {
+      "id": "p39",
+      "districtId": "d13_eastern",
+      "x": 705.5,
+      "y": 546.5,
+      "isIndoor": false,
+      "specialTag": null,
+      "baseRentDaily": 17500,
+      "trafficMultiplier": 1.26,
+      "name": { "sc": "筲箕湾东大街金牌鱼蛋巷", "tc": "筲箕灣東大街金牌魚蛋巷", "en": "Shau Kei Wan Main Street Fishball Lane" },
+      "flavor": {
+        "sc": "每家都说自己鱼蛋最弹，熟客用牙齿担任评委；你的店只需让这场辩论有冷饮和座位。",
+        "tc": "間間都話自己魚蛋最彈牙，熟客用牙齒做評判；你間店齋提供凍飲同座位，就可以睇晒成場辯論。",
+        "en": "Every stall claims the bounciest fishballs and every regular appoints themselves judge. You sell seats to the tastiest tribunal."
+      }
+    },
+    {
+      "id": "p40",
+      "districtId": "d14_sai_kung",
+      "x": 741.6,
+      "y": 433.9,
+      "isIndoor": true,
+      "specialTag": "hkust",
+      "baseRentDaily": 11500,
+      "trafficMultiplier": 1.02,
+      "name": { "sc": "香港科大海景讲堂楼下", "tc": "香港科大海景講堂樓下", "en": "HKUST Sea-View Lecture Basement" },
+      "flavor": {
+        "sc": "平时学生看海，期末学生看咖啡；有人对着波浪思考人生，更多人对着截止日期思考再来一杯。",
+        "tc": "平時學生睇海，期末學生睇咖啡；有人對住海浪諗人生，更多人對住死線諗要唔要再嚟一杯。",
+        "en": "Students admire the sea until deadlines turn them into espresso-powered wildlife. Your counter is their favourite watering hole."
+      }
+    },
+    {
+      "id": "p41",
+      "districtId": "d14_sai_kung",
+      "x": 756.1,
+      "y": 359.3,
+      "isIndoor": false,
+      "specialTag": "sai_kung_pier",
+      "baseRentDaily": 15000,
+      "trafficMultiplier": 1.17,
+      "name": { "sc": "西贡海鲜街飞碟观景码头", "tc": "西貢海鮮街飛碟觀景碼頭", "en": "Sai Kung Seafood & UFO Pier" },
+      "flavor": {
+        "sc": "海鲜在缸里营业，狗狗在岸边巡场，天上那盏移动的灯暂时没有点单；先别问，海风会保密。",
+        "tc": "海鮮喺魚缸度營業，狗狗喺岸邊巡場，天上面盞郁緊嘅燈暫時未落單；唔好多口問，海風會保密。",
+        "en": "Seafood poses, dogs patrol, and one moving light declines to order. Ask no questions; the sea breeze values discretion."
+      }
+    },
+    {
+      "id": "p42",
+      "districtId": "d14_sai_kung",
+      "x": 736.7,
+      "y": 478.9,
+      "isIndoor": true,
+      "specialTag": null,
+      "baseRentDaily": 18500,
+      "trafficMultiplier": 1.3,
+      "name": { "sc": "将军澳跨湾大桥海滨长廊口", "tc": "將軍澳跨灣大橋海濱長廊口", "en": "Tseung Kwan O Cross-Bay Promenade Gate" },
+      "flavor": {
+        "sc": "跑步的人看配速，遛狗的人看狗，骑车的人看风景；最后大家都看你的招牌，路线突然很统一。",
+        "tc": "跑步嘅人睇配速，放狗嘅人睇狗，踩車嘅人睇風景；最後個個都睇你個招牌，路線突然好統一。",
+        "en": "Runners watch their pace, dog walkers watch their dogs, cyclists watch the view. Your sign eventually wins every route."
+      }
+    },
+    {
+      "id": "p43",
+      "districtId": "d15_islands",
+      "x": 262.1,
+      "y": 509.5,
+      "isIndoor": true,
+      "specialTag": "tourist_hub",
+      "baseRentDaily": 12000,
+      "trafficMultiplier": 1.05,
+      "name": { "sc": "东涌奥特莱斯登机冲刺位", "tc": "東涌 outlet 登機衝刺位", "en": "Tung Chung Outlet Boarding Sprint" },
+      "flavor": {
+        "sc": "登机口还有四十分钟，足够买一双鞋、三个袋和你的招牌；广播一响，所有人突然变成短跑选手。",
+        "tc": "登機閘口仲有四十分鐘，夠買一對鞋、三個袋同你嘅招牌貨；廣播一響，個個即刻變短跑選手。",
+        "en": "Forty minutes to boarding is enough for shoes, three bags, and your signature item. One announcement creates instant athletes."
+      }
+    },
+    {
+      "id": "p44",
+      "districtId": "d15_islands",
+      "x": 208.5,
+      "y": 566.6,
+      "isIndoor": false,
+      "specialTag": "tourist_hub",
+      "baseRentDaily": 16000,
+      "trafficMultiplier": 1.22,
+      "name": { "sc": "昂坪大佛云海缆车市集", "tc": "昂坪大佛雲海纜車市集", "en": "Ngong Ping Cloud-Sea Cable Market" },
+      "flavor": {
+        "sc": "缆车在云里慢慢飘，游客在云海前猛拍照；大佛负责平静，你负责让下山的人多一份不平静的战利品。",
+        "tc": "纜車喺雲入面慢慢飄，遊客喺雲海前狂影相；大佛負責平靜，你負責令落山嘅人多一份唔平靜嘅戰利品。",
+        "en": "Cable cars drift through clouds while tourists exhaust their camera storage. The Buddha brings calm; your gift bag ruins it beautifully."
+      }
+    },
+    {
+      "id": "p45",
+      "districtId": "d15_islands",
+      "x": 392.2,
+      "y": 638.3,
+      "isIndoor": false,
+      "specialTag": null,
+      "baseRentDaily": 20500,
+      "trafficMultiplier": 1.38,
+      "name": { "sc": "长洲抢包山平安包海傍", "tc": "長洲搶包山平安包海傍", "en": "Cheung Chau Bun-Scramble Waterfront" },
+      "flavor": {
+        "sc": "平安包负责讨彩头，大鱼蛋负责堵住游客继续走的脚步；抢包山冠军来了，也得先排队。",
+        "tc": "平安包負責好意頭，大魚蛋負責截住遊客對腳；搶包山冠軍嚟到，都一樣要乖乖排隊。",
+        "en": "Lucky buns bring blessings and giant fishballs stop pedestrians mid-stride. Even bun-scrambling champions queue like civilians."
+      }
+    },
+    {
+      "id": "p46",
+      "districtId": "d16_southern",
+      "x": 607.3,
+      "y": 577.1,
+      "isIndoor": true,
+      "specialTag": "tourist_hub",
+      "baseRentDaily": 32000,
+      "trafficMultiplier": 1.02,
+      "name": { "sc": "海洋公园缆车快乐出口", "tc": "海洋公園纜車快樂出口", "en": "Ocean Park Cable-Car Happiness Exit" },
+      "flavor": {
+        "sc": "过山车上的人喊得最大声，出口处的人买得最快；快乐没有结束，只是换成了你的购物袋。",
+        "tc": "過山車上面嗰班人嗌到最大聲，出口嗰班人買到最快手；快樂冇完，只係轉咗做你個購物袋。",
+        "en": "The loudest screamers on the coaster become the fastest shoppers at the exit. Happiness simply changes into your carrier bag."
+      }
+    },
+    {
+      "id": "p47",
+      "districtId": "d16_southern",
+      "x": 644.4,
+      "y": 593.4,
+      "isIndoor": false,
+      "specialTag": null,
+      "baseRentDaily": 42000,
+      "trafficMultiplier": 1.18,
+      "name": { "sc": "浅水湾亿万豪宅沙滩会所位", "tc": "淺水灣億萬豪宅沙灘會所位", "en": "Repulse Bay Billionaire Beach Club" },
+      "flavor": {
+        "sc": "防晒霜有私人助理，沙滩巾看起来像限量版；你只需把冰饮做得够上镜，阳光自会替你宣传。",
+        "tc": "防曬霜有私人助理，沙灘巾望落似限量版；你將凍飲整到夠上鏡，陽光自然會幫你宣傳。",
+        "en": "The sunscreen has an assistant and the beach towels look limited edition. Make the drinks photogenic and sunshine does your PR."
+      }
+    },
+    {
+      "id": "p48",
+      "districtId": "d16_southern",
+      "x": 665.6,
+      "y": 621.9,
+      "isIndoor": false,
+      "specialTag": null,
+      "baseRentDaily": 52000,
+      "trafficMultiplier": 1.32,
+      "name": { "sc": "赤柱美利楼海风露天座", "tc": "赤柱美利樓海風露天座", "en": "Stanley Murray House Breezy Terrace" },
+      "flavor": {
+        "sc": "游客拍旧楼，情侣拍日落，本地人拍狗的下午茶；海风把每张桌的菜单都翻到最贵那页。",
+        "tc": "遊客影舊樓，情侶影日落，本地人影狗狗嘅下午茶；海風將每張枱嘅餐牌都揭到最貴嗰版。",
+        "en": "Tourists shoot the building, couples shoot the sunset, locals shoot the dog's afternoon tea. The wind finds the priciest menu page."
+      }
+    },
+    {
+      "id": "p49",
+      "districtId": "d17_wan_chai",
+      "x": 623.2,
+      "y": 524.5,
+      "isIndoor": false,
+      "specialTag": "tourist_hub",
+      "baseRentDaily": 40000,
+      "trafficMultiplier": 1.12,
+      "name": { "sc": "铜锣湾百德新街潮人街拍核", "tc": "銅鑼灣百德新街潮人街拍核", "en": "Paterson Street Influencer Reactor" },
+      "flavor": {
+        "sc": "每个路人都像自带摄影师，橱窗每天被迫出演百张大片；你的袋子只出场三秒，也要学会抢镜。",
+        "tc": "每個路人都似自帶攝影師，櫥窗每日被迫出演過百張大片；你個袋出場三秒，都要識得搶鏡。",
+        "en": "Every pedestrian has an imaginary camera crew and every window stars in a hundred shoots. Your bag gets three seconds to steal focus."
+      }
+    },
+    {
+      "id": "p50",
+      "districtId": "d17_wan_chai",
+      "x": 606.8,
+      "y": 525.1,
+      "isIndoor": true,
+      "specialTag": "central_cbd",
+      "baseRentDaily": 52000,
+      "trafficMultiplier": 1.28,
+      "name": { "sc": "湾仔会展峰会天桥金口位", "tc": "灣仔會展峰會天橋金口位", "en": "HKCEC Summit Skybridge Gold Mouth" },
+      "flavor": {
+        "sc": "胸牌上的头衔一个比一个长，午休却一个比一个短；你说一句招牌推荐，比圆桌会议更有效率。",
+        "tc": "襟章上面啲頭銜一個長過一個，午休就一個短過一個；你一句招牌推介，效率高過圓桌會議。",
+        "en": "Job titles get longer while lunch breaks get shorter. Your daily special achieves consensus faster than any summit."
+      }
+    },
+    {
+      "id": "p51",
+      "districtId": "d17_wan_chai",
+      "x": 624.1,
+      "y": 540.1,
+      "isIndoor": false,
+      "specialTag": null,
+      "baseRentDaily": 64000,
+      "trafficMultiplier": 1.42,
+      "name": { "sc": "跑马地夜马香槟看台口", "tc": "跑馬地夜馬香檳看台口", "en": "Happy Valley Champagne Rail" },
+      "flavor": {
+        "sc": "赛前人人研究马名，赛后人人研究谁请客；你站在看台口，专门接住突然豪爽的幸运儿。",
+        "tc": "賽前個個研究馬名，賽後個個研究邊個請客；你企喺看台口，專門接住突然豪爽嘅幸運兒。",
+        "en": "Before the race everyone studies horse names; afterward, everyone studies who is paying. Your counter catches sudden generosity."
+      }
+    },
+    {
+      "id": "p52",
+      "districtId": "d18_central_western",
+      "x": 585.4,
+      "y": 518.7,
+      "isIndoor": true,
+      "specialTag": "central_cbd",
+      "baseRentDaily": 46000,
+      "trafficMultiplier": 1.08,
+      "name": { "sc": "中环IFC交易广场金口大堂", "tc": "中環IFC交易廣場金口大堂", "en": "IFC–Exchange Square Golden Lobby" },
+      "flavor": {
+        "sc": "电梯里三句话谈成大计划，第四句问你的招牌餐还有没有；全城最忙的人，也愿意为好吃排队。",
+        "tc": "𨋢入面三句傾成大計，第四句問你個招牌餐仲有冇；全城最忙嘅人，為好味都肯乖乖排隊。",
+        "en": "Three sentences close a huge deal; the fourth asks if your lunch special remains. Even the busiest suits queue for flavour."
+      }
+    },
+    {
+      "id": "p53",
+      "districtId": "d18_central_western",
+      "x": 575.6,
+      "y": 529.4,
+      "isIndoor": false,
+      "specialTag": "central_cbd",
+      "baseRentDaily": 57000,
+      "trafficMultiplier": 1.25,
+      "name": { "sc": "兰桂坊半山扶梯微醺交汇口", "tc": "蘭桂坊半山扶梯微醺交匯口", "en": "Lan Kwai Fong Escalator Tipsy Junction" },
+      "flavor": {
+        "sc": "上山的人需要清醒，下山的人需要宵夜，扶梯负责让两股人流在你门口交换人生建议。",
+        "tc": "上山嘅人要清醒，落山嘅人要宵夜，扶梯負責令兩班人喺你門口交換人生建議。",
+        "en": "Uphill guests seek clarity, downhill guests seek supper, and the escalator arranges unsolicited life-advice exchanges at your door."
+      }
+    },
+    {
+      "id": "p54",
+      "districtId": "d18_central_western",
+      "x": 544.8,
+      "y": 520.8,
+      "isIndoor": false,
+      "specialTag": null,
+      "baseRentDaily": 68000,
+      "trafficMultiplier": 1.4,
+      "name": { "sc": "坚尼地城新海傍日落打卡墙", "tc": "堅尼地城新海傍日落打卡牆", "en": "Kennedy Town Sunset Content Wall" },
+      "flavor": {
+        "sc": "夕阳每天免费开场，路人轮流假装不看镜头；你的招牌抢进最后一束光，顺手把浪漫变成排队。",
+        "tc": "夕陽日日免費開場，路人輪住扮唔睇鏡頭；你個招牌攝入最後一束光，順手將浪漫變成人龍。",
+        "en": "The sunset performs nightly and everyone pretends not to pose. Your sign catches the last light and converts romance into a queue."
+      }
+    }
+  ]
+}

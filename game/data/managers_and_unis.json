@@ -1,0 +1,360 @@
+{
+  "namePool": {
+    "surnames": [
+      { "sc": "陈", "tc": "陳", "en": "Chan" },
+      { "sc": "黄", "tc": "黃", "en": "Wong" },
+      { "sc": "李", "tc": "李", "en": "Lee" },
+      { "sc": "张", "tc": "張", "en": "Cheung" },
+      { "sc": "刘", "tc": "劉", "en": "Lau" },
+      { "sc": "梁", "tc": "梁", "en": "Leung" },
+      { "sc": "何", "tc": "何", "en": "Ho" },
+      { "sc": "林", "tc": "林", "en": "Lam" },
+      { "sc": "吴", "tc": "吳", "en": "Ng" },
+      { "sc": "周", "tc": "周", "en": "Chow" },
+      { "sc": "郑", "tc": "鄭", "en": "Cheng" },
+      { "sc": "蔡", "tc": "蔡", "en": "Choi" },
+      { "sc": "谢", "tc": "謝", "en": "Tse" },
+      { "sc": "曾", "tc": "曾", "en": "Tsang" },
+      { "sc": "罗", "tc": "羅", "en": "Lo" },
+      { "sc": "许", "tc": "許", "en": "Hui" },
+      { "sc": "邓", "tc": "鄧", "en": "Tang" },
+      { "sc": "叶", "tc": "葉", "en": "Yip" },
+      { "sc": "冯", "tc": "馮", "en": "Fung" },
+      { "sc": "苏", "tc": "蘇", "en": "So" },
+      { "sc": "郭", "tc": "郭", "en": "Kwok" },
+      { "sc": "潘", "tc": "潘", "en": "Poon" },
+      { "sc": "袁", "tc": "袁", "en": "Yuen" },
+      { "sc": "方", "tc": "方", "en": "Fong" }
+    ],
+    "nicknames": [
+      { "sc": "兰桂坊车神", "tc": "蘭桂坊車神", "en": "LKF Grand Prix Legend" },
+      { "sc": "算盘精", "tc": "算盤精", "en": "Abacus Goblin" },
+      { "sc": "冻柠茶少甜", "tc": "凍檸茶少甜", "en": "Iced Lemon Tea, Light Regret" },
+      { "sc": "庙街夜行者", "tc": "廟街夜行者", "en": "Temple Street Night Owl" },
+      { "sc": "鸭寮街砍价王", "tc": "鴨寮街講價王", "en": "Apliu Bargain Assassin" },
+      { "sc": "旺角排队总监", "tc": "旺角排隊總監", "en": "Mong Kok Queue Director" },
+      { "sc": "西贡飞碟接线生", "tc": "西貢飛碟接線生", "en": "Sai Kung UFO Receptionist" },
+      { "sc": "红馆散场专家", "tc": "紅館散場專家", "en": "Coliseum Encore Wrangler" },
+      { "sc": "八号风球定海针", "tc": "八號風球定海針", "en": "Typhoon 8 Human Sandbag" },
+      { "sc": "茶走教主", "tc": "茶走教主", "en": "Condensed-Milk Tea Prophet" },
+      { "sc": "维港锦鲤", "tc": "維港錦鯉", "en": "Victoria Harbour Koi" },
+      { "sc": "深井烧鹅智库", "tc": "深井燒鵝智庫", "en": "Sham Tseng Goose Think Tank" },
+      { "sc": "中环电梯战神", "tc": "中環扶手電梯戰神", "en": "Central Escalator Final Boss" },
+      { "sc": "重庆大厦快递员", "tc": "重慶大廈速遞員", "en": "Chungking Mansions Courier" },
+      { "sc": "彩虹邨摄影指导", "tc": "彩虹邨攝影指導", "en": "Choi Hung Influencer Wrangler" },
+      { "sc": "观塘午饭特工", "tc": "觀塘午飯特工", "en": "Kwun Tong Lunch Special Ops" },
+      { "sc": "铜锣湾人形导航", "tc": "銅鑼灣人形導航", "en": "Causeway Bay Human GPS" },
+      { "sc": "屯门公路车长", "tc": "屯門公路車長", "en": "Tuen Mun Road Captain" },
+      { "sc": "元朗盆菜总管", "tc": "元朗盆菜總管", "en": "Yuen Long Poon Choi Boss" },
+      { "sc": "尖沙咀游客翻译机", "tc": "尖沙咀遊客翻譯機", "en": "TST Tourist Decoder" },
+      { "sc": "庙街塔罗神算", "tc": "廟街塔羅神算", "en": "Temple Street Tarot Hotshot" },
+      { "sc": "街市讲价咏春", "tc": "街市講價詠春", "en": "Wet Market Bargain Wing Chun" },
+      { "sc": "石澳浪里白条", "tc": "石澳浪裏白條", "en": "Shek O Surf Menace" },
+      { "sc": "大坑舞火龙保安", "tc": "大坑舞火龍保安", "en": "Tai Hang Fire Dragon Bouncer" }
+    ]
+  },
+  "traits": [
+    {
+      "id": "social_butterfly",
+      "rarity": "R",
+      "inGachaPool": true,
+      "name": { "sc": "天选社牛", "tc": "天選社牛", "en": "Certified People Magnet" },
+      "desc": {
+        "sc": "三分钟跟全街混熟，连外卖小哥都帮你揽客，客流营收 +15%。",
+        "tc": "三分鐘同全街混熟，連外賣仔都幫你攬客，客流營收 +15%。",
+        "en": "Knows the whole street in three minutes. Even delivery riders recruit customers. +15% traffic revenue."
+      },
+      "effects": {
+        "revBonusPct": 15,
+        "salaryMult": 1.1,
+        "crisisShieldPct": 5,
+        "viralBonusPct": 10,
+        "preferredShopTypes": [],
+        "slackerChancePct": 0
+      }
+    },
+    {
+      "id": "turbo_tea_shaker",
+      "rarity": "R",
+      "inGachaPool": true,
+      "name": { "sc": "极速摇茶手", "tc": "極速搖茶手", "en": "Turbo Tea Shaker" },
+      "desc": {
+        "sc": "手腕快到只剩残影，爆单日收益额外 +25%，杯子先申请工伤。",
+        "tc": "對手快得只剩殘影，爆單日收益額外 +25%，隻杯想申請工傷。",
+        "en": "Arms move faster than labor laws. +25% extra revenue on viral days; the cup has filed a complaint."
+      },
+      "effects": {
+        "revBonusPct": 0,
+        "salaryMult": 1.1,
+        "crisisShieldPct": 0,
+        "viralBonusPct": 25,
+        "preferredShopTypes": [],
+        "slackerChancePct": 0
+      }
+    },
+    {
+      "id": "snake_master",
+      "rarity": "R",
+      "inGachaPool": true,
+      "name": { "sc": "摸鱼鬼才·蛇王大师", "tc": "摸魚鬼才·蛇王大師", "en": "Professional Snake King" },
+      "desc": {
+        "sc": "薪资减半，但每天有 20% 概率躲进仓库打机，当日少赚 20%。便宜，偶尔有代价。",
+        "tc": "人工減半，但每日有 20% 機率匿入貨倉打機，當日少賺 20%。平係平，間中自有代價。",
+        "en": "Half salary, 20% daily chance to hide in the stockroom gaming and earn 20% less. Cheap labor, surprise fees."
+      },
+      "effects": {
+        "revBonusPct": 0,
+        "salaryMult": 0.5,
+        "crisisShieldPct": 0,
+        "viralBonusPct": 0,
+        "preferredShopTypes": [],
+        "slackerChancePct": 20,
+        "slackerRevenueMult": 0.8
+      }
+    },
+    {
+      "id": "receipt_guardian",
+      "rarity": "R",
+      "inGachaPool": true,
+      "name": { "sc": "小票护法", "tc": "單據護法", "en": "Receipt Dungeon Master" },
+      "desc": {
+        "sc": "每张单都留底，奇葩差评伤害 -25%，碰瓷客看见小票就想回家。",
+        "tc": "張張單都留底，奇葩差評傷害 -25%，碰瓷客見到收據就想返屋企。",
+        "en": "Keeps every receipt ever printed. Weird-review damage -25%; scammers suddenly remember other plans."
+      },
+      "effects": {
+        "revBonusPct": 0,
+        "salaryMult": 1.0,
+        "crisisShieldPct": 25,
+        "viralBonusPct": 0,
+        "preferredShopTypes": [],
+        "slackerChancePct": 0
+      }
+    },
+    {
+      "id": "mystic_koi",
+      "rarity": "SR",
+      "inGachaPool": true,
+      "name": { "sc": "玄学锦鲤", "tc": "玄學錦鯉", "en": "Feng Shui Koi" },
+      "desc": {
+        "sc": "上班先拜收银机，神仙奇遇率翻倍。科学暂时解释不了，财务选择闭嘴。",
+        "tc": "返工先拜收銀機，神仙奇遇率翻倍。科學解釋唔到，財務決定投降。",
+        "en": "Bows to the register before every shift. Lucky encounters happen twice as often. Accounting has stopped asking."
+      },
+      "effects": {
+        "revBonusPct": 0,
+        "salaryMult": 1.2,
+        "crisisShieldPct": 10,
+        "viralBonusPct": 0,
+        "preferredShopTypes": [],
+        "slackerChancePct": 0,
+        "luckyEventMult": 2.0
+      }
+    },
+    {
+      "id": "crisis_captain",
+      "rarity": "SR",
+      "inGachaPool": true,
+      "name": { "sc": "大排档灭火队长", "tc": "大排檔滅火隊長", "en": "Dai Pai Dong Fire Marshal" },
+      "desc": {
+        "sc": "一锅汤压得住三桌吵架，危机伤害 -45%，日常营收 +5%。",
+        "tc": "一鑊湯鎮得住三枱嗌交，危機傷害 -45%，日常營收 +5%。",
+        "en": "One pot of soup, three arguments settled. Crisis damage -45% and daily revenue +5%."
+      },
+      "effects": {
+        "revBonusPct": 5,
+        "salaryMult": 1.15,
+        "crisisShieldPct": 45,
+        "viralBonusPct": 0,
+        "preferredShopTypes": ["night_hotpot", "tea_cafe"],
+        "slackerChancePct": 0
+      }
+    },
+    {
+      "id": "queue_director",
+      "rarity": "SR",
+      "inGachaPool": true,
+      "name": { "sc": "人龙总指挥", "tc": "人龍總指揮", "en": "Queue Choreographer" },
+      "desc": {
+        "sc": "把排队排成网红景点，营收 +10%，爆单收益 +40%，隔壁店也开始怀疑人生。",
+        "tc": "將條隊排成網紅景點，營收 +10%，爆單收益 +40%，隔籬舖都懷疑人生。",
+        "en": "Turns a line into a tourist attraction. Revenue +10%, viral-day revenue +40%, neighboring stores lose confidence."
+      },
+      "effects": {
+        "revBonusPct": 10,
+        "salaryMult": 1.2,
+        "crisisShieldPct": 0,
+        "viralBonusPct": 40,
+        "preferredShopTypes": ["blind_box", "tea_cafe", "night_hotpot"],
+        "slackerChancePct": 0
+      }
+    },
+    {
+      "id": "stock_radar",
+      "rarity": "SR",
+      "inGachaPool": true,
+      "name": { "sc": "补货千里眼", "tc": "補貨千里眼", "en": "Restock Clairvoyant" },
+      "desc": {
+        "sc": "总能在卖断货前变出一箱库存，补货费 -20%，日常营收 +8%。",
+        "tc": "永遠喺賣斷貨前變出一箱存貨，補貨費 -20%，日常營收 +8%。",
+        "en": "Summons a fresh carton just before disaster. Restocking costs -20% and daily revenue +8%."
+      },
+      "effects": {
+        "revBonusPct": 8,
+        "salaryMult": 1.15,
+        "crisisShieldPct": 10,
+        "viralBonusPct": 0,
+        "preferredShopTypes": ["blind_box", "neon_retail", "tea_cafe"],
+        "slackerChancePct": 0,
+        "restockCostDiscountPct": 20
+      }
+    },
+    {
+      "id": "central_killer",
+      "rarity": "SSR",
+      "inGachaPool": true,
+      "name": { "sc": "中环冷面杀手", "tc": "中環冷面殺手", "en": "Central Stone-Cold Closer" },
+      "desc": {
+        "sc": "眼神比冻柠茶还冷，坐镇炒股厅或咖啡馆营收 +25%，小额碰瓷直接免疫，爆单收益 +10%。",
+        "tc": "眼神凍過少冰檸茶，坐鎮炒股廳或咖啡館營收 +25%，小額碰瓷直接免疫，爆單收益 +10%。",
+        "en": "Colder than iced lemon tea. +25% revenue in Stock Lounges or Coffee Labs, petty scams bounce off, viral days +10%."
+      },
+      "effects": {
+        "revBonusPct": 25,
+        "salaryMult": 1.25,
+        "crisisShieldPct": 35,
+        "viralBonusPct": 10,
+        "preferredShopTypes": ["stock_lounge", "coffee_lab"],
+        "slackerChancePct": 0,
+        "immuneToPettyScams": true
+      }
+    },
+    {
+      "id": "district_connector",
+      "rarity": "SSR",
+      "inGachaPool": true,
+      "name": { "sc": "全港人脉卡", "tc": "全港人脈王", "en": "Citywide Contact List" },
+      "desc": {
+        "sc": "从街市阿姨到商场保安全是熟人，营收 +20%，危机伤害 -25%，爆单收益 +20%。",
+        "tc": "由街市阿姐到商場保安全部係老友，營收 +20%，危機傷害 -25%，爆單收益 +20%。",
+        "en": "Knows everyone from wet-market aunties to mall security. Revenue +20%, crisis damage -25%, viral days +20%."
+      },
+      "effects": {
+        "revBonusPct": 20,
+        "salaryMult": 1.35,
+        "crisisShieldPct": 25,
+        "viralBonusPct": 20,
+        "preferredShopTypes": [],
+        "slackerChancePct": 0
+      }
+    },
+    {
+      "id": "alien_boost",
+      "rarity": "MYTHIC",
+      "inGachaPool": false,
+      "name": { "sc": "🛸 星际改造人", "tc": "🛸 星際改造人", "en": "🛸 Cosmic Cyborg" },
+      "desc": {
+        "sc": "西贡外星人实验认证：运营、稳场、奇遇全 +25，营收 +35%。售后保修跨越三个星系。",
+        "tc": "西貢外星人實驗認證：營運、穩場、奇遇全部 +25，營收 +35%。保養範圍横跨三個星系。",
+        "en": "Certified by Sai Kung aliens: Ops, PR, and Luck +25; revenue +35%. Warranty valid across three galaxies."
+      },
+      "effects": {
+        "statBoost": { "ops": 25, "pr": 25, "luck": 25 },
+        "revBonusPct": 35,
+        "salaryMult": 1.5,
+        "crisisShieldPct": 0,
+        "viralBonusPct": 0,
+        "preferredShopTypes": [],
+        "slackerChancePct": 0
+      }
+    },
+    {
+      "id": "matrix_neo",
+      "rarity": "MYTHIC",
+      "inGachaPool": false,
+      "name": { "sc": "🕶️ 矩阵觉醒者", "tc": "🕶️ 矩陣覺醒者", "en": "🕶️ Matrix-Awakened Manager" },
+      "desc": {
+        "sc": "看穿代码世界的天选打工人：三维锁定 99，营收 +50%，免疫一切奇葩差评。老板才是需要升级的那个。",
+        "tc": "看穿程式世界嘅天選打工仔：三維鎖定 99，營收 +50%，免疫一切奇葩差評。老闆先係要升級嗰個。",
+        "en": "Sees the code behind capitalism. All stats locked at 99, revenue +50%, immune to every absurd review. The boss needs the update."
+      },
+      "effects": {
+        "lockAllStatsAt": 99,
+        "revBonusPct": 50,
+        "immuneToWeirdReviews": true,
+        "salaryMult": 1.75,
+        "crisisShieldPct": 0,
+        "viralBonusPct": 0,
+        "preferredShopTypes": [],
+        "slackerChancePct": 0
+      }
+    }
+  ],
+  "universities": [
+    {
+      "id": "hkust",
+      "lectureCost": 6800000,
+      "cooldownDays": 25,
+      "statFloorBoost": { "ops": 7, "pr": 3, "luck": 3 },
+      "ssrRateBoostPct": 5,
+      "name": { "sc": "香港科技大学 (HKUST)", "tc": "香港科技大學 (HKUST)", "en": "HKUST (Clear Water Bay)" },
+      "campusJoke": {
+        "sc": "你在无敌海景讲堂聊躺着赚钱，台下学霸连夜用 Python 算出最优摇茶配方，第二天全港奶茶都在颤抖。",
+        "tc": "你喺無敵海景講堂傾躺平賺錢，台下學霸連夜用 Python 計出最強搖茶配方，第二日全港奶茶都震。",
+        "en": "You lectured beside that distracting sea view. Students optimized boba in Python overnight; milk tea citywide is now nervous."
+      }
+    },
+    {
+      "id": "hku",
+      "lectureCost": 15000000,
+      "cooldownDays": 28,
+      "statFloorBoost": { "ops": 4, "pr": 7, "luck": 3 },
+      "ssrRateBoostPct": 6,
+      "name": { "sc": "香港大学 (HKU)", "tc": "香港大學 (HKU)", "en": "HKU (Pok Fu Lam)" },
+      "campusJoke": {
+        "sc": "你刚说完顾客至上，港大学生就用三种语言追问退款条款，连百年校园的电梯都听沉默了。",
+        "tc": "你啱啱講完顧客至上，港大學生就用三種語言追問退款條款，連百年校園部升降機都聽到沉默。",
+        "en": "After 'customers first,' HKU students requested refund clauses in three languages. Even the ancient elevator went quiet."
+      }
+    },
+    {
+      "id": "cuhk",
+      "lectureCost": 2200000,
+      "cooldownDays": 22,
+      "statFloorBoost": { "ops": 3, "pr": 4, "luck": 6 },
+      "ssrRateBoostPct": 4,
+      "name": { "sc": "香港中文大学 (CUHK)", "tc": "香港中文大學 (CUHK)", "en": "CUHK (Ma Liu Shui)" },
+      "campusJoke": {
+        "sc": "你在山城讲开店玄学，学生一边赶校车一边记下暴富口诀，最后把发财座位全选在窗边。",
+        "tc": "你喺山城講開舖玄學，學生一邊追校巴一邊記低暴富口訣，最後將發財座位全部揀晒窗邊。",
+        "en": "You taught retail mysticism on a mountain. Students took notes while chasing buses, then reserved every lucky window seat."
+      }
+    },
+    {
+      "id": "polyu",
+      "lectureCost": 650000,
+      "cooldownDays": 18,
+      "statFloorBoost": { "ops": 5, "pr": 3, "luck": 2 },
+      "ssrRateBoostPct": 3,
+      "name": { "sc": "香港理工大学 (PolyU)", "tc": "香港理工大學 (PolyU)", "en": "PolyU (Hung Hom)" },
+      "campusJoke": {
+        "sc": "你说招牌要够抢眼，理大学生当场把霓虹灯改成排队进度条，连红砖墙都显得不够高效。",
+        "tc": "你話招牌要夠搶眼，理大學生即場將霓虹燈改成排隊進度條，連紅磚牆都顯得唔夠高效。",
+        "en": "You asked for a bolder sign. PolyU students turned it into a neon queue tracker. The red bricks now look unproductive."
+      }
+    },
+    {
+      "id": "ive",
+      "lectureCost": 180000,
+      "cooldownDays": 14,
+      "statFloorBoost": { "ops": 4, "pr": 2, "luck": 3 },
+      "ssrRateBoostPct": 2,
+      "name": { "sc": "香港专业教育学院 (IVE)", "tc": "香港專業教育學院 (IVE)", "en": "IVE (Hong Kong)" },
+      "campusJoke": {
+        "sc": "你还在讲创业梦想，IVE 学生已经修好收银机、换好灯泡，还顺手用扎带救了你的老板椅。",
+        "tc": "你仲講緊創業夢，IVE 學生已經整好收銀機、換妥燈膽，仲順手用索帶救返你張老闆凳。",
+        "en": "You were still pitching the dream. IVE students fixed the register, replaced the bulb, and zip-tied your executive chair."
+      }
+    }
+  ]
+}

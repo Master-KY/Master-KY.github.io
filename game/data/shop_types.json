@@ -1,0 +1,469 @@
+{
+  "operatingStrategies": [
+    {
+      "id": "value_crowd",
+      "icon": "🏷️",
+      "revenueMult": 0.92,
+      "stockConsumeMult": 1.0,
+      "viralMult": 0.9,
+      "crisisWeightMult": 0.6,
+      "dailyRepGainChance": 0.25,
+      "name": {
+        "sc": "街坊薄利冲量",
+        "tc": "街坊薄利衝量",
+        "en": "Neighborhood Volume Play"
+      },
+      "desc": {
+        "sc": "价钱松一点，招呼热情一点，让街坊天天回来帮衬。少赚几个铜板，换来口碑和安稳，排队也不至于排到报警。",
+        "tc": "收平少少、招呼殷勤啲，等街坊日日返嚟幫襯。每單賺少幾個銀，換嚟口碑同安穩，排隊都唔使排到要報警。",
+        "en": "Trim the prices, learn everyone's order, and become a neighborhood habit. Thinner margins, warmer regulars, fewer incidents involving folding chairs."
+      }
+    },
+    {
+      "id": "signature_balanced",
+      "icon": "⚖️",
+      "revenueMult": 1.0,
+      "stockConsumeMult": 1.0,
+      "viralMult": 1.0,
+      "crisisWeightMult": 1.0,
+      "dailyRepGainChance": 0.08,
+      "name": {
+        "sc": "招牌稳健经营",
+        "tc": "招牌穩健經營",
+        "en": "Signature & Sensible"
+      },
+      "desc": {
+        "sc": "招牌菜做好，价钱不乱飘，备货跟着人潮走。既不追一夜爆红，也不靠可怜巴巴打折，安安稳稳把店开旺。",
+        "tc": "招牌嘢整好，價錢唔好一日三變，入貨跟實人潮。唔貪一夜爆紅，亦唔使可憐巴巴劈價，穩穩陣陣做旺間舖。",
+        "en": "Keep the signature dish sharp, prices sane, and shelves stocked. No viral stunts, no desperate coupons—just a business that suspiciously behaves like one."
+      }
+    },
+    {
+      "id": "viral_limited",
+      "icon": "🔥",
+      "revenueMult": 1.28,
+      "stockConsumeMult": 2.0,
+      "viralMult": 2.1,
+      "crisisWeightMult": 1.65,
+      "dailyRepGainChance": 0.0,
+      "name": {
+        "sc": "网红饥饿营销",
+        "tc": "網紅饑餓營銷",
+        "en": "Artificial Scarcity, Real Chaos"
+      },
+      "desc": {
+        "sc": "限量、打卡、每天准点售罄，让没买到的人替你宣传。来钱快、耗货猛，奇葩也会闻着流量上门。",
+        "tc": "日日限量、任人打卡、準時賣晒，等買唔到嘅人幫你周圍唱。搵銀快、清貨更快，奇葩亦會聞住流量撲上門。",
+        "en": "Sell out on schedule and let disappointed strangers do the advertising. Bigger crowds, hungrier shelves, and a magnetic pull toward people with ring lights."
+      }
+    }
+  ],
+  "shopTypes": [
+    {
+      "id": "tea_cafe",
+      "icon": "🧋",
+      "baseOpenCost": 135000,
+      "baseDailyRevenue": 5200,
+      "dailyStaffAndOpsCost": 1350,
+      "restockCostPerDay": 650,
+      "maxStockDays": 6,
+      "viralWeight": 1.0,
+      "marketSensitivity": 0.1,
+      "name": {
+        "sc": "港式冰室茶饮",
+        "tc": "港式冰室茶記",
+        "en": "Cha Chaan Teng & Tea"
+      },
+      "themeTag": {
+        "sc": "街坊续命 · 风雨无阻",
+        "tc": "街坊續命 · 打風照開",
+        "en": "Neighborhood Fuel · Typhoon-Tested"
+      },
+      "desc": {
+        "sc": "奶茶拉到街坊心服口服，菠萝油负责把坏心情压回去。八号风球都有人敲门，问你能不能先冲一杯再避难。",
+        "tc": "奶茶拉到街坊心服口服，菠蘿油專門冧番啲壞心情。八號風球都有人拍門，問你可唔可以沖杯嘢先至去避風。",
+        "en": "Milk tea pulled with menace, pineapple buns for emotional first aid. During typhoons, regulars still knock—as if caffeine counts as shelter."
+      },
+      "upgrades": [
+        {
+          "level": 1,
+          "cost": 0,
+          "revenueMult": 1.0,
+          "title": {
+            "sc": "街坊铁皮茶档",
+            "tc": "街坊鐵皮茶檔",
+            "en": "Tin-Roof Tea Refuge"
+          }
+        },
+        {
+          "level": 2,
+          "cost": 190000,
+          "revenueMult": 1.55,
+          "title": {
+            "sc": "霓虹卡座冰室",
+            "tc": "霓虹卡位冰室",
+            "en": "Neon Booth & Bottomless Regret"
+          }
+        },
+        {
+          "level": 3,
+          "cost": 420000,
+          "revenueMult": 2.35,
+          "title": {
+            "sc": "全港手打茶王旗舰",
+            "tc": "全港手沖茶王旗艦",
+            "en": "Citywide Tea-Tyrant Flagship"
+          }
+        }
+      ]
+    },
+    {
+      "id": "blind_box",
+      "icon": "🎁",
+      "baseOpenCost": 220000,
+      "baseDailyRevenue": 7800,
+      "dailyStaffAndOpsCost": 1900,
+      "restockCostPerDay": 1500,
+      "maxStockDays": 4,
+      "viralWeight": 2.2,
+      "marketSensitivity": 0.3,
+      "name": {
+        "sc": "潮玩盲盒铺",
+        "tc": "潮玩盲盒舖",
+        "en": "Blind Box & Visible Damage"
+      },
+      "themeTag": {
+        "sc": "隐藏款玄学 · 排队上瘾",
+        "tc": "隱藏款玄學 · 排長龍上癮",
+        "en": "Rare-Pull Folklore · Queue Addiction"
+      },
+      "desc": {
+        "sc": "小盒里装着塑料，也装着成年人最后的浪漫。人人都说抽完这只就收手，门口的回收箱却被同款堆满。",
+        "tc": "細盒入面有膠公仔，亦有大個仔最後嘅浪漫。個個都話抽埋呢隻就收手，點知門口回收箱畀同款堆到爆。",
+        "en": "Tiny boxes, adult hope, industrial quantities of duplicate plastic. Everyone quits after one more; the trash can knows better."
+      },
+      "upgrades": [
+        {
+          "level": 1,
+          "cost": 0,
+          "revenueMult": 1.0,
+          "title": {
+            "sc": "后巷神秘盒仔档",
+            "tc": "後巷神秘盒仔檔",
+            "en": "Back-Alley Box of Maybe"
+          }
+        },
+        {
+          "level": 2,
+          "cost": 310000,
+          "revenueMult": 1.58,
+          "title": {
+            "sc": "旺角排队潮玩铺",
+            "tc": "旺角排長龍潮玩舖",
+            "en": "Mong Kok Queue Casino"
+          }
+        },
+        {
+          "level": 3,
+          "cost": 680000,
+          "revenueMult": 2.45,
+          "title": {
+            "sc": "全城隐藏款神殿",
+            "tc": "全城隱藏款神殿",
+            "en": "Cathedral of the Secret Rare"
+          }
+        }
+      ]
+    },
+    {
+      "id": "night_hotpot",
+      "icon": "🍜",
+      "baseOpenCost": 260000,
+      "baseDailyRevenue": 9200,
+      "dailyStaffAndOpsCost": 2400,
+      "restockCostPerDay": 1800,
+      "maxStockDays": 4,
+      "viralWeight": 1.4,
+      "marketSensitivity": 0.2,
+      "name": {
+        "sc": "深夜大排档火锅",
+        "tc": "深夜大排檔火鍋",
+        "en": "Midnight Hotpot & Bad Decisions"
+      },
+      "themeTag": {
+        "sc": "越夜越旺 · 散场救星",
+        "tc": "越夜越旺 · 散場救星",
+        "en": "After-Hours Feast · Encore Regrets"
+      },
+      "desc": {
+        "sc": "午夜锅底一滚，失恋、加班和隔壁桌的恩怨一起冒泡。辣椒可以免费加，听完故事还想退钱可不行。",
+        "tc": "午夜個煲一滾，失戀、OT 同隔籬枱嘅恩怨齊齊浮面。辣椒免費任加，聽完啲故仔想退錢就唔得。",
+        "en": "After midnight, broth bubbles alongside heartbreak and overtime grievances. Chili is free; emotional damages are à la carte."
+      },
+      "upgrades": [
+        {
+          "level": 1,
+          "cost": 0,
+          "revenueMult": 1.0,
+          "title": {
+            "sc": "庙街风雨火锅档",
+            "tc": "廟街風雨火鍋檔",
+            "en": "Temple Street Pot Luck"
+          }
+        },
+        {
+          "level": 2,
+          "cost": 360000,
+          "revenueMult": 1.6,
+          "title": {
+            "sc": "午夜霓虹涮涮馆",
+            "tc": "午夜霓虹涮涮館",
+            "en": "Midnight Neon Simmer"
+          }
+        },
+        {
+          "level": 3,
+          "cost": 780000,
+          "revenueMult": 2.5,
+          "title": {
+            "sc": "不夜城火锅总坛",
+            "tc": "不夜城火鍋總壇",
+            "en": "The Broth That Never Sleeps"
+          }
+        }
+      ]
+    },
+    {
+      "id": "coffee_lab",
+      "icon": "☕",
+      "baseOpenCost": 290000,
+      "baseDailyRevenue": 9600,
+      "dailyStaffAndOpsCost": 2200,
+      "restockCostPerDay": 1100,
+      "maxStockDays": 5,
+      "viralWeight": 1.2,
+      "marketSensitivity": 0.2,
+      "name": {
+        "sc": "24h 精品咖啡馆",
+        "tc": "24h 精品咖啡館",
+        "en": "24h Craft Coffee Panic Room"
+      },
+      "themeTag": {
+        "sc": "白领续命 · 通宵圣地",
+        "tc": "打工仔續命 · 通頂聖地",
+        "en": "Office Life Support · All-Nighter Shrine"
+      },
+      "desc": {
+        "sc": "白天抢救开会的人，深夜收留赶作业的人。拉花再漂亮也遮不住黑眼圈，但至少闻起来比人生有希望。",
+        "tc": "日頭救返開會開到靈魂出竅嘅人，深夜收留趕功課嘅人。拉花再靚都遮唔到黑眼圈，好彩聞落仲有希望。",
+        "en": "By day, rescue meeting survivors; by night, shelter deadline hostages. The latte art cannot hide anyone's eye bags, but it tries."
+      },
+      "upgrades": [
+        {
+          "level": 1,
+          "cost": 0,
+          "revenueMult": 1.0,
+          "title": {
+            "sc": "工厦续命水吧",
+            "tc": "工廈續命水吧",
+            "en": "Industrial-Estate Life Support"
+          }
+        },
+        {
+          "level": 2,
+          "cost": 410000,
+          "revenueMult": 1.58,
+          "title": {
+            "sc": "学霸通宵咖啡舱",
+            "tc": "學霸通頂咖啡艙",
+            "en": "All-Nighter Caffeine Capsule"
+          }
+        },
+        {
+          "level": 3,
+          "cost": 880000,
+          "revenueMult": 2.45,
+          "title": {
+            "sc": "中环不眠咖啡旗舰",
+            "tc": "中環不眠咖啡旗艦",
+            "en": "Central Never-Sleeps Dispensary"
+          }
+        }
+      ]
+    },
+    {
+      "id": "retro_arcade",
+      "icon": "🕹️",
+      "baseOpenCost": 340000,
+      "baseDailyRevenue": 9500,
+      "dailyStaffAndOpsCost": 1950,
+      "restockCostPerDay": 0,
+      "maxStockDays": 0,
+      "viralWeight": 1.3,
+      "marketSensitivity": 0.2,
+      "name": {
+        "sc": "复古街机夹公仔",
+        "tc": "復古街機夾公仔",
+        "en": "Retro Arcade & Claw-Based Lies"
+      },
+      "themeTag": {
+        "sc": "免补货 · 差一点就中",
+        "tc": "免入貨 · 差少少就夾到",
+        "en": "No Restocking · Almost Is a Business Model"
+      },
+      "desc": {
+        "sc": "老街机卖回忆，夹公仔机卖“再试一次”。没有食材会过期，只有币会消失，以及娃娃总在最戏剧性的瞬间掉回去。",
+        "tc": "老街機賣回憶，夾公仔機賣「再嚟多次」。冇食材會過期，只有銀仔會消失，公仔仲專登喺最肉緊嗰下跌返落去。",
+        "en": "Old cabinets sell nostalgia; claw machines sell one more coin. Nothing spoils except optimism, usually at the most theatrical moment."
+      },
+      "upgrades": [
+        {
+          "level": 1,
+          "cost": 0,
+          "revenueMult": 1.0,
+          "title": {
+            "sc": "旧楼街机角",
+            "tc": "舊樓街機角",
+            "en": "Old Walk-Up Coin Confessional"
+          }
+        },
+        {
+          "level": 2,
+          "cost": 480000,
+          "revenueMult": 1.55,
+          "title": {
+            "sc": "霓虹夹公仔乐园",
+            "tc": "霓虹夾公仔樂園",
+            "en": "Neon Claw & Disorder"
+          }
+        },
+        {
+          "level": 3,
+          "cost": 1020000,
+          "revenueMult": 2.4,
+          "title": {
+            "sc": "全港像素游戏殿堂",
+            "tc": "全港像素遊戲殿堂",
+            "en": "Hong Kong Pixel Cathedral"
+          }
+        }
+      ]
+    },
+    {
+      "id": "neon_retail",
+      "icon": "🛍️",
+      "baseOpenCost": 420000,
+      "baseDailyRevenue": 13200,
+      "dailyStaffAndOpsCost": 2900,
+      "restockCostPerDay": 2600,
+      "maxStockDays": 7,
+      "viralWeight": 1.55,
+      "marketSensitivity": 0.45,
+      "name": {
+        "sc": "霓虹药妆买手店",
+        "tc": "霓虹藥妝買手店",
+        "en": "Neon Beauty & Border Hauls"
+      },
+      "themeTag": {
+        "sc": "游客扫货 · 行李箱警告",
+        "tc": "遊客掃貨 · 行李箱告急",
+        "en": "Tourist Hauls · Luggage Casualties"
+      },
+      "desc": {
+        "sc": "面膜、精华和限量口红一字排开，专治选择困难：全买就好了。客人离店时容光焕发，行李箱发出求救信号。",
+        "tc": "面膜、精華同限量唇膏一字排開，專治選擇困難：買晒就唔使諗。客人走嗰陣容光煥發，個行李箱就發出求救訊號。",
+        "en": "Serums, lipsticks, and imported self-esteem. Customers leave glowing; suitcases leave structurally compromised."
+      },
+      "upgrades": [
+        {
+          "level": 1,
+          "cost": 0,
+          "revenueMult": 1.0,
+          "title": {
+            "sc": "街角药妆代购档",
+            "tc": "街角藥妝代購檔",
+            "en": "Corner Cosmetics Side Quest"
+          }
+        },
+        {
+          "level": 2,
+          "cost": 590000,
+          "revenueMult": 1.62,
+          "title": {
+            "sc": "铜锣湾扫货驿站",
+            "tc": "銅鑼灣掃貨驛站",
+            "en": "Causeway Bay Swipe Stop"
+          }
+        },
+        {
+          "level": 3,
+          "cost": 1250000,
+          "revenueMult": 2.55,
+          "title": {
+            "sc": "维港霓虹买手旗舰",
+            "tc": "維港霓虹買手旗艦",
+            "en": "Harbour Lights Shopping Frenzy"
+          }
+        }
+      ]
+    },
+    {
+      "id": "stock_lounge",
+      "icon": "📈",
+      "baseOpenCost": 560000,
+      "baseDailyRevenue": 19500,
+      "dailyStaffAndOpsCost": 9800,
+      "restockCostPerDay": 900,
+      "maxStockDays": 5,
+      "viralWeight": 1.75,
+      "marketSensitivity": 1.0,
+      "name": {
+        "sc": "霓虹炒股散户厅",
+        "tc": "霓虹炒股散戶廳",
+        "en": "Neon Day-Trader Social Club"
+      },
+      "themeTag": {
+        "sc": "牛市加椅子 · 跌市加纸巾",
+        "tc": "牛市加凳 · 跌市加紙巾",
+        "en": "Bull Days: Chairs · Bear Days: Tissues"
+      },
+      "desc": {
+        "sc": "大屏幕红红绿绿，大叔的秘诀随行情更新。赚钱时全场都是他的学生，亏钱时 Wi-Fi、风扇和收银员轮流背锅。",
+        "tc": "大螢幕紅紅綠綠，大叔嘅秘訣跟住市況即日更新。賺錢嗰陣全場都係佢學生，輸錢就輪到 Wi-Fi、風扇同收銀員孭鑊。",
+        "en": "Glowing charts, bottomless tea, and uncles whose genius expires at the closing bell. On red days, the Wi-Fi becomes everyone's broker."
+      },
+      "upgrades": [
+        {
+          "level": 1,
+          "cost": 0,
+          "revenueMult": 1.0,
+          "title": {
+            "sc": "散户茶水交流站",
+            "tc": "散戶茶水交流站",
+            "en": "Retail Trader Tea Break"
+          }
+        },
+        {
+          "level": 2,
+          "cost": 790000,
+          "revenueMult": 1.68,
+          "title": {
+            "sc": "霓虹盯盘俱乐部",
+            "tc": "霓虹睇盤俱樂部",
+            "en": "Neon Chart Watchers Club"
+          }
+        },
+        {
+          "level": 3,
+          "cost": 1680000,
+          "revenueMult": 2.7,
+          "title": {
+            "sc": "中环股海不夜城",
+            "tc": "中環股海不夜城",
+            "en": "Central Market Mayhem Palace"
+          }
+        }
+      ]
+    }
+  ]
+}

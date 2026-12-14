@@ -1,0 +1,348 @@
+{
+  "rivals": [
+    {
+      "id": "rival_09",
+      "initialRank": 9,
+      "avatar": "🍢",
+      "netWorthHkd": 750000,
+      "storeCount": 2,
+      "name": {
+        "sc": "旺角鱼蛋强",
+        "tc": "旺角魚蛋強",
+        "en": "Fishball Keung of Mong Kok"
+      },
+      "title": {
+        "sc": "街头咖喱竹签王",
+        "tc": "街頭咖喱竹籤王",
+        "en": "Curry Cartel Skewer King"
+      },
+      "overtakeQuote": {
+        "sc": "我十年练出百年老咖喱，你十天就把我挤下去了？行，辣油给你，排名也给你！",
+        "tc": "我十年先煉到呢兜百年老咖喱，你十日就爬咗我頭？得啦，辣油俾你，個排名都拎去啦！",
+        "en": "Ten years perfecting century-old curry, and you pass me in a week? Fine. Take the chili oil. It has tasted defeat before."
+      },
+      "trophy": {
+        "icon": "🌶️",
+        "name": {
+          "sc": "祖传咖喱胆秘方",
+          "tc": "祖傳咖喱膽秘方",
+          "en": "The Family Curry Paste"
+        },
+        "desc": {
+          "sc": "全线门店日常营收 +4%。秘方锁进保险柜之前，先让全港闻个够。",
+          "tc": "全線舖頭日常收入 +4%。秘方鎖入夾萬之前，等全港聞夠先。",
+          "en": "All stores earn 4% more daily. Let the whole city smell the secret before it disappears into a vault."
+        },
+        "effects": {
+          "revBonusPct": 4
+        }
+      }
+    },
+    {
+      "id": "rival_08",
+      "initialRank": 8,
+      "avatar": "🕹️",
+      "netWorthHkd": 2100000,
+      "storeCount": 4,
+      "name": {
+        "sc": "深水埗鸭寮机神",
+        "tc": "深水埗鴨寮機神",
+        "en": "Apliu Street Arcade Wizard"
+      },
+      "title": {
+        "sc": "二手街机复活法师",
+        "tc": "二手街機復活法師",
+        "en": "Pre-Owned Pixel Necromancer"
+      },
+      "overtakeQuote": {
+        "sc": "我连没画面的街机都救得活，却救不了自己的排名。你把我的隐藏关也打通了吧？",
+        "tc": "我連冇畫面嘅街機都救得返，點知救唔返自己個排名。你係咪連我條隱藏關都打埋穿？",
+        "en": "I can resurrect an arcade cabinet with no screen, but not my own ranking. Did you speedrun my secret level too?"
+      },
+      "trophy": {
+        "icon": "🔧",
+        "name": {
+          "sc": "万能省电改装板",
+          "tc": "萬能慳電改裝板",
+          "en": "Suspiciously Efficient Power Board"
+        },
+        "desc": {
+          "sc": "全线门店日常杂费 -6%。螺丝刀一拧，电表开始怀疑人生。",
+          "tc": "全線舖頭日常雜費 -6%。螺絲批一扭，個電錶即刻懷疑錶生。",
+          "en": "All stores pay 6% less in daily operating costs. One screwdriver turn and the meter starts questioning its career."
+        },
+        "effects": {
+          "opsCostDiscountPct": 6
+        }
+      }
+    },
+    {
+      "id": "rival_07",
+      "initialRank": 7,
+      "avatar": "🍲",
+      "netWorthHkd": 5800000,
+      "storeCount": 8,
+      "name": {
+        "sc": "庙街煲仔祥",
+        "tc": "廟街煲仔祥",
+        "en": "Claypot Cheung of Temple Street"
+      },
+      "title": {
+        "sc": "庙街炭火总司令",
+        "tc": "廟街炭火總司令",
+        "en": "Temple Street Charcoal Warlord"
+      },
+      "overtakeQuote": {
+        "sc": "煲仔饭要等饭焦，你抢排名连火都不点？我把炉子关小点，免得看着更心酸。",
+        "tc": "煲仔飯要等飯焦，你爬頭連火都唔使點？我熄細個爐先，費事望住仲心酸。",
+        "en": "Claypot rice needs patience; apparently overtaking me needs a flamethrower. I'll lower the heat before my dignity crisps."
+      },
+      "trophy": {
+        "icon": "🔥",
+        "name": {
+          "sc": "猛火镬气秘传",
+          "tc": "猛火鑊氣秘傳",
+          "en": "Forbidden Wok Hei"
+        },
+        "desc": {
+          "sc": "爆单日额外收益 +15%。火烧得越旺，队伍越像一场自愿的火灾演习。",
+          "tc": "爆單日額外收益 +15%。火燒得越猛，條人龍越似一場自願參加嘅火警演習。",
+          "en": "Boom days pay 15% more. The hotter the fire, the more the queue resembles a voluntary evacuation drill."
+        },
+        "effects": {
+          "viralBonusPct": 15
+        }
+      }
+    },
+    {
+      "id": "rival_06",
+      "initialRank": 6,
+      "avatar": "🔑",
+      "netWorthHkd": 15000000,
+      "storeCount": 13,
+      "name": {
+        "sc": "铜锣湾收租婆",
+        "tc": "銅鑼灣收租婆",
+        "en": "Causeway Bay Rent Queen"
+      },
+      "title": {
+        "sc": "全港钥匙串女王",
+        "tc": "全港鎖匙串女王",
+        "en": "Keeper of a Thousand Keys"
+      },
+      "overtakeQuote": {
+        "sc": "我摇钥匙一摇就是一条街的房租，你摇什么把我摇下去了？算了，今天不加你租。",
+        "tc": "我搖吓鎖匙就收完成條街租，你搖乜嘢搖到我跌出嚟？算啦，今日唔加你租。",
+        "en": "One jingle of my keys pays for a small navy. What did you jingle to pass me? Fine—no rent hike today."
+      },
+      "trophy": {
+        "icon": "🧧",
+        "name": {
+          "sc": "免加租黄金钥匙串",
+          "tc": "免加租黃金鎖匙串",
+          "en": "Golden Keys of Rent Amnesty"
+        },
+        "desc": {
+          "sc": "全港所有门店每日租金永久 -8%。钥匙叮当作响，房东听见却假装失聪。",
+          "tc": "全港所有舖頭每日租金永久 -8%。鎖匙叮叮噹噹，業主聽到都即刻扮聾。",
+          "en": "Every store's daily rent drops permanently by 8%. The keys jingle; landlords suddenly develop selective hearing."
+        },
+        "effects": {
+          "rentDiscountPct": 8
+        }
+      }
+    },
+    {
+      "id": "rival_05",
+      "initialRank": 5,
+      "avatar": "🛃",
+      "netWorthHkd": 38000000,
+      "storeCount": 19,
+      "name": {
+        "sc": "上水拖箱女皇",
+        "tc": "上水拖箱女皇",
+        "en": "Sheung Shui Suitcase Empress"
+      },
+      "title": {
+        "sc": "口岸人形物流总司令",
+        "tc": "口岸人形物流總司令",
+        "en": "Supreme Commander of Wheeled Luggage"
+      },
+      "overtakeQuote": {
+        "sc": "我拖箱拖出十九条商业命脉，你居然不用过安检就超了我？轮子送你，别挡闸口。",
+        "tc": "我拖箱拖到出十九條搵食命脈，你竟然唔使過安檢就爬我頭？四個轆送俾你，唔該唔好塞住個閘口。",
+        "en": "I built nineteen businesses on squeaky wheels; you passed me without a customs queue. Take the suitcase and stop blocking the gate."
+      },
+      "trophy": {
+        "icon": "🧳",
+        "name": {
+          "sc": "跨境免税批发渠道",
+          "tc": "跨境免稅批發渠道",
+          "en": "Suitcase-Sized Supply Chain"
+        },
+        "desc": {
+          "sc": "全港补货成本永久 -15%。箱子看起来只装衣服，打开却像吞下了整个仓库。",
+          "tc": "全港入貨成本永久 -15%。個箱表面淨係裝衫，一打開原來吞咗成個貨倉。",
+          "en": "Restocking costs fall permanently by 15%. The suitcase claims to hold clothes; it opens like a warehouse with commitment issues."
+        },
+        "effects": {
+          "restockDiscountPct": 15
+        }
+      }
+    },
+    {
+      "id": "rival_04",
+      "initialRank": 4,
+      "avatar": "🛥️",
+      "netWorthHkd": 95000000,
+      "storeCount": 26,
+      "name": {
+        "sc": "西贡游艇少爷",
+        "tc": "西貢遊艇少爺",
+        "en": "Sai Kung Yacht Nepo Prince"
+      },
+      "title": {
+        "sc": "海傍香槟避雷针",
+        "tc": "海傍香檳避雷針",
+        "en": "Marina Champagne Lightning Rod"
+      },
+      "overtakeQuote": {
+        "sc": "游艇借你玩两天可以，别连我的排名也开走。现在好了，我只能划橡皮艇去开庆功宴。",
+        "tc": "架遊艇借你玩兩日都得，點知你連我個排名都開埋走。而家好啦，我要扒橡皮艇去慶功宴。",
+        "en": "I said you could borrow the yacht, not my leaderboard position. Now I'm paddling a dinghy to my own victory party."
+      },
+      "trophy": {
+        "icon": "🍾",
+        "name": {
+          "sc": "海傍名流公关令",
+          "tc": "海傍名流公關令",
+          "en": "Waterfront Damage-Control Pass"
+        },
+        "desc": {
+          "sc": "负面危机现金与口碑伤害 -20%。香槟一开，记者的标题突然温柔得像海风。",
+          "tc": "負面危機嘅現金同口碑傷害 -20%。香檳一開，記者啲標題即刻溫柔過海風。",
+          "en": "Crisis damage to cash and reputation drops by 20%. Pop one cork and headlines become suspiciously ocean-breeze gentle."
+        },
+        "effects": {
+          "crisisShieldPct": 20
+        }
+      }
+    },
+    {
+      "id": "rival_03",
+      "initialRank": 3,
+      "avatar": "🎁",
+      "netWorthHkd": 260000000,
+      "storeCount": 34,
+      "name": {
+        "sc": "旺角盲盒教主",
+        "tc": "旺角盲盒教主",
+        "en": "Mong Kok Blind-Box Prophet"
+      },
+      "title": {
+        "sc": "隐藏款人间收割机",
+        "tc": "隱藏款人間收割機",
+        "en": "Secret-Rare Harvester"
+      },
+      "overtakeQuote": {
+        "sc": "我藏了三十四间店的隐藏款，最会藏的原来是你。别拆了，我这张旧排名不是限量款。",
+        "tc": "我收埋三十四間舖嘅隱藏款，點知最識收埋嘅係你。唔好拆啦，我張舊排名唔係限量版。",
+        "en": "I hid rare figures across thirty-four stores, but you were the real secret pull. Stop shaking my old rank—it isn't limited edition."
+      },
+      "trophy": {
+        "icon": "✨",
+        "name": {
+          "sc": "全城隐藏款饥饿法则",
+          "tc": "全城隱藏款饑餓法則",
+          "en": "Citywide Doctrine of Artificial Rarity"
+        },
+        "desc": {
+          "sc": "全线门店日常营收 +8%。柜台上永远写着最后一个，仓库对此拒绝评论。",
+          "tc": "全線舖頭日常收入 +8%。櫃面永遠寫住最後一個，貨倉對此拒絕回應。",
+          "en": "All stores earn 8% more daily. Every counter says 'last one'; the warehouse has declined to comment."
+        },
+        "effects": {
+          "revBonusPct": 8
+        }
+      }
+    },
+    {
+      "id": "rival_02",
+      "initialRank": 2,
+      "avatar": "📈",
+      "netWorthHkd": 620000000,
+      "storeCount": 44,
+      "name": {
+        "sc": "中环量化怪客",
+        "tc": "中環量化怪客",
+        "en": "Central Quant Gremlin"
+      },
+      "title": {
+        "sc": "咖啡因驱动预言机",
+        "tc": "咖啡因驅動預言機",
+        "en": "Caffeine-Powered Prophet Machine"
+      },
+      "overtakeQuote": {
+        "sc": "我的电脑说你还要三年才能超过我。现在电脑申请休假，咖啡机要求做接班人。",
+        "tc": "我部電腦話你要三年先追到我。而家佢申請大假，部咖啡機仲話想做接班人。",
+        "en": "My computer gave you three years to pass me. It has requested leave; the espresso machine is demanding a succession plan."
+      },
+      "trophy": {
+        "icon": "🖥️",
+        "name": {
+          "sc": "高频印钞算法",
+          "tc": "高頻印銀紙算法",
+          "en": "Money-Printer Go Brrr"
+        },
+        "desc": {
+          "sc": "猎头 SSR 爆率 +8%，全线营收 +6%。风扇狂转，店长简历像爆米花一样喷出来。",
+          "tc": "獵頭 SSR 爆率 +8%，全線收入 +6%。風扇狂轉，店長履歷似爆谷咁彈晒出嚟。",
+          "en": "SSR manager hires are 8% more likely and all revenue rises 6%. The fans roar; elite résumés pop out like cursed popcorn."
+        },
+        "effects": {
+          "ssrRateBoostPct": 8,
+          "revBonusPct": 6
+        }
+      }
+    },
+    {
+      "id": "rival_01",
+      "initialRank": 1,
+      "avatar": "🏙️",
+      "netWorthHkd": 1350000000,
+      "storeCount": 52,
+      "name": {
+        "sc": "神秘李半城",
+        "tc": "神秘李半城",
+        "en": "The Mysterious Mr. Half-City"
+      },
+      "title": {
+        "sc": "城市终极收租王",
+        "tc": "城市終極收租王",
+        "en": "Final Boss of Basically Everything"
+      },
+      "overtakeQuote": {
+        "sc": "半座城给你没问题，另外半座迟早也会来问价。留间冰室给我，我想看看你还能疯到什么程度。",
+        "tc": "半座城俾你冇問題，另外半座遲早都會走嚟問價。留番間冰室俾我，我想睇下你仲可以癲到幾盡。",
+        "en": "Take the half-city; the other half will ask for your card eventually. Leave me a tea café so I can watch your next bad idea bloom."
+      },
+      "trophy": {
+        "icon": "👑",
+        "name": {
+          "sc": "半城商业王座印章",
+          "tc": "半城商業王座印章",
+          "en": "Seal of the Half-City Throne"
+        },
+        "desc": {
+          "sc": "全线营收 +15%，全港租金再减 10%。印章一落，整条街突然都记得给你让路。",
+          "tc": "全線收入 +15%，全港租金再減 10%。個印一冚，成條街突然都記得要讓路俾你。",
+          "en": "All revenue rises 15% and citywide rent falls another 10%. One stamp, and every street suddenly remembers your right of way."
+        },
+        "effects": {
+          "revBonusPct": 15,
+          "rentDiscountPct": 10
+        }
+      }
+    }
+  ]
+}

@@ -1,0 +1,1440 @@
+{
+  "dailyEnvironments": [
+    {
+      "id": "sunny_normal",
+      "name": { "sc": "☀️ 风和日丽，正常搞钱", "tc": "☀️ 風和日麗，正常搵錢", "en": "☀️ Sunny With a Chance of Rent" },
+      "desc": { "sc": "不冷不热，街坊照常出门，老板照常数钱。", "tc": "又唔凍又唔熱，街坊照出街，老闆照數銀紙。", "en": "The weather is fine, the crowds are fine, and your landlord is definitely fine too." },
+      "streetTrafficMult": 1.0,
+      "indoorTrafficMult": 1.0,
+      "stockLoungeMult": 1.0,
+      "specialTagMult": {}
+    },
+    {
+      "id": "weekend_boom",
+      "name": { "sc": "🛍️ 周末全城出笼", "tc": "🛍️ 週末全港出籠", "en": "🛍️ Weekend: Nobody Stays Home" },
+      "desc": { "sc": "睡到中午的人全来你店里排队，店员开始怀疑周末是谁发明的。", "tc": "瞓到中午嘅人齊齊嚟你舖頭排隊，伙記開始懷疑邊個發明週末。", "en": "Everyone woke up at noon and chose your queue. Your staff would like a word with Saturday." },
+      "streetTrafficMult": 1.25,
+      "indoorTrafficMult": 1.18,
+      "stockLoungeMult": 0.95,
+      "specialTagMult": { "sai_kung_pier": 1.15, "central_cbd": 0.85 }
+    },
+    {
+      "id": "typhoon_8",
+      "name": { "sc": "🌀 八号风球，街上空荡荡", "tc": "🌀 八號風球，街上有鬼", "en": "🌀 Typhoon 8: Free Outdoor Shower" },
+      "desc": { "sc": "街上只剩被风吹着走的塑料袋，商场里却挤满假装顺便逛街的人。", "tc": "街邊淨返俾風吹住走嘅膠袋，商場入面反而逼晒班自稱順路行街嘅人。", "en": "The streets belong to flying plastic bags. The malls belong to people 'just passing through.'" },
+      "streetTrafficMult": 0.35,
+      "indoorTrafficMult": 1.1,
+      "stockLoungeMult": 0.75,
+      "specialTagMult": { "hkust": 0.7, "sai_kung_pier": 0.45, "central_cbd": 0.9 }
+    },
+    {
+      "id": "concert_night",
+      "name": { "sc": "🎤 红馆演唱会之夜", "tc": "🎤 紅館開騷之夜", "en": "🎤 Concert Night: Encore With Fries" },
+      "desc": { "sc": "散场灯一亮，三万人同时饿了，尖叫声变成夜宵点单声。", "tc": "一散場幾萬人齊齊肚餓，啱啱嗌偶像，依家嗌宵夜。", "en": "Thirty thousand fans just lost their voices. Fortunately, ordering noodles requires only pointing." },
+      "streetTrafficMult": 1.18,
+      "indoorTrafficMult": 1.22,
+      "stockLoungeMult": 1.0,
+      "specialTagMult": { "central_cbd": 0.9, "sai_kung_pier": 1.05 }
+    },
+    {
+      "id": "golden_week",
+      "name": { "sc": "🧳 黄金周游客扫货潮", "tc": "🧳 黃金周遊客掃貨潮", "en": "🧳 Golden Week: Luggage Everywhere" },
+      "desc": { "sc": "行李箱比本地人还多，游客进门第一句话是：这个还有十箱吗？", "tc": "行李箱多過本地人，遊客入門第一句就問：呢個仲有冇十箱？", "en": "Suitcases outnumber locals. First question at the counter: 'Do you have ten more boxes?'" },
+      "streetTrafficMult": 1.45,
+      "indoorTrafficMult": 1.4,
+      "stockLoungeMult": 0.9,
+      "specialTagMult": { "central_cbd": 1.15, "hkust": 0.8, "sai_kung_pier": 1.25 }
+    },
+    {
+      "id": "northbound_weekend",
+      "name": { "sc": "🚄 周末北上，旺角变安静", "tc": "🚄 週末北上，旺角都靜咗", "en": "🚄 Northbound Weekend: Gone for Lunch" },
+      "desc": { "sc": "半城人北上吃喝，口岸手信店反而忙起来，店员终于学会用行李箱漂移让路。", "tc": "半城人北上醫肚，口岸手信舖反而忙到癲，伙記終於學識喺行李箱之間漂移讓路。", "en": "Half the city went north for lunch. Border souvenir shops got the overflow; everyone else got quality time with a discount sign." },
+      "streetTrafficMult": 0.82,
+      "indoorTrafficMult": 0.85,
+      "stockLoungeMult": 1.05,
+      "specialTagMult": { "border_port": 1.35, "hkust": 1.05, "central_cbd": 0.88 }
+    },
+    {
+      "id": "bull_market_frenzy",
+      "name": { "sc": "📈 疯牛冲城，人人股神", "tc": "📈 瘋牛衝城，人人股神", "en": "📈 Bull Run: Everyone Is a Genius" },
+      "desc": { "sc": "连送外卖的小哥都在分享必涨代码，炒股厅的欢呼声盖过收银声。", "tc": "連外賣仔都推介必升冧把，炒股廳啲歡呼聲響過收銀機。", "en": "Even the delivery guy has a can't-miss ticker. The lounge cheers louder than your cash register." },
+      "streetTrafficMult": 1.08,
+      "indoorTrafficMult": 1.05,
+      "stockLoungeMult": 3.0,
+      "specialTagMult": { "central_cbd": 1.25, "hkust": 1.1, "sai_kung_pier": 1.0 }
+    },
+    {
+      "id": "black_friday_crash",
+      "name": { "sc": "📉 黑色星期五，屏幕全绿", "tc": "📉 黑色星期五，個個綠晒", "en": "📉 Black Friday: Red Screens, Green Faces" },
+      "desc": { "sc": "炒股厅安静得听见冰块融化，只有卖纸巾和咖啡的柜台很忙。", "tc": "炒股廳靜到聽見冰融，得賣紙巾同咖啡嘅櫃檯忙到癲。", "en": "The lounge is so quiet you can hear ice melt. Tissues and coffee are suddenly luxury goods." },
+      "streetTrafficMult": 0.9,
+      "indoorTrafficMult": 0.95,
+      "stockLoungeMult": 0.45,
+      "specialTagMult": { "central_cbd": 0.75, "hkust": 1.0, "sai_kung_pier": 1.0 }
+    },
+    {
+      "id": "uni_final_week",
+      "name": { "sc": "📚 期末周，咖啡续命", "tc": "📚 期末週，咖啡續命", "en": "📚 Finals Week: Sleep Is Optional" },
+      "desc": { "sc": "图书馆一座难求，你的店里全是黑眼圈和写着再来一杯的空咖啡杯。", "tc": "圖書館一位難求，你間舖逼滿黑眼圈，每個空杯都寫住再嚟多杯。", "en": "The library is full. Your shop is now a library with worse lighting and much better coffee." },
+      "streetTrafficMult": 0.95,
+      "indoorTrafficMult": 1.12,
+      "stockLoungeMult": 0.85,
+      "specialTagMult": { "hkust": 2.8, "central_cbd": 0.9, "sai_kung_pier": 0.85 }
+    },
+    {
+      "id": "southbound_mega_wave",
+      "name": { "sc": "🛃 口岸通关大爆满，南下扫货潮", "tc": "🛃 口岸通關勁爆滿，南下掃貨潮", "en": "🛃 Border Wide Open, Wallets Already Empty" },
+      "desc": { "sc": "旅行团拖着空箱来、塞满走，口岸收银机烫得能煎蛋，市区游客也跟着多起来。", "tc": "旅行團拖空篋落嚟、塞爆先走，口岸收銀機熱到煎得蛋，市區都多咗班遊客周圍掃貨。", "en": "Tour groups arrive with empty suitcases and leave with small nations. Border tills are overheating; tourist streets are joining the stampede." },
+      "streetTrafficMult": 1.22,
+      "indoorTrafficMult": 1.28,
+      "stockLoungeMult": 1.1,
+      "specialTagMult": { "border_port": 2.35, "tourist_hub": 1.45 }
+    }
+  ],
+  "interactiveEvents": [
+    {
+      "id": "evt_saikung_alien",
+      "bubbleType": "opportunity",
+      "bubbleIcon": "🛸",
+      "durationDays": 14,
+      "cooldownDays": 60,
+      "autoResolveChoiceId": "c2",
+      "managerAutoResolvePr": 0,
+      "trigger": { "minStores": 1, "region": null, "districtId": "d14_sai_kung", "shopType": null, "specialTag": "sai_kung_pier", "oneTimeOnly": true },
+      "title": { "sc": "西贡飞碟点宵夜，顺手改造店长", "tc": "西貢飛碟叫宵夜，順手改造店長", "en": "UFO Orders Takeout, Abducts the Manager" },
+      "story": { "sc": "凌晨三点，一架静音飞碟悬在码头。三个灰人吃完鱼蛋，把打瞌睡的店长吸上去做脑开发，临走还问停泊能不能刷卡。", "tc": "凌晨三點，一架靜音飛碟吊喺碼頭上空。三個灰人篤完魚蛋，將釣緊魚嘅店長吸上去整腦，臨走仲問泊碟可唔可以碌卡。", "en": "At 3 AM, a silent UFO hovers over the pier. Three greys finish their fishballs, beam your sleepy manager aboard for a brain tune-up, and ask whether docking accepts cards." },
+      "choices": [
+        {
+          "id": "c1",
+          "label": { "sc": "欢迎星际店长归队，再收停泊费", "tc": "歡迎星際店長歸隊，再收泊碟費", "en": "Welcome back Cosmic Manager and charge docking" },
+          "reqPrStat": 0,
+          "reqMinStores": 0,
+          "outcome": { "sc": "店长双眼发紫，心算快过收银机，获得星际改造能力。灰人还留下一袋可兑换的外星币，今晚生意旺到不像地球。", "tc": "店長對眼發紫，心算快過收銀機，獲得星際改造能力。灰人仲掟低一袋兌換到嘅外星幣，今晚旺到唔似地球。", "en": "Your manager returns with purple eyes and terrifying mental arithmetic, now permanently alien-boosted. The greys leave convertible space cash and a frankly unearthly sales spike." },
+          "effects": { "cashDelta": 150000, "cashDeltaPctOfDailyRev": 160, "repDelta": 5, "chainDebuffDays": 0, "chainRevMult": 1.0, "storeBoostTodayMult": 2.2, "managerMutation": "alien_boost", "dispatchFromNearby": false }
+        },
+        {
+          "id": "c2",
+          "label": { "sc": "只收封口费，店长原样退回就好", "tc": "淨係收封口費，店長原裝退回就得", "en": "Take hush money; keep the manager factory-default" },
+          "reqPrStat": 0,
+          "reqMinStores": 0,
+          "outcome": { "sc": "灰人留下现金和一张银河五星好评，店长只学会一句外星脏话。没人受伤，收银机倒是很充实。", "tc": "灰人留低現金同一張銀河五星好評，店長淨係學識一句外星粗口。冇人受傷，收銀機就食到飽。", "en": "The greys leave cash and a five-star galactic review. Your manager learns one alien swear word; nobody is harmed and the register has a wonderful evening." },
+          "effects": { "cashDelta": 80000, "cashDeltaPctOfDailyRev": 80, "repDelta": 2, "chainDebuffDays": 0, "chainRevMult": 1.0, "storeBoostTodayMult": 1.25, "managerMutation": null, "dispatchFromNearby": false }
+        },
+        {
+          "id": "c3",
+          "label": { "sc": "开飞碟主题夜宵档，收门票围观", "tc": "開飛碟主題宵夜檔，收門票俾人圍觀", "en": "Launch a UFO supper show and sell tickets" },
+          "reqPrStat": 45,
+          "reqMinStores": 0,
+          "outcome": { "sc": "你把偶遇办成码头灯光秀，游客排队买飞碟鱼蛋。灰人被迫当吉祥物，气得又买了二十份。", "tc": "你將偶遇變成碼頭燈光騷，遊客排長龍買飛碟魚蛋。灰人被迫做吉祥物，嬲到再買二十份洩忿。", "en": "You turn first contact into a pier-side light show. Tourists queue for UFO fishballs; the greys become reluctant mascots and hate-purchase twenty more portions." },
+          "effects": { "cashDelta": 110000, "cashDeltaPctOfDailyRev": 220, "repDelta": 8, "chainDebuffDays": 0, "chainRevMult": 1.0, "storeBoostTodayMult": 2.6, "managerMutation": null, "dispatchFromNearby": false }
+        }
+      ]
+    },
+    {
+      "id": "evt_matrix_cheatcode",
+      "bubbleType": "opportunity",
+      "bubbleIcon": "🕶️",
+      "durationDays": 14,
+      "cooldownDays": 60,
+      "autoResolveChoiceId": "c3",
+      "managerAutoResolvePr": 0,
+      "trigger": { "minStores": 1, "region": "kowloon", "districtId": "d01_sham_shui_po", "shopType": "retro_arcade", "specialTag": null, "oneTimeOnly": true },
+      "title": { "sc": "街机敲出秘籍，店长看见城市代码", "tc": "街機敲出密技，店長睇見城市代碼", "en": "Arcade Cheat Code Reveals the City's Source" },
+      "story": { "sc": "打烊后，街机自己打出 ↑↑↓↓←→←→。店长照敲一遍，硬币停在半空，一副像素墨镜缓缓落下，房租依然真实得刺眼。", "tc": "收舖之後，街機自己打出 ↑↑↓↓←→←→。店長照撳一次，銀仔停晒半空，一副像素黑超慢慢落下，唯獨租金真實到刺眼。", "en": "After closing, the arcade types ↑↑↓↓←→←→ by itself. Your manager repeats it. Coins freeze midair and pixel sunglasses descend. Rent remains depressingly solid." },
+      "choices": [
+        {
+          "id": "c1",
+          "label": { "sc": "戴上墨镜：上班不如觉醒", "tc": "戴起黑超：返工不如覺醒", "en": "Wear the shades: clock in, wake up" },
+          "reqPrStat": 0,
+          "reqMinStores": 0,
+          "outcome": { "sc": "店长看穿排队与库存的代码，获得矩阵觉醒能力。他仍要求正常出粮，因为现实世界的房东不吃这一套。", "tc": "店長睇穿排隊同存貨嘅代碼，獲得矩陣覺醒能力。不過佢照樣要出糧，因為現實世界嘅業主唔食呢套。", "en": "Your manager sees the code behind queues and stock, unlocking Matrix Awakened. They still demand wages; landlords remain annoyingly unhackable." },
+          "effects": { "cashDelta": 0, "cashDeltaPctOfDailyRev": 100, "repDelta": 8, "chainDebuffDays": 0, "chainRevMult": 1.0, "storeBoostTodayMult": 1.5, "managerMutation": "matrix_neo", "dispatchFromNearby": false }
+        },
+        {
+          "id": "c2",
+          "label": { "sc": "把秘籍印成游客攻略，限量发售", "tc": "將密技印做遊客攻略，限量發售", "en": "Sell the cheat code as a limited tourist guide" },
+          "reqPrStat": 0,
+          "reqMinStores": 0,
+          "outcome": { "sc": "攻略一夜卖光，买家只解锁了收银机奇怪铃声。你没觉醒，但钱包明显进入了下一关。", "tc": "攻略一晚賣晒，買家淨係解鎖咗收銀機怪鈴聲。你冇覺醒，不過銀包明顯入咗下一關。", "en": "The guide sells out overnight. Buyers only unlock an annoying register remix; you unlock the next level of your bank balance." },
+          "effects": { "cashDelta": 60000, "cashDeltaPctOfDailyRev": 140, "repDelta": 2, "chainDebuffDays": 0, "chainRevMult": 1.0, "storeBoostTodayMult": 1.2, "managerMutation": null, "dispatchFromNearby": false }
+        },
+        {
+          "id": "c3",
+          "label": { "sc": "拔电源，捡起硬币继续营业", "tc": "扯火牛，執返啲銀仔繼續開舖", "en": "Pull the plug, recover the coins, reopen reality" },
+          "reqPrStat": 0,
+          "reqMinStores": 0,
+          "outcome": { "sc": "世界恢复正常，硬币砸了一地。你捡回一笔意外收入，店长也庆幸不用穿紧身皮衣上班。", "tc": "世界回復正常，銀仔跌晒落地。你執返一筆意外之財，店長亦好慶幸唔使著緊身皮褸返工。", "en": "Reality reboots and the coins hit the floor. You recover a tidy bonus, and your manager is grateful to avoid leather workwear." },
+          "effects": { "cashDelta": 8000, "cashDeltaPctOfDailyRev": 30, "repDelta": 0, "chainDebuffDays": 0, "chainRevMult": 1.0, "storeBoostTodayMult": 1.0, "managerMutation": null, "dispatchFromNearby": false }
+        }
+      ]
+    },
+    {
+      "id": "evt_2036_note",
+      "bubbleType": "opportunity",
+      "bubbleIcon": "🕰️",
+      "durationDays": 14,
+      "cooldownDays": 60,
+      "autoResolveChoiceId": "c3",
+      "managerAutoResolvePr": 0,
+      "trigger": { "minStores": 1, "region": "hk_island", "districtId": "d18_central_western", "shopType": "stock_lounge", "specialTag": "central_cbd", "oneTimeOnly": true },
+      "title": { "sc": "2036 年股民留下神秘代码", "tc": "2036 年股民留低神秘冧把", "en": "A Hot Tip From 2036, No Refunds" },
+      "story": { "sc": "一个银风衣男人冲进炒股厅，看了眼屏幕就说自己早来了十年。他留下代码和一句别再碰那只烧鹅，随后原地消失。", "tc": "一個著銀色風褸嘅男人衝入炒股廳，望一眼個 mon 就話早咗十年嚟。佢留低串冧把同一句唔好再碰嗰隻燒鵝，跟住原地消失。", "en": "A man in a silver trench coat storms in, checks the screen, and says he's ten years early. He leaves a ticker and 'stop ordering the roast goose,' then vanishes." },
+      "choices": [
+        {
+          "id": "c1",
+          "label": { "sc": "小注跟单，给未来一次机会", "tc": "細注跟單，畀未來一次機會", "en": "Place a modest bet on tomorrow's hindsight" },
+          "reqPrStat": 0,
+          "reqMinStores": 0,
+          "outcome": { "sc": "代码当天连冲三次，你赚了一笔。纸条随后自燃，只剩一句下次自己动脑子，语气很像你小学老师。", "tc": "個冧把當日連衝三次，你賺咗一浸。張紙跟住自燃，淨返一句下次自己用腦，語氣好似你小學老師。", "en": "The ticker rips upward three times and you clear a tidy win. The note self-destructs, leaving 'Use your own brain next time' in a distinctly primary-school tone." },
+          "effects": { "cashDelta": 120000, "cashDeltaPctOfDailyRev": 180, "repDelta": 3, "chainDebuffDays": 0, "chainRevMult": 1.0, "storeBoostTodayMult": 1.6, "managerMutation": null, "dispatchFromNearby": false }
+        },
+        {
+          "id": "c2",
+          "label": { "sc": "复印代码卖给全场，原版留作纪念", "tc": "影印冧把賣俾全場，原版留低做紀念", "en": "Photocopy destiny and sell it by the sheet" },
+          "reqPrStat": 0,
+          "reqMinStores": 0,
+          "outcome": { "sc": "客人忙着争论真假，你稳稳收下复印费。原版被夹在菜单后面，成为本店最神秘的今日推荐。", "tc": "啲客人忙住拗真定假，你穩穩陣陣收影印費。原版夾咗喺餐牌後面，變成全舖最神秘嘅今日推介。", "en": "Customers debate destiny while you collect photocopy fees. The original hides behind the menu as today's most mysterious special." },
+          "effects": { "cashDelta": 35000, "cashDeltaPctOfDailyRev": 70, "repDelta": 1, "chainDebuffDays": 0, "chainRevMult": 1.0, "storeBoostTodayMult": 1.2, "managerMutation": null, "dispatchFromNearby": false }
+        },
+        {
+          "id": "c3",
+          "label": { "sc": "不管代码，先调查烧鹅警告", "tc": "唔理冧把，先查清楚燒鵝警告", "en": "Ignore the ticker. Investigate the goose." },
+          "reqPrStat": 0,
+          "reqMinStores": 0,
+          "outcome": { "sc": "你在烧鹅店捡到未来人的钱包，里面有现金和一张你的丑照。代码失效了，但这顿饭出奇地值。", "tc": "你喺燒鵝舖執到未來人嘅銀包，入面有現金同一張你嘅醜照。冧把失效，不過呢餐出奇地抵。", "en": "At the roast-goose shop, you find his wallet: cash and an unflattering photo of you. The ticker expires, but dinner becomes strangely profitable." },
+          "effects": { "cashDelta": 18000, "cashDeltaPctOfDailyRev": 40, "repDelta": 1, "chainDebuffDays": 0, "chainRevMult": 1.0, "storeBoostTodayMult": 1.0, "managerMutation": null, "dispatchFromNearby": false }
+        }
+      ]
+    },
+    {
+      "id": "evt_tvb_family_drama",
+      "bubbleType": "opportunity",
+      "bubbleIcon": "🎬",
+      "durationDays": 14,
+      "cooldownDays": 42,
+      "autoResolveChoiceId": "c2",
+      "managerAutoResolvePr": 0,
+      "trigger": { "minStores": 1, "region": "kowloon", "districtId": "d12_yau_tsim_mong", "shopType": null, "specialTag": "tourist_hub", "oneTimeOnly": false },
+      "title": { "sc": "TVB 剧组借铺拍豪门争产", "tc": "TVB 劇組借舖拍豪門爭產", "en": "TV Drama Needs a Shop and Seventy Slaps" },
+      "story": { "sc": "剧组看中你的招牌，要拍一场豪门争产。导演保证只摔道具杯，男主角却问能不能顺便把真奶茶也哭出层次感。", "tc": "劇組睇中你塊招牌，要拍場豪門爭產。導演拍心口話淨係掟道具杯，男主角仲問可唔可以將真奶茶都喊出層次。", "en": "A TV crew wants your shop for a inheritance showdown. The director promises only prop cups will suffer. The lead actor asks whether real milk tea can convey generational trauma." },
+      "choices": [
+        {
+          "id": "c1",
+          "label": { "sc": "加钱包场，让自己客串幕后大老板", "tc": "加錢包場，等自己客串幕後大老闆", "en": "Pay for a cameo as the mysterious real tycoon" },
+          "reqPrStat": 0,
+          "reqMinStores": 0,
+          "outcome": { "sc": "你只有一句台词，却NG了十八次。播出后观众爱上你的招牌，剧组付的场地费也够你原谅自己的演技。", "tc": "你得一句對白都 NG 十八次。播出後觀眾鍾意咗你塊招牌，劇組場地費亦夠你原諒自己嘅演技。", "en": "You have one line and eighteen takes. Viewers fall in love with your sign, while the location fee helps you forgive your own acting." },
+          "effects": { "cashDelta": 100000, "cashDeltaPctOfDailyRev": 150, "repDelta": 8, "chainDebuffDays": 0, "chainRevMult": 1.0, "storeBoostTodayMult": 1.8, "managerMutation": null, "dispatchFromNearby": false }
+        },
+        {
+          "id": "c2",
+          "label": { "sc": "收正常场地费，顺便卖剧组盒饭", "tc": "收正常場地費，順便賣劇組飯盒", "en": "Charge the standard fee and cater the chaos" },
+          "reqPrStat": 0,
+          "reqMinStores": 0,
+          "outcome": { "sc": "剧组准时收工，场务把空饭盒叠成一座小山。你没上镜，但现金和街坊讨论度都到账了。", "tc": "劇組準時收工，場務將空飯盒疊到一座山咁。你冇上鏡，不過現金同街坊話題都齊齊入賬。", "en": "The crew wraps on time and stacks empty meal boxes into modern art. You miss your close-up but collect cash and neighborhood buzz." },
+          "effects": { "cashDelta": 45000, "cashDeltaPctOfDailyRev": 90, "repDelta": 4, "chainDebuffDays": 0, "chainRevMult": 1.0, "storeBoostTodayMult": 1.25, "managerMutation": null, "dispatchFromNearby": false }
+        },
+        {
+          "id": "c3",
+          "label": { "sc": "推出争产套餐，让演员现场带货", "tc": "推出爭產套餐，叫演員現場帶貨", "en": "Launch an inheritance combo with live actor endorsements" },
+          "reqPrStat": 50,
+          "reqMinStores": 0,
+          "outcome": { "sc": "男主角含泪举起套餐，观众以为又是名场面。游客蜂拥打卡，连道具杯都被问有没有隐藏款。", "tc": "男主角含淚舉起套餐，觀眾以為又係名場面。遊客湧嚟打卡，連道具杯都有人問有冇隱藏款。", "en": "The lead lifts your combo with trembling hands. Fans assume it's another iconic scene, tourists swarm in, and someone asks whether the prop cup has a rare variant." },
+          "effects": { "cashDelta": 70000, "cashDeltaPctOfDailyRev": 240, "repDelta": 10, "chainDebuffDays": 0, "chainRevMult": 1.0, "storeBoostTodayMult": 2.3, "managerMutation": null, "dispatchFromNearby": false }
+        }
+      ]
+    },
+    {
+      "id": "evt_cheung_chau_bun_champion",
+      "bubbleType": "opportunity",
+      "bubbleIcon": "🥟",
+      "durationDays": 14,
+      "cooldownDays": 38,
+      "autoResolveChoiceId": "c2",
+      "managerAutoResolvePr": 0,
+      "trigger": { "minStores": 1, "region": "nt", "districtId": "d15_islands", "shopType": null, "specialTag": null, "oneTimeOnly": false },
+      "title": { "sc": "抢包山冠军带队进店庆功", "tc": "搶包山冠軍帶隊入舖慶功", "en": "Bun Scrambling Champion Brings the Whole Mountain" },
+      "story": { "sc": "长洲抢包山冠军还挂着彩带，就带整队人冲进店里。他宣布今天不爬高，只想坐着吃，队友却已经把凳子叠成训练塔。", "tc": "長洲搶包山冠軍仲披住彩帶，就帶成隊人衝入舖。佢話今日唔再爬高，只想坐低食，點知隊友已經將凳疊成訓練塔。", "en": "The Cheung Chau bun champion arrives still wearing victory ribbons and brings the whole squad. He wants a sit-down meal; his teammates have already stacked the chairs into a training tower." },
+      "choices": [
+        {
+          "id": "c1",
+          "label": { "sc": "请全队吃冠军宴，换一面签名旗", "tc": "請成隊食冠軍宴，換一面簽名旗", "en": "Host a champions' feast for a signed flag" },
+          "reqPrStat": 0,
+          "reqMinStores": 0,
+          "outcome": { "sc": "冠军旗挂上墙，游客排队合影。宴席花了一笔，却带来更长的人龙和一堆爬凳子挑战视频。", "tc": "冠軍旗掛上牆，遊客排隊影相。宴席使咗一筆，不過換嚟更長人龍同埋一堆爬凳挑戰片。", "en": "The signed flag becomes a selfie magnet. The feast costs you, but the longer queue and chair-climbing videos pay it back with interest." },
+          "effects": { "cashDelta": 60000, "cashDeltaPctOfDailyRev": 170, "repDelta": 12, "chainDebuffDays": 0, "chainRevMult": 1.0, "storeBoostTodayMult": 2.0, "managerMutation": null, "dispatchFromNearby": false }
+        },
+        {
+          "id": "c2",
+          "label": { "sc": "冠军买单，其他游客照常接待", "tc": "冠軍照俾錢，其他遊客照常接待", "en": "Let the champion pay and keep serving normally" },
+          "reqPrStat": 0,
+          "reqMinStores": 0,
+          "outcome": { "sc": "冠军坚持自己请客，还给你写了张大额订单。店员不用救凳子，游客也吃得开心，完美收工。", "tc": "冠軍堅持自己埋單，仲寫低張大額訂單。伙記唔使救啲凳，遊客又食得開心，靚靚收工。", "en": "The champion insists on paying and leaves a jumbo order. Staff rescue no chairs, tourists leave happy, and the shift ends suspiciously well." },
+          "effects": { "cashDelta": 30000, "cashDeltaPctOfDailyRev": 80, "repDelta": 4, "chainDebuffDays": 0, "chainRevMult": 1.0, "storeBoostTodayMult": 1.35, "managerMutation": null, "dispatchFromNearby": false }
+        },
+        {
+          "id": "c3",
+          "label": { "sc": "办迷你抢包赛，消费满额参赛", "tc": "搞迷你搶包賽，消費夠數先玩得", "en": "Run a receipt-gated mini bun scramble" },
+          "reqPrStat": 40,
+          "reqMinStores": 0,
+          "outcome": { "sc": "你用软包塔代替高塔，冠军当裁判。街坊为了参赛疯狂加单，店里既有运动精神又有收银声。", "tc": "你用軟包塔代替高塔，冠軍做裁判。街坊為咗參賽瘋狂加單，舖頭又有運動精神又有收銀聲。", "en": "A soft-bun tower replaces the death-defying original, with the champion as referee. Locals order aggressively to qualify. Athleticism meets aggressive upselling." },
+          "effects": { "cashDelta": 50000, "cashDeltaPctOfDailyRev": 230, "repDelta": 8, "chainDebuffDays": 0, "chainRevMult": 1.0, "storeBoostTodayMult": 2.4, "managerMutation": null, "dispatchFromNearby": false }
+        }
+      ]
+    },
+    {
+      "id": "evt_sha_tin_horse_owner",
+      "bubbleType": "opportunity",
+      "bubbleIcon": "🐎",
+      "durationDays": 14,
+      "cooldownDays": 36,
+      "autoResolveChoiceId": "c2",
+      "managerAutoResolvePr": 0,
+      "trigger": { "minStores": 1, "region": "nt", "districtId": "d07_sha_tin", "shopType": null, "specialTag": null, "oneTimeOnly": false },
+      "title": { "sc": "头马马主心情好，宣布全场买单", "tc": "頭馬馬主心情靚，宣佈全場佢請", "en": "Winning Horse Owner Buys Everything Except the Horse" },
+      "story": { "sc": "沙田头马马主挥着帽子进店，宣布今晚全场他请。店员问包不包括隔壁桌的十二人家族，他豪气地说连他们邻居都算。", "tc": "沙田頭馬馬主揈住頂帽入舖，宣佈今晚全場佢請。伙記問包唔包隔籬枱十二人大家族，佢豪爽到話連佢哋鄰居都計。", "en": "A winning Sha Tin owner waves his hat and declares dinner is on him. Asked about the twelve-person family next door, he magnanimously includes their neighbors too." },
+      "choices": [
+        {
+          "id": "c1",
+          "label": { "sc": "上加码庆功宴，让马主刷足存在感", "tc": "加碼慶功宴，等馬主威盡全場", "en": "Upsell a victory banquet worthy of the hat" },
+          "reqPrStat": 0,
+          "reqMinStores": 0,
+          "outcome": { "sc": "马主点了招牌全套，还买了印头马号码的纪念套餐。你数钱数到像也赢了一场，马则完全不知情。", "tc": "馬主叫晒招牌全套，再買埋印住頭馬冧把嘅紀念套餐。你數錢數到似贏咗一場，隻馬就全程唔知情。", "en": "He orders every signature item and commemorative combos bearing the winner's number. You feel like you won the race. The horse remains unaware and unburdened." },
+          "effects": { "cashDelta": 140000, "cashDeltaPctOfDailyRev": 260, "repDelta": 7, "chainDebuffDays": 0, "chainRevMult": 1.0, "storeBoostTodayMult": 2.2, "managerMutation": null, "dispatchFromNearby": false }
+        },
+        {
+          "id": "c2",
+          "label": { "sc": "按正常菜单结账，不趁机宰客", "tc": "照正常餐牌收錢，唔乘機劏客", "en": "Charge the regular menu and keep the goodwill" },
+          "reqPrStat": 0,
+          "reqMinStores": 0,
+          "outcome": { "sc": "马主欣赏你的老实，结账后还留下小费。全场客人吃得开心，店里多了一段不讲马经的好故事。", "tc": "馬主欣賞你老實，埋單後仲留低貼士。全場食客開心，舖頭多咗段唔講馬經嘅好故事。", "en": "He appreciates your restraint and adds a generous tip. Everyone eats well, and your shop gains a racing story with absolutely no tips on horses." },
+          "effects": { "cashDelta": 50000, "cashDeltaPctOfDailyRev": 100, "repDelta": 6, "chainDebuffDays": 0, "chainRevMult": 1.0, "storeBoostTodayMult": 1.35, "managerMutation": null, "dispatchFromNearby": false }
+        },
+        {
+          "id": "c3",
+          "label": { "sc": "请马主拍一条店内庆功短片", "tc": "請馬主拍條舖頭慶功短片", "en": "Film a victory lap around your signature dish" },
+          "reqPrStat": 35,
+          "reqMinStores": 0,
+          "outcome": { "sc": "短片里马主举杯高呼，帽子意外飞进汤里。真实反应让视频爆红，观众都来点那碗冠军汤。", "tc": "短片入面馬主舉杯歡呼，頂帽意外飛落湯度。真實反應令條片爆紅，觀眾齊齊嚟叫嗰碗冠軍湯。", "en": "He toasts the camera and his hat lands in the soup. The genuine horror goes viral, and everyone arrives to order the champion's soup." },
+          "effects": { "cashDelta": 80000, "cashDeltaPctOfDailyRev": 200, "repDelta": 10, "chainDebuffDays": 0, "chainRevMult": 1.0, "storeBoostTodayMult": 1.9, "managerMutation": null, "dispatchFromNearby": false }
+        }
+      ]
+    },
+    {
+      "id": "evt_cross_border_tour_bus",
+      "bubbleType": "opportunity",
+      "bubbleIcon": "🚌",
+      "durationDays": 14,
+      "cooldownDays": 34,
+      "autoResolveChoiceId": "c2",
+      "managerAutoResolvePr": 0,
+      "trigger": { "minStores": 1, "region": "nt", "districtId": "d10_north", "shopType": null, "specialTag": "border_port", "oneTimeOnly": false },
+      "title": { "sc": "跨境旅游大巴正好停在门口", "tc": "跨境旅遊巴啱啱好停喺門口", "en": "Tour Bus Parks Outside, Suspiciously Convenient" },
+      "story": { "sc": "一辆跨境大巴在你门口下客，导游说只有二十五分钟自由时间。游客们看一眼行李箱，又看一眼你的店，像在做容量规划。", "tc": "一架跨境旅遊巴喺你門口落客，導遊話得廿五分鐘自由活動。遊客望一望行李篋，再望一望你間舖，似足喺度計容量。", "en": "A cross-border coach unloads outside with twenty-five minutes of free time. Tourists look at their suitcases, then your shop, performing mental luggage Tetris." },
+      "choices": [
+        {
+          "id": "c1",
+          "label": { "sc": "开快速结账通道，卖整箱手信套装", "tc": "開快速埋單通道，賣成箱手信套裝", "en": "Open express checkout and sell gifts by the crate" },
+          "reqPrStat": 0,
+          "reqMinStores": 0,
+          "outcome": { "sc": "游客们拖着整箱手信冲刺上车，导游惊讶居然没人迟到。你收到大单，大巴则低了两厘米。", "tc": "遊客拖住成箱手信衝返上車，導遊驚訝竟然冇人遲到。你收到大單，旅遊巴就矮咗兩厘米。", "en": "Tourists sprint back with crates of gifts and somehow nobody is late. You land a huge order; the coach leaves two inches lower." },
+          "effects": { "cashDelta": 90000, "cashDeltaPctOfDailyRev": 240, "repDelta": 6, "chainDebuffDays": 0, "chainRevMult": 1.0, "storeBoostTodayMult": 2.2, "managerMutation": null, "dispatchFromNearby": false }
+        },
+        {
+          "id": "c2",
+          "label": { "sc": "按人头卖小份装，让大家轻松上车", "tc": "按人頭賣細份裝，等大家輕鬆上車", "en": "Sell suitcase-friendly portions to the whole group" },
+          "reqPrStat": 0,
+          "reqMinStores": 0,
+          "outcome": { "sc": "小份装刚好塞满行李缝隙，游客们轻松上车。导游留下下次再来的承诺和一张实打实的团体订单。", "tc": "細份裝啱啱好塞晒行李罅，遊客輕輕鬆鬆上車。導遊留低下次再嚟嘅承諾，仲有一張實實在在嘅團體訂單。", "en": "Small packs fill every suitcase gap. The tourists board comfortably, and the guide leaves both a promise to return and an actual group order." },
+          "effects": { "cashDelta": 35000, "cashDeltaPctOfDailyRev": 90, "repDelta": 5, "chainDebuffDays": 0, "chainRevMult": 1.0, "storeBoostTodayMult": 1.4, "managerMutation": null, "dispatchFromNearby": false }
+        },
+        {
+          "id": "c3",
+          "label": { "sc": "请导游合作，固定每周带团来", "tc": "同導遊合作，固定每週帶團嚟", "en": "Recruit the guide for a weekly suitcase invasion" },
+          "reqPrStat": 55,
+          "reqMinStores": 0,
+          "outcome": { "sc": "你用免费试吃和清晰价目打动导游，当场敲定长期合作。大巴开走时，你的日历突然变得很忙。", "tc": "你用免費試食同清楚價目打動導遊，即場敲定長期合作。旅遊巴開走時，你個日程表突然好充實。", "en": "Free samples and readable prices win the guide over. A recurring deal is struck, and your calendar suddenly develops a luggage problem." },
+          "effects": { "cashDelta": 60000, "cashDeltaPctOfDailyRev": 150, "repDelta": 8, "chainDebuffDays": 0, "chainRevMult": 1.0, "storeBoostTodayMult": 1.65, "managerMutation": null, "dispatchFromNearby": false }
+        }
+      ]
+    },
+    {
+      "id": "evt_hkust_tea_robot",
+      "bubbleType": "opportunity",
+      "bubbleIcon": "🤖",
+      "durationDays": 14,
+      "cooldownDays": 44,
+      "autoResolveChoiceId": "c2",
+      "managerAutoResolvePr": 0,
+      "trigger": { "minStores": 1, "region": "nt", "districtId": "d14_sai_kung", "shopType": "tea_cafe", "specialTag": "hkust", "oneTimeOnly": false },
+      "title": { "sc": "科大教授带 AI 摇茶机器人实测", "tc": "科大教授帶 AI 搖茶機械人實測", "en": "HKUST Robot Shakes Tea and Questions Humanity" },
+      "story": { "sc": "教授带着摇茶机器人进店实测，它每分钟摇六十杯，还会问顾客今天过得怎样。第一杯摇得很完美，第二杯开始要求有自己的工牌。", "tc": "教授帶住搖茶機械人入舖實測，佢每分鐘搖六十杯，仲會問客人今日過得點。第一杯完美，第二杯開始要求有自己嘅員工證。", "en": "An HKUST professor unveils a tea-shaking robot: sixty cups a minute, plus sincere small talk. Cup one is perfect. By cup two, it demands a staff badge." },
+      "choices": [
+        {
+          "id": "c1",
+          "label": { "sc": "接手机器人，让它和学生比赛摇茶", "tc": "接機械人上手，等佢同學生比賽搖茶", "en": "Host a human-versus-robot shake-off" },
+          "reqPrStat": 0,
+          "reqMinStores": 0,
+          "outcome": { "sc": "学生靠热情赢下观众，机器人靠机械臂赢下订单。教授付测试费，店里卖出几百杯，没人追问机器人何时下班。", "tc": "學生靠熱情贏觀眾，機械人靠機械臂贏訂單。教授俾測試費，舖頭賣咗幾百杯，冇人敢問機械人幾時收工。", "en": "Students win the crowd; the robot wins the orders. The professor pays testing fees, hundreds of cups move, and nobody asks when the robot clocks out." },
+          "effects": { "cashDelta": 100000, "cashDeltaPctOfDailyRev": 230, "repDelta": 8, "chainDebuffDays": 0, "chainRevMult": 1.0, "storeBoostTodayMult": 2.3, "managerMutation": null, "dispatchFromNearby": false }
+        },
+        {
+          "id": "c2",
+          "label": { "sc": "只收测试赞助，机器人留在校园", "tc": "淨係收測試贊助，機械人留返校園", "en": "Take the research sponsorship; keep your humans" },
+          "reqPrStat": 0,
+          "reqMinStores": 0,
+          "outcome": { "sc": "教授用你的名字给机器人编号，还付了赞助费。店员保住工作，机器人则回大学继续研究少糖哲学。", "tc": "教授用你個名幫機械人編號，仲俾埋贊助費。伙記保住份工，機械人就返大學繼續研究少甜哲學。", "en": "The professor names the prototype after your shop and pays a sponsorship. Staff keep their jobs; the robot returns to campus to study the philosophy of less sugar." },
+          "effects": { "cashDelta": 40000, "cashDeltaPctOfDailyRev": 80, "repDelta": 4, "chainDebuffDays": 0, "chainRevMult": 1.0, "storeBoostTodayMult": 1.25, "managerMutation": null, "dispatchFromNearby": false }
+        },
+        {
+          "id": "c3",
+          "label": { "sc": "让机器人调一款期末续命特饮", "tc": "叫機械人整一款期末續命特飲", "en": "Commission a finals-survival recipe" },
+          "reqPrStat": 35,
+          "reqMinStores": 0,
+          "outcome": { "sc": "特饮配方精确到冰块情绪，学生喝到眼神重新聚焦。教授买走十杯，图书馆则投诉今晚没人肯回去。", "tc": "特飲配方精確到冰塊情緒，學生飲完對眼重新識對焦。教授買走十杯，圖書館就投訴今晚冇人肯返去。", "en": "The recipe calibrates caffeine down to the ice cubes' feelings. Students regain focus, the professor buys ten, and the library complains nobody wants to leave." },
+          "effects": { "cashDelta": 65000, "cashDeltaPctOfDailyRev": 180, "repDelta": 9, "chainDebuffDays": 0, "chainRevMult": 1.0, "storeBoostTodayMult": 1.85, "managerMutation": null, "dispatchFromNearby": false }
+        }
+      ]
+    },
+    {
+      "id": "evt_lan_kwai_first_love",
+      "bubbleType": "opportunity",
+      "bubbleIcon": "🥂",
+      "durationDays": 14,
+      "cooldownDays": 48,
+      "autoResolveChoiceId": "c2",
+      "managerAutoResolvePr": 0,
+      "trigger": { "minStores": 1, "region": "hk_island", "districtId": "d18_central_western", "shopType": "tea_cafe", "specialTag": "central_cbd", "oneTimeOnly": false },
+      "title": { "sc": "兰桂坊富豪寻找三十年前的奶茶味", "tc": "蘭桂坊富豪尋找三十年前嘅奶茶味", "en": "Lan Kwai Fong Billionaire Hunts One Lost Milk Tea" },
+      "story": { "sc": "神秘富豪站在扶梯口，说三十年前在这里喝过初恋做的奶茶。他尝遍全城，只有你店的茶香让他开始翻旧照片。", "tc": "神秘富豪企喺扶梯口，話三十年前喺度飲過初戀整嘅奶茶。佢飲勻全港，唯獨你舖嘅茶香令佢即刻翻舊相。", "en": "A mysterious billionaire pauses by the escalator: thirty years ago, his first love made milk tea here. Across the whole city, only your brew makes him reach for old photographs." },
+      "choices": [
+        {
+          "id": "c1",
+          "label": { "sc": "按他的回忆免费特调，陪他找味道", "tc": "跟佢回憶免費特調，陪佢搵返個味道", "en": "Recreate the memory, one free adjustment at a time" },
+          "reqPrStat": 0,
+          "reqMinStores": 0,
+          "outcome": { "sc": "第七杯终于让他沉默，随后他包下整晚请客。初恋没找到，你的店却成了他每年必来的纪念地。", "tc": "第七杯終於令佢靜落嚟，跟住佢包起成晚請客。初戀搵唔返，你間舖就成為佢每年必到嘅紀念地。", "en": "Cup seven silences him. He buys out the shop for the night. The first love stays lost, but your store becomes his annual pilgrimage." },
+          "effects": { "cashDelta": 200000, "cashDeltaPctOfDailyRev": 250, "repDelta": 10, "chainDebuffDays": 0, "chainRevMult": 1.0, "storeBoostTodayMult": 2.0, "managerMutation": null, "dispatchFromNearby": false }
+        },
+        {
+          "id": "c2",
+          "label": { "sc": "卖他一杯招牌，不多问旧情", "tc": "賣佢一杯招牌，唔多問舊情", "en": "Serve the signature tea and respect the backstory" },
+          "reqPrStat": 0,
+          "reqMinStores": 0,
+          "outcome": { "sc": "他喝完留下可观小费，说味道不对但心情刚好。你保住浪漫，也保住了正常营业节奏。", "tc": "佢飲完留低可觀貼士，話味道唔啱但心情啱啱好。你保住浪漫，亦保住正常開舖節奏。", "en": "He leaves a generous tip: the taste is wrong, but the mood is exactly right. Romance survives, and so does your normal shift." },
+          "effects": { "cashDelta": 30000, "cashDeltaPctOfDailyRev": 60, "repDelta": 4, "chainDebuffDays": 0, "chainRevMult": 1.0, "storeBoostTodayMult": 1.15, "managerMutation": null, "dispatchFromNearby": false }
+        },
+        {
+          "id": "c3",
+          "label": { "sc": "推出初恋同款，附一张空白旧照片", "tc": "推出初戀同款，附一張空白舊相", "en": "Sell a First Love combo with a blank old photograph" },
+          "reqPrStat": 50,
+          "reqMinStores": 0,
+          "outcome": { "sc": "情侣们为空白照片赋予各种离谱故事，套餐迅速卖断。富豪买了两杯，一杯给自己，一杯给没出现的人。", "tc": "情侶幫空白舊相作咗各種離譜故事，套餐好快賣斷。富豪買兩杯，一杯畀自己，一杯畀冇出現嘅人。", "en": "Couples invent increasingly unhinged stories for the blank photos and the combo sells out. The billionaire buys two: one for himself, one for nobody." },
+          "effects": { "cashDelta": 120000, "cashDeltaPctOfDailyRev": 300, "repDelta": 12, "chainDebuffDays": 0, "chainRevMult": 1.0, "storeBoostTodayMult": 2.5, "managerMutation": null, "dispatchFromNearby": false }
+        }
+      ]
+    },
+    {
+      "id": "evt_choi_hung_fashion_cover",
+      "bubbleType": "opportunity",
+      "bubbleIcon": "📸",
+      "durationDays": 14,
+      "cooldownDays": 40,
+      "autoResolveChoiceId": "c2",
+      "managerAutoResolvePr": 0,
+      "trigger": { "minStores": 1, "region": "kowloon", "districtId": "d02_wong_tai_sin", "shopType": null, "specialTag": null, "oneTimeOnly": false },
+      "title": { "sc": "国际时尚杂志借彩虹邨招牌拍封面", "tc": "國際時尚雜誌借彩虹邨招牌影封面", "en": "Fashion Magazine Discovers Your Best Angle" },
+      "story": { "sc": "摄影团队说你的招牌和彩虹邨球场很配，想拍一期街头封面。模特已经站好，唯一要求是别把她手里那杯道具喝掉。", "tc": "攝影團隊話你塊招牌同彩虹邨球場好夾，想拍一期街頭封面。模特兒已經企定，唯一要求係唔好飲咗佢手上嗰杯道具。", "en": "A fashion crew says your sign perfectly matches Choi Hung's basketball court. The model is ready. Their only rule: nobody drinks the very expensive prop beverage." },
+      "choices": [
+        {
+          "id": "c1",
+          "label": { "sc": "配合封店拍摄，换整版品牌露出", "tc": "配合封舖拍攝，換全版品牌曝光", "en": "Close for the shoot and take the full-page exposure" },
+          "reqPrStat": 0,
+          "reqMinStores": 0,
+          "outcome": { "sc": "封面刊出后，游客拿着杂志来复刻姿势。你的招牌红了，店员也被训练成会指挥下巴角度的专业人士。", "tc": "封面出街後，遊客拎住雜誌嚟還原甫士。你塊招牌紅咗，伙記亦練成識指揮下巴角度嘅專業人士。", "en": "Once the cover drops, tourists arrive to recreate the pose. Your sign becomes famous, and your staff develop strong opinions about chin angles." },
+          "effects": { "cashDelta": 90000, "cashDeltaPctOfDailyRev": 200, "repDelta": 12, "chainDebuffDays": 0, "chainRevMult": 1.0, "storeBoostTodayMult": 2.1, "managerMutation": null, "dispatchFromNearby": false }
+        },
+        {
+          "id": "c2",
+          "label": { "sc": "只借十分钟，收场地费继续营业", "tc": "淨係借十分鐘，收場地費繼續開舖", "en": "Allow ten minutes, charge the fee, keep selling" },
+          "reqPrStat": 0,
+          "reqMinStores": 0,
+          "outcome": { "sc": "团队高效拍完，背景里的真实顾客反而成了点睛之笔。你收下费用，也没错过午餐人潮。", "tc": "團隊快手影完，背景入面嘅真食客反而成為神來之筆。你收埋費用，亦冇錯過午飯人潮。", "en": "The crew wraps efficiently, and real customers become the cover's best detail. You collect the fee without missing the lunch rush." },
+          "effects": { "cashDelta": 35000, "cashDeltaPctOfDailyRev": 70, "repDelta": 5, "chainDebuffDays": 0, "chainRevMult": 1.0, "storeBoostTodayMult": 1.25, "managerMutation": null, "dispatchFromNearby": false }
+        },
+        {
+          "id": "c3",
+          "label": { "sc": "推出封面同款，现场设拍照角", "tc": "推出封面同款，現場整個影相位", "en": "Launch the cover combo and build a photo pit" },
+          "reqPrStat": 45,
+          "reqMinStores": 0,
+          "outcome": { "sc": "拍照角排起队，路人为了同款姿势纷纷下单。摄影师临走承认，你比艺术指导更懂群众想要什么。", "tc": "影相位排起長龍，路人為咗同款甫士爭住落單。攝影師臨走都認，你比藝術指導更識群眾想要咩。", "en": "A queue forms at the photo corner as customers buy their way into the pose. The photographer admits you understand the public better than the art director." },
+          "effects": { "cashDelta": 60000, "cashDeltaPctOfDailyRev": 220, "repDelta": 9, "chainDebuffDays": 0, "chainRevMult": 1.0, "storeBoostTodayMult": 2.35, "managerMutation": null, "dispatchFromNearby": false }
+        }
+      ]
+    },
+    {
+      "id": "evt_ngong_ping_koi",
+      "bubbleType": "opportunity",
+      "bubbleIcon": "🎏",
+      "durationDays": 14,
+      "cooldownDays": 46,
+      "autoResolveChoiceId": "c2",
+      "managerAutoResolvePr": 0,
+      "trigger": { "minStores": 1, "region": "nt", "districtId": "d15_islands", "shopType": null, "specialTag": "tourist_hub", "oneTimeOnly": false },
+      "title": { "sc": "昂坪云海许愿池，锦鲤开口点单", "tc": "昂坪雲海許願池，錦鯉開口叫嘢食", "en": "Ngong Ping Koi Grants Wishes and Orders Lunch" },
+      "story": { "sc": "云海漫过观景台，许愿池一条锦鲤忽然浮头，用非常标准的语气说想尝尝你店里的招牌。游客纷纷丢硬币，它却指了指收银台。", "tc": "雲海漫過觀景台，許願池一條錦鯉突然浮頭，用非常標準嘅語氣話想試你舖招牌。遊客爭住掟銀仔，佢就指一指收銀台。", "en": "Clouds roll across Ngong Ping and a koi surfaces to request your signature dish in flawless diction. Tourists toss coins; it points firmly at the register." },
+      "choices": [
+        {
+          "id": "c1",
+          "label": { "sc": "请锦鲤试吃，听它公布今日好彩头", "tc": "請錦鯉試食，聽佢公佈今日好彩頭", "en": "Feed the koi and receive today's suspiciously specific blessing" },
+          "reqPrStat": 0,
+          "reqMinStores": 0,
+          "outcome": { "sc": "锦鲤宣布今天排队的人都会心想事成，队伍立刻长到看不见尾。你捡到满池硬币，还卖出大量好运套餐。", "tc": "錦鯉宣佈今日排隊嘅人都會心想事成，條隊即刻長到見唔到尾。你執到滿池銀仔，仲賣出大量好運套餐。", "en": "The koi promises everyone in your queue good fortune. The queue immediately outgrows the concept of luck. You collect a pond of coins and sell endless blessing combos." },
+          "effects": { "cashDelta": 120000, "cashDeltaPctOfDailyRev": 220, "repDelta": 10, "chainDebuffDays": 0, "chainRevMult": 1.0, "storeBoostTodayMult": 2.2, "managerMutation": null, "dispatchFromNearby": false }
+        },
+        {
+          "id": "c2",
+          "label": { "sc": "收下硬币，把招牌打包送到池边", "tc": "收低啲銀仔，將招牌打包送到池邊", "en": "Take the coins and deliver one very local miracle" },
+          "reqPrStat": 0,
+          "reqMinStores": 0,
+          "outcome": { "sc": "锦鲤吃完满意地吐出一张优惠券，游客照样排队。奇迹没有扩大，但大家都觉得自己沾到好运。", "tc": "錦鯉食完滿意咁吐出一張優惠券，遊客照樣排隊。奇蹟冇擴大，不過人人都覺得自己沾到好運。", "en": "The satisfied koi coughs up a coupon. Tourists queue anyway. The miracle stays modest, but everyone leaves feeling mildly selected by destiny." },
+          "effects": { "cashDelta": 40000, "cashDeltaPctOfDailyRev": 80, "repDelta": 5, "chainDebuffDays": 0, "chainRevMult": 1.0, "storeBoostTodayMult": 1.3, "managerMutation": null, "dispatchFromNearby": false }
+        },
+        {
+          "id": "c3",
+          "label": { "sc": "设锦鲤解签摊，愿望写成订单", "tc": "設錦鯉解籤攤，將願望寫成訂單", "en": "Open a fortune counter where wishes become orders" },
+          "reqPrStat": 50,
+          "reqMinStores": 0,
+          "outcome": { "sc": "每个愿望都神奇地指向一份招牌套餐，游客笑到自愿买单。锦鲤最后给个五星，说你是全山最懂它的商人。", "tc": "每個願望都神奇咁指向一份招牌套餐，遊客笑住自願埋單。錦鯉最後畀五星，話你係全山最明白佢嘅商人。", "en": "Every wish mysteriously resolves into a signature combo. Tourists laugh and pay. The koi awards five stars for being the only merchant who truly understands it." },
+          "effects": { "cashDelta": 70000, "cashDeltaPctOfDailyRev": 190, "repDelta": 9, "chainDebuffDays": 0, "chainRevMult": 1.0, "storeBoostTodayMult": 1.9, "managerMutation": null, "dispatchFromNearby": false }
+        }
+      ]
+    }
+,
+    {
+      "id": "evt_tram_driver_tea",
+      "bubbleType": "opportunity",
+      "bubbleIcon": "🚋",
+      "durationDays": 14,
+      "cooldownDays": 32,
+      "autoResolveChoiceId": "c2",
+      "managerAutoResolvePr": 0,
+      "trigger": { "minStores": 1, "region": "hk_island", "districtId": "d13_eastern", "shopType": "tea_cafe", "specialTag": null, "oneTimeOnly": false },
+      "title": { "sc": "春秧街电车司机集体指定下午茶", "tc": "春秧街電車司機集體指定下午茶", "en": "Tram Drivers Union Declares Emergency Tea Break" },
+      "story": { "sc": "十几位电车司机在春秧街同时下车，说整条线都闻到你的奶茶香。他们把订单写得像行车表，唯一要求是不能耽误下一站。", "tc": "十幾位電車司機喺春秧街齊齊落車，話成條線都聞到你嘅奶茶香。佢哋將訂單寫到似行車表，唯一要求係唔好阻住下一站。", "en": "A dozen tram drivers disembark at Chun Yeung Street, claiming your tea aroma reached the whole line. Their order resembles a timetable and must not delay the next stop." },
+      "choices": [
+        {
+          "id": "c1",
+          "label": { "sc": "按班次分批出餐，送司机准点上路", "tc": "按班次分批出餐，送司機準時上路", "en": "Serve by timetable and dispatch every driver on time" },
+          "reqPrStat": 0,
+          "reqMinStores": 0,
+          "outcome": { "sc": "奶茶按站出杯，司机们一秒没误。车队把你的店写进休息站名单，街坊看得像见证小型通车仪式。", "tc": "奶茶按站出杯，司機一秒都冇遲。車隊將你間舖寫入休息站名單，街坊睇到似見證小型通車儀式。", "en": "Cups arrive station by station and not a tram is delayed. The depot adds you to its official break list; locals applaud the soft launch of milk tea infrastructure." },
+          "effects": { "cashDelta": 60000, "cashDeltaPctOfDailyRev": 170, "repDelta": 8, "chainDebuffDays": 0, "chainRevMult": 1.0, "storeBoostTodayMult": 1.8, "managerMutation": null, "dispatchFromNearby": false }
+        },
+        {
+          "id": "c2",
+          "label": { "sc": "卖统一大桶装，简单快速结账", "tc": "賣統一大桶裝，簡簡單單快快手埋單", "en": "Sell one giant tea drum and keep it simple" },
+          "reqPrStat": 0,
+          "reqMinStores": 0,
+          "outcome": { "sc": "司机们轮流装杯，结账只用一次。大桶很快见底，你的店也多了群最守时的回头客。", "tc": "司機輪住裝杯，埋單一次搞掂。大桶好快見底，你間舖亦多咗班最守時嘅回頭客。", "en": "Drivers fill their cups and settle one bill. The drum empties quickly, and you gain the most punctual regulars on Hong Kong Island." },
+          "effects": { "cashDelta": 25000, "cashDeltaPctOfDailyRev": 70, "repDelta": 4, "chainDebuffDays": 0, "chainRevMult": 1.0, "storeBoostTodayMult": 1.25, "managerMutation": null, "dispatchFromNearby": false }
+        },
+        {
+          "id": "c3",
+          "label": { "sc": "推出叮叮联名杯套，沿线都可兑换", "tc": "推出叮叮聯名杯套，沿線都可以換", "en": "Issue tram-themed cup sleeves with route-wide redemptions" },
+          "reqPrStat": 40,
+          "reqMinStores": 0,
+          "outcome": { "sc": "乘客为了集齐路线颜色专门来喝茶，司机则认真检查杯套有没有排错站。你们把下午茶开成了一条新路线。", "tc": "乘客為咗儲齊路線顏色專登嚟飲茶，司機就認真檢查杯套有冇排錯站。你哋將下午茶開成咗一條新路線。", "en": "Passengers ride in to collect every route color while drivers check that no sleeve is out of sequence. Afternoon tea now has interchanges." },
+          "effects": { "cashDelta": 45000, "cashDeltaPctOfDailyRev": 190, "repDelta": 9, "chainDebuffDays": 0, "chainRevMult": 1.0, "storeBoostTodayMult": 2.0, "managerMutation": null, "dispatchFromNearby": false }
+        }
+      ]
+    },
+    {
+      "id": "evt_temple_street_tarot",
+      "bubbleType": "opportunity",
+      "bubbleIcon": "🔮",
+      "durationDays": 14,
+      "cooldownDays": 32,
+      "autoResolveChoiceId": "c2",
+      "managerAutoResolvePr": 0,
+      "trigger": { "minStores": 1, "region": "kowloon", "districtId": "d12_yau_tsim_mong", "shopType": "night_hotpot", "specialTag": null, "oneTimeOnly": false },
+      "title": { "sc": "庙街塔罗大师算出你店今天旺财", "tc": "廟街塔羅大師算出你舖今日旺財", "en": "Temple Street Tarot Predicts Aggressive Snacking" },
+      "story": { "sc": "塔罗大师翻开三张牌，郑重宣布你的店今天会旺财。第三张牌画着一只锅，他解释这代表客人会自动找到辣椒。", "tc": "塔羅大師翻開三張牌，好鄭重咁宣佈你間舖今日會旺財。第三張牌畫住一個鍋，佢解話即係客人會自動搵到辣椒。", "en": "A Temple Street tarot master declares your shop destined for wealth. The third card depicts a hotpot, which he interprets as customers finding the chili on their own." },
+      "choices": [
+        {
+          "id": "c1",
+          "label": { "sc": "请大师坐镇，消费抽一张旺店牌", "tc": "請大師坐鎮，消費就抽一張旺舖牌", "en": "Hire the master for receipt-powered fortune telling" },
+          "reqPrStat": 0,
+          "reqMinStores": 0,
+          "outcome": { "sc": "大师给每位客人都算出即将加菜，准确率高达百分之百。摊位排到转角，他的水晶球也开始冒热气。", "tc": "大師幫每位客人都算出即將加餸，準確率百分百。攤位排到轉角，佢個水晶球都開始冒熱氣。", "en": "He predicts every customer will order another dish and achieves perfect accuracy. The queue turns the corner; his crystal ball begins to steam." },
+          "effects": { "cashDelta": 50000, "cashDeltaPctOfDailyRev": 200, "repDelta": 8, "chainDebuffDays": 0, "chainRevMult": 1.0, "storeBoostTodayMult": 2.1, "managerMutation": null, "dispatchFromNearby": false }
+        },
+        {
+          "id": "c2",
+          "label": { "sc": "给大师送锅底，讨一句好彩头", "tc": "送個鍋底畀大師，討一句好彩頭", "en": "Trade a soup base for one well-seasoned blessing" },
+          "reqPrStat": 0,
+          "reqMinStores": 0,
+          "outcome": { "sc": "大师吃了两口，说你的好运不需要玄学。店门口果然多了几桌客人，他决定把这叫预言成功。", "tc": "大師食咗兩啖，話你好運唔使靠玄學。門口果然多咗幾枱客，佢決定將呢樣叫做預言成功。", "en": "After two bites, he declares your fortune independent of the supernatural. More tables arrive; he counts this as a successful prediction." },
+          "effects": { "cashDelta": 18000, "cashDeltaPctOfDailyRev": 60, "repDelta": 4, "chainDebuffDays": 0, "chainRevMult": 1.0, "storeBoostTodayMult": 1.3, "managerMutation": null, "dispatchFromNearby": false }
+        },
+        {
+          "id": "c3",
+          "label": { "sc": "把十二款蘸料包装成星座命盘", "tc": "將十二款蘸料包裝成星座命盤", "en": "Turn twelve dipping sauces into a zodiac reading" },
+          "reqPrStat": 35,
+          "reqMinStores": 0,
+          "outcome": { "sc": "客人按星座选蘸料，选了不符的还要再点一锅验证。大师赞叹你把命运做成自助餐，生意自然翻红。", "tc": "客人按星座揀蘸料，揀錯仲要再叫一鍋驗證。大師讚你將命運做成自助餐，生意自然紅到發紫。", "en": "Customers choose sauces by zodiac and order another pot when destiny tastes wrong. The master applauds your all-you-can-eat horoscope." },
+          "effects": { "cashDelta": 40000, "cashDeltaPctOfDailyRev": 220, "repDelta": 7, "chainDebuffDays": 0, "chainRevMult": 1.0, "storeBoostTodayMult": 2.25, "managerMutation": null, "dispatchFromNearby": false }
+        }
+      ]
+    },
+    {
+      "id": "evt_container_captain_gifts",
+      "bubbleType": "opportunity",
+      "bubbleIcon": "🚢",
+      "durationDays": 14,
+      "cooldownDays": 36,
+      "autoResolveChoiceId": "c2",
+      "managerAutoResolvePr": 0,
+      "trigger": { "minStores": 1, "region": "nt", "districtId": "d05_kwai_tsing", "shopType": null, "specialTag": null, "oneTimeOnly": false },
+      "title": { "sc": "货柜船船长豪买十箱手信", "tc": "貨櫃船船長豪買十箱手信", "en": "Container Captain Needs Ten Boxes and No Questions" },
+      "story": { "sc": "葵涌货柜码头一位船长冲进来，说船还有两小时开，要给全船人带手信。他指着货架说先来十箱，连清单都像装卸图。", "tc": "葵涌貨櫃碼頭一位船長衝入嚟，話隻船仲有兩個鐘開，要幫全船人帶手信。佢指住貨架話先嚟十箱，連清單都似裝卸圖。", "en": "A container-ship captain storms in from Kwai Chung with two hours to sail and gifts to buy for the whole crew. He orders ten boxes using what looks like a loading diagram." },
+      "choices": [
+        {
+          "id": "c1",
+          "label": { "sc": "按船员国籍搭配十箱，送他准点开船", "tc": "按船員籍貫配好十箱，送佢準時開船", "en": "Build ten custom crates and sail the order out" },
+          "reqPrStat": 0,
+          "reqMinStores": 0,
+          "outcome": { "sc": "店员像码头吊机一样精准装货，船长照单全收。十箱手信赶上船，你的营业额也顺便出了海。", "tc": "伙記似碼頭吊機咁精準裝貨，船長照單全收。十箱手信趕得上船，你嘅營業額都順便出咗海。", "en": "Staff load crates with crane-like precision and the captain takes the lot. The gifts make departure; your revenue also goes international." },
+          "effects": { "cashDelta": 100000, "cashDeltaPctOfDailyRev": 240, "repDelta": 7, "chainDebuffDays": 0, "chainRevMult": 1.0, "storeBoostTodayMult": 2.0, "managerMutation": null, "dispatchFromNearby": false }
+        },
+        {
+          "id": "c2",
+          "label": { "sc": "卖现成组合，十箱封胶送上码头", "tc": "賣現成組合，十箱封膠送上碼頭", "en": "Sell ten ready-made crates with dockside delivery" },
+          "reqPrStat": 0,
+          "reqMinStores": 0,
+          "outcome": { "sc": "现成组合封箱就走，船长连价都没还，只多要一卷胶带。生意做得干净，连海风吹来都像收款提示音。", "tc": "現成組合封箱即走，船長連價都冇講，只係攞多卷膠紙。生意做得乾淨，海風吹嚟都似收款提示音。", "en": "Ready-made crates are sealed and gone. He doesn't haggle, only requests extra tape. Even the sea breeze sounds like a payment notification." },
+          "effects": { "cashDelta": 50000, "cashDeltaPctOfDailyRev": 100, "repDelta": 4, "chainDebuffDays": 0, "chainRevMult": 1.0, "storeBoostTodayMult": 1.4, "managerMutation": null, "dispatchFromNearby": false }
+        },
+        {
+          "id": "c3",
+          "label": { "sc": "加推船员限定徽章，把十箱做成盲盒", "tc": "加推船員限定徽章，將十箱做成盲盒", "en": "Add crew-only pins and make every crate a mystery" },
+          "reqPrStat": 40,
+          "reqMinStores": 0,
+          "outcome": { "sc": "船长追加两箱，说船员就爱这种海上刺激。你赚到额外订单，码头工人也开始问有没有岸上限定款。", "tc": "船長追加兩箱，話船員就鍾意呢種海上刺激。你賺到額外訂單，碼頭工人亦開始問有冇岸上限定款。", "en": "He adds two crates because sailors deserve randomized disappointment too. Dockworkers immediately demand a shore-exclusive edition." },
+          "effects": { "cashDelta": 75000, "cashDeltaPctOfDailyRev": 210, "repDelta": 8, "chainDebuffDays": 0, "chainRevMult": 1.0, "storeBoostTodayMult": 1.85, "managerMutation": null, "dispatchFromNearby": false }
+        }
+      ]
+    },
+    {
+      "id": "evt_kai_tak_superstar_takeout",
+      "bubbleType": "opportunity",
+      "bubbleIcon": "🎤",
+      "durationDays": 14,
+      "cooldownDays": 40,
+      "autoResolveChoiceId": "c2",
+      "managerAutoResolvePr": 0,
+      "trigger": { "minStores": 1, "region": "kowloon", "districtId": "d11_kowloon_city", "shopType": null, "specialTag": "tourist_hub", "oneTimeOnly": false },
+      "title": { "sc": "启德巨星后台点名要你店外卖", "tc": "啟德巨星後台點名要你舖外賣", "en": "Kai Tak Superstar Requests Your Food by Name" },
+      "story": { "sc": "启德演唱会后台来电，巨星点名要你的招牌外卖，还要求不要香菜、不要洋葱、不要让经纪人发现。场馆保安已经在你门口排队。", "tc": "啟德演唱會後台來電，巨星點名要你嘅招牌外賣，仲要求唔要芫茜、唔要洋蔥、唔好俾經理人發現。場館保安已經喺你門口排隊。", "en": "Kai Tak backstage calls: the headliner wants your signature dish, no cilantro, no onions, and absolutely no telling the manager. Venue security is already outside." },
+      "choices": [
+        {
+          "id": "c1",
+          "label": { "sc": "做全套保密外送，换后台签名合照", "tc": "做全套保密外送，換後台簽名合照", "en": "Run stealth catering for a signed backstage photo" },
+          "reqPrStat": 0,
+          "reqMinStores": 0,
+          "outcome": { "sc": "外卖准时送到，巨星在台上随口夸了一句你的店。粉丝立刻循线而来，保安则认真问你接不接下一场。", "tc": "外賣準時送到，巨星喺台上隨口讚一句你間舖。粉絲即刻循線殺到，保安仲認真問你接唔接下一場。", "en": "The delivery lands on time and the superstar praises your shop onstage. Fans triangulate your location instantly; security books you for the next show." },
+          "effects": { "cashDelta": 130000, "cashDeltaPctOfDailyRev": 220, "repDelta": 12, "chainDebuffDays": 0, "chainRevMult": 1.0, "storeBoostTodayMult": 2.3, "managerMutation": null, "dispatchFromNearby": false }
+        },
+        {
+          "id": "c2",
+          "label": { "sc": "照单做好外卖，不消费明星名气", "tc": "照單整好外賣，唔消費明星名氣", "en": "Make the order and keep the celebrity out of the marketing" },
+          "reqPrStat": 0,
+          "reqMinStores": 0,
+          "outcome": { "sc": "保安收货付款，动作专业得像押运。你没拿签名，但拿到大单和后台工作人员的一致好评。", "tc": "保安收貨俾錢，專業到似押運。你冇拎簽名，不過收到大單同後台工作人員一致好評。", "en": "Security collects and pays with armored-truck professionalism. No autograph, just a large order and unanimous backstage approval." },
+          "effects": { "cashDelta": 45000, "cashDeltaPctOfDailyRev": 90, "repDelta": 5, "chainDebuffDays": 0, "chainRevMult": 1.0, "storeBoostTodayMult": 1.3, "managerMutation": null, "dispatchFromNearby": false }
+        },
+        {
+          "id": "c3",
+          "label": { "sc": "附赠安可能量餐，请全场乐队一起下单", "tc": "附贈安可能量餐，請全隊樂隊一齊落單", "en": "Upsell encore meals to the entire band" },
+          "reqPrStat": 45,
+          "reqMinStores": 0,
+          "outcome": { "sc": "乐队成员纷纷加单，连灯光师都要一份。你送出小小惊喜，换回一张足以让打烊时间推迟的团体订单。", "tc": "樂隊成員爭住加單，連燈光師都要一份。你送出小小驚喜，換返一張大到令收舖時間推遲嘅團體訂單。", "en": "The band adds orders, then the lighting crew joins in. One small freebie buys a group order large enough to postpone closing." },
+          "effects": { "cashDelta": 80000, "cashDeltaPctOfDailyRev": 190, "repDelta": 9, "chainDebuffDays": 0, "chainRevMult": 1.0, "storeBoostTodayMult": 1.9, "managerMutation": null, "dispatchFromNearby": false }
+        }
+      ]
+    },
+    {
+      "id": "evt_superstar_stampede",
+      "bubbleType": "boom",
+      "bubbleIcon": "🌟",
+      "durationDays": 14,
+      "cooldownDays": 30,
+      "autoResolveChoiceId": "c2",
+      "managerAutoResolvePr": 0,
+      "trigger": { "minStores": 1, "region": "hk_island", "districtId": "d17_wan_chai", "shopType": "blind_box", "specialTag": "tourist_hub", "oneTimeOnly": false },
+      "title": { "sc": "顶流打卡，百米长龙封街", "tc": "頂流打卡，百米長龍封街", "en": "Celebrity Spotted, Sidewalk Deleted" },
+      "story": { "sc": "顶流戴着口罩进店，三秒后被认出。他随手拿起盲盒自拍，门外瞬间排到百米外，队尾粉丝已经开始叫外卖维持生命。", "tc": "頂流戴住口罩入舖，三秒就俾人認出。佢隨手攞個盲盒自拍，門外即刻排到百米外，隊尾粉絲已經叫外賣續命。", "en": "A megastar enters masked and gets recognized in three seconds. One blind-box selfie creates a hundred-meter queue; the back of the line is ordering survival rations." },
+      "choices": [
+        {
+          "id": "c1",
+          "label": { "sc": "从邻店急调人手库存，通宵接客", "tc": "由鄰店急調人手存貨，通宵接客", "en": "Raid nearby branches for staff and stock" },
+          "reqPrStat": 0,
+          "reqMinStores": 3,
+          "outcome": { "sc": "跨店支援十分钟到位，货架补满、收银全开。粉丝边哭边买，你今天吃到近三倍爆单收入。", "tc": "跨店支援十分鐘到齊，貨架補滿、收銀全開。粉絲邊喊邊買，你今日食到近三倍爆單收入。", "en": "Nearby branches deliver staff and stock in ten minutes. Every register opens; crying fans buy everything and today pays nearly triple." },
+          "effects": { "cashDelta": 50000, "cashDeltaPctOfDailyRev": 260, "repDelta": 8, "chainDebuffDays": 0, "chainRevMult": 1.0, "storeBoostTodayMult": 2.8, "managerMutation": null, "dispatchFromNearby": true }
+        },
+        {
+          "id": "c2",
+          "label": { "sc": "限量发售，稳稳卖到打烊", "tc": "限量發售，穩穩陣陣賣到收舖", "en": "Ration the stock and enjoy a profitable shift" },
+          "reqPrStat": 0,
+          "reqMinStores": 0,
+          "outcome": { "sc": "队伍缓慢前进，库存刚好撑到打烊。你少赚一点，但店员的手还在，门口也没发生粉丝踩踏。", "tc": "條隊慢慢向前，存貨啱啱好頂到收舖。你賺少啲，但伙記對手仲喺度，門口亦冇粉絲迫到出事。", "en": "Stock lasts until closing and the queue keeps moving. You earn less, but staff retain functioning arms and nobody becomes a headline." },
+          "effects": { "cashDelta": 12000, "cashDeltaPctOfDailyRev": 80, "repDelta": 4, "chainDebuffDays": 0, "chainRevMult": 1.0, "storeBoostTodayMult": 1.5, "managerMutation": null, "dispatchFromNearby": false }
+        },
+        {
+          "id": "c3",
+          "label": { "sc": "加开粉丝预约专场，先收款后取货", "tc": "加開粉絲預約專場，先收錢後取貨", "en": "Sell timed fan slots and separate money from chaos" },
+          "reqPrStat": 45,
+          "reqMinStores": 2,
+          "outcome": { "sc": "预约号半小时售罄，粉丝按时段来取货。你提前收钱，店外长龙变成有纪律的追星军训。", "tc": "預約號半個鐘賣晒，粉絲按時段攞貨。你提早收錢，門外長龍變成有紀律嘅追星軍訓。", "en": "Time slots sell out in thirty minutes and fans collect by appointment. Cash arrives early; the mob becomes a suspiciously disciplined fan bootcamp." },
+          "effects": { "cashDelta": 30000, "cashDeltaPctOfDailyRev": 200, "repDelta": 6, "chainDebuffDays": 0, "chainRevMult": 1.0, "storeBoostTodayMult": 2.0, "managerMutation": null, "dispatchFromNearby": false }
+        }
+      ]
+    },
+    {
+      "id": "evt_border_tour_cashier",
+      "bubbleType": "boom",
+      "bubbleIcon": "🛃",
+      "durationDays": 14,
+      "cooldownDays": 30,
+      "autoResolveChoiceId": "c2",
+      "managerAutoResolvePr": 0,
+      "trigger": { "minStores": 1, "region": "nt", "districtId": "d10_north", "shopType": null, "specialTag": "border_port", "oneTimeOnly": false },
+      "title": { "sc": "罗湖落马洲旅行团塞爆收银台", "tc": "羅湖落馬洲旅行團塞爆收銀台", "en": "Lo Wu and Lok Ma Chau Send a Queue With Luggage" },
+      "story": { "sc": "三个旅行团同时过关，导游挥旗冲进店里。收银台被行李箱围成迷宫，后排客人已经开始用行李箱占位结账。", "tc": "三個旅行團同時過關，導遊揮住旗衝入舖。收銀台俾行李篋圍成迷宮，後排客人已經用篋排隊等埋單。", "en": "Three tour groups clear Lo Wu and Lok Ma Chau at once. Suitcases turn checkout into a maze; the back of the queue is now wheeled and impatient." },
+      "choices": [
+        {
+          "id": "c1",
+          "label": { "sc": "跨店调货开箱，口岸全线支援", "tc": "跨店調貨開箱，口岸全線支援", "en": "Call every nearby branch into border duty" },
+          "reqPrStat": 0,
+          "reqMinStores": 3,
+          "outcome": { "sc": "邻店库存和收银能手及时杀到，三条队伍一起缩短。游客买到最后一分钟，导游终于不用挥旗催命。", "tc": "鄰店存貨同收銀高手及時殺到，三條隊一齊縮短。遊客買到最後一分鐘，導遊終於唔使揮旗催命。", "en": "Neighboring branches send stock and checkout veterans. All three queues shrink; tourists buy until departure and the guide finally lowers the flag." },
+          "effects": { "cashDelta": 70000, "cashDeltaPctOfDailyRev": 280, "repDelta": 7, "chainDebuffDays": 0, "chainRevMult": 1.0, "storeBoostTodayMult": 2.9, "managerMutation": null, "dispatchFromNearby": true }
+        },
+        {
+          "id": "c2",
+          "label": { "sc": "只卖快速套装，逐团分批结账", "tc": "淨賣快速套裝，逐團分批埋單", "en": "Sell express bundles and process one tour at a time" },
+          "reqPrStat": 0,
+          "reqMinStores": 0,
+          "outcome": { "sc": "每团只选三款套装，队伍终于开始移动。你没有吃下全部人潮，但每一团都留下了钱和好评。", "tc": "每團淨係揀三款套裝，條隊終於識郁。你冇食盡全部人潮，不過每團都留低錢同好評。", "en": "Each group chooses from three bundles and the queue starts moving. You miss some chaos, but every tour leaves cash and a good review." },
+          "effects": { "cashDelta": 20000, "cashDeltaPctOfDailyRev": 90, "repDelta": 5, "chainDebuffDays": 0, "chainRevMult": 1.0, "storeBoostTodayMult": 1.6, "managerMutation": null, "dispatchFromNearby": false }
+        },
+        {
+          "id": "c3",
+          "label": { "sc": "请邻店派人开临时收银点", "tc": "請鄰店派人開臨時收銀點", "en": "Borrow staff for a pop-up checkout lane" },
+          "reqPrStat": 0,
+          "reqMinStores": 2,
+          "outcome": { "sc": "临时收银点用两张折叠桌顶住人潮，游客付款速度翻倍。折叠桌没有正式成为员工，但值得一份奖金。", "tc": "臨時收銀點用兩張摺枱頂住人潮，遊客俾錢速度快一倍。摺枱冇正式成為員工，不過都值得一份獎金。", "en": "Two folding tables and borrowed staff create a new checkout lane. Payment speed doubles. The tables deserve a bonus despite their employment status." },
+          "effects": { "cashDelta": 40000, "cashDeltaPctOfDailyRev": 190, "repDelta": 6, "chainDebuffDays": 0, "chainRevMult": 1.0, "storeBoostTodayMult": 2.1, "managerMutation": null, "dispatchFromNearby": true }
+        }
+      ]
+    },
+    {
+      "id": "evt_encore_stampede",
+      "bubbleType": "boom",
+      "bubbleIcon": "🎶",
+      "durationDays": 14,
+      "cooldownDays": 28,
+      "autoResolveChoiceId": "c2",
+      "managerAutoResolvePr": 0,
+      "trigger": { "minStores": 1, "region": "kowloon", "districtId": "d11_kowloon_city", "shopType": null, "specialTag": "tourist_hub", "oneTimeOnly": false },
+      "title": { "sc": "红馆启德安可夜，三万人散场冲店", "tc": "紅館啟德安可夜，三萬人散場衝舖", "en": "Encore Ends, Thirty Thousand People Remember Hunger" },
+      "story": { "sc": "安可灯刚亮，三万人同时想起自己没吃晚饭。歌声从场馆一路飘到你的店，副歌已经变成鱼蛋加底、走冰。", "tc": "安可燈啱啱著，三萬人同時記起自己未食晚飯。歌聲由場館飄到嚟你間舖，副歌已經變成魚蛋加底、走冰。", "en": "The encore ends and thirty thousand fans simultaneously remember dinner. The chorus drifts toward your shop, now with lyrics about extra fishballs and no ice." },
+      "choices": [
+        {
+          "id": "c1",
+          "label": { "sc": "跨店借人借锅，开散场极速窗口", "tc": "跨店借人借鍋，開散場極速窗口", "en": "Borrow people and pots for an encore express lane" },
+          "reqPrStat": 0,
+          "reqMinStores": 3,
+          "outcome": { "sc": "邻店支援赶在第二波人潮前到位，出餐像打节拍。粉丝吃完继续合唱，你数钱数出了安可节奏。", "tc": "鄰店支援趕喺第二波人潮前到齊，出餐快到似打拍子。粉絲食完繼續合唱，你數錢數出安可節奏。", "en": "Reinforcements arrive before wave two and orders leave to a steady beat. Fans keep singing; your register performs its own encore." },
+          "effects": { "cashDelta": 65000, "cashDeltaPctOfDailyRev": 260, "repDelta": 8, "chainDebuffDays": 0, "chainRevMult": 1.0, "storeBoostTodayMult": 2.8, "managerMutation": null, "dispatchFromNearby": true }
+        },
+        {
+          "id": "c2",
+          "label": { "sc": "卖三款固定夜宵，先付款后取餐", "tc": "賣三款固定宵夜，先俾錢後取餐", "en": "Offer three late-night combos and prepaid pickup" },
+          "reqPrStat": 0,
+          "reqMinStores": 0,
+          "outcome": { "sc": "固定菜单让点单快了一倍，粉丝拿着号码牌安静等餐。店里依旧爆满，但至少没人要求收银台唱副歌。", "tc": "固定餐牌令落單快一倍，粉絲攞住號碼牌靜靜哋等食。舖頭照樣爆滿，不過至少冇人要求收銀台唱副歌。", "en": "A fixed menu halves ordering time and fans wait with number tags. Still packed, but nobody demands a chorus from the register." },
+          "effects": { "cashDelta": 18000, "cashDeltaPctOfDailyRev": 80, "repDelta": 4, "chainDebuffDays": 0, "chainRevMult": 1.0, "storeBoostTodayMult": 1.55, "managerMutation": null, "dispatchFromNearby": false }
+        },
+        {
+          "id": "c3",
+          "label": { "sc": "按歌词顺序出餐，做安可主题套餐", "tc": "按歌詞次序出餐，搞安可主題套餐", "en": "Serve an encore combo in lyrical sequence" },
+          "reqPrStat": 40,
+          "reqMinStores": 2,
+          "outcome": { "sc": "粉丝为了集齐歌词卡每款都买，取餐队伍变成大型合唱。店员不懂歌词，但非常懂加单。", "tc": "粉絲為儲齊歌詞卡款款都買，取餐隊變成大型合唱。伙記唔熟歌詞，不過非常熟悉加單。", "en": "Fans buy every item to complete the lyric cards, turning pickup into a choir. Staff don't know the song but understand upselling perfectly." },
+          "effects": { "cashDelta": 35000, "cashDeltaPctOfDailyRev": 180, "repDelta": 7, "chainDebuffDays": 0, "chainRevMult": 1.0, "storeBoostTodayMult": 2.0, "managerMutation": null, "dispatchFromNearby": false }
+        }
+      ]
+    },
+    {
+      "id": "evt_social_media_explosion",
+      "bubbleType": "boom",
+      "bubbleIcon": "📱",
+      "durationDays": 14,
+      "cooldownDays": 28,
+      "autoResolveChoiceId": "c2",
+      "managerAutoResolvePr": 0,
+      "trigger": { "minStores": 1, "region": "kowloon", "districtId": "d12_yau_tsim_mong", "shopType": null, "specialTag": null, "oneTimeOnly": false },
+      "title": { "sc": "爆款帖一夜十万赞，全港按图索店", "tc": "爆款 Post 一夜十萬讚，全港按圖搵舖", "en": "One Post, One Hundred Thousand New Regulars" },
+      "story": { "sc": "一条随手拍的视频一夜十万赞，网友把你的店评为不去会后悔三年。第二天门口全是拿着截图问是不是这家的游客。", "tc": "一條隨手拍嘅片一夜十萬讚，網民話你間舖唔去會後悔三年。第二朝門口全部係攞住截圖問係咪呢間嘅遊客。", "en": "A casual video gets one hundred thousand likes and declares your shop unmissable. By morning, everyone outside is holding a screenshot and asking if destiny is here." },
+      "choices": [
+        {
+          "id": "c1",
+          "label": { "sc": "跨店调货接住流量，复刻视频同款", "tc": "跨店調貨接住流量，還原影片同款", "en": "Summon stock and recreate the viral order at scale" },
+          "reqPrStat": 0,
+          "reqMinStores": 2,
+          "outcome": { "sc": "邻店库存刚好接住第二波流量，视频同款不断出餐。评论区从羡慕变成集体打卡，你的收银机也获得十万次出场。", "tc": "鄰店存貨啱啱好接住第二波流量，影片同款不停出餐。留言區由羨慕變成集體打卡，你部收銀機亦出場十萬次。", "en": "Nearby stock catches wave two and the viral combo keeps moving. Comments become check-ins; your register receives one hundred thousand cameo appearances." },
+          "effects": { "cashDelta": 45000, "cashDeltaPctOfDailyRev": 240, "repDelta": 8, "chainDebuffDays": 0, "chainRevMult": 1.0, "storeBoostTodayMult": 2.7, "managerMutation": null, "dispatchFromNearby": true }
+        },
+        {
+          "id": "c2",
+          "label": { "sc": "限量接待，给排队客人发号码牌", "tc": "限量接待，俾排隊客人派號碼牌", "en": "Cap the rush and issue civilized queue tickets" },
+          "reqPrStat": 0,
+          "reqMinStores": 0,
+          "outcome": { "sc": "号码牌发到中午就停，没拿到的人先看别人吃。你稳稳赚了一波，热度留给明天继续发酵。", "tc": "號碼牌派到中午就停，攞唔到嘅人唯有睇人哋食。你穩賺一浸，熱度留返聽日繼續發酵。", "en": "Tickets run out by noon and latecomers watch other people enjoy dinner. You bank a solid win and leave some virality for tomorrow." },
+          "effects": { "cashDelta": 10000, "cashDeltaPctOfDailyRev": 75, "repDelta": 4, "chainDebuffDays": 0, "chainRevMult": 1.0, "storeBoostTodayMult": 1.5, "managerMutation": null, "dispatchFromNearby": false }
+        },
+        {
+          "id": "c3",
+          "label": { "sc": "请邻店支援直播，边做边卖预约单", "tc": "請鄰店支援直播，邊做邊賣預約單", "en": "Borrow a crew and sell reservations on livestream" },
+          "reqPrStat": 40,
+          "reqMinStores": 2,
+          "outcome": { "sc": "直播镜头对准出餐，观众边看边抢预约。你不仅接住今天的人潮，还把明天的位置也卖得七七八八。", "tc": "直播鏡頭對住出餐，觀眾邊睇邊搶預約。你唔止接住今日人潮，連聽日嘅位都賣得七七八八。", "en": "The livestream turns cooking into commerce as viewers grab reservations. Today's rush is handled and tomorrow is already mostly sold." },
+          "effects": { "cashDelta": 30000, "cashDeltaPctOfDailyRev": 170, "repDelta": 6, "chainDebuffDays": 0, "chainRevMult": 1.0, "storeBoostTodayMult": 1.95, "managerMutation": null, "dispatchFromNearby": true }
+        }
+      ]
+    },
+    {
+      "id": "evt_typhoon_revenge_feast",
+      "bubbleType": "boom",
+      "bubbleIcon": "🌀",
+      "durationDays": 14,
+      "cooldownDays": 34,
+      "autoResolveChoiceId": "c2",
+      "managerAutoResolvePr": 0,
+      "trigger": { "minStores": 1, "region": "kowloon", "districtId": "d03_kwun_tong", "shopType": "night_hotpot", "specialTag": null, "oneTimeOnly": false },
+      "title": { "sc": "八号风球落波，全区报复性觅食", "tc": "八號風球落波，全區報復性搵食", "en": "Typhoon Downgraded, Appetites Upgraded" },
+      "story": { "sc": "八号风球刚改挂三号，观塘街坊像听到开饭铃一样集体出门。有人拖鞋还没换，已经站在你门口问火锅几位最快。", "tc": "八號風球啱啱改掛三號，觀塘街坊似聽到開飯鐘咁齊齊出街。有人拖鞋都未換，已經企喺你門口問火鍋幾多位最快。", "en": "Signal 8 drops to 3 and Kwun Tong hears a citywide dinner bell. One customer arrives still in slippers, asking how quickly hotpot can repair emotional damage." },
+      "choices": [
+        {
+          "id": "c1",
+          "label": { "sc": "邻店借锅借菜，开出防风庆功宴", "tc": "鄰店借鍋借餸，開防風慶功宴", "en": "Borrow pots and ingredients for a post-typhoon feast" },
+          "reqPrStat": 0,
+          "reqMinStores": 2,
+          "outcome": { "sc": "邻店食材赶在饭点送到，每张桌都滚起来。街坊把落波当节日，你把加汤声听成收款提示。", "tc": "鄰店食材趕喺飯點送到，張張枱都滾起嚟。街坊當落波係節日，你將加湯聽成收款提示。", "en": "Nearby ingredients arrive by dinner and every table starts bubbling. Locals celebrate the downgrade; you hear payment notifications in every soup refill." },
+          "effects": { "cashDelta": 40000, "cashDeltaPctOfDailyRev": 230, "repDelta": 7, "chainDebuffDays": 0, "chainRevMult": 1.0, "storeBoostTodayMult": 2.6, "managerMutation": null, "dispatchFromNearby": true }
+        },
+        {
+          "id": "c2",
+          "label": { "sc": "按现有食材出餐，不让街坊久等", "tc": "按現有食材出餐，唔好俾街坊等咁耐", "en": "Cook what you have and feed people fast" },
+          "reqPrStat": 0,
+          "reqMinStores": 0,
+          "outcome": { "sc": "菜单缩成最受欢迎的几款，出餐反而更快。大家吃完回家收衣服，你收获一场不夸张但很实在的旺市。", "tc": "餐牌縮成最受歡迎嗰幾款，出餐反而更快。大家食完返屋企收衫，你收穫一場唔誇張但好實在嘅旺市。", "en": "A shorter menu speeds everything up. Customers head home to rescue laundry; you enjoy a modest, extremely edible windfall." },
+          "effects": { "cashDelta": 10000, "cashDeltaPctOfDailyRev": 70, "repDelta": 4, "chainDebuffDays": 0, "chainRevMult": 1.0, "storeBoostTodayMult": 1.45, "managerMutation": null, "dispatchFromNearby": false }
+        },
+        {
+          "id": "c3",
+          "label": { "sc": "卖落波限定双人锅，今晚只接现客", "tc": "賣落波限定雙人鍋，今晚淨接現客", "en": "Launch a two-person Signal-Downgraded hotpot" },
+          "reqPrStat": 35,
+          "reqMinStores": 0,
+          "outcome": { "sc": "双人锅让情侣和邻居临时组队，座位利用率拉满。有人为了纪念八号风球，坚持再加一份午餐肉。", "tc": "雙人鍋令情侶同鄰居臨時組隊，座位用到盡。有人為咗紀念八號風球，堅持加多一份午餐肉。", "en": "Couples and improvised neighbor alliances fill every seat. One diner orders extra luncheon meat purely to commemorate the weather." },
+          "effects": { "cashDelta": 22000, "cashDeltaPctOfDailyRev": 160, "repDelta": 5, "chainDebuffDays": 0, "chainRevMult": 1.0, "storeBoostTodayMult": 1.9, "managerMutation": null, "dispatchFromNearby": false }
+        }
+      ]
+    }
+,
+    {
+      "id": "evt_harbour_fireworks",
+      "bubbleType": "boom",
+      "bubbleIcon": "🎆",
+      "durationDays": 14,
+      "cooldownDays": 32,
+      "autoResolveChoiceId": "c2",
+      "managerAutoResolvePr": 0,
+      "trigger": { "minStores": 1, "region": "kowloon", "districtId": "d12_yau_tsim_mong", "shopType": null, "specialTag": "tourist_hub", "oneTimeOnly": false },
+      "title": { "sc": "维港烟花前夜，海傍挤满占位客", "tc": "維港煙花前夜，海傍逼滿霸位客", "en": "Fireworks Tonight, Personal Space Cancelled" },
+      "story": { "sc": "维港烟花还有三小时，海傍最佳位置已经被折叠凳占领。游客一手拿相机一手找吃的，你的店恰好成为补给站。", "tc": "維港煙花仲有三個鐘，海傍靚位已經俾摺凳佔領。遊客一手拎相機一手搵嘢食，你間舖啱啱好成為補給站。", "en": "Three hours before the harbour fireworks, folding stools have claimed every good view. Tourists need supplies, and your shop is now part of the pyrotechnic infrastructure." },
+      "choices": [
+        {
+          "id": "c1",
+          "label": { "sc": "跨店调来快餐库存，开烟花补给窗", "tc": "跨店調嚟快餐存貨，開煙花補給窗", "en": "Dispatch supplies and open a fireworks express window" },
+          "reqPrStat": 0,
+          "reqMinStores": 3,
+          "outcome": { "sc": "邻店补给赶在人潮最密前到位，游客拿着套餐回到原位。第一朵烟花升起时，你的营业额也一起升空。", "tc": "鄰店補給趕喺人潮最密前到位，遊客拎住套餐返原位。第一朵煙花升起時，你嘅營業額都一齊升空。", "en": "Branch supplies arrive before peak density. Tourists return to their stools fed, and your revenue launches with the first firework." },
+          "effects": { "cashDelta": 55000, "cashDeltaPctOfDailyRev": 250, "repDelta": 7, "chainDebuffDays": 0, "chainRevMult": 1.0, "storeBoostTodayMult": 2.75, "managerMutation": null, "dispatchFromNearby": true }
+        },
+        {
+          "id": "c2",
+          "label": { "sc": "卖便携烟花套餐，顾客带走不占座", "tc": "賣便攜煙花套餐，客人帶走唔佔座", "en": "Sell portable combos and keep the shop moving" },
+          "reqPrStat": 0,
+          "reqMinStores": 0,
+          "outcome": { "sc": "便携套餐迅速清空一批，店里没有挤到走不动。你错过部分人潮，却赚得很从容。", "tc": "便攜套餐好快清咗一批，舖頭冇逼到行唔郁。你錯過部分人潮，不過賺得好從容。", "en": "Portable combos clear the queue without turning the shop into a human storage unit. You miss some demand and enjoy a civilized profit." },
+          "effects": { "cashDelta": 15000, "cashDeltaPctOfDailyRev": 80, "repDelta": 4, "chainDebuffDays": 0, "chainRevMult": 1.0, "storeBoostTodayMult": 1.5, "managerMutation": null, "dispatchFromNearby": false }
+        },
+        {
+          "id": "c3",
+          "label": { "sc": "租出窗边观景位，套餐一起预订", "tc": "租出窗邊觀景位，套餐一齊預訂", "en": "Bundle window views with prepaid fireworks dinners" },
+          "reqPrStat": 45,
+          "reqMinStores": 0,
+          "outcome": { "sc": "窗边位连同桌号迅速订满，游客为视角和热食一起买单。有人烟花没拍几张，套餐照片倒拍了两百张。", "tc": "窗邊位連同桌號好快訂滿，遊客為景觀同熱食一齊俾錢。有人煙花冇影幾張，套餐相倒影咗兩百張。", "en": "Window seats sell out with prepaid dinners. Guests pay for the view and stay for the food; several photograph the combo more than the fireworks." },
+          "effects": { "cashDelta": 30000, "cashDeltaPctOfDailyRev": 180, "repDelta": 6, "chainDebuffDays": 0, "chainRevMult": 1.0, "storeBoostTodayMult": 1.95, "managerMutation": null, "dispatchFromNearby": false }
+        }
+      ]
+    },
+    {
+      "id": "evt_expo_anime_book",
+      "bubbleType": "boom",
+      "bubbleIcon": "📚",
+      "durationDays": 14,
+      "cooldownDays": 30,
+      "autoResolveChoiceId": "c2",
+      "managerAutoResolvePr": 0,
+      "trigger": { "minStores": 1, "region": "hk_island", "districtId": "d17_wan_chai", "shopType": "blind_box", "specialTag": "central_cbd", "oneTimeOnly": false },
+      "title": { "sc": "动漫节书展同时散场，潮玩扫货潮", "tc": "動漫節書展同時散場，潮玩掃貨潮", "en": "Anime Expo Meets Book Fair, Wallets Lose the Plot" },
+      "story": { "sc": "动漫节和书展同时散场，coser、书迷和代购在门口相遇。有人刚买完画册，又决定给自己配一个能抱着看书的公仔。", "tc": "動漫節同書展同時散場，coser、書迷同代購喺門口撞晒。有人啱啱買完畫冊，又決定買個公仔陪自己睇書。", "en": "The anime expo and book fair empty at once. Cosplayers, readers and resellers collide outside; one buyer needs a plush companion for their new art book." },
+      "choices": [
+        {
+          "id": "c1",
+          "label": { "sc": "邻店调齐热门款，设展会快速通道", "tc": "鄰店調齊熱門款，設展會快速通道", "en": "Dispatch hot stock and open an expo fast lane" },
+          "reqPrStat": 0,
+          "reqMinStores": 2,
+          "outcome": { "sc": "热门款及时补满，coser用道具排队，书迷用书签当号码牌。店里人潮夸张，但每个人都能找到自己的坑。", "tc": "熱門款及時補滿，coser 用道具排隊，書迷用書籤當號碼牌。舖頭人潮誇張，不過人人都搵到自己個坑。", "en": "Hot items arrive in time. Cosplayers queue with props, readers use bookmarks as tickets, and everyone finds their chosen financial pit." },
+          "effects": { "cashDelta": 45000, "cashDeltaPctOfDailyRev": 230, "repDelta": 7, "chainDebuffDays": 0, "chainRevMult": 1.0, "storeBoostTodayMult": 2.55, "managerMutation": null, "dispatchFromNearby": true }
+        },
+        {
+          "id": "c2",
+          "label": { "sc": "限定每人两件，照顾真正来买的人", "tc": "每人限買兩件，照顧真正想買嘅人", "en": "Limit purchases and keep resellers mildly sad" },
+          "reqPrStat": 0,
+          "reqMinStores": 0,
+          "outcome": { "sc": "限购让货架撑到闭馆，真正喜欢的人都买到了。代购皱眉，普通客人则给了你一波实在好评。", "tc": "限購令貨架頂到閉館，真正鍾意嘅人都買到。代購皺眉，普通客人就送咗你一波實在好評。", "en": "Purchase limits keep stock alive until closing and real fans get their picks. Resellers frown; everyone else leaves excellent reviews." },
+          "effects": { "cashDelta": 12000, "cashDeltaPctOfDailyRev": 80, "repDelta": 6, "chainDebuffDays": 0, "chainRevMult": 1.0, "storeBoostTodayMult": 1.5, "managerMutation": null, "dispatchFromNearby": false }
+        },
+        {
+          "id": "c3",
+          "label": { "sc": "推书迷coser互换礼物活动", "tc": "搞書迷 coser 互換禮物活動", "en": "Host a book-nerd and cosplayer gift exchange" },
+          "reqPrStat": 40,
+          "reqMinStores": 0,
+          "outcome": { "sc": "书迷教coser挑画册，coser教书迷摆姿势，两边都顺手多买一份。你成功让两个爱好共同变贵。", "tc": "書迷教 coser 揀畫冊，coser 教書迷擺甫士，兩邊都順手買多份。你成功令兩個嗜好一齊變貴。", "en": "Readers help cosplayers choose art books; cosplayers teach readers to pose. Both groups buy extras, and two hobbies become mutually more expensive." },
+          "effects": { "cashDelta": 26000, "cashDeltaPctOfDailyRev": 170, "repDelta": 8, "chainDebuffDays": 0, "chainRevMult": 1.0, "storeBoostTodayMult": 1.9, "managerMutation": null, "dispatchFromNearby": false }
+        }
+      ]
+    },
+    {
+      "id": "evt_racecourse_jackpot_party",
+      "bubbleType": "boom",
+      "bubbleIcon": "🏇",
+      "durationDays": 14,
+      "cooldownDays": 34,
+      "autoResolveChoiceId": "c2",
+      "managerAutoResolvePr": 0,
+      "trigger": { "minStores": 1, "region": "hk_island", "districtId": "d17_wan_chai", "shopType": null, "specialTag": null, "oneTimeOnly": false },
+      "title": { "sc": "夜马头奖彩民包场请客", "tc": "夜馬頭獎彩民包場請客", "en": "Happy Valley Jackpot Winner Books the Entire Shop" },
+      "story": { "sc": "跑马地夜马刚结束，一位中奖彩民挥着票据来包场，请朋友吃到打烊。他的朋友名单还在不断增加，连马场保安都收到电话。", "tc": "跑馬地夜馬啱啱跑完，一位中獎彩民揮住彩票嚟包場，請朋友食到收舖。朋友名單仲不斷加長，連馬場保安都收到電話。", "en": "A Happy Valley jackpot winner waves a ticket and books your shop until closing. The guest list keeps growing; even racecourse security gets invited." },
+      "choices": [
+        {
+          "id": "c1",
+          "label": { "sc": "邻店调人加桌，接下不断扩大的庆功宴", "tc": "鄰店調人加枱，接住不斷擴大嘅慶功宴", "en": "Dispatch staff and tables for the expanding victory party" },
+          "reqPrStat": 0,
+          "reqMinStores": 2,
+          "outcome": { "sc": "邻店人手和备用桌椅及时到位，庆功宴加了三轮仍没乱。中奖者豪气结账，你则偷偷希望他的朋友继续交朋友。", "tc": "鄰店人手同後備枱櫈及時到位，慶功宴加咗三輪都冇亂。中獎者豪氣埋單，你就暗暗希望佢啲朋友繼續識朋友。", "en": "Extra staff and furniture arrive as the party expands three times. The winner pays grandly; you quietly hope his friends make more friends." },
+          "effects": { "cashDelta": 50000, "cashDeltaPctOfDailyRev": 220, "repDelta": 7, "chainDebuffDays": 0, "chainRevMult": 1.0, "storeBoostTodayMult": 2.5, "managerMutation": null, "dispatchFromNearby": true }
+        },
+        {
+          "id": "c2",
+          "label": { "sc": "先收包场订金，按现有人数出餐", "tc": "先收包場訂金，按現有人數出餐", "en": "Take a deposit and cap the guest list" },
+          "reqPrStat": 0,
+          "reqMinStores": 0,
+          "outcome": { "sc": "订金先到账，人数也终于封顶。大家吃得尽兴，你没有被突然出现的远房亲戚打乱阵脚。", "tc": "訂金先入賬，人數亦終於封頂。大家食得盡興，你冇俾突然出現嘅遠房親戚打亂陣腳。", "en": "The deposit clears and the guest list stops mutating. Everyone enjoys dinner, and no surprise cousins destabilize the kitchen." },
+          "effects": { "cashDelta": 18000, "cashDeltaPctOfDailyRev": 85, "repDelta": 4, "chainDebuffDays": 0, "chainRevMult": 1.0, "storeBoostTodayMult": 1.55, "managerMutation": null, "dispatchFromNearby": false }
+        },
+        {
+          "id": "c3",
+          "label": { "sc": "推头奖幸运菜单，开放散客拼桌", "tc": "推頭獎幸運餐牌，開放散客搭枱", "en": "Add a jackpot menu and sell lucky shared tables" },
+          "reqPrStat": 35,
+          "reqMinStores": 0,
+          "outcome": { "sc": "散客付钱沾喜气，中奖者也乐得当全场主角。今晚人人自称赢家，只有你手里的小票证明谁真的赢了。", "tc": "散客俾錢沾旺氣，中獎者亦樂得做全場主角。今晚人人都自稱贏家，只有你手上嘅單據證明邊個真係贏。", "en": "Walk-ins pay to absorb the luck while the winner enjoys being royalty. Everyone claims victory; your receipts identify the actual winner." },
+          "effects": { "cashDelta": 28000, "cashDeltaPctOfDailyRev": 160, "repDelta": 6, "chainDebuffDays": 0, "chainRevMult": 1.0, "storeBoostTodayMult": 1.85, "managerMutation": null, "dispatchFromNearby": false }
+        }
+      ]
+    },
+    {
+      "id": "evt_graduation_banquet",
+      "bubbleType": "boom",
+      "bubbleIcon": "🎓",
+      "durationDays": 14,
+      "cooldownDays": 36,
+      "autoResolveChoiceId": "c2",
+      "managerAutoResolvePr": 0,
+      "trigger": { "minStores": 1, "region": "nt", "districtId": "d14_sai_kung", "shopType": "night_hotpot", "specialTag": "hkust", "oneTimeOnly": false },
+      "title": { "sc": "毕业季谢师宴，全校师生团购", "tc": "畢業季謝師宴，全校師生團購", "en": "Graduation Banquet: Thesis Defended, Hotpot Incoming" },
+      "story": { "sc": "毕业季一到，科大师生把谢师宴名单发来，页数比某些毕业论文还长。教授要求准时开席，学生要求每张桌都有拍照好看的锅。", "tc": "畢業季一到，科大師生將謝師宴名單發過嚟，頁數長過某啲畢業論文。教授要求準時開席，學生就要張張枱都有個上鏡嘅鍋。", "en": "HKUST sends a graduation banquet list longer than several theses. Professors demand punctuality; students demand a photogenic pot at every table." },
+      "choices": [
+        {
+          "id": "c1",
+          "label": { "sc": "跨店借锅借人，准时开全部宴席", "tc": "跨店借鍋借人，準時開晒全部宴席", "en": "Dispatch pots and staff for a synchronized banquet" },
+          "reqPrStat": 0,
+          "reqMinStores": 3,
+          "outcome": { "sc": "全部餐桌同时开滚，教授没机会看表，学生拍到满意合照。团购款一笔到账，店里像毕业典礼但味道更好。", "tc": "全部枱同時開滾，教授冇機會睇錶，學生影到滿意合照。團購款一筆到賬，舖頭似畢業典禮但味道好好多。", "en": "Every table starts bubbling on schedule. Professors stop checking watches, students get their photos, and graduation becomes significantly tastier." },
+          "effects": { "cashDelta": 60000, "cashDeltaPctOfDailyRev": 250, "repDelta": 9, "chainDebuffDays": 0, "chainRevMult": 1.0, "storeBoostTodayMult": 2.7, "managerMutation": null, "dispatchFromNearby": true }
+        },
+        {
+          "id": "c2",
+          "label": { "sc": "分两批开席，按团购套餐稳走出餐", "tc": "分兩批開席，按團購套餐穩陣出餐", "en": "Split the banquet into two manageable seatings" },
+          "reqPrStat": 0,
+          "reqMinStores": 0,
+          "outcome": { "sc": "两批师生错开到场，厨房没有崩溃。教授夸你安排有序，学生则把第二批称作加时毕业礼。", "tc": "兩批師生錯開到場，廚房冇崩潰。教授讚你安排有序，學生就將第二批叫做加時畢業禮。", "en": "Two seatings keep the kitchen conscious. Professors praise the organization; students brand the second seating graduation with extra time." },
+          "effects": { "cashDelta": 18000, "cashDeltaPctOfDailyRev": 85, "repDelta": 5, "chainDebuffDays": 0, "chainRevMult": 1.0, "storeBoostTodayMult": 1.55, "managerMutation": null, "dispatchFromNearby": false }
+        },
+        {
+          "id": "c3",
+          "label": { "sc": "送毕业帽造型锅盖，加卖合照套餐", "tc": "送畢業帽造型鍋蓋，加賣合照套餐", "en": "Add mortarboard pot lids and monetize the photos" },
+          "reqPrStat": 35,
+          "reqMinStores": 0,
+          "outcome": { "sc": "学生排队把锅当同学合影，教授也忍不住戴了一次。套餐大卖，火锅店意外颁发出最多笑容的学位。", "tc": "學生排隊當個鍋係同學咁合照，教授都忍唔住戴一次。套餐大賣，火鍋舖意外頒發最多笑容嘅學位。", "en": "Students pose with the pot as a classmate and one professor tries the hat. The combo sells out; your hotpot shop awards degrees in smiling." },
+          "effects": { "cashDelta": 32000, "cashDeltaPctOfDailyRev": 180, "repDelta": 8, "chainDebuffDays": 0, "chainRevMult": 1.0, "storeBoostTodayMult": 2.0, "managerMutation": null, "dispatchFromNearby": false }
+        }
+      ]
+    },
+    {
+      "id": "evt_empty_cup_scam",
+      "bubbleType": "crisis",
+      "bubbleIcon": "📱",
+      "durationDays": 14,
+      "cooldownDays": 42,
+      "autoResolveChoiceId": "c1",
+      "managerAutoResolvePr": 58,
+      "trigger": { "minStores": 1, "region": "kowloon", "districtId": "d12_yau_tsim_mong", "shopType": "tea_cafe", "specialTag": null, "oneTimeOnly": false },
+      "title": { "sc": "直播空杯碰瓷，十万网友围观", "tc": "直播空杯碰瓷，十萬網民圍觀", "en": "One Empty Cup, Ten Thousand Lawyers" },
+      "story": { "sc": "一位大妈举着空杯开直播，哭说你的奶茶三颗珍珠都没有。镜头拉近，杯底明明贴着隔壁店标签，她还朝你比了个要钱手势。", "tc": "一位大媽揸住個空杯開 live，喊住話你杯奶茶三粒珍珠都冇。鏡頭一 zoom 近，杯底明明黐住隔籬舖貼紙，佢仲向你做出俾錢手勢。", "en": "An auntie goes live sobbing that your milk tea contained zero pearls. A close-up reveals the rival shop's label. She makes a 'pay me' gesture without missing a tear." },
+      "choices": [
+        {
+          "id": "c1",
+          "label": { "sc": "花钱息事宁人，再送她一箱珍珠", "tc": "使錢息事寧人，再送佢一箱珍珠", "en": "Pay for peace and include a box of pearls" },
+          "reqPrStat": 0,
+          "reqMinStores": 0,
+          "outcome": { "sc": "大妈立刻收工，转头去隔壁继续直播。你花了钱，直播间却夸你脾气好，至少没有全城连坐。", "tc": "大媽即刻收工，轉頭去隔籬舖繼續開 live。你使咗錢，直播間就讚你脾氣好，起碼冇累到全線分店。", "en": "Auntie ends the stream and starts another next door. It costs you, but viewers praise your patience and the rest of your chain stays out of it." },
+          "effects": { "cashDelta": -12000, "cashDeltaPctOfDailyRev": -45, "repDelta": 2, "chainDebuffDays": 0, "chainRevMult": 1.0, "storeBoostTodayMult": 1.0, "managerMutation": null, "dispatchFromNearby": false }
+        },
+        {
+          "id": "c2",
+          "label": { "sc": "让稳场店长当众调出完整监控", "tc": "叫穩場店長當眾播出完整 CCTV", "en": "Let your cool-headed manager roll the full CCTV" },
+          "reqPrStat": 60,
+          "reqMinStores": 0,
+          "outcome": { "sc": "监控拍到她自己换杯贴，还彩排三次哭腔。网友瞬间倒戈，你店成了反碰瓷打卡点，订单和口碑一起上涨。", "tc": "CCTV 影到佢自己換杯貼，仲彩排三次哭腔。網民即刻轉軚，你間舖變成反碰瓷打卡點，訂單同口碑一齊升。", "en": "CCTV catches her swapping labels and rehearsing three distinct sobs. The chat flips, your shop becomes an anti-scam hotspot, and sales jump." },
+          "effects": { "cashDelta": 50000, "cashDeltaPctOfDailyRev": 180, "repDelta": 10, "chainDebuffDays": 0, "chainRevMult": 1.0, "storeBoostTodayMult": 1.8, "managerMutation": null, "dispatchFromNearby": false }
+        },
+        {
+          "id": "c3",
+          "label": { "sc": "抢过手机跟她直播对骂", "tc": "搶過手機同佢開 live 對鬧", "en": "Grab the phone and fight her on livestream" },
+          "reqPrStat": 0,
+          "reqMinStores": 0,
+          "outcome": { "sc": "你赢了吵架，输了剪辑。十秒失控视频登上热搜，所有分店被连累，连续三天收入只剩七成半。", "tc": "你鬧贏咗，但輸咗剪接。十秒失控片登上熱搜，所有分店一齊遭殃，連續三日收入淨返七成半。", "en": "You win the argument and lose the edit. A ten-second meltdown trends citywide; every branch earns only 75% for three days." },
+          "effects": { "cashDelta": -5000, "cashDeltaPctOfDailyRev": -40, "repDelta": -12, "chainDebuffDays": 3, "chainRevMult": 0.75, "storeBoostTodayMult": 0.7, "managerMutation": null, "dispatchFromNearby": false }
+        }
+      ]
+    },
+    {
+      "id": "evt_wifi_uncle",
+      "bubbleType": "crisis",
+      "bubbleIcon": "📶",
+      "durationDays": 14,
+      "cooldownDays": 45,
+      "autoResolveChoiceId": "c1",
+      "managerAutoResolvePr": 55,
+      "trigger": { "minStores": 1, "region": "hk_island", "districtId": "d18_central_western", "shopType": "stock_lounge", "specialTag": "central_cbd", "oneTimeOnly": false },
+      "title": { "sc": "炒股大叔亏钱，抱走 Wi-Fi 路由器", "tc": "炒股大叔蝕錢，攬走 Wi-Fi Router", "en": "Local Man Loses Fortune to Ping" },
+      "story": { "sc": "大叔一拍桌子，坚称 Wi-Fi 慢了零点一秒害他错过暴富。他抱着路由器不放，要求赔一台新手机和十年免费咖啡。", "tc": "大叔一拍檯，咬定 Wi-Fi 慢咗 0.1 秒累佢錯過發達。佢攬實個 router 唔放，要你賠部新電話同十年免費咖啡。", "en": "An uncle slams the table: your Wi-Fi lagged by 0.1 seconds and cost him a fortune. He hugs the router hostage and demands a phone plus ten years of coffee." },
+      "choices": [
+        {
+          "id": "c1",
+          "label": { "sc": "赔他今天的亏损，赎回路由器", "tc": "賠返佢今日啲虧損，贖返個 Router", "en": "Refund his losses and ransom the router" },
+          "reqPrStat": 0,
+          "reqMinStores": 0,
+          "outcome": { "sc": "大叔拿钱立刻恢复笑容，还夸你有眼光。其他客人看在眼里，纷纷研究自己是不是也被 Wi-Fi 坑过。", "tc": "大叔攞錢即刻有返笑容，仲讚你有眼光。其他客人見到，齊齊研究自己係咪都俾 Wi-Fi 害過。", "en": "He takes the money and remembers your excellent service. Other customers begin investigating whether Wi-Fi also ruined their lives." },
+          "effects": { "cashDelta": -30000, "cashDeltaPctOfDailyRev": -65, "repDelta": -2, "chainDebuffDays": 0, "chainRevMult": 1.0, "storeBoostTodayMult": 1.0, "managerMutation": null, "dispatchFromNearby": false }
+        },
+        {
+          "id": "c2",
+          "label": { "sc": "店长现场测速，请全场做见证", "tc": "店長即場測速，請全場做見證", "en": "Have your manager run a public speed trial" },
+          "reqPrStat": 55,
+          "reqMinStores": 0,
+          "outcome": { "sc": "店长发现大叔根本没连上 Wi-Fi，用的是隔壁信号。全场笑到鼓掌，他羞愧买下咖啡套餐，路由器也成了临时英雄。", "tc": "店長發現大叔根本冇連你嘅 Wi-Fi，一直用緊隔籬訊號。全場笑到拍掌，佢尷尬到買咖啡套餐，router 仲變咗臨時英雄。", "en": "Your manager discovers he was using the neighbor's Wi-Fi all along. The lounge applauds; he buys a coffee combo out of shame and the router becomes a local hero." },
+          "effects": { "cashDelta": 40000, "cashDeltaPctOfDailyRev": 140, "repDelta": 9, "chainDebuffDays": 0, "chainRevMult": 1.0, "storeBoostTodayMult": 1.55, "managerMutation": null, "dispatchFromNearby": false }
+        },
+        {
+          "id": "c3",
+          "label": { "sc": "直接拔网线，谁也别想交易", "tc": "直接扯網線，大家都唔使交易", "en": "Unplug everything: nobody trades today" },
+          "reqPrStat": 0,
+          "reqMinStores": 0,
+          "outcome": { "sc": "整个大厅沉默了，有人把拔线视频发上网，标题叫老板亲自制造跌停。全连锁三天收入只剩七成八。", "tc": "成個大廳靜晒，有人將扯線片上網，標題叫老闆親自製造跌停。全線分店三日收入淨返七成八。", "en": "The lounge goes silent. The unplugging video trends as 'CEO Causes Market Crash'; every branch earns 78% for three days." },
+          "effects": { "cashDelta": -3000, "cashDeltaPctOfDailyRev": -35, "repDelta": -10, "chainDebuffDays": 3, "chainRevMult": 0.78, "storeBoostTodayMult": 0.75, "managerMutation": null, "dispatchFromNearby": false }
+        }
+      ]
+    },
+    {
+      "id": "evt_half_price_war",
+      "bubbleType": "crisis",
+      "bubbleIcon": "🥊",
+      "durationDays": 14,
+      "cooldownDays": 48,
+      "autoResolveChoiceId": "c1",
+      "managerAutoResolvePr": 65,
+      "trigger": { "minStores": 1, "region": "hk_island", "districtId": "d17_wan_chai", "shopType": "neon_retail", "specialTag": null, "oneTimeOnly": false },
+      "title": { "sc": "黑心财团全场五折，请假排队演员", "tc": "黑心財團全場五折，請假排隊演員", "en": "Billion-Dollar Neighbor, Dollar-Store Manners" },
+      "story": { "sc": "黑心财团在你隔壁连夜开店，同款全部五折，还雇人排队假装火爆。领队临时演员忘了换衣服，背后印着你对手的名字。", "tc": "黑心財團喺你隔籬連夜開舖，同款全部五折，仲請人排隊扮旺。帶頭嗰個臨記唔記得換衫，背後印住你對手個名。", "en": "A ruthless conglomerate opens next door at half price with a paid fake queue. Their queue leader forgot to remove your rival's logo from his shirt." },
+      "choices": [
+        {
+          "id": "c1",
+          "label": { "sc": "跟到四折，今天谁都别想赚钱", "tc": "跟到四折，今日大家都唔使賺", "en": "Go to 60% off: nobody eats today" },
+          "reqPrStat": 0,
+          "reqMinStores": 0,
+          "outcome": { "sc": "你烧掉一笔补贴，客人立刻回流。财团经理笑容消失，但你今天也只赚到热闹，货架比钱包更空。", "tc": "你燒咗一筆補貼，客人即刻回流。財團經理笑容消失，但你今日都係賺個旺場，貨架空過銀包。", "en": "You burn cash on discounts and win the crowd back. Their manager stops smiling; your shelves and wallet now share the same emptiness." },
+          "effects": { "cashDelta": -40000, "cashDeltaPctOfDailyRev": -80, "repDelta": 2, "chainDebuffDays": 0, "chainRevMult": 1.0, "storeBoostTodayMult": 1.5, "managerMutation": null, "dispatchFromNearby": false }
+        },
+        {
+          "id": "c2",
+          "label": { "sc": "店长带队拆穿假排队，反手做真活动", "tc": "店長帶隊拆穿假排隊，反手做真活動", "en": "Expose the paid queue and throw a real party" },
+          "reqPrStat": 65,
+          "reqMinStores": 0,
+          "outcome": { "sc": "临时演员当场倒戈，承认你的赠品更好拿。路人全涌来你这边，财团公关连夜删帖，你顺手收下人气和订单。", "tc": "臨記即場倒戈，仲話你嘅贈品好攞啲。路人全湧過嚟，財團公關連夜刪 post，你順手收下人氣同訂單。", "en": "The actors defect after learning your freebies are better. Real customers flood in while the conglomerate deletes posts at panic speed." },
+          "effects": { "cashDelta": 60000, "cashDeltaPctOfDailyRev": 180, "repDelta": 10, "chainDebuffDays": 0, "chainRevMult": 1.0, "storeBoostTodayMult": 1.9, "managerMutation": null, "dispatchFromNearby": false }
+        },
+        {
+          "id": "c3",
+          "label": { "sc": "贴海报嘲笑对面演员，拒绝降价", "tc": "貼海報笑對面啲演員，拒絕減價", "en": "Mock their community theater and hold prices" },
+          "reqPrStat": 0,
+          "reqMinStores": 0,
+          "outcome": { "sc": "海报很好笑，但便宜更好用。大半客人去了对面，争执还波及全连锁三天，店员只能折海报纸飞机。", "tc": "海報係好笑，不過平更實際。大半客人去咗對面，爭執仲累到全線三日，伙記唯有用海報摺紙飛機。", "en": "The poster is hilarious; half price is funnier. Customers leave and the spat drags the whole chain down for three days." },
+          "effects": { "cashDelta": -8000, "cashDeltaPctOfDailyRev": -50, "repDelta": -6, "chainDebuffDays": 3, "chainRevMult": 0.78, "storeBoostTodayMult": 0.55, "managerMutation": null, "dispatchFromNearby": false }
+        }
+      ]
+    },
+    {
+      "id": "evt_landlady_rent",
+      "bubbleType": "crisis",
+      "bubbleIcon": "🧧",
+      "durationDays": 14,
+      "cooldownDays": 50,
+      "autoResolveChoiceId": "c1",
+      "managerAutoResolvePr": 60,
+      "trigger": { "minStores": 1, "region": "hk_island", "districtId": "d17_wan_chai", "shopType": null, "specialTag": null, "oneTimeOnly": false },
+      "title": { "sc": "包租婆半夜端糖水谈加租", "tc": "包租婆半夜攞糖水傾加租", "en": "Your Landlady Brought Dessert and a New Number" },
+      "story": { "sc": "包租婆看到你店里排队，晚上十一点端着糖水出现。她先夸你年轻有为，再夸铺位风水好，最后把新租约推过来。", "tc": "包租婆見你間舖排長龍，夜晚十一點攞住糖水現身。佢先讚你後生有為，再讚間舖風水好，最後推份新租約過嚟。", "en": "Your landlady sees the queue and arrives at 11 PM with dessert. She praises your hustle, then the shop's feng shui, then slides over a new lease." },
+      "choices": [
+        {
+          "id": "c1",
+          "label": { "sc": "先交喝茶费，租约明天再谈", "tc": "先俾飲茶費，租約聽日再傾", "en": "Pay tea money and stall until morning" },
+          "reqPrStat": 0,
+          "reqMinStores": 0,
+          "outcome": { "sc": "包租婆笑着收钱，答应今晚不再加第二次。你保住营业，钱包瘦了一圈，她临走还带走两杯招牌饮品。", "tc": "包租婆笑住收錢，答應今晚唔會加第二次。你保住生意，銀包瘦咗一圈，佢臨走仲拎走兩杯招牌嘢飲。", "en": "She pockets the cash and promises no second increase before sunrise. Business continues, your wallet slims down, and she takes two drinks to go." },
+          "effects": { "cashDelta": -25000, "cashDeltaPctOfDailyRev": -55, "repDelta": -1, "chainDebuffDays": 0, "chainRevMult": 1.0, "storeBoostTodayMult": 1.0, "managerMutation": null, "dispatchFromNearby": false }
+        },
+        {
+          "id": "c2",
+          "label": { "sc": "稳场店长陪她聊街坊，把她聊到心软", "tc": "穩場店長陪佢傾街坊，傾到佢心軟", "en": "Have your smoothest manager negotiate over dessert" },
+          "reqPrStat": 60,
+          "reqMinStores": 0,
+          "outcome": { "sc": "三碗糖水后，包租婆不但没加租，还帮你赶走门口违停车。她决定投资你的招牌，先付一笔联营订金。", "tc": "三碗糖水落肚，包租婆唔止冇加租，仲幫你趕走門口違泊車。佢決定支持你塊招牌，先付一筆聯營訂金。", "en": "Three desserts later, she drops the increase and evicts cars blocking your entrance. She even pays a partnership deposit for your excellent sign." },
+          "effects": { "cashDelta": 45000, "cashDeltaPctOfDailyRev": 130, "repDelta": 8, "chainDebuffDays": 0, "chainRevMult": 1.0, "storeBoostTodayMult": 1.45, "managerMutation": null, "dispatchFromNearby": false }
+        },
+        {
+          "id": "c3",
+          "label": { "sc": "拍桌说不租了，看她怕不怕", "tc": "拍檯話唔租，睇佢怕唔怕", "en": "Threaten to leave. Surely she needs you." },
+          "reqPrStat": 0,
+          "reqMinStores": 0,
+          "outcome": { "sc": "她五分钟叫来三个看铺的人，还当场展示你的招牌。你只好认怂，争执吓跑客人，全连锁三天都受影响。", "tc": "佢五分鐘叫咗三個睇舖嘅人上嚟，仲即場展示你塊招牌。你要認怂，爭執嚇走客人，全線三日都受影響。", "en": "She summons three prospective tenants in five minutes and shows off your sign. You back down, but the scene hurts every branch for three days." },
+          "effects": { "cashDelta": -10000, "cashDeltaPctOfDailyRev": -50, "repDelta": -8, "chainDebuffDays": 3, "chainRevMult": 0.75, "storeBoostTodayMult": 0.7, "managerMutation": null, "dispatchFromNearby": false }
+        }
+      ]
+    },
+    {
+      "id": "evt_dark_cuisine_edit",
+      "bubbleType": "crisis",
+      "bubbleIcon": "🎥",
+      "durationDays": 14,
+      "cooldownDays": 44,
+      "autoResolveChoiceId": "c1",
+      "managerAutoResolvePr": 62,
+      "trigger": { "minStores": 1, "region": "kowloon", "districtId": "d11_kowloon_city", "shopType": "night_hotpot", "specialTag": null, "oneTimeOnly": false },
+      "title": { "sc": "网红恶意剪辑，把招牌剪成黑暗料理", "tc": "網紅惡意剪接，將招牌剪成黑暗料理", "en": "Influencer Edits Your Dinner Into a Crime Scene" },
+      "story": { "sc": "网红把客人皱眉、锅里蒸汽和垃圾桶剪在一起，标题写挑战全港最恐怖火锅。完整视频里，他明明吃了三碗还打包。", "tc": "網紅將客人皺眉、鍋裏蒸汽同垃圾桶剪埋一齊，標題寫挑戰全港最恐怖火鍋。完整片入面，佢明明食咗三碗仲打包。", "en": "An influencer edits a frown, steaming broth and a trash bin into 'Hong Kong's Most Horrifying Hotpot.' The full footage shows three helpings and a takeaway bag." },
+      "choices": [
+        {
+          "id": "c1",
+          "label": { "sc": "付钱请探店澄清，低头保住热度", "tc": "俾錢請探店澄清，認低威保住熱度", "en": "Pay another creator for damage control" },
+          "reqPrStat": 0,
+          "reqMinStores": 0,
+          "outcome": { "sc": "澄清视频花了钱才发出去，观众勉强接受。你保住生意，但原网红又发一条回应，准备把争议做成连续剧。", "tc": "澄清片使咗錢先出到街，觀眾勉強接受。你保住生意，但原網紅又出回應，準備將爭議拍成連續劇。", "en": "The rebuttal goes up after a painful invoice. Viewers mostly calm down; the original creator announces a response and a whole cinematic universe." },
+          "effects": { "cashDelta": -35000, "cashDeltaPctOfDailyRev": -70, "repDelta": -3, "chainDebuffDays": 0, "chainRevMult": 1.0, "storeBoostTodayMult": 0.95, "managerMutation": null, "dispatchFromNearby": false }
+        },
+        {
+          "id": "c2",
+          "label": { "sc": "店长放出完整原片，请他直播再吃三碗", "tc": "店長放出完整原片，請佢直播再食三碗", "en": "Release the full footage and invite a live rematch" },
+          "reqPrStat": 65,
+          "reqMinStores": 0,
+          "outcome": { "sc": "完整原片一公开，网友发现恐怖的是剪辑技术。网红被迫再来试吃，结果又加两碗，你的店凭真实口碑翻红。", "tc": "完整原片一公開，網民發現恐怖嘅係剪接技術。網紅被迫再嚟試食，結果加多兩碗，你間舖憑真口碑翻紅。", "en": "The full clip reveals the real horror was the editing. He returns for a live tasting, orders two extra bowls, and your honest food wins the internet." },
+          "effects": { "cashDelta": 70000, "cashDeltaPctOfDailyRev": 190, "repDelta": 12, "chainDebuffDays": 0, "chainRevMult": 1.0, "storeBoostTodayMult": 1.85, "managerMutation": null, "dispatchFromNearby": false }
+        },
+        {
+          "id": "c3",
+          "label": { "sc": "发长文逐句骂回去，拒绝提供原片", "tc": "出長文逐句鬧返，拒絕提供原片", "en": "Post a furious essay and withhold the evidence" },
+          "reqPrStat": 0,
+          "reqMinStores": 0,
+          "outcome": { "sc": "长文情绪很满，证据一点没有。网友认定你心虚，全连锁三天收入只剩七成五，店员看着评论默默加盐。", "tc": "長文情緒好滿，證據一啲都冇。網民認定你心虛，全線三日收入淨返七成五，伙記望住留言默默加鹽。", "en": "The essay contains passion and no evidence. The internet assumes guilt; every branch earns 75% for three days while staff season their tears." },
+          "effects": { "cashDelta": -6000, "cashDeltaPctOfDailyRev": -45, "repDelta": -12, "chainDebuffDays": 3, "chainRevMult": 0.75, "storeBoostTodayMult": 0.65, "managerMutation": null, "dispatchFromNearby": false }
+        }
+      ]
+    },
+    {
+      "id": "evt_staff_poaching",
+      "bubbleType": "crisis",
+      "bubbleIcon": "🕴️",
+      "durationDays": 14,
+      "cooldownDays": 46,
+      "autoResolveChoiceId": "c1",
+      "managerAutoResolvePr": 68,
+      "trigger": { "minStores": 1, "region": "kowloon", "districtId": "d03_kwun_tong", "shopType": "coffee_lab", "specialTag": null, "oneTimeOnly": false },
+      "title": { "sc": "对手高薪挖角，店员午休集体被约走", "tc": "對手高薪挖角，伙記午休集體俾人約走", "en": "Rival Discovers Your Staff and a Bigger Checkbook" },
+      "story": { "sc": "对手在对面咖啡店摆了张招聘桌，午休把你的店员一个个约过去。招牌咖啡师回来时手里多了 offer，拉花也拉出个辞职信形状。", "tc": "對手喺對面咖啡舖擺張招聘枱，午休將你啲伙記逐個約過去。招牌咖啡師返嚟時手上有份 offer，拉花仲拉出封辭職信。", "en": "A rival opens a recruitment desk across the street and books every staff member for lunch. Your best barista returns with an offer and a resignation-shaped latte." },
+      "choices": [
+        {
+          "id": "c1",
+          "label": { "sc": "临时加薪留人，今天先别崩盘", "tc": "臨時加薪留人，今日唔好先崩盤", "en": "Buy loyalty with an emergency raise" },
+          "reqPrStat": 0,
+          "reqMinStores": 0,
+          "outcome": { "sc": "现金一出，店员立刻表示这里才是家。你稳住排班，但钱包明显瘦了一圈，对手则在对面继续举高薪牌。", "tc": "現金一出，伙記即刻話呢度先係屋企。你穩住更表，但銀包明顯瘦咗，對手就喺對面繼續舉高薪牌。", "en": "Cash restores everyone's sense of home. The rota survives, your wallet gets thinner, and the rival keeps waving a bigger number outside." },
+          "effects": { "cashDelta": -45000, "cashDeltaPctOfDailyRev": -75, "repDelta": 0, "chainDebuffDays": 0, "chainRevMult": 1.0, "storeBoostTodayMult": 0.95, "managerMutation": null, "dispatchFromNearby": false }
+        },
+        {
+          "id": "c2",
+          "label": { "sc": "店长当众公布成长计划，反手接住对手熟客", "tc": "店長公佈成長計劃，反手接住對手熟客", "en": "Pitch a real future and recruit the rival's customers" },
+          "reqPrStat": 70,
+          "reqMinStores": 0,
+          "outcome": { "sc": "店长把培训、轮休和奖金讲得明白，店员决定留下。对面熟客也被吸引来试咖啡，你把挖角现场变成自家招聘会。", "tc": "店長將培訓、輪休同獎金講到清楚，伙記決定留低。對面熟客都過嚟試咖啡，你將挖角現場變成自家招聘會。", "en": "Your manager lays out training, sane shifts and bonuses. Staff stay, rival customers cross the road, and the poaching booth becomes your recruitment ad." },
+          "effects": { "cashDelta": 55000, "cashDeltaPctOfDailyRev": 150, "repDelta": 10, "chainDebuffDays": 0, "chainRevMult": 1.0, "storeBoostTodayMult": 1.65, "managerMutation": null, "dispatchFromNearby": false }
+        },
+        {
+          "id": "c3",
+          "label": { "sc": "当场骂店员没义气，逼他们立刻表态", "tc": "即場鬧伙記冇義氣，逼佢哋即刻表態", "en": "Question everyone's loyalty in front of customers" },
+          "reqPrStat": 0,
+          "reqMinStores": 0,
+          "outcome": { "sc": "两位店员当场摘围裙，剩下的人忙着安慰客人。对手发视频庆祝，全连锁三天都被这场闹剧拖累。", "tc": "兩位伙記即場除圍裙，剩低嘅人忙住安撫客人。對手出片慶祝，全線三日都俾呢場鬧劇拖累。", "en": "Two aprons hit the floor while remaining staff comfort customers. The rival posts a celebration and your whole chain suffers for three days." },
+          "effects": { "cashDelta": -12000, "cashDeltaPctOfDailyRev": -55, "repDelta": -10, "chainDebuffDays": 3, "chainRevMult": 0.78, "storeBoostTodayMult": 0.6, "managerMutation": null, "dispatchFromNearby": false }
+        }
+      ]
+    }
+  ],
+  "newsTicker": [
+    {
+      "sc": "深水埗鸭寮街档主修好三十年前收音机，开机第一句话是提醒他今天该交租。",
+      "tc": "深水埗鴨寮街檔主整返好三十年前收音機，一開聲第一句就係提佢今日要交租。",
+      "en": "An Apliu Street vendor repaired a thirty-year-old radio. Its first broadcast was a rent reminder."
+    },
+    {
+      "sc": "黄大仙求签摊推出事业极速签，签文只有四个字：先别辞职。",
+      "tc": "黃大仙求籤攤推出事業極速籤，籤文得四個字：咪住辭職。",
+      "en": "A Wong Tai Sin fortune stall launched express career readings. The full prophecy: keep your job."
+    },
+    {
+      "sc": "观塘打工仔九分钟吃完午饭，破纪录关键是公司电梯在七楼停了六次。",
+      "tc": "觀塘打工仔九分鐘食完晏，破紀錄關鍵係公司 lift 喺七樓停咗六次。",
+      "en": "A Kwun Tong worker finished lunch in nine minutes, thanks to an elevator committed to work-life balance."
+    },
+    {
+      "sc": "屯门轻铁乘客拖着六个行李箱上车，声称只是去口岸买点小东西。",
+      "tc": "屯門輕鐵乘客拖住六個行李篋上車，仲話只係去口岸買少少嘢。",
+      "en": "A Tuen Mun commuter boarded with six suitcases for what they described as a tiny border errand."
+    },
+    {
+      "sc": "葵青货柜码头宵夜档推出船长套餐，吃完即可把托盘称为个人货柜。",
+      "tc": "葵青貨櫃碼頭宵夜檔推出船長套餐，食完可以將個托盤叫做私人貨櫃。",
+      "en": "A Kwai Tsing dockside stall introduced the Captain's Combo, turning every tray into personal freight."
+    },
+    {
+      "sc": "荃湾天桥导航系统继续发挥稳定，成功把去对面的人送回原地。",
+      "tc": "荃灣天橋導航繼續穩定發揮，成功將想去對面嘅人送回原地。",
+      "en": "Tsuen Wan's footbridge network remains consistent, returning people to the exact place they tried to leave."
+    },
+    {
+      "sc": "沙田头马马主请全场吃饭，头马本人只获得一根胡萝卜和更多工作。",
+      "tc": "沙田頭馬馬主請全場食飯，頭馬本人只係得到一條紅蘿蔔同更多工作。",
+      "en": "A Sha Tin owner bought dinner for everyone. The winning horse received a carrot and additional responsibilities."
+    },
+    {
+      "sc": "大埔林村许愿树收到最多愿望是生意爆单，第二是宝牒不要再挂到别人头上。",
+      "tc": "大埔林村許願樹收到最多願望係生意爆單，第二係寶牒唔好再掟中其他人個頭。",
+      "en": "Tai Po's wishing tree reports top requests for booming sales and fewer airborne wishes hitting strangers."
+    },
+    {
+      "sc": "元朗老婆饼店推出单身套餐，店员保证老婆饼里依然没有老婆。",
+      "tc": "元朗老婆餅舖推出單身套餐，伙記保證老婆餅入面依然冇老婆。",
+      "en": "A Yuen Long bakery launched a singles combo and confirmed the wife cake remains legally wife-free."
+    },
+    {
+      "sc": "北区口岸拖箱客发明三步结账法：放下箱子、拿起箱子、再找钱包。",
+      "tc": "北區口岸拖篋客發明三步埋單法：放低個篋、拎返個篋、再搵銀包。",
+      "en": "North District border shoppers perfected checkout: drop suitcase, retrieve suitcase, then locate wallet."
+    },
+    {
+      "sc": "九龙城启德散场人龙太整齐，附近街坊误以为自己闯入了大型安可彩排。",
+      "tc": "九龍城啟德散場人龍太整齊，附近街坊以為自己誤闖大型安可綵排。",
+      "en": "Kowloon City mistook the Kai Tak departure queue for an encore rehearsal with unusually hungry dancers."
+    },
+    {
+      "sc": "油尖旺庙街大师只算出客人半小时后会口渴，因此荣获火锅最佳搭档。",
+      "tc": "油尖旺廟街大師只係算到客人半個鐘後會口渴，所以榮獲火鍋最佳拍檔。",
+      "en": "A Yau Tsim Mong psychic predicted thirst in thirty minutes and was immediately sponsored by hotpot."
+    },
+    {
+      "sc": "东区春秧街电车为让阿婆买菜慢驶三秒，全车人一致假装自己并不赶时间。",
+      "tc": "東區春秧街電車為等阿婆買餸慢咗三秒，全車人一致扮到自己唔趕時間。",
+      "en": "An Eastern District tram slowed three seconds for grocery shopping. Everyone pretended this was their plan."
+    },
+    {
+      "sc": "西贡海傍又现神秘光圈，咖啡店立刻推出飞碟拿铁，味道仍是拿铁。",
+      "tc": "西貢海傍又出現神秘光圈，咖啡館即刻推飛碟拿鐵，飲落仍然係拿鐵。",
+      "en": "Another glow appeared off Sai Kung. The resulting UFO latte tastes boldly identical to a latte."
+    },
+    {
+      "sc": "离岛长洲抢包山冠军改练抢最后一碟鱼蛋，街坊表示难度更高。",
+      "tc": "離島長洲搶包山冠軍改練搶最後一碟魚蛋，街坊話難度仲高過爬包山。",
+      "en": "The Cheung Chau bun champion now trains for the last plate of fishballs. Locals call it a harder climb."
+    },
+    {
+      "sc": "南区浅水湾豪宅住户投诉沙滩太晒，保安建议把太阳列入访客登记。",
+      "tc": "南區淺水灣豪宅住戶投訴沙灘太曬，保安建議將太陽列入訪客登記。",
+      "en": "A Repulse Bay resident complained about sunlight. Security has asked the sun to sign the visitor log."
+    },
+    {
+      "sc": "湾仔铜锣湾百米人龙登上热榜，队尾回应自己其实只是在等巴士。",
+      "tc": "灣仔銅鑼灣百米人龍登上熱榜，隊尾回應自己其實只係等緊巴士。",
+      "en": "A Causeway Bay queue went viral until the back half confirmed they were simply waiting for a bus."
+    },
+    {
+      "sc": "中西区中环大叔戴墨镜看股更准，三分钟后发现手机屏幕根本没开。",
+      "tc": "中西區中環大叔話戴黑超睇股更準，三分鐘後先發現電話個 mon 冇開。",
+      "en": "A Central uncle claimed sunglasses improved his picks, then noticed his phone had been off all along."
+    },
+    {
+      "sc": "深港通关南下潮挤爆口岸，游客带空箱来、满载走，大巴被压矮两厘米。",
+      "tc": "深港通關南下潮逼爆口岸，遊客拖空篋嚟、塞爆先走，旅遊巴俾貨壓矮兩厘米。",
+      "en": "The southbound border rush packed every coach. Tourists arrived with empty cases; buses left two inches shorter."
+    },
+    {
+      "sc": "八号风球期间商场客流暴增，专家确认人类最强本能是打风蹭冷气。",
+      "tc": "八號風球期間商場客流暴增，專家確認人類最強本能係打風蹭冷氣。",
+      "en": "Malls filled during Typhoon 8. Science confirms humanity's deepest instinct is storm-related free air-conditioning."
+    },
+    {
+      "sc": "炒股厅升级千兆网络，大叔仍坚持今日亏损由门口风水盆栽负责。",
+      "tc": "炒股廳升級千兆網絡，大叔仍然堅持今日蝕錢要由門口風水盆栽孭鑊。",
+      "en": "A stock lounge upgraded its internet. Local uncle maintains the feng shui plant caused his losses."
+    },
+    {
+      "sc": "科大期末周学生连续复习十八小时，点咖啡时把少糖说成申请延期。",
+      "tc": "科大期末週學生連讀十八個鐘，叫咖啡時將少甜講成申請延期。",
+      "en": "During HKUST finals, a student ordered coffee with one extension instead of less sugar."
+    },
+    {
+      "sc": "神秘李半城继续首富第一，传闻他连排行榜都买下了半条。",
+      "tc": "神秘李半城繼續做首富第一，有傳佢連排行榜都買咗半條。",
+      "en": "Half-City Lee remains richest, partly because he reportedly owns half the ranking itself."
+    },
+    {
+      "sc": "巨星戴三层口罩买盲盒仍被认出，粉丝称认得他拿手机的尾指。",
+      "tc": "巨星戴三層口罩買盲盒都俾人認出，粉絲話認得佢攞電話嘅尾指。",
+      "en": "A superstar wore three masks to buy a blind box. Fans recognized the pinky holding his phone."
+    },
+    {
+      "sc": "TVB 剧组拍豪门争产摔了三十个杯，道具师申请下一集改争软面包。",
+      "tc": "TVB 劇組拍豪門爭產掟咗三十個杯，道具師申請下一集改爭軟餐包。",
+      "en": "A TV inheritance scene destroyed thirty cups. The prop master has requested soft-bread litigation next episode."
+    },
+    {
+      "sc": "包租婆获颁年度最佳笑容，评审听见加租两个字后集体撤回奖杯。",
+      "tc": "包租婆獲頒年度最佳笑容，評審聽見加租兩個字後齊齊收返個獎盃。",
+      "en": "A landlady won Best Smile. Judges reclaimed the trophy after hearing the words rent increase."
+    },
+    {
+      "sc": "科大摇茶机器人一分钟出六十杯，随后要求拥有自己的员工储物柜。",
+      "tc": "科大搖茶機械人一分鐘出六十杯，跟住要求有自己嘅員工儲物櫃。",
+      "en": "The HKUST tea robot made sixty cups a minute, then demanded a locker and meaningful employment."
+    },
+    {
+      "sc": "2036 年旅客提醒市民别买烧鹅，烧鹅店怀疑未来人只是对手请来的托。",
+      "tc": "2036 年旅客提醒市民唔好買燒鵝，燒鵝舖懷疑未來人只係對手請嚟嘅托。",
+      "en": "A traveler from 2036 warned against roast goose. The goose shop suspects rival-funded time travel."
+    },
+    {
+      "sc": "北上周末本港街道意外安静，促销喇叭第一次听见自己的回声。",
+      "tc": "北上週末香港街道意外清靜，促銷喇叭第一次聽見自己把聲嘅回音。",
+      "en": "A northbound weekend left local streets so quiet that a sale speaker heard its own echo."
+    },
+    {
+      "sc": "维港烟花汇演最佳观赏位被折叠凳提前三小时占领，凳子主人去买夜宵。",
+      "tc": "維港煙花匯演靚位俾摺凳早三個鐘霸晒，凳主本人就去咗買宵夜。",
+      "en": "Folding stools claimed the best harbour views three hours early. Their owners were out buying noodles."
+    },
+    {
+      "sc": "某冰室推出老板特调，配方是昨天卖剩的柠檬和今天过期的梦想。",
+      "tc": "某冰室推出老闆特調，配方係昨日賣剩嘅檸檬同今日過期嘅夢想。",
+      "en": "A café unveiled the Owner's Special: yesterday's lemons and dreams that expired this morning."
+    },
+    {
+      "sc": "彩虹邨时尚封面拍了三小时，围观街坊最关心模特手里奶茶在哪里买。",
+      "tc": "彩虹邨時尚封面影咗三個鐘，圍觀街坊最關心模特兒杯奶茶喺邊度買。",
+      "en": "The Choi Hung fashion shoot lasted three hours. Locals only cared where the model bought her tea."
+    },
+    {
+      "sc": "兰桂坊神秘富豪寻找初恋奶茶味，最后发现忘不掉的是当年不用加租。",
+      "tc": "蘭桂坊神秘富豪尋找初戀奶茶味，最後發現最難忘係當年唔使加租。",
+      "en": "The Lan Kwai Fong billionaire sought his first love's tea and rediscovered something sweeter: old rent."
+    },
+    {
+      "sc": "货柜船长豪买十箱手信，码头吊机申请临时改做门店外送。",
+      "tc": "貨櫃船長豪買十箱手信，碼頭吊機申請臨時轉職做舖頭外送。",
+      "en": "A captain bought ten crates of gifts. The dock crane has applied for a delivery role."
+    },
+    {
+      "sc": "长洲抢包山冠军庆功宴再加三桌，理由是从高处下来后特别容易饿。",
+      "tc": "長洲搶包山冠軍慶功宴加多三枱，理由係由高處落返嚟特別容易肚餓。",
+      "en": "The bun champion added three banquet tables, citing the extreme hunger caused by descending from glory."
+    },
+    {
+      "sc": "科大毕业谢师宴菜单长达十八页，教授建议参考文献以后附在甜点后面。",
+      "tc": "科大畢業謝師宴餐牌長達十八頁，教授建議參考文獻以後附喺甜品後面。",
+      "en": "The HKUST graduation menu ran eighteen pages. A professor requested citations after dessert."
+    },
+    {
+      "sc": "财团五折店被揭发排队请演员，演员们表示下一幕想演真实顾客。",
+      "tc": "財團五折舖被揭請臨記排隊，臨記話下一幕最想演真正顧客。",
+      "en": "A conglomerate hired a fake half-price queue. The actors say their dream role is actual customer."
+    },
+    {
+      "sc": "直播空杯大妈碰瓷失败，网友最震惊的是她哭腔居然彩排过三次。",
+      "tc": "直播空杯大媽碰瓷失敗，網民最震驚係佢把哭腔竟然綵排過三次。",
+      "en": "The empty-cup livestream scam failed. Viewers were most offended by three rehearsals of the sob."
+    },
+    {
+      "sc": "跑马地夜马中奖者包场请客，中奖马匹拒绝回应自己是否也有份。",
+      "tc": "跑馬地夜馬中獎者包場請客，中獎馬匹拒絕回應自己係咪都有份。",
+      "en": "A Happy Valley winner booked a whole restaurant. The horse declined to confirm its share."
+    },
+    {
+      "sc": "本报提醒：排队超过一百米可自带板凳，超过两百米建议直接开分店。",
+      "tc": "本報提提你：排隊超過一百米可以自備櫈仔，超過兩百米不如直接開分店。",
+      "en": "Public service tip: bring a stool for a hundred-meter queue. At two hundred meters, open another branch."
+    }
+  ]
+}
