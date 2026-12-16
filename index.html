@@ -3,201 +3,557 @@
 <head>
   <meta charset="utf-8">
   <meta name="viewport" content="width=device-width, initial-scale=1">
-  <meta name="description" content="HKYHUGH 的数字作品收藏夹：《看懂一家公司》交互拆解合集、《模拟开店人生》文字小游戏、商业冷知识数据库与大白话科普短片。">
+  <meta name="description" content="HKYHUGH 数字作品收藏夹：《看懂一家公司》交互拆解工作台、《城市之王》香港 18 区商业模拟游戏、商业冷知识数据库与大白话短片。">
   <title>HKYHUGH — Cool Stuff 数字作品收藏夹</title>
   <link rel="stylesheet" href="./assets/css/main.css">
   <link rel="stylesheet" href="./assets/css/desk-widgets.css">
+  <link rel="stylesheet" href="./assets/css/theme-scroll.css">
 </head>
-<body class="portfolio-page">
-  <header class="site-header site-header--light">
-    <a class="brand" href="#top" aria-label="HKYHUGH Collection Home">
-      <span>HKYHUGH</span>
-      <small data-i18n="brandSubPortfolio">COOL STUFF · 个人数字作品收藏夹</small>
-    </a>
-    <nav class="portfolio-nav" aria-label="Primary navigation">
-      <a href="#collections" data-i18n="navCollections">作品收藏夹</a>
+<body class="portfolio-page gallery-scroll-page" data-theme="lobby">
+  <!-- Spine 2: Zero-Shift Fixed Top Bar (64px) -->
+  <header class="site-header gallery-topbar">
+    <div class="topbar-left">
+      <a class="brand" href="#top" aria-label="HKYHUGH Collection Home">
+        <span>HKYHUGH</span>
+        <small data-i18n="brandSubPortfolio">COOL STUFF · 个人数字作品收藏夹</small>
+      </a>
+      <div class="hall-pill-wrap">
+        <button type="button" id="hall-status-pill" class="hall-status-pill" aria-expanded="false" aria-controls="hall-quick-menu">
+          <span class="hall-pill-dot" aria-hidden="true"></span>
+          <b id="hall-pill-text" data-i18n="hallPill00">00 · 收藏夹大厅</b>
+          <svg class="hall-pill-chevron" viewBox="0 0 12 12" width="11" height="11" aria-hidden="true"><path d="M2.5 4.5L6 8l3.5-3.5" fill="none" stroke="currentColor" stroke-width="1.6" stroke-linecap="round"/></svg>
+        </button>
+        <nav id="hall-quick-menu" class="hall-quick-menu" aria-label="Exhibition halls" hidden>
+          <a href="#top" data-hall-jump="00"><span>00</span><b data-i18n="spine00">大厅</b></a>
+          <a href="#hall-research" data-hall-jump="01"><span>01</span><b data-i18n="spine01">公司拆解</b></a>
+          <a href="#hall-vault" data-hall-jump="02"><span>02</span><b data-i18n="spine02">数据库</b></a>
+          <a href="#hall-screening" data-hall-jump="03"><span>03</span><b data-i18n="spine03">短片室</b></a>
+          <a href="#hall-game" data-hall-jump="04"><span>04</span><b data-i18n="spine04">城市之王</b></a>
+          <a href="#profile" data-hall-jump="05"><span>05</span><b data-i18n="spine05">关于我</b></a>
+        </nav>
+      </div>
+    </div>
+
+    <nav class="portfolio-nav gallery-quick-links" aria-label="Primary navigation">
+      <a href="./tools/" data-i18n="navToolkit">口袋工具箱</a>
       <a href="#profile" data-i18n="navProfile">关于我</a>
     </nav>
+
     <div class="header-actions">
       <a class="header-ext-link" href="mailto:hkyhugh@gmail.com">Email ↗</a>
       <a class="header-ext-link" href="https://www.linkedin.com/in/hugh-hon" target="_blank" rel="noopener noreferrer">LinkedIn ↗</a>
       <div class="language-control" role="group" aria-label="Language">
-        <button type="button" data-set-language="zh" class="is-active">中文</button>
-        <button type="button" data-set-language="en">EN</button>
+        <button type="button" data-set-language="zh" class="is-active">简</button>
+        <button type="button" data-set-language="tc">繁</button>
+        <button type="button" data-set-language="en">ENG</button>
       </div>
     </div>
   </header>
 
-  <main id="top">
-    <section class="collection-hero">
-      <div class="collection-hero-inner">
-        <p class="collection-eyebrow" data-i18n="heroOverline">HKYHUGH'S DIGITAL SHELF · 公司拆解 · 模拟小游戏 · 数据 · 影片</p>
-        <h1 data-i18n-html="heroTitle">把好奇的商业逻辑与脑洞，<br>装进能点、能玩的数字收藏夹。</h1>
-        <p class="collection-lead" data-i18n="heroSummary">这里收集了我在读书与探索途中动手做出来的各类小作品——既有翻开年报拆解上市公司的交互工作台，也有正在孵化的文字开店模拟小游戏、数据仓库和知识讲解短片。挑一个感兴趣的系列点进去玩玩看吧。</p>
+  <!-- Spine 1: Left Continuous Architectural Spine (>= 1280px) -->
+  <aside id="exhibition-spine" class="exhibition-spine" aria-label="Exhibition progress">
+    <div class="spine-rail" aria-hidden="true">
+      <span id="spine-progress-bar" class="spine-progress-bar"></span>
+    </div>
+    <ol class="spine-nodes">
+      <li><a href="#top" data-spine-node="00" class="is-active"><span class="spine-code">00</span><em data-i18n="spine00">大厅</em></a></li>
+      <li><a href="#hall-research" data-spine-node="01"><span class="spine-code">01</span><em data-i18n="spine01">公司拆解</em></a></li>
+      <li><a href="#hall-vault" data-spine-node="02"><span class="spine-code">02</span><em data-i18n="spine02">数据库</em></a></li>
+      <li><a href="#hall-screening" data-spine-node="03"><span class="spine-code">03</span><em data-i18n="spine03">短片室</em></a></li>
+      <li><a href="#hall-game" data-spine-node="04"><span class="spine-code">04</span><em data-i18n="spine04">城市之王</em></a></li>
+      <li><a href="#profile" data-spine-node="05"><span class="spine-code">05</span><em data-i18n="spine05">关于我</em></a></li>
+    </ol>
+  </aside>
+
+  <main>
+    <!-- HALL 00: LOBBY — J.P. Morgan Asymmetric Live Stage + Global Macro Strip -->
+    <section id="top" class="hall-section hall-lobby" data-hall="00" data-hall-theme="lobby" data-hall-pill="hallPill00">
+      <div class="hall-container">
+        <div class="jpm-hero-stage">
+          <div class="jpm-hero-copy" data-gsap-reveal>
+            <p class="hall-eyebrow" data-i18n="heroOverline">HKYHUGH'S DIGITAL SHELF · 01 公司拆解 · 02 数据库 · 03 短片 · 04 游戏</p>
+            <h1 class="jpm-hero-title" data-i18n-html="heroTitle">把好奇的商业脑洞，<br>装进能点、能玩的收藏夹。</h1>
+            <p class="jpm-hero-lead" data-i18n="heroSummary">翻年报拆公司、做港式开店小游戏，记录读书途中的好玩探索。</p>
+
+            <!-- 2x2 Quick-Launch Matrix for All 4 Series -->
+            <nav class="hero-series-matrix" aria-label="All 4 series quick links">
+              <a class="hero-series-tile hero-series-tile--s1" href="./workbench/">
+                <span class="tile-kicker"><i class="tile-dot tile-dot--s1"></i><b data-i18n="quick01Tag">系列 01 · 已上线</b><em>↗</em></span>
+                <strong data-i18n="quick01Title">看懂一家公司</strong>
+                <small data-i18n="quick01Sub">真年报拆解与估值滑块</small>
+              </a>
+              <a class="hero-series-tile hero-series-tile--s2" href="#hall-vault">
+                <span class="tile-kicker"><i class="tile-dot tile-dot--s2"></i><b data-i18n="quick02Tag">系列 02 · 标本直连</b><em>↓</em></span>
+                <strong data-i18n="quick02Title">冷知识数据库</strong>
+                <small data-i18n="quick02Sub">反直觉财报排雷标本</small>
+              </a>
+              <a class="hero-series-tile hero-series-tile--s3" href="#hall-screening">
+                <span class="tile-kicker"><i class="tile-dot tile-dot--s3"></i><b data-i18n="quick03Tag">系列 03 · 分镜预览</b><em>↓</em></span>
+                <strong data-i18n="quick03Title">大白话讲账本</strong>
+                <small data-i18n="quick03Sub">3 分钟商业真相短片</small>
+              </a>
+              <a class="hero-series-tile hero-series-tile--s4" href="./game/">
+                <span class="tile-kicker"><i class="tile-dot tile-dot--s4"></i><b data-i18n="quick04Tag">系列 04 · 可玩版</b><em>↗</em></span>
+                <strong data-i18n="quick04Title">城市之王游戏</strong>
+                <small data-i18n="quick04Sub">闯荡香港 18 区当首富</small>
+              </a>
+            </nav>
+
+            <!-- Paired Toolkit & Reserved Cool 02 / 03 Quant Labs Bar -->
+            <div class="hero-labs-bar">
+              <a class="hero-lab-pill" href="./tools/" data-i18n="heroSecondaryCta">口袋算账工具箱 ↗</a>
+              <a id="cool-labs-entry" class="hero-lab-pill hero-lab-pill--reserved" href="#cool-labs" data-open-modal="labs" data-i18n="coolLabsBtn">Cool 02 / 03 量化实验室 · 路线图 →</a>
+            </div>
+          </div>
+
+          <!-- Asymmetric Interactive Geometric Valuation Stage -->
+          <div class="jpm-spotlight-card" id="hero-spotlight-card" data-gsap-reveal>
+            <div class="spotlight-topline">
+              <span class="spotlight-kicker" data-i18n="spotlightTag">LIVE SANDBOX · 实时估值焦点</span>
+              <span id="spotlight-gap-badge" class="spotlight-gap-badge">HKEX · IFRS</span>
+            </div>
+            <div id="spotlight-stage-body" class="spotlight-stage-body">
+              <div class="spotlight-head">
+                <div>
+                  <span id="spotlight-ticker" class="spotlight-ticker">9992.HK · HKEX</span>
+                  <h2 id="spotlight-name" class="spotlight-name">泡泡玛特</h2>
+                </div>
+                <div id="spotlight-art" class="spotlight-art" aria-hidden="true"></div>
+              </div>
+              <p id="spotlight-hook" class="spotlight-hook">66.8% 高毛利密码 × 门店租金还原现金流</p>
+              <div class="spotlight-metrics">
+                <div>
+                  <span data-i18n="spotlightMktLabel">实时市价</span>
+                  <strong id="spotlight-mkt-price">HKD 134.50</strong>
+                </div>
+                <div>
+                  <span data-i18n="spotlightBaseLabel">基准估值</span>
+                  <strong id="spotlight-base-val">HKD —</strong>
+                </div>
+              </div>
+              <a id="spotlight-cta" class="spotlight-cta" href="./workbench/?ticker=9992.HK#valuation">
+                <span data-i18n="spotlightOpenBtn">带现价进沙盘推演</span>
+                <b aria-hidden="true">›</b>
+              </a>
+            </div>
+          </div>
+
+          <!-- J.P. Morgan Overlapping Floating Selector Bar -->
+          <div class="jpm-tab-dock" id="hero-spotlight-tabs" role="tablist" aria-label="Featured live company sandboxes">
+            <button type="button" role="tab" aria-selected="true" class="jpm-tab is-active" data-spotlight-idx="0">
+              <span class="jpm-tab-ticker">9992.HK</span>
+              <strong class="jpm-tab-name">泡泡玛特</strong>
+              <i class="jpm-tab-bar" aria-hidden="true"></i>
+            </button>
+            <button type="button" role="tab" aria-selected="false" class="jpm-tab" data-spotlight-idx="1">
+              <span class="jpm-tab-ticker">AAPL.US</span>
+              <strong class="jpm-tab-name">Apple 苹果</strong>
+              <i class="jpm-tab-bar" aria-hidden="true"></i>
+            </button>
+            <button type="button" role="tab" aria-selected="false" class="jpm-tab" data-spotlight-idx="2">
+              <span class="jpm-tab-ticker">0005.HK</span>
+              <strong class="jpm-tab-name">汇丰控股</strong>
+              <i class="jpm-tab-bar" aria-hidden="true"></i>
+            </button>
+            <button type="button" role="tab" aria-selected="false" class="jpm-tab" data-spotlight-idx="3">
+              <span class="jpm-tab-ticker">6862.HK</span>
+              <strong class="jpm-tab-name">海底捞</strong>
+              <i class="jpm-tab-bar" aria-hidden="true"></i>
+            </button>
+          </div>
+        </div>
+
+        <!-- Deduplicated Single-Row Global Macro Strip (powered by untouched market-pulse.js) -->
+        <aside id="market-pulse-rail" class="market-pulse-rail" aria-label="Global Macro Pricing Anchors"></aside>
       </div>
     </section>
 
-    <section id="collections" class="collection-shelf-section">
-      <div class="collection-shelf-inner">
-        <div class="collection-desk-grid">
-          <div class="collection-primary">
-        <div class="shelf-toolbar">
-          <div>
-            <h2 data-i18n="collectionHeading">系列收藏夹</h2>
-            <p data-i18n="collectionSubnote">每个系列都是一个独立主题抽屉，点开卡片按键就能进入或抢先试玩。</p>
-          </div>
-          <div class="shelf-toolbar-actions">
-            <div id="category-filters" class="category-filters" role="group" aria-label="Filter collections">
-              <button type="button" data-category="all" class="is-active" data-i18n="filterAll">全部系列 (04)</button>
-              <button type="button" data-category="research" data-i18n="filterResearch">看懂一家公司</button>
-              <button type="button" data-category="game" data-i18n="filterGame">文字模拟小游戏</button>
-              <button type="button" data-category="data" data-i18n="filterData">数据库</button>
-              <button type="button" data-category="video" data-i18n="filterVideo">知识讲解影片</button>
+    <!-- HALL 01: FT EDITORIAL — Inside a Company -->
+    <section id="hall-research" class="hall-section hall-editorial" data-hall="01" data-hall-theme="editorial" data-hall-pill="hallPill01">
+      <div class="hall-container">
+        <div class="ft-double-rule" aria-hidden="true"></div>
+        <header class="hall-header" data-gsap-reveal>
+          <div class="hall-header-main">
+            <div class="hall-meta-row">
+              <span class="hall-code" data-i18n="h1Code">01 / FT EDITORIAL · 上市公司拆解合集</span>
+              <span class="hall-badge hall-badge--live"><i class="live-dot"></i><b data-i18n="h1Status">4 家已上线 · 持续收录</b></span>
             </div>
-            <a class="toolkit-quick-link" href="./tools/" data-i18n="toolkitQuickLink">口袋算账工具箱 ↗</a>
+            <h2 class="hall-title" data-i18n="h1Title">看懂一家公司</h2>
+            <p class="hall-lead" data-i18n="h1Lead">翻开一手年报看底牌，拖动滑块自己重算合理身价。</p>
           </div>
+          <a class="hall-header-link" href="./workbench/" data-i18n="h1OpenAll">进入完整工作台 ↗</a>
+        </header>
+
+        <!-- Dynamic Live Flagship Grid (SSR fallback + hydrated from companies.json) -->
+        <div id="research-live-grid" class="editorial-card-grid">
+          <a class="editorial-card" href="./workbench/?ticker=9992.HK">
+            <div class="editorial-card-top">
+              <span class="mono-kicker">9992.HK · HKEX</span>
+              <span class="sector-pill" data-i18n="s1Co1Badge">已上线 ↗</span>
+            </div>
+            <h3 class="editorial-card-title"><span data-i18n="s1Co1Name">9992.HK 泡泡玛特</span> <i aria-hidden="true">›</i></h3>
+            <p class="editorial-card-desc" data-i18n="s1Co1Note">盲盒心理学 × 66.8% 毛利与门店租金排雷</p>
+            <div class="editorial-card-foot"><span data-i18n="h1CardCta">进入深度工作台</span><b aria-hidden="true">↗</b></div>
+          </a>
         </div>
 
-        <div class="bento-grid">
-          <!-- SERIES 01: Inside a Company -->
-          <article class="folder-card folder-card--featured" data-series-cat="research">
-            <div class="folder-card-top">
-              <span class="folder-tag" data-i18n="s1Tag">系列 01 · 上市公司拆解合集</span>
-              <span class="folder-status folder-status--live"><i class="live-dot"></i><b data-i18n="s1Status">已上线 · 持续收录公司</b></span>
-            </div>
-
-            <div class="folder-featured-layout">
-              <div class="folder-main-copy">
-                <h3 data-i18n="s1Title">看懂一家公司</h3>
-                <p data-i18n="s1Desc">不拽复杂的金融黑话，直接翻开年报看底牌。每研究一家好奇的公司，只搞懂三件事：它到底靠什么赚大钱？账上的利润是不是真金白银？管理层当年立下的 Flag 兑现了多少？所有估值假设都支持你自己拖动滑块重算。</p>
-                <div class="folder-cta-wrap">
-                  <a class="folder-btn folder-btn--primary" href="./workbench/" data-i18n="s1Btn">进入《看懂一家公司》 ↗</a>
-                </div>
-              </div>
-
-              <div class="folder-roster-box">
-                <span class="roster-label" data-i18n="s1InsideLabel">本系列收录公司（点击已上线公司可直接进入）：</span>
-                <div class="roster-list">
-                  <a class="roster-item roster-item--live" href="./workbench/?ticker=9992.HK">
-                    <div>
-                      <strong data-i18n="s1Co1Name">9992.HK 泡泡玛特</strong>
-                      <small data-i18n="s1Co1Note">盲盒心理学 × 66.8% 毛利与门店租金排雷</small>
-                    </div>
-                    <em data-i18n="s1Co1Badge">已上线 ↗</em>
-                  </a>
-                  <a class="roster-item roster-item--live" href="./workbench/?ticker=AAPL.US">
-                    <div>
-                      <strong data-i18n="s1Co2Name">AAPL.US Apple 苹果</strong>
-                      <small data-i18n="s1Co2Note">22 亿设备生态 × 负现金周期与巨额回购拆解</small>
-                    </div>
-                    <em data-i18n="s1Co2Badge">已上线 ↗</em>
-                  </a>
-                  <a class="roster-item roster-item--live" href="./workbench/?ticker=0005.HK">
-                    <div>
-                      <strong data-i18n="s1Co4Name">0005.HK 汇丰控股</strong>
-                      <small data-i18n="s1Co4Note">银行超额收益估值 × 香港 CRE 不良与 CET1 排雷</small>
-                    </div>
-                    <em data-i18n="s1Co4Badge">已上线 ↗</em>
-                  </a>
-                  <a class="roster-item roster-item--live" href="./workbench/?ticker=6862.HK">
-                    <div>
-                      <strong data-i18n="s1Co3Name">6862.HK 海底捞</strong>
-                      <small data-i18n="s1Co3Note">翻台率 3.9 次杠杆 × 租赁还原 FCF 与 86% 派息排雷</small>
-                    </div>
-                    <em data-i18n="s1Co3Badge">已上线 ↗</em>
-                  </a>
-                </div>
-                <p class="roster-more" data-i18n="s1More">+ 更多好奇的公司持续装入中…</p>
-              </div>
-            </div>
-          </article>
-
-          <!-- SERIES 02: Pure Fun Text Sim Mini-Game -->
-          <article class="folder-card" data-series-cat="game">
-            <div class="folder-card-top">
-              <span class="folder-tag" data-i18n="s2Tag">系列 02 · 文字模拟小游戏</span>
-              <span class="folder-status folder-status--live"><i class="live-dot"></i><b data-i18n="s2Status">Stage 1 可玩版 · 持续更新</b></span>
-            </div>
-            <h3 data-i18n="s2Title">城市之王 · King of the City</h3>
-            <p data-i18n="s2Desc">揣着 HK$25 万，从深水埗一间小冰室开始，在香港 10 大商圈 49 个铺位里开出你的连锁帝国！抽盲盒店长、去大学开讲座、应付空杯碰瓷大妈和西贡外星人，一路爬上全港首富榜。</p>
-            <div class="folder-chips">
-              <span data-i18n="s2Chip1">🗺️ 香港 49 铺交互大地图</span>
-              <span data-i18n="s2Chip2">🛸 GTA 式黑色幽默突发事件</span>
-              <span data-i18n="s2Chip3">🏆 冲上全港首富榜 No.1</span>
-            </div>
-            <div class="folder-cta-wrap">
-              <a class="folder-btn folder-btn--primary" href="./game/" data-i18n="s2Btn">开始游戏《城市之王》 ↗</a>
-            </div>
-          </article>
-
-          <!-- SERIES 03: Structured Data Vault -->
-          <article class="folder-card" data-series-cat="data">
-            <div class="folder-card-top">
-              <span class="folder-tag" data-i18n="s3Tag">系列 03 · 趣味数据夹</span>
-              <span class="folder-status" data-i18n="s3Status">持续整理中</span>
-            </div>
-            <h3 data-i18n="s3Title">商业与财报冷知识数据库</h3>
-            <p data-i18n="s3Desc">把平时看资料、读年报攒下来的好玩数据整理成干净好查的公开表格：各行各业真实的赚钱效率对比、常见财报“美颜套路”速查字典，以及用 Python / SQL 清洗干净的数据集。</p>
-            <div class="folder-chips">
-              <span data-i18n="s3Chip1">📊 各行业赚钱效率对比表</span>
-              <span data-i18n="s3Chip2">🚦 财报常见套路速查字典</span>
-              <span data-i18n="s3Chip3">🐍 Python / SQL 干净数据集</span>
-            </div>
-            <div class="folder-cta-wrap">
-              <button type="button" class="folder-btn folder-btn--secondary" data-open-modal="s3" data-i18n="s3Btn">点开数据库目录预览 →</button>
-            </div>
-          </article>
-
-          <!-- SERIES 04: Plain-Talk Business Videos -->
-          <article class="folder-card" data-series-cat="video">
-            <div class="folder-card-top">
-              <span class="folder-tag" data-i18n="s4Tag">系列 04 · 知识讲解影片</span>
-              <span class="folder-status" data-i18n="s4Status">脚本筹备中</span>
-            </div>
-            <h3 data-i18n="s4Title">大白话讲商业与账本</h3>
-            <p data-i18n="s4Desc">不念教科书、不掉书袋。用几分钟的轻松短片和直观画面，把“为什么几十块的盲盒这么暴利”“怎么三分钟看穿一家公司的纸面富贵”这些有意思的商业问题聊得明明白白。</p>
-            <div class="folder-chips">
-              <span data-i18n="s4Chip1">🎬 EP.01 盲盒让人上瘾的秘密</span>
-              <span data-i18n="s4Chip2">📉 怎么三分钟看穿纸面富贵</span>
-              <span data-i18n="s4Chip3">🧋 街边奶茶与火锅店怎么算账</span>
-            </div>
-            <div class="folder-cta-wrap">
-              <button type="button" class="folder-btn folder-btn--secondary" data-open-modal="s4" data-i18n="s4Btn">点开首期片单预览 →</button>
-            </div>
-          </article>
-        </div>
-          </div>
-          <aside id="market-pulse-rail" class="market-pulse-rail" aria-label="Market Pulse and Desk Tools"></aside>
+        <!-- Queued Pipeline Blueprint Strip -->
+        <div class="pipeline-strip" id="research-pipeline-wrap" data-gsap-reveal>
+          <span class="pipeline-strip-label" data-i18n="h1PipelineLabel">NEXT IN PIPELINE · 正在啃年报排队中</span>
+          <div id="research-pipeline-grid" class="pipeline-strip-grid"></div>
         </div>
       </div>
     </section>
 
-    <section id="profile" class="editorial-section profile-section">
-      <header class="section-label">
-        <span data-i18n="profileSectionCode">ABOUT ME</span>
-        <h2 data-i18n="profileTitle">关于我与这个收藏夹</h2>
-      </header>
-      <div class="section-body profile-grid">
-        <div class="profile-bio-col">
-          <p class="statement" data-i18n="profileStatement">你好，我是 Hugh，目前就读于香港科技大学商学院（HKUST Business School），在此之前就读于香港专业教育学院（IVE）。建这个网站的初衷很简单：想把平时脑子里冒出来觉得好玩的公司研究、文字模拟小游戏、数据整理和知识讲解短片一件件动手做出来，存进这个随时能打开和大家分享的收藏夹里。</p>
-          <div class="profile-contact-links">
-            <a class="profile-linkedin-link" href="https://www.linkedin.com/in/hugh-hon" target="_blank" rel="noopener noreferrer" data-i18n="profileLinkedinBtn">在 LinkedIn 找我交流 (hugh-hon) ↗</a>
-            <a class="profile-linkedin-link profile-email-link" href="mailto:hkyhugh@gmail.com" data-i18n="profileEmailBtn">发邮件联系 (hkyhugh@gmail.com) ↗</a>
+    <!-- HALL 02: CLEANROOM — Business & Filing Trivia Data Vault -->
+    <section id="hall-vault" class="hall-section hall-cleanroom" data-hall="02" data-hall-theme="cleanroom" data-hall-pill="hallPill02">
+      <div class="hall-container">
+        <header class="hall-header" data-gsap-reveal>
+          <div class="hall-header-main">
+            <div class="hall-meta-row">
+              <span class="hall-code" data-i18n="h2Code">02 / DATA CLEANROOM · 商业冷知识库</span>
+              <span class="hall-badge" data-i18n="h2Status">标本直连排雷台</span>
+            </div>
+            <h2 class="hall-title" data-i18n="h2Title">商业与财报冷知识数据库</h2>
+            <p class="hall-lead" data-i18n="h2Lead">把读年报攒下的反直觉数据，做成一眼看懂的排雷标本。</p>
+          </div>
+          <button type="button" class="hall-btn hall-btn--ghost" data-open-modal="s3" data-i18n="h2ModalBtn">点开数据库完整蓝图预览 →</button>
+        </header>
+
+        <div class="cleanroom-grid">
+          <a class="specimen-plaque" href="./workbench/?ticker=9992.HK#forensics" data-gsap-reveal>
+            <span class="mono-kicker" data-i18n="v1Meta">ARCHIVE // 02-A · 9992.HK 泡泡玛特</span>
+            <div class="specimen-hero-row">
+              <strong class="specimen-metric" data-i18n="v1Metric">66.8% 毛利率</strong>
+              <svg class="specimen-spark" viewBox="0 0 88 32" aria-hidden="true">
+                <rect x="6" y="16" width="16" height="14" rx="2" fill="currentColor" opacity="0.28"/>
+                <rect x="34" y="11" width="16" height="19" rx="2" fill="currentColor" opacity="0.52"/>
+                <rect x="62" y="3" width="16" height="27" rx="2" fill="var(--hall-accent)"/>
+              </svg>
+            </div>
+            <p class="specimen-sub" data-i18n="v1Sub">5 绿 1 黄 · 门店租金还原与单 IP 集中度</p>
+            <div class="specimen-foot">
+              <span class="traffic-pills" aria-hidden="true"><i class="dot-g"></i><i class="dot-g"></i><i class="dot-g"></i><i class="dot-g"></i><i class="dot-g"></i><i class="dot-y"></i></span>
+              <b><span data-i18n="vInspectCta">直达 CPA 排雷台</span> ›</b>
+            </div>
+          </a>
+
+          <a class="specimen-plaque" href="./workbench/?ticker=AAPL.US#forensics" data-gsap-reveal>
+            <span class="mono-kicker" data-i18n="v2Meta">ARCHIVE // 02-B · AAPL.US 苹果</span>
+            <div class="specimen-hero-row">
+              <strong class="specimen-metric" data-i18n="v2Metric">−86.2 天现金周期</strong>
+              <svg class="specimen-spark" viewBox="0 0 88 32" aria-hidden="true">
+                <line x1="6" y1="16" x2="82" y2="16" stroke="currentColor" stroke-opacity="0.25" stroke-dasharray="3 3"/>
+                <rect x="14" y="16" width="58" height="10" rx="5" fill="var(--hall-accent)"/>
+                <circle cx="14" cy="21" r="4" fill="var(--hall-accent)"/>
+              </svg>
+            </div>
+            <p class="specimen-sub" data-i18n="v2Sub">ROE 171.4% · 严剔非贸易应收与巨额回购</p>
+            <div class="specimen-foot">
+              <span class="traffic-pills" aria-hidden="true"><i class="dot-g"></i><i class="dot-g"></i><i class="dot-g"></i><i class="dot-g"></i><i class="dot-g"></i><i class="dot-y"></i></span>
+              <b><span data-i18n="vInspectCta">直达 CPA 排雷台</span> ›</b>
+            </div>
+          </a>
+
+          <a class="specimen-plaque" href="./workbench/?ticker=0005.HK#forensics" data-gsap-reveal>
+            <span class="mono-kicker" data-i18n="v3Meta">ARCHIVE // 02-C · 0005.HK 汇丰控股</span>
+            <div class="specimen-hero-row">
+              <strong class="specimen-metric" data-i18n="v3Metric">17.2% 核心 RoTE</strong>
+              <svg class="specimen-spark" viewBox="0 0 88 32" aria-hidden="true">
+                <rect x="12" y="11" width="22" height="19" rx="2" fill="currentColor" opacity="0.32"/>
+                <path d="M38 16h12m-4-4l4 4-4 4" fill="none" stroke="var(--hall-accent)" stroke-width="1.8" stroke-linecap="round"/>
+                <rect x="54" y="4" width="22" height="26" rx="2" fill="var(--hall-accent)"/>
+              </svg>
+            </div>
+            <p class="specimen-sub" data-i18n="v3Sub">3 绿 3 黄 · 重大项目还原与香港商业地产观察</p>
+            <div class="specimen-foot">
+              <span class="traffic-pills" aria-hidden="true"><i class="dot-g"></i><i class="dot-g"></i><i class="dot-g"></i><i class="dot-y"></i><i class="dot-y"></i><i class="dot-y"></i></span>
+              <b><span data-i18n="vInspectCta">直达 CPA 排雷台</span> ›</b>
+            </div>
+          </a>
+
+          <a class="specimen-plaque" href="./workbench/?ticker=6862.HK#forensics" data-gsap-reveal>
+            <span class="mono-kicker" data-i18n="v4Meta">ARCHIVE // 02-D · 6862.HK 海底捞</span>
+            <div class="specimen-hero-row">
+              <strong class="specimen-metric" data-i18n="v4Metric">3.9x 翻台生死线</strong>
+              <svg class="specimen-spark" viewBox="0 0 88 32" aria-hidden="true">
+                <path d="M12 27 A28 24 0 0 1 76 27" fill="none" stroke="currentColor" stroke-opacity="0.22" stroke-width="5" stroke-linecap="round"/>
+                <path d="M12 27 A28 24 0 0 1 68 12" fill="none" stroke="var(--hall-accent)" stroke-width="5" stroke-linecap="round"/>
+              </svg>
+            </div>
+            <p class="specimen-sub" data-i18n="v4Sub">86.0% 派息率 · 租赁还原现金流与分红黄灯</p>
+            <div class="specimen-foot">
+              <span class="traffic-pills" aria-hidden="true"><i class="dot-g"></i><i class="dot-g"></i><i class="dot-g"></i><i class="dot-g"></i><i class="dot-g"></i><i class="dot-y"></i></span>
+              <b><span data-i18n="vInspectCta">直达 CPA 排雷台</span> ›</b>
+            </div>
+          </a>
+        </div>
+      </div>
+    </section>
+
+    <!-- HALL 03: SCREENING ROOM — Plain-Talk Business & Ledgers -->
+    <section id="hall-screening" class="hall-section hall-screening" data-hall="03" data-hall-theme="screening" data-hall-pill="hallPill03">
+      <div class="hall-container">
+        <header class="hall-header" data-gsap-reveal>
+          <div class="hall-header-main">
+            <div class="hall-meta-row">
+              <span class="hall-code" data-i18n="h3Code">03 / SCREENING ROOM · 知识讲解短片</span>
+              <span class="hall-badge" data-i18n="h3Status">首季分镜筹备中</span>
+            </div>
+            <h2 class="hall-title" data-i18n="h3Title">大白话讲商业与账本</h2>
+            <p class="hall-lead" data-i18n="h3Lead">不念教科书，三分钟聊透日常生意背后的真账本。</p>
+          </div>
+          <button type="button" class="hall-btn hall-btn--ghost" data-open-modal="s4" data-i18n="h3ModalBtn">查看完整首期片单 →</button>
+        </header>
+
+        <div class="screening-grid">
+          <button type="button" class="cinema-card" data-open-modal="s4" data-episode="ep1" data-gsap-reveal>
+            <div class="cinema-screen">
+              <svg class="cinema-art" viewBox="0 0 320 180" aria-hidden="true">
+                <rect x="28" y="26" width="264" height="128" rx="6" fill="none" stroke="currentColor" stroke-opacity="0.16"/>
+                <path d="M48 134 C96 130, 130 112, 168 78 S232 42, 272 38" fill="none" stroke="var(--hall-accent)" stroke-width="3" stroke-linecap="round"/>
+                <circle cx="272" cy="38" r="6" fill="var(--hall-accent)"/>
+                <text x="48" y="58" fill="currentColor" opacity="0.72" font-size="13" font-family="monospace">1/144 SECRET ODDS · 66.8% GM</text>
+              </svg>
+              <span class="cinema-timecode" data-i18n="ep1Dur">EP.01 · 03:40</span>
+              <span class="cinema-play-badge" aria-hidden="true">▶</span>
+            </div>
+            <div class="cinema-body">
+              <h3 class="cinema-title"><span data-i18n="ep1Title">69 块塑料盲盒，凭什么赚出 66.8% 奢侈品毛利？</span></h3>
+              <p class="cinema-sub" data-i18n="ep1Sub">拆解随机奖励机制与海外溢价</p>
+              <span class="cinema-cta"><b data-i18n="epWatchOutline">看分镜提纲</b> ›</span>
+            </div>
+          </button>
+
+          <button type="button" class="cinema-card" data-open-modal="s4" data-episode="ep2" data-gsap-reveal>
+            <div class="cinema-screen">
+              <svg class="cinema-art" viewBox="0 0 320 180" aria-hidden="true">
+                <rect x="28" y="26" width="264" height="128" rx="6" fill="none" stroke="currentColor" stroke-opacity="0.16"/>
+                <path d="M48 118 Q120 70, 180 64 T272 44" fill="none" stroke="currentColor" stroke-opacity="0.5" stroke-width="2.5" stroke-dasharray="5 5"/>
+                <path d="M48 96 Q128 98, 184 122 T272 138" fill="none" stroke="var(--hall-accent)" stroke-width="3" stroke-linecap="round"/>
+                <text x="48" y="58" fill="currentColor" opacity="0.72" font-size="13" font-family="monospace">BOOK PROFIT ↑  vs  REAL CASH ↓</text>
+              </svg>
+              <span class="cinema-timecode" data-i18n="ep2Dur">EP.02 · 04:15</span>
+              <span class="cinema-play-badge" aria-hidden="true">▶</span>
+            </div>
+            <div class="cinema-body">
+              <h3 class="cinema-title"><span data-i18n="ep2Title">三分钟看穿“纸面富贵”：利润表与现金流的温差</span></h3>
+              <p class="cinema-sub" data-i18n="ep2Sub">为什么账上赚钱，现金却在悄悄流血</p>
+              <span class="cinema-cta"><b data-i18n="epWatchOutline">看分镜提纲</b> ›</span>
+            </div>
+          </button>
+
+          <button type="button" class="cinema-card" data-open-modal="s4" data-episode="ep3" data-gsap-reveal>
+            <div class="cinema-screen">
+              <svg class="cinema-art" viewBox="0 0 320 180" aria-hidden="true">
+                <rect x="28" y="26" width="264" height="128" rx="6" fill="none" stroke="currentColor" stroke-opacity="0.16"/>
+                <line x1="48" y1="98" x2="272" y2="98" stroke="var(--hall-accent)" stroke-width="2" stroke-dasharray="6 4"/>
+                <rect x="64" y="106" width="36" height="32" rx="3" fill="currentColor" opacity="0.28"/>
+                <rect x="142" y="76" width="36" height="62" rx="3" fill="var(--hall-accent)" opacity="0.7"/>
+                <rect x="220" y="54" width="36" height="84" rx="3" fill="var(--hall-accent)"/>
+                <text x="48" y="52" fill="currentColor" opacity="0.72" font-size="13" font-family="monospace">3.9x TABLE TURN SURVIVAL LINE</text>
+              </svg>
+              <span class="cinema-timecode" data-i18n="ep3Dur">EP.03 · 03:50</span>
+              <span class="cinema-play-badge" aria-hidden="true">▶</span>
+            </div>
+            <div class="cinema-body">
+              <h3 class="cinema-title"><span data-i18n="ep3Title">火锅店翻台 3.9 次生死线：街边门店怎么算回本？</span></h3>
+              <p class="cinema-sub" data-i18n="ep3Sub">每天开门前多少单，全是在给房东打工</p>
+              <span class="cinema-cta"><b data-i18n="epWatchOutline">看分镜提纲</b> ›</span>
+            </div>
+          </button>
+        </div>
+      </div>
+    </section>
+
+    <!-- HALL 04: CYBER ARCADE — King of the City (v2.0 Hong Kong 18 Districts) -->
+    <section id="hall-game" class="hall-section hall-cyber" data-hall="04" data-hall-theme="cyber" data-hall-pill="hallPill04">
+      <!-- Animated 60fps 8-Bit Hong Kong Neon Pixel Night Backdrop (active only in cyber theme) -->
+      <div class="cyber-pixel-backdrop" aria-hidden="true">
+        <div class="cyber-horizon-grid"></div>
+
+        <!-- Shimmering HK Pixel Neon Street Sign Frames in Outer Margins -->
+        <div class="pixel-neon-sign pixel-neon-sign--left">
+          <span class="neon-sign-cn">冰室</span>
+          <small class="neon-sign-sub">24H OPEN</small>
+        </div>
+        <div class="pixel-neon-sign pixel-neon-sign--right">
+          <span class="neon-sign-cn">當</span>
+          <small class="neon-sign-sub">HK PAWN</small>
+        </div>
+
+        <!-- Stepped 8-Bit Victoria Harbour Skyline + Twinkling Pixel Building Windows -->
+        <svg class="cyber-skyline-svg" viewBox="0 0 1440 420" preserveAspectRatio="xMidYMax slice">
+          <!-- Distant Pixel Stars / Arcade Pixels -->
+          <g class="px-stars">
+            <rect class="px-twinkle-a" x="88" y="38" width="4" height="4" fill="#00F0FF"/>
+            <rect class="px-twinkle-b" x="214" y="68" width="4" height="4" fill="#FF2A85"/>
+            <rect class="px-twinkle-c" x="356" y="28" width="5" height="5" fill="#FBBF24"/>
+            <rect class="px-twinkle-d" x="518" y="52" width="4" height="4" fill="#00F0FF"/>
+            <rect class="px-twinkle-a" x="742" y="34" width="4" height="4" fill="#FF2A85"/>
+            <rect class="px-twinkle-c" x="920" y="60" width="4" height="4" fill="#00F0FF"/>
+            <rect class="px-twinkle-b" x="1115" y="30" width="5" height="5" fill="#FBBF24"/>
+            <rect class="px-twinkle-d" x="1290" y="54" width="4" height="4" fill="#FF2A85"/>
+            <rect class="px-twinkle-a" x="1376" y="88" width="4" height="4" fill="#00F0FF"/>
+          </g>
+
+          <!-- Stepped Pixel Skyscraper Silhouettes -->
+          <g fill="#0E1425" stroke="rgba(0,240,255,0.16)" stroke-width="1">
+            <path d="M0,420 L0,210 L24,210 L24,174 L68,174 L68,140 L74,140 L74,174 L108,174 L108,246 L136,246 L136,126 L154,126 L154,92 L160,92 L160,126 L196,126 L196,268 L234,268 L234,192 L292,192 L292,294 L350,294 L350,224 L412,224 L412,312 L486,312 L486,252 L554,252 L554,324 L640,324 L640,260 L714,260 L714,320 L792,320 L792,238 L858,238 L858,306 L934,306 L934,198 L996,198 L996,282 L1052,282 L1052,152 L1076,152 L1076,104 L1082,104 L1082,152 L1124,152 L1124,256 L1172,256 L1172,176 L1244,176 L1244,244 L1288,244 L1288,134 L1318,134 L1318,96 L1324,96 L1324,134 L1364,134 L1364,216 L1440,216 L1440,420 Z"/>
+          </g>
+
+          <!-- Twinkling 8-Bit Neon Pixel Windows (4 staggered compositor opacity phases) -->
+          <g class="px-twinkle-a" fill="#00F0FF">
+            <rect x="38" y="192" width="6" height="6"/><rect x="54" y="192" width="6" height="6"/>
+            <rect x="38" y="214" width="6" height="6"/><rect x="82" y="204" width="6" height="6"/>
+            <rect x="148" y="146" width="6" height="6"/><rect x="172" y="146" width="6" height="6"/>
+            <rect x="148" y="170" width="6" height="6"/><rect x="172" y="194" width="6" height="6"/>
+            <rect x="952" y="218" width="6" height="6"/><rect x="974" y="240" width="6" height="6"/>
+            <rect x="1068" y="172" width="6" height="6"/><rect x="1096" y="172" width="6" height="6"/>
+            <rect x="1068" y="198" width="6" height="6"/><rect x="1304" y="156" width="6" height="6"/>
+            <rect x="1336" y="156" width="6" height="6"/><rect x="1336" y="182" width="6" height="6"/>
+          </g>
+          <g class="px-twinkle-b" fill="#FF2A85">
+            <rect x="54" y="214" width="6" height="6"/><rect x="82" y="228" width="6" height="6"/>
+            <rect x="160" y="158" width="6" height="6"/><rect x="148" y="216" width="6" height="6"/>
+            <rect x="250" y="212" width="6" height="6"/><rect x="270" y="232" width="6" height="6"/>
+            <rect x="368" y="244" width="6" height="6"/><rect x="388" y="264" width="6" height="6"/>
+            <rect x="814" y="258" width="6" height="6"/><rect x="1096" y="198" width="6" height="6"/>
+            <rect x="1192" y="196" width="6" height="6"/><rect x="1218" y="216" width="6" height="6"/>
+            <rect x="1304" y="182" width="6" height="6"/><rect x="1392" y="238" width="6" height="6"/>
+          </g>
+          <g class="px-twinkle-c" fill="#FBBF24">
+            <rect x="38" y="238" width="6" height="6"/><rect x="172" y="170" width="6" height="6"/>
+            <rect x="250" y="232" width="6" height="6"/><rect x="270" y="212" width="6" height="6"/>
+            <rect x="506" y="272" width="6" height="6"/><rect x="528" y="272" width="6" height="6"/>
+            <rect x="664" y="280" width="6" height="6"/><rect x="834" y="258" width="6" height="6"/>
+            <rect x="952" y="240" width="6" height="6"/><rect x="1082" y="222" width="6" height="6"/>
+            <rect x="1192" y="216" width="6" height="6"/><rect x="1320" y="206" width="6" height="6"/>
+            <rect x="1410" y="260" width="6" height="6"/>
+          </g>
+          <g class="px-twinkle-d" fill="#A78BFA">
+            <rect x="82" y="252" width="6" height="6"/><rect x="160" y="238" width="6" height="6"/>
+            <rect x="368" y="264" width="6" height="6"/><rect x="686" y="280" width="6" height="6"/>
+            <rect x="974" y="218" width="6" height="6"/><rect x="1068" y="222" width="6" height="6"/>
+            <rect x="1218" y="196" width="6" height="6"/><rect x="1392" y="260" width="6" height="6"/>
+          </g>
+        </svg>
+      </div>
+
+      <div class="hall-container">
+        <div class="cyber-stage">
+          <article class="cyber-narrative-card" data-cyber-spark data-gsap-reveal>
+            <div class="hall-meta-row">
+              <span class="hall-code" data-i18n="h4Code">系列 04 / CYBER ARCADE · 港式商业生存挑战</span>
+              <span class="hall-badge hall-badge--cyber"><i class="live-dot"></i><b data-i18n="h4Status">v2.0 霓虹 18 区可玩版</b></span>
+            </div>
+            <h2 class="cyber-title" data-i18n="h4Title">城市之王 · King of the City</h2>
+            <p class="cyber-lead" data-i18n="h4Lead">揣着第一桶金从深水埗小冰室杀进中环——在寸土寸金的香港 18 区，你撑得过第一年吗？</p>
+            <ul class="cyber-bullets">
+              <li><span aria-hidden="true">⚡</span><b data-i18n="h4Bullet1">爆单断货、奇葩碰瓷、西贡外星人……海量荒诞突发事件随时砸脸，一步踏错直接关门吃土！</b></li>
+              <li><span aria-hidden="true">🎲</span><b data-i18n="h4Bullet2">盲盒抽神级店长替你挡刀镇场，从街角小档一路狂开 54 家连锁分店！</b></li>
+              <li><span aria-hidden="true">👑</span><b data-i18n="h4Bullet3">正面硬刚 9 大本土首富对手——你能否一路逆袭，登顶全港首富榜 No.1？</b></li>
+            </ul>
+            <div class="cyber-cta-row">
+              <a class="cyber-play-btn" href="./game/" data-i18n="h4PlayBtn">接受挑战 · 开玩《城市之王》 ↗</a>
+            </div>
+          </article>
+
+          <div class="cyber-radar-card" data-cyber-spark data-gsap-reveal>
+            <div class="cyber-radar-head">
+              <span class="mono-kicker" data-i18n="h4RadarTitle">HONG KONG 18 DISTRICTS // TACTICAL RADAR</span>
+              <span class="radar-live-tag">18 DISTRICTS · 54 PLOTS</span>
+            </div>
+            <div class="cyber-radar-screen">
+              <svg class="hk-radar-svg" viewBox="155 65 780 600" role="img" aria-label="Hong Kong 18 Districts Tactical Neon Radar">
+                <g class="hk-radar-sz" aria-hidden="true">
+                  <path d="M506,120L518,116L524,127L550,108L577,108L596,76L626,88L651,84L652,58L676,45L667,11L645,5L635,-16L619,-16L544,31L507,29L488,10L461,13L448,33L465,59L505,62Z"/>
+                  <path d="M448,33L357,50L335,154L434,172L452,149L480,145L474,126L506,120L505,62L467,61L452,40Z"/>
+                  <path d="M384,40L384,10L352,-31L300,-56L298,-73L266,-71L244,-43L235,10L244,41L224,79L142,128L145,210L173,256L194,262L260,216L293,159L335,154L357,50L377,44Z"/>
+                </g>
+                <g class="hk-radar-districts">
+                  <path data-district="d01_sham_shui_po" data-tier="1" d="M606,417L608,449L564,449L560,468L544,459L558,444L544,428L602,416Z"/>
+                  <path data-district="d02_wong_tai_sin" data-tier="1" d="M678,397L681,438L639,442L616,414L673,397Z"/>
+                  <path data-district="d03_kwun_tong" data-tier="1" d="M681,438L711,458L711,516L651,454L654,437L668,440Z"/>
+                  <path data-district="d04_tuen_mun" data-tier="1" d="M257,289L258,300L273,278L342,279L366,322L436,317L432,335L445,336L443,354L418,353L417,364L394,367L407,381L389,404L334,380L319,395L304,382L289,387L294,399L284,396L284,405L258,383L251,394L251,382L231,382L222,330L203,322L222,297L252,290Z"/>
+                  <path data-district="d05_kwai_tsing" data-tier="1" d="M563,363L571,368L559,406L569,424L544,428L558,439L547,464L530,459L549,446L536,446L540,431L514,395L552,376L550,360L563,361ZM498,390L517,414L511,452L486,451L484,424L470,412L468,398L496,390Z"/>
+                  <path data-district="d06_tsuen_wan" data-tier="2" d="M558,306L596,311L599,330L568,366L563,356L550,360L552,376L516,393L503,378L390,404L407,381L394,367L552,305ZM417,417L435,436L432,459L416,467L401,452L403,470L341,469L382,434L385,449L415,418Z"/>
+                  <path data-district="d07_sha_tin" data-tier="2" d="M694,286L702,273L718,275L727,351L685,378L681,397L572,420L559,406L564,374L598,340L597,311L644,303L648,290L670,294L672,320L631,369L679,320L690,286Z"/>
+                  <path data-district="d08_tai_po" data-tier="2" d="M847,153L807,198L756,218L716,252L693,216L667,216L660,235L683,244L669,245L678,254L662,253L650,236L643,248L614,255L650,273L658,290L644,303L583,313L534,307L515,262L539,224L578,202L576,188L605,196L627,177L683,192L709,163L726,181L772,175L799,188L846,153ZM829,202L832,215L842,214L837,232L850,229L857,204L867,231L852,231L858,260L846,267L847,286L864,268L867,294L878,296L873,252L887,248L886,233L901,244L891,266L898,291L879,322L809,286L801,307L778,307L768,327L724,340L715,281L749,276L748,301L759,314L777,289L761,259L775,245L782,251L784,237L798,244L804,222L826,203Z"/>
+                  <path data-district="d09_yuen_long" data-tier="2" d="M475,139L486,137L482,224L519,216L539,224L515,262L534,299L530,315L445,347L445,336L432,335L436,317L366,322L342,279L273,278L257,297L280,255L315,239L348,187L367,192L360,216L371,226L387,211L391,228L397,220L415,230L384,203L371,222L363,209L386,197L407,164L432,164L452,141L466,145Z"/>
+                  <path data-district="d10_north" data-tier="2" d="M592,72L684,89L687,101L674,101L660,131L699,118L709,92L732,92L740,97L730,109L747,115L741,130L775,130L764,150L755,144L758,157L790,163L787,151L802,154L808,129L827,145L793,167L847,156L799,188L772,175L726,181L709,163L683,192L623,177L605,196L576,188L578,202L548,221L482,224L486,137L475,139L469,120L489,110L519,122L538,105L571,102L590,71ZM785,82L820,90L787,95L802,120L774,117L787,108L775,96L780,82Z"/>
+                  <path data-district="d11_kowloon_city" data-tier="3" d="M616,414L628,439L654,437L651,454L662,467L647,461L672,484L641,460L637,489L625,496L606,455L608,414Z"/>
+                  <path data-district="d12_yau_tsim_mong" data-tier="3" d="M608,449L624,498L595,502L596,486L581,494L576,453L606,448Z"/>
+                  <path data-district="d13_eastern" data-tier="3" d="M644,559L656,536L614,519L653,500L706,523L711,544L715,537L732,554L731,569L722,578L704,562L648,559Z"/>
+                  <path data-district="d14_sai_kung" data-tier="3" d="M897,264L948,274L938,285L953,311L923,298L899,333L931,350L931,387L909,372L914,400L893,405L893,415L885,410L879,436L873,405L860,418L842,392L847,368L817,356L822,342L794,358L764,341L754,366L759,412L743,401L751,389L743,378L725,405L749,410L754,455L780,458L785,485L801,476L814,493L799,514L778,511L780,525L800,525L806,548L794,557L769,539L755,553L756,530L742,532L749,507L733,487L710,515L711,458L681,438L685,378L727,351L732,334L754,334L778,307L805,304L809,286L879,322L898,291L896,263ZM807,362L821,366L825,395L837,401L835,452L825,450L823,423L800,409L795,373L806,363Z"/>
+                  <path data-district="d15_islands" data-tier="3" d="M347,470L404,474L372,481L379,491L371,497L385,494L390,504L378,504L381,547L347,542L367,570L340,588L378,605L355,630L320,626L322,594L309,588L286,604L235,613L228,624L246,626L248,638L223,635L218,644L188,616L151,651L133,650L120,663L125,647L113,641L110,609L116,596L127,604L128,584L145,576L130,568L134,557L182,542L195,506L224,503L250,524L258,504L305,492L341,469ZM525,587L535,617L553,623L542,649L573,634L588,640L558,656L570,684L553,668L554,690L546,680L537,690L520,683L528,624L502,624L514,612L506,599L523,588ZM251,454L269,460L248,509L187,503L198,491L185,478L237,458ZM401,615L393,632L409,644L403,654L381,660L375,652L391,642L382,631L398,616Z"/>
+                  <path data-district="d16_southern" data-tier="4" d="M550,536L566,565L577,555L626,565L668,555L717,567L724,603L737,604L722,609L737,647L710,641L698,592L682,579L691,605L674,607L669,622L681,630L683,658L667,663L666,626L642,635L642,596L617,582L604,606L588,579L551,576L525,536L544,533Z"/>
+                  <path data-district="d17_wan_chai" data-tier="4" d="M598,522L635,520L656,536L644,559L611,563L593,556L600,527Z"/>
+                  <path data-district="d18_central_western" data-tier="4" d="M563,507L589,511L600,527L594,555L566,565L549,536L522,533L557,507Z"/>
+                </g>
+                <g class="hk-radar-arteries" aria-hidden="true">
+                  <path d="M518,126L540,168L655,331L630,361L615,433L622,484L607,525" style="--artery:#38BDF8"/>
+                  <path d="M267,165L314,343L392,260L451,146" style="--artery:#34D399"/>
+                  <path d="M392,260L539,400L590,442L602,461L604,500L585,519" style="--artery:#F59E0B"/>
+                  <path d="M602,461L643,431L702,495L672,515L737,479L758,361" style="--artery:#A78BFA"/>
+                  <path d="M208,567L262,510L431,411L509,398L578,450L585,519" style="--artery:#22D3EE"/>
+                  <path d="M545,521L585,519L607,525L623,524L646,507L672,515L706,546L665,623L643,595L607,577L607,525" style="--artery:#FB7185"/>
+                </g>
+                <g class="hk-radar-beacons">
+                  <g class="radar-beacon radar-beacon--cyan" transform="translate(582,435)"><circle class="beacon-pulse" r="11"/><circle class="beacon-core" r="3"/><text x="-32" y="-5">SSP</text></g>
+                  <g class="radar-beacon radar-beacon--pink" transform="translate(596,466)"><circle class="beacon-pulse" r="11"/><circle class="beacon-core" r="3"/><text x="-26" y="4">MK</text></g>
+                  <g class="radar-beacon radar-beacon--cyan" transform="translate(603,498)"><circle class="beacon-pulse" r="11"/><circle class="beacon-core" r="3"/><text x="8" y="-3">TST</text></g>
+                  <g class="radar-beacon radar-beacon--pink" transform="translate(588,523)"><circle class="beacon-pulse" r="11"/><circle class="beacon-core" r="3"/><text x="-64" y="13">CENTRAL</text></g>
+                  <g class="radar-beacon radar-beacon--cyan" transform="translate(625,524)"><circle class="beacon-pulse" r="11"/><circle class="beacon-core" r="3"/><text x="8" y="11">CWB</text></g>
+                  <g class="radar-beacon radar-beacon--pink" transform="translate(756,362)"><circle class="beacon-pulse" r="11"/><circle class="beacon-core" r="3"/><text x="8" y="-6">SAI KUNG</text></g>
+                </g>
+              </svg>
+            </div>
+            <div class="cyber-telemetry">
+              <div><strong data-i18n="h4Stat1Val">18</strong><span data-i18n="h4Stat1Lbl">真实行政区</span></div>
+              <div><strong data-i18n="h4Stat2Val">54</strong><span data-i18n="h4Stat2Lbl">可抢占铺位</span></div>
+              <div><strong data-i18n="h4Stat3Val">30</strong><span data-i18n="h4Stat3Lbl">突发黑色幽默</span></div>
+              <div><strong data-i18n="h4Stat4Val">3</strong><span data-i18n="h4Stat4Lbl">简 / 繁 / ENG</span></div>
+            </div>
           </div>
         </div>
-        <dl class="profile-facts">
-          <div><dt data-i18n="factSchool">当前就读</dt><dd data-i18n="factSchoolVal">HKUST Business School</dd></div>
-          <div><dt data-i18n="factUstGpa">HKUST CGPA</dt><dd data-i18n="factUstGpaVal">进行中 (In Progress)</dd></div>
-          <div><dt data-i18n="factIveGpa">过往学业 (IVE HD)</dt><dd data-i18n="factIveGpaVal">CGPA 3.95+</dd></div>
-          <div><dt data-i18n="factBase">实务与专业背景</dt><dd data-i18n="factBaseVal">CPA 背景 / 财务顾问实习</dd></div>
-          <div><dt data-i18n="factTools">常用工具</dt><dd data-i18n="factToolsVal">Excel · Python · SQL</dd></div>
-          <div><dt data-i18n="factEmail">联络电邮</dt><dd><a href="mailto:hkyhugh@gmail.com">hkyhugh@gmail.com</a></dd></div>
-        </dl>
+      </div>
+    </section>
+
+    <!-- HALL 05: PROFILE BOOKEND — Return to Warm Editorial Paper -->
+    <section id="profile" class="hall-section hall-profile" data-hall="05" data-hall-theme="profile" data-hall-pill="hallPill05">
+      <div class="hall-container">
+        <header class="hall-header" data-gsap-reveal>
+          <div class="hall-header-main">
+            <span class="hall-code" data-i18n="profileSectionCode">05 / ABOUT ME</span>
+            <h2 class="hall-title" data-i18n="profileTitle">关于我与这个收藏夹</h2>
+          </div>
+        </header>
+
+        <div class="profile-bookend-grid" data-gsap-reveal>
+          <div class="profile-bio-col">
+            <p class="statement" data-i18n="profileStatement">你好，我是 Hugh，现就读于香港科技大学商学院（此前毕业于 IVE）。这里装着我读书途中觉得好奇的公司拆解、开店小游戏、数据标本与短片脑洞，欢迎随便逛逛！</p>
+            <div class="profile-contact-links">
+              <a class="hall-btn hall-btn--primary" href="https://www.linkedin.com/in/hugh-hon" target="_blank" rel="noopener noreferrer" data-i18n="profileLinkedinBtn">LinkedIn 找我交流 (hugh-hon) ↗</a>
+              <a class="hall-btn hall-btn--ghost" href="mailto:hkyhugh@gmail.com" data-i18n="profileEmailBtn">发邮件联系 (hkyhugh@gmail.com) ↗</a>
+            </div>
+          </div>
+
+          <dl class="profile-facts">
+            <div><dt data-i18n="factSchool">当前就读</dt><dd data-i18n="factSchoolVal">HKUST Business School</dd></div>
+            <div><dt data-i18n="factUstGpa">HKUST CGPA</dt><dd data-i18n="factUstGpaVal">进行中 (In Progress)</dd></div>
+            <div><dt data-i18n="factIveGpa">过往学业 (IVE HD)</dt><dd data-i18n="factIveGpaVal">CGPA 3.95+</dd></div>
+            <div><dt data-i18n="factIntern">实务经历</dt><dd data-i18n="factInternVal">3 段财务顾问 / CPA 审计 / 券商实习</dd></div>
+            <div><dt data-i18n="factAwards">荣誉与奖学金</dt><dd data-i18n="factAwardsVal">HK$110K+ 政府与专项奖学金 · 全国演讲特等奖</dd></div>
+            <div><dt data-i18n="factTools">常用工具</dt><dd data-i18n="factToolsVal">Excel · Python · SQL</dd></div>
+            <div><dt data-i18n="factEmail">联络电邮</dt><dd><a href="mailto:hkyhugh@gmail.com">hkyhugh@gmail.com</a></dd></div>
+          </dl>
+        </div>
       </div>
     </section>
   </main>
 
-  <!-- Interactive Folder Preview Modal for Series 02 / 03 / 04 -->
+  <!-- High-Contrast Protected Modal for Hall 02 Blueprint & Hall 03 Episode Scripts -->
   <div id="series-modal-backdrop" class="modal-backdrop" hidden>
     <div class="series-modal" role="dialog" aria-modal="true" aria-labelledby="modal-title">
       <div class="modal-topbar">
@@ -207,31 +563,36 @@
       <h3 id="modal-title" class="modal-title"></h3>
       <p id="modal-intro" class="modal-intro"></p>
       <div id="modal-body" class="modal-body"></div>
-      <p class="modal-foot-note" data-i18n="modalFooterNote">该系列正在动手制作中，欢迎先去体验已上线的【系列 01：看懂一家公司】，或在 LinkedIn 和我聊聊你的想法！</p>
-      <div class="modal-actions">
-        <a class="folder-btn folder-btn--primary" href="./workbench/" data-i18n="s1Btn">进入《看懂一家公司》 ↗</a>
-        <a class="folder-btn folder-btn--secondary" href="https://www.linkedin.com/in/hugh-hon" target="_blank" rel="noopener noreferrer">LinkedIn ↗</a>
+      <p class="modal-foot-note" data-i18n="modalFooterNote">短片与完整数据库正在制作中，你可以先点进配套的已上线互动工作台亲手推演！</p>
+      <div id="modal-dynamic-actions" class="modal-actions">
+        <a id="modal-primary-cta" class="folder-btn folder-btn--primary" href="./workbench/" data-i18n="s1Btn">进入《看懂一家公司》 ↗</a>
+        <a id="modal-secondary-cta" class="folder-btn folder-btn--secondary" href="https://www.linkedin.com/in/hugh-hon" target="_blank" rel="noopener noreferrer">LinkedIn ↗</a>
       </div>
     </div>
   </div>
 
-  <footer class="portfolio-footer">
+  <footer class="portfolio-footer gallery-footer">
     <div class="footer-inner">
       <div class="footer-main">
         <span class="footer-brand">HKYHUGH · COOL STUFF COLLECTION</span>
-        <p data-i18n="footerTagline">一个装满好奇心、公司研究与好玩小作品的个人数字收藏夹。</p>
+        <p data-i18n="footerTagline">一个装满好奇心、公司拆解与好玩小作品的个人数字收藏夹。</p>
       </div>
       <div class="footer-links">
-        <a class="text-link text-link--light" href="./workbench/" data-i18n="footerCta">进入系列 01：看懂一家公司 ↗</a>
+        <a class="text-link text-link--light" href="./workbench/" data-i18n="footerCta">进入《看懂一家公司》 ↗</a>
+        <a class="text-link text-link--light" href="./game/" data-i18n="footerGameCta">试玩《城市之王》 ↗</a>
+        <a class="text-link text-link--light" href="./tools/" data-i18n="footerToolsCta">口袋算账工具箱 ↗</a>
         <a class="text-link text-link--light" href="https://www.linkedin.com/in/hugh-hon" target="_blank" rel="noopener noreferrer" data-i18n="footerLinkedin">LinkedIn: hugh-hon ↗</a>
-        <a class="text-link text-link--light" href="mailto:hkyhugh@gmail.com">Email: hkyhugh@gmail.com ↗</a>
       </div>
     </div>
     <div class="footer-legal">
       <small data-i18n="disclaimer">免责声明：本项目仅用于个人学术研究与数字作品展示，不构成任何投资建议或目标价承诺。</small>
     </div>
   </footer>
+
+  <script defer src="./assets/js/vendor/gsap.min.js"></script>
+  <script defer src="./assets/js/vendor/ScrollTrigger.min.js"></script>
   <script type="module" src="./assets/js/ui/portfolio.js"></script>
   <script type="module" src="./assets/js/ui/market-pulse.js"></script>
+  <script type="module" src="./assets/js/ui/theme-scroll.js"></script>
 </body>
 </html>

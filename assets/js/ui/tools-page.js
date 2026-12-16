@@ -1,10 +1,10 @@
-import { initI18n, currentLanguage, t } from "./i18n.js";
+import { initI18n, currentLanguage, localize, t } from "./i18n.js";
 import { convertFilingAmount, calculateStoreBreakeven, solveImpliedGrowth, calculateCagr, projectCagr } from "../engines/tools.js";
 
 const $ = (selector) => document.querySelector(selector);
 const $$ = (selector) => [...document.querySelectorAll(selector)];
 const esc = (value) => String(value ?? "").replace(/[&<>"']/g, (char) => ({ "&": "&amp;", "<": "&lt;", ">": "&gt;", '"': "&quot;", "'": "&#39;" }[char]));
-const locale = () => currentLanguage() === "zh" ? "zh-CN" : "en-US";
+const locale = () => currentLanguage() === "en" ? "en-US" : "zh-HK";
 const number = (value, digits = 2) => Number.isFinite(value) ? value.toLocaleString(locale(), { minimumFractionDigits: digits, maximumFractionDigits: digits }) : "—";
 const flexibleNumber = (value) => {
   if (!Number.isFinite(value)) return "—";
@@ -48,7 +48,7 @@ function renderConverter() {
     $("#converter-results").innerHTML = result.targets.map((target) => `<article class="conversion-currency${target.currency === sourceCurrency ? " is-source" : ""}">
       <div class="conversion-currency-head"><h3>${esc(target.currency)}</h3>${target.currency === sourceCurrency ? `<span class="conversion-source-tag">${esc(t("sourceCurrencyTag"))}</span>` : ""}</div>
       <span class="conversion-raw">${esc(t("rawTargetAmount"))} ${flexibleNumber(target.rawValue)}</span>
-      ${target.commonUnits.map((item) => `<div class="conversion-unit"><span>${esc(item.label[currentLanguage()] || item.label.en)}</span><strong>${flexibleNumber(item.value)}</strong></div>`).join("")}
+      ${target.commonUnits.map((item) => `<div class="conversion-unit"><span>${esc(localize(item.label))}</span><strong>${flexibleNumber(item.value)}</strong></div>`).join("")}
     </article>`).join("");
     showError("#converter-error", null);
   } catch (error) {

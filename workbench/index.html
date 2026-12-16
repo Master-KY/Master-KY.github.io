@@ -21,11 +21,16 @@
       </select>
     </div>
     <div class="header-actions">
+      <div id="reading-mode-switch" class="reading-mode-switch" role="group" aria-label="Reading density">
+        <button type="button" data-reading-mode="brief" class="is-active" data-i18n="modeBrief">高管速览</button>
+        <button type="button" data-reading-mode="full" data-i18n="modeFull">完整底稿</button>
+      </div>
       <a class="header-ext-link" href="mailto:hkyhugh@gmail.com">Email ↗</a>
       <a class="header-ext-link" href="https://www.linkedin.com/in/hugh-hon" target="_blank" rel="noopener noreferrer">LinkedIn ↗</a>
       <div class="language-control" role="group" aria-label="Language">
-        <button type="button" data-set-language="zh" class="is-active">中文</button>
-        <button type="button" data-set-language="en">EN</button>
+        <button type="button" data-set-language="zh" class="is-active">简</button>
+        <button type="button" data-set-language="tc">繁</button>
+        <button type="button" data-set-language="en">ENG</button>
       </div>
       <button id="menu-toggle" class="menu-toggle" type="button" aria-expanded="false" aria-controls="research-nav" data-i18n="menu">目录</button>
     </div>
@@ -295,6 +300,6 @@
       </div>
     </main>
   </div>
-  <script type="module" src="../assets/js/ui/workbench.js?v=20261213v2"></script>
+  <script type="module" src="../assets/js/ui/workbench.js?v=20261216v3"></script>
 </body>
 </html>
