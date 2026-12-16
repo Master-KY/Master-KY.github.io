@@ -1,4 +1,5 @@
-import { initI18n, currentLanguage, localize, t } from "./i18n.js";
+import { initI18n, currentLanguage, localize, t, tr } from "./i18n.js";
+import { toTraditionalHK } from "./zh-hk-converter.js";
 import { lineChart, projectionChart } from "./charts.js";
 import { runDCF, buildSensitivityMatrix } from "../engines/dcf.js";
 import { evaluateForensics } from "../engines/forensics.js";
@@ -10,7 +11,7 @@ const esc = (value) => String(value ?? "").replace(/[&<>"']/g, (char) => ({ "&":
 const clone = (value) => JSON.parse(JSON.stringify(value));
 const last = (array) => Array.isArray(array) ? array.at(-1) : null;
 const finite = (value) => typeof value === "number" && Number.isFinite(value);
-const number = (value, digits = 1) => finite(value) ? value.toLocaleString(currentLanguage() === "zh" ? "zh-CN" : "en-US", { minimumFractionDigits: digits, maximumFractionDigits: digits }) : "—";
+const number = (value, digits = 1) => finite(value) ? value.toLocaleString(currentLanguage() === "en" ? "en-US" : "zh-HK", { minimumFractionDigits: digits, maximumFractionDigits: digits }) : "—";
 const signedNumber = (value, digits = 0) => finite(value) ? `${value >= 0 ? "+" : ""}${number(value, digits)}` : "—";
 const signedPercent = (value, digits = 1) => finite(value) ? `${value >= 0 ? "+" : ""}${number(value, digits)}%` : "—";
 const percent = (value, digits = 1) => finite(value) ? `${number(value, digits)}%` : "—";
@@ -228,7 +229,20 @@ const defaultAuditTrails = {
   }
 };
 
-const state = { data: null, activeCompanyMeta: null, allCompanies: [], companies: [], assumptions: null, statement: "incomeStatement", chartMetric: "revenue", forensicFilter: "all", dcfResult: null };
+const state = {
+  data: null,
+  activeCompanyMeta: null,
+  allCompanies: [],
+  companies: [],
+  assumptions: null,
+  statement: "incomeStatement",
+  chartMetric: "revenue",
+  forensicFilter: "all",
+  dcfResult: null,
+  readingMode: (() => {
+    try { return localStorage.getItem("cool01-reading-mode") === "full" ? "full" : "brief"; } catch (_) { return "brief"; }
+  })()
+};
 
 const accountingStd = () => state.data?.meta?.accountingStandard || "IFRS";
 const tradingCurrency = () => state.data?.meta?.tradingCurrency || "HKD";
@@ -264,7 +278,7 @@ function reportingUnitShort() {
 function tradingCurrencyWord() {
   const code = tradingCurrency();
   const zhMap = { HKD: "港元", USD: "美元", RMB: "人民币", CNY: "人民币" };
-  return currentLanguage() === "zh" ? (zhMap[code] || code) : code;
+  return tr(zhMap[code] || code, code);
 }
 
 function label(key) {
@@ -272,12 +286,15 @@ function label(key) {
   if (custom) return localize(custom);
   const std = accountingStd();
   if (key === "netProfitIFRS" && std !== "IFRS") {
-    return currentLanguage() === "zh" ? `${std} 净利润` : `${std} net income`;
+    return tr(`${std} 净利润`, `${std} net income`);
   }
   if (key === "operatingCashFlow_IFRS" && std !== "IFRS") {
-    return currentLanguage() === "zh" ? `经营现金流（${std}）` : `Operating cash flow (${std})`;
+    return tr(`经营现金流（${std}）`, `Operating cash flow (${std})`);
   }
-  return fieldLabels[key]?.[currentLanguage() === "zh" ? 0 : 1] || key;
+  const pair = fieldLabels[key];
+  if (!pair) return key;
+  if (currentLanguage() === "en") return pair[1];
+  return currentLanguage() === "tc" ? toTraditionalHK(pair[0]) : pair[0];
 }
 
 function resolveStatementFields(sectionName) {
@@ -303,7 +320,7 @@ function formatCell(key, value) {
     const digits = Math.abs(value - Math.round(value)) > 0.01 ? 1 : 0;
     return `${number(value, digits)} bps`;
   }
-  if (/Days$/.test(key)) return `${number(value, 1)} ${currentLanguage() === "zh" ? "天" : "days"}`;
+  if (/Days$/.test(key)) return `${number(value, 1)} ${tr("天", "days")}`;
   if (/Stores$|Count$/.test(key)) return number(value, 0);
   if (/TurnoverRateX$/.test(key)) return `${number(value, 1)}x`;
   if (/ToEbitX$|RatioX$|MultipleX$|RateX$/.test(key)) return `${number(value, 2)}x`;
@@ -422,9 +439,10 @@ function renderOverview() {
   $("#badge-standard").textContent = std;
   $("#badge-years").textContent = `${years[0]}—${years[index]}`;
   $("#badge-unit").textContent = unitText.toUpperCase();
-  $("#audited-annual-note").textContent = currentLanguage() === "zh"
-    ? `经审计年度数据 (${unitText})`
-    : `Audited annual figures (${unitText})`;
+  $("#audited-annual-note").textContent = tr(
+    `经审计年度数据 (${unitText})`,
+    `Audited annual figures (${unitText})`
+  );
 
   const kpis = buildOverviewKpis();
   $("#overview-kpis").innerHTML = kpis.map((item) => {
@@ -490,14 +508,75 @@ function renderMainChart() {
   select.value = state.chartMetric;
 }
 
+function splitExecutiveLead(rawText) {
+  const text = String(rawText ?? "").trim();
+  if (!text) return { lead: "", rest: "" };
+  const cnIdx = text.indexOf("。");
+  if (cnIdx > 0 && cnIdx < text.length - 1) {
+    return {
+      lead: text.slice(0, cnIdx + 1).trim(),
+      rest: text.slice(cnIdx + 1).trim()
+    };
+  }
+  const skipAbbrev = /(?:^|\s)(?:p|pp|vs|Inc|Corp|Ltd|Co|No|Fig|e\.g|i\.e|U\.S)$/i;
+  const re = /\.\s+(?=[A-Z0-9"'(])/g;
+  let m;
+  while ((m = re.exec(text)) !== null) {
+    if (m.index < 32) continue;
+    const before = text.slice(Math.max(0, m.index - 8), m.index);
+    if (skipAbbrev.test(before)) continue;
+    return {
+      lead: text.slice(0, m.index + 1).trim(),
+      rest: text.slice(m.index + m[0].length).trim()
+    };
+  }
+  return { lead: text, rest: "" };
+}
+
+function extractMetricPills(rawText, limit = 3) {
+  const text = String(rawText ?? "");
+  if (!text) return [];
+  const found = [];
+  const pushUnique = (val) => {
+    const clean = val.trim();
+    if (clean && !found.includes(clean) && found.length < limit) found.push(clean);
+  };
+  const shiftRe = /([+-]?\d+(?:,\d{3})*(?:\.\d+)?(?:\s*(?:%|pp|bps|x)))\s*(?:跃升至|升至|提升至|下降至|微降至|降至|扩张至|至|to|→)\s*([+-]?\d+(?:,\d{3})*(?:\.\d+)?(?:\s*(?:%|pp|bps|x)))/gi;
+  let m;
+  while ((m = shiftRe.exec(text)) !== null) {
+    pushUnique(`${m[1].replace(/\s+/g, "")} → ${m[2].replace(/\s+/g, "")}`);
+  }
+  const tokenRe = /(?:HK\$|US\$|RMB\s*)?[+-−]?\d+(?:,\d{3})*(?:\.\d+)?(?:\s*(?:%|pp|bps|x|B|M|百万人|百萬人))|\b1\/\d+\b/g;
+  while ((m = tokenRe.exec(text)) !== null) {
+    const tok = m[0].trim();
+    if (/^(?:19|20)\d{2}$/.test(tok)) continue;
+    if (found.some((existing) => existing.includes(tok))) continue;
+    pushUnique(tok);
+  }
+  return found;
+}
+
 function renderBehavior() {
   const moatMeta = state.data.meta?.moatSection;
   $("#nav-behavior-label").textContent = moatMeta?.nav ? localize(moatMeta.nav) : t("navBehavior");
   $("#behavior-heading").textContent = moatMeta?.title ? localize(moatMeta.title) : t("behaviorTitle");
   $("#behavior-note").textContent = moatMeta?.note ? localize(moatMeta.note) : t("behaviorNote");
 
+  const isFull = state.readingMode === "full";
   const items = state.data.behavioralMoat || [];
-  $("#behavior-list").innerHTML = items.map((item, index) => `
+  $("#behavior-list").innerHTML = items.map((item, index) => {
+    const logicFull = localize(item.psychologyLogic);
+    const impactFull = localize(item.financialImpact);
+    const logicSplit = splitExecutiveLead(logicFull);
+    const impactSplit = splitExecutiveLead(impactFull);
+    const logicPills = extractMetricPills(logicFull, 2);
+    const impactPills = extractMetricPills(impactFull, 3);
+
+    const renderPills = (pills) => pills.length
+      ? `<div class="mck-pill-row">${pills.map((p) => `<span class="mck-metric-pill">${esc(p)}</span>`).join("")}</div>`
+      : "";
+
+    return `
     <article class="behavior-item">
       <header class="behavior-head">
         <span class="behavior-id">${String(index + 1).padStart(2, "0")}</span>
@@ -505,17 +584,26 @@ function renderBehavior() {
       </header>
       <div class="behavior-columns">
         <div class="behavior-card behavior-logic-card">
-          <span class="behavior-card-label">${esc(t("psychology"))}</span>
-          <p class="behavior-logic">${esc(localize(item.psychologyLogic))}</p>
+          <div class="behavior-card-top">
+            <span class="behavior-card-label">${esc(t("psychology"))}</span>
+            ${renderPills(logicPills)}
+          </div>
+          <p class="mck-lead">${esc(logicSplit.lead)}</p>
+          ${logicSplit.rest ? `<details class="mck-drawer"${isFull ? " open" : ""}><summary>${esc(t("expandAnalysis"))}</summary><p class="mck-rest">${esc(logicSplit.rest)}</p></details>` : ""}
         </div>
         <div class="behavior-card behavior-impact">
-          <span class="behavior-card-label">${esc(t("financialImpact"))}</span>
-          <p>${esc(localize(item.financialImpact))}</p>
+          <div class="behavior-card-top">
+            <span class="behavior-card-label">${esc(t("financialImpact"))}</span>
+            ${renderPills(impactPills)}
+          </div>
+          <p class="mck-lead">${esc(impactSplit.lead)}</p>
+          ${impactSplit.rest ? `<details class="mck-drawer"${isFull ? " open" : ""}><summary>${esc(t("expandAnalysis"))}</summary><p class="mck-rest">${esc(impactSplit.rest)}</p></details>` : ""}
         </div>
       </div>
-      <details class="behavior-details"><summary>${esc(t("evidence"))}</summary><p>${esc(localize(item.source))}</p></details>
+      <details class="behavior-details"${isFull ? " open" : ""}><summary>${esc(t("evidence"))}</summary><p>${esc(localize(item.source))}</p></details>
     </article>
-  `).join("") || `<p class="empty-state">${esc(t("noData"))}</p>`;
+  `;
+  }).join("") || `<p class="empty-state">${esc(t("noData"))}</p>`;
 }
 
 function renderFinancials() {
@@ -525,9 +613,10 @@ function renderFinancials() {
 
   $("#financial-note").textContent = historical.financialNote
     ? localize(historical.financialNote)
-    : (currentLanguage() === "zh"
-      ? `单位：${unitText}（百分比、天数、股数与每股指标除外），附注原页出处随表同步列示。`
-      : `Unit: ${unitText} (except percentages, days, share counts, and per-share metrics). Primary filing citations shown below.`);
+    : tr(
+      `单位：${unitText}（百分比、天数、股数与每股指标除外），附注原页出处随表同步列示。`,
+      `Unit: ${unitText} (except percentages, days, share counts, and per-share metrics). Primary filing citations shown below.`
+    );
 
   const customTabs = historical.tabLabels || {};
   const hasLeaseAdj = Array.isArray(historical.cashFlow?.leaseAdjustedOCF);
@@ -555,7 +644,7 @@ function formatCheckUnitValue(unit, value) {
     const digits = Math.abs(value - Math.round(value)) > 0.01 ? 1 : 0;
     return `${number(value, digits)} bps`;
   }
-  if (unit === "days") return `${number(value, 1)} ${currentLanguage() === "zh" ? "天" : "d"}`;
+  if (unit === "days") return `${number(value, 1)} ${tr("天", "d")}`;
   const pctDigits = Math.abs(value * 10 - Math.round(value * 10)) > 0.01 ? 2 : 1;
   return percent(value, pctDigits);
 }
@@ -568,7 +657,8 @@ function renderForensics() {
   const checks = evaluateForensics(state.data.forensicChecks || []);
   const years = state.data.meta.fiscalYears || [];
   const latestYear = years[latestIndex()] || "";
-  const latestLabel = currentLanguage() === "zh" ? `${latestYear} 最新值` : `${latestYear} Latest`;
+  const latestLabel = tr(`${latestYear} 最新值`, `${latestYear} Latest`);
+  const isFull = state.readingMode === "full";
   const statuses = ["all", "green", "yellow", "red"];
   $("#forensic-summary").innerHTML = statuses.map((status) => {
     const count = status === "all" ? checks.length : checks.filter((check) => check.status === status).length;
@@ -586,7 +676,9 @@ function renderForensics() {
     const trendSeries = Array.isArray(check.valuesByYear) && check.valuesByYear.length
       ? check.valuesByYear.map((v, idx) => `${years[idx] || `Y${idx + 1}`}: ${formatCheckUnitValue(check.unit, v)}`).join("  →  ")
       : "";
-    return `<article class="forensic-item forensic-item--${esc(check.status)}"><div class="forensic-title"><span class="status-dot ${esc(check.status)}"></span><div><h3>${esc(localize(check.name))}</h3><p>${esc(check.formula)}</p></div></div><div class="forensic-value"><strong>${esc(checkValue(check))}</strong><span>${esc(latestLabel)}</span></div><p class="forensic-commentary">${esc(localize(check.cpaCommentary))}</p><details class="forensic-details"><summary>${esc(t("details"))}</summary><div class="forensic-calc-box"><div class="forensic-calc-row"><span>${esc(t("calculationBreakdown"))}</span><code>${esc(calcText)}</code></div>${trendSeries ? `<div class="forensic-calc-row"><span>${esc(t("threeYearTrend"))}</span><code>${esc(trendSeries)}</code></div>` : ""}</div>${metrics ? `<dl>${metrics}</dl>` : ""}<p class="forensic-source">${esc(t("source"))}: ${esc(localize(check.source))}</p></details></article>`;
+    const fullCommentary = localize(check.cpaCommentary);
+    const commSplit = splitExecutiveLead(fullCommentary);
+    return `<article class="forensic-item forensic-item--${esc(check.status)}"><div class="forensic-title"><span class="status-dot ${esc(check.status)}"></span><div><h3>${esc(localize(check.name))}</h3><p>${esc(check.formula)}</p></div></div><div class="forensic-value"><strong>${esc(checkValue(check))}</strong><span>${esc(latestLabel)}</span></div><p class="forensic-commentary mck-lead">${esc(commSplit.lead)}</p><details class="forensic-details"${isFull ? " open" : ""}><summary>${esc(t("details"))}</summary>${commSplit.rest ? `<p class="mck-rest forensic-rest-note">${esc(commSplit.rest)}</p>` : ""}<div class="forensic-calc-box"><div class="forensic-calc-row"><span>${esc(t("calculationBreakdown"))}</span><code>${esc(calcText)}</code></div>${trendSeries ? `<div class="forensic-calc-row"><span>${esc(t("threeYearTrend"))}</span><code>${esc(trendSeries)}</code></div>` : ""}</div>${metrics ? `<dl>${metrics}</dl>` : ""}<p class="forensic-source">${esc(t("source"))}: ${esc(localize(check.source))}</p></details></article>`;
   }).join("") || `<p class="empty-state">${esc(t("noData"))}</p>`;
 }
 
@@ -854,13 +946,15 @@ function updateValuationStaticLabels() {
   const hasLeaseAdj = Array.isArray(state.data.historicalFinancials?.cashFlow?.leaseAdjustedOCF);
 
   $("#valuation-heading").textContent = bankMode ? t("valuationTitleBank") : t("valuationTitle");
-  $("#fair-value-unit").textContent = currentLanguage() === "zh"
-    ? `${curWord} / 股 · 动态情景测算（非投资建议）`
-    : `${curWord} / SHARE · SCENARIO OUTPUT (NOT INVESTMENT ADVICE)`;
+  $("#fair-value-unit").textContent = tr(
+    `${curWord} / 股 · 动态情景测算（非投资建议）`,
+    `${curWord} / SHARE · SCENARIO OUTPUT (NOT INVESTMENT ADVICE)`
+  );
   $("#sensitivity-heading-title").textContent = bankMode ? t("sensitivityTitleBank") : t("sensitivityTitle");
-  $("#sensitivity-unit-label").textContent = currentLanguage() === "zh"
-    ? `每股价值（${curWord} / 股）`
-    : `Implied Value (${curWord} / Share)`;
+  $("#sensitivity-unit-label").textContent = tr(
+    `每股价值（${curWord} / 股）`,
+    `Implied Value (${curWord} / Share)`
+  );
   $("#projection-heading-title").textContent = bankMode ? t("projectionTitleBank") : t("projectionTitle");
   $("#projection-heading-note").textContent = bankMode
     ? t("projectionNoteBank")
@@ -871,17 +965,17 @@ function updateValuationStaticLabels() {
     const isTangible = finite(tceLatest) && finite(state.assumptions?.baseBookValue) && Math.abs(state.assumptions.baseBookValue - tceLatest) < 1;
     const pbMetric = isTangible ? "P/TBV" : "P/B";
     $("#ev-card-label").textContent = isTangible
-      ? (currentLanguage() === "zh" ? "期初有形普通股权益 (TCE₀)" : "Opening Tangible Equity (TCE₀)")
+      ? tr("期初有形普通股权益 (TCE₀)", "Opening Tangible Equity (TCE₀)")
       : t("openingBookValue");
     $("#eq-card-label").textContent = t("equityValue");
     $("#tv-card-label").textContent = t("pvExcessReturns");
-    $("#implied-pe-label").textContent = currentLanguage() === "zh" ? `隐含 ${fy} 市净率 (${pbMetric})` : `Implied ${fy} ${pbMetric}`;
-    $("#implied-second-label").textContent = currentLanguage() === "zh" ? `隐含 ${fy} 市盈率 (P/E)` : `Implied ${fy} P/E`;
+    $("#implied-pe-label").textContent = tr(`隐含 ${fy} 市净率 (${pbMetric})`, `Implied ${fy} ${pbMetric}`);
+    $("#implied-second-label").textContent = tr(`隐含 ${fy} 市盈率 (P/E)`, `Implied ${fy} P/E`);
   } else {
     $("#ev-card-label").textContent = t("enterpriseValue");
     $("#eq-card-label").textContent = t("equityValue");
     $("#tv-card-label").textContent = t("terminalWeight");
-    $("#implied-pe-label").textContent = currentLanguage() === "zh" ? `隐含 ${fy} 市盈率 (P/E)` : `Implied ${fy} P/E`;
+    $("#implied-pe-label").textContent = tr(`隐含 ${fy} 市盈率 (P/E)`, `Implied ${fy} P/E`);
     $("#implied-second-label").textContent = t("impliedEvEbitda");
   }
 }
@@ -957,7 +1051,8 @@ function renderCredibility() {
     const raw = String(status || "unknown");
     return t(`status${raw.charAt(0).toUpperCase()}${raw.slice(1)}`);
   };
-  $("#promise-list").innerHTML = promises.map((promise) => `<article class="promise-item"><div class="promise-meta"><span>${esc(localize(promise.dateOrReportMade))}</span><span>${esc(localize(promise.executive))}</span><span class="promise-status ${esc(promise.status)}">${esc(statusLabel(promise.status))}</span></div><h3>${esc(localize(promise.promiseStatement))}</h3><div class="promise-result"><div><span>${esc(t("target"))} · ${esc(localize(promise.targetPeriod))}</span><p>${esc(localize(promise.targetMetric))}</p></div><div><span>${esc(t("actual"))}${finite(promise.achievementRatioPct) ? ` · ${esc(t("achievement"))} ${percent(promise.achievementRatioPct)}` : ""}</span><p>${esc(localize(promise.actualResult))}</p></div></div><details class="promise-sources"><summary>${esc(t("promiseSources"))}</summary><p>${esc(localize(promise.sourcePromise))}</p><p>${esc(localize(promise.sourceActual))}</p></details></article>`).join("") || `<p class="empty-state">${esc(t("noData"))}</p>`;
+  const isFull = state.readingMode === "full";
+  $("#promise-list").innerHTML = promises.map((promise) => `<article class="promise-item"><div class="promise-meta"><span>${esc(localize(promise.dateOrReportMade))}</span><span>${esc(localize(promise.executive))}</span><span class="promise-status ${esc(promise.status)}">${esc(statusLabel(promise.status))}</span></div><h3>${esc(localize(promise.promiseStatement))}</h3><div class="promise-result"><div><span>${esc(t("target"))} · ${esc(localize(promise.targetPeriod))}</span><p>${esc(localize(promise.targetMetric))}</p></div><div><span>${esc(t("actual"))}${finite(promise.achievementRatioPct) ? ` · ${esc(t("achievement"))} ${percent(promise.achievementRatioPct)}` : ""}</span><p>${esc(localize(promise.actualResult))}</p></div></div><details class="promise-sources"${isFull ? " open" : ""}><summary>${esc(t("promiseSources"))}</summary><p>${esc(localize(promise.sourcePromise))}</p><p>${esc(localize(promise.sourceActual))}</p></details></article>`).join("") || `<p class="empty-state">${esc(t("noData"))}</p>`;
 }
 
 function renderSources() {
@@ -1042,8 +1137,29 @@ function closeMenu() {
   $("#menu-toggle").setAttribute("aria-expanded", "false");
 }
 
+function applyReadingModeUI() {
+  document.body.dataset.readingMode = state.readingMode;
+  $$("#reading-mode-switch [data-reading-mode]").forEach((btn) => {
+    const active = btn.dataset.readingMode === state.readingMode;
+    btn.classList.toggle("is-active", active);
+    btn.setAttribute("aria-pressed", String(active));
+  });
+}
+
+function setReadingMode(mode) {
+  if (mode !== "brief" && mode !== "full") return;
+  state.readingMode = mode;
+  try { localStorage.setItem("cool01-reading-mode", mode); } catch (_) {}
+  applyReadingModeUI();
+  const openAll = mode === "full";
+  $$(".mck-drawer, .behavior-details, .forensic-details, .promise-sources").forEach((el) => {
+    el.open = openAll;
+  });
+}
+
 async function init() {
   initI18n();
+  applyReadingModeUI();
   try {
     const response = await fetch("../data/companies.json", { cache: "no-cache" });
     if (!response.ok) throw new Error(`${response.status} ${response.statusText}`);
@@ -1062,6 +1178,10 @@ async function init() {
   }
 }
 
+$("#reading-mode-switch")?.addEventListener("click", (event) => {
+  const btn = event.target.closest("[data-reading-mode]");
+  if (btn) setReadingMode(btn.dataset.readingMode);
+});
 $("#company-select").addEventListener("change", (event) => {
   const nextTicker = event.target.value;
   const nextUrl = new URL(location.href);

@@ -537,3 +537,272 @@ input[type="range"] { accent-color: var(--accent); height: 22px; width: 100%; }
   html { scroll-behavior: auto; }
   *, *::before, *::after { animation: none !important; scroll-behavior: auto !important; transition: none !important; }
 }
+
+/* ==========================================================================
+   v3.0 McKinsey / J.P. Morgan Ergonomic Typography & Pyramid Disclosure
+   ========================================================================== */
+.workbench-page,
+.tools-page {
+  font-size: 16.5px;
+  line-height: 1.65;
+}
+
+.workbench-page .language-control button,
+.tools-page .language-control button {
+  min-width: 38px;
+  min-height: 36px;
+  padding: 0 10px;
+  font-size: 12px;
+  font-weight: 650;
+}
+
+/* Executive Brief / Full Workpaper Reading Mode Toggle */
+.reading-mode-switch {
+  display: none;
+  align-items: center;
+  border: 1px solid var(--line);
+  background: var(--surface-raised);
+  border-radius: 4px;
+  overflow: hidden;
+}
+@media (min-width: 780px) {
+  .reading-mode-switch {
+    display: inline-flex;
+  }
+}
+.reading-mode-switch button {
+  background: transparent;
+  border: 0;
+  min-height: 36px;
+  padding: 0 12px;
+  font-size: 12px;
+  font-weight: 650;
+  color: var(--text-muted);
+  transition: background-color 160ms ease, color 160ms ease;
+}
+.reading-mode-switch button + button {
+  border-left: 1px solid var(--line);
+}
+.reading-mode-switch button.is-active {
+  background: var(--accent);
+  color: #FFFFFF;
+}
+
+/* Upgraded Readable Scale Across Workbench & Toolkit (Eliminating < 12px micro-text) */
+.workbench-page .section-code,
+.tools-page .section-code,
+.workbench-page .brand small,
+.tools-page .brand small {
+  font-size: 12px;
+}
+.workbench-page .section-heading p,
+.tools-page .tool-section-heading p,
+.tools-page .tools-hero-copy > p:not(.collection-eyebrow) {
+  font-size: 16px;
+  line-height: 1.65;
+}
+.workbench-page .kpi-item span,
+.workbench-page .kpi-item small,
+.workbench-page .panel-heading small,
+.workbench-page .region-row span,
+.workbench-page .citation-line,
+.tools-page .tool-form-grid label,
+.tools-page .metric-strip span,
+.tools-page .payback-note,
+.tools-page .form-footnote {
+  font-size: 13px;
+}
+.workbench-page .panel-heading span {
+  font-size: 15.5px;
+}
+.workbench-page .research-nav nav a b {
+  font-size: 14.5px;
+}
+
+/* Section 02: McKinsey Action-Lead Cards & Key Metric Callout Pills */
+.workbench-page .behavior-item {
+  padding: 34px 0;
+  gap: 20px;
+}
+.workbench-page .behavior-item h3 {
+  font-size: clamp(22px, 2.3vw, 26px);
+}
+.workbench-page .behavior-card {
+  padding: 24px 26px;
+  gap: 14px;
+  border-radius: 4px;
+}
+.behavior-card-top {
+  display: flex;
+  flex-wrap: wrap;
+  align-items: center;
+  justify-content: space-between;
+  gap: 10px;
+}
+.workbench-page .behavior-card-label {
+  font-size: 12px;
+  letter-spacing: 0.09em;
+}
+.mck-pill-row {
+  display: flex;
+  flex-wrap: wrap;
+  gap: 6px;
+}
+.mck-metric-pill {
+  display: inline-flex;
+  align-items: center;
+  padding: 3px 10px;
+  border-radius: 999px;
+  background: oklch(0.45 0.175 28 / 10%);
+  border: 1px solid oklch(0.45 0.175 28 / 24%);
+  color: var(--accent);
+  font-size: 12.5px;
+  font-weight: 700;
+  font-variant-numeric: tabular-nums;
+}
+.behavior-logic-card .mck-metric-pill {
+  background: var(--surface-muted);
+  border-color: var(--line);
+  color: var(--text);
+}
+
+.mck-lead {
+  font-size: 17px !important;
+  line-height: 1.65 !important;
+  font-weight: 520;
+  color: var(--text);
+}
+
+.mck-drawer {
+  border-top: 1px dashed var(--line);
+  padding-top: 10px;
+}
+.mck-drawer summary,
+.workbench-page .behavior-details summary,
+.workbench-page .forensic-details summary,
+.workbench-page .promise-sources summary {
+  font-size: 13px;
+  font-weight: 600;
+  color: var(--accent);
+  cursor: pointer;
+  user-select: none;
+}
+.mck-rest {
+  margin-top: 10px;
+  font-size: 15.5px !important;
+  line-height: 1.72 !important;
+  color: var(--text-muted);
+}
+.forensic-rest-note {
+  margin-bottom: 12px;
+}
+
+/* Section 03 & 05: Crisper Financial & Sensitivity Tables */
+.workbench-page .segmented-control button,
+.workbench-page .forensic-summary button {
+  font-size: 13.5px;
+  min-height: 42px;
+}
+.workbench-page .financial-table,
+.workbench-page .sensitivity-table {
+  font-size: 14.5px;
+}
+.workbench-page .financial-table thead th,
+.workbench-page .sensitivity-table thead th {
+  font-size: 12px;
+}
+.workbench-page .financial-table th,
+.workbench-page .financial-table td,
+.workbench-page .sensitivity-table th,
+.workbench-page .sensitivity-table td {
+  padding: 14px 16px;
+}
+
+/* Section 04 & 06: Forensics & Say-Do Scorecard Legibility */
+.workbench-page .forensic-title h3 {
+  font-size: 20px;
+}
+.workbench-page .forensic-title p {
+  font-size: 13.5px;
+}
+.workbench-page .forensic-value span {
+  font-size: 12px;
+}
+.workbench-page .forensic-calc-row span {
+  font-size: 12px;
+}
+.workbench-page .forensic-calc-row code,
+.workbench-page .forensic-details {
+  font-size: 14px;
+}
+.workbench-page .promise-meta {
+  font-size: 12.5px;
+}
+.workbench-page .promise-item h3 {
+  font-size: 19px;
+}
+.workbench-page .promise-result span {
+  font-size: 12px;
+}
+.workbench-page .promise-result p {
+  font-size: 15.5px;
+  line-height: 1.6;
+}
+.workbench-page .source-link span {
+  font-size: 15px;
+}
+.workbench-page .source-register summary {
+  font-size: 15px;
+}
+.workbench-page .source-register p {
+  font-size: 14px;
+}
+
+@media (min-width: 960px) {
+  .workbench-page,
+  .tools-page {
+    font-size: 17px;
+  }
+}
+
+@media (max-width: 560px) {
+  .workbench-header,
+  .tools-header {
+    gap: 8px;
+    padding: 0 12px;
+  }
+  .workbench-header .brand,
+  .tools-header .brand {
+    min-width: 0;
+    flex: 1 1 auto;
+  }
+  .workbench-header .brand span,
+  .tools-header .brand span {
+    font-size: 16px;
+  }
+  .workbench-header .brand small,
+  .tools-header .brand small {
+    font-size: 11px;
+    max-width: 140px;
+    overflow: hidden;
+    text-overflow: ellipsis;
+    white-space: nowrap;
+  }
+  .workbench-header .header-actions,
+  .tools-header .header-actions {
+    flex-shrink: 0;
+    gap: 6px;
+  }
+  .workbench-page .language-control button,
+  .tools-page .language-control button {
+    min-width: 31px;
+    min-height: 32px;
+    padding: 0 7px;
+    font-size: 11.5px;
+  }
+  .workbench-header .menu-toggle {
+    min-height: 32px;
+    padding: 0 10px;
+    font-size: 12px;
+  }
+}
