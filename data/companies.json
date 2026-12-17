@@ -92,6 +92,75 @@
         "validatorPath": "../research/scripts/validate_haidilao.py"
       },
       "status": "live"
+    },
+    {
+      "ticker": "1299.HK",
+      "name": {
+        "zh": "友邦保险",
+        "en": "AIA Group"
+      },
+      "sector": {
+        "zh": "人寿保险 · 泛亚保障与精算复利",
+        "en": "Life Insurance · Pan-Asian Protection & Actuarial Compounding"
+      },
+      "lens": {
+        "zh": "最优秀代理护城河 · IFRS 17 CSM 利润蓄水池 · 精算 Appraisal Value 评估价值与 LCSM 排雷",
+        "en": "Premier Agency Moat · IFRS 17 CSM Profit Pool · Appraisal Value & LCSM Solvency Audit"
+      },
+      "market": "HKEX",
+      "dataPath": "../data/companies/1299.HK.json",
+      "auditTrail": {
+        "reportPath": "../research/raw-notes/aia_insurance_and_audit_report.md",
+        "jsonPath": "../data/companies/1299.HK.json",
+        "validatorPath": "../research/scripts/validate_aia.py"
+      },
+      "status": "live"
+    },
+    {
+      "ticker": "0700.HK",
+      "name": {
+        "zh": "腾讯控股",
+        "en": "Tencent Holdings"
+      },
+      "sector": {
+        "zh": "互联网平台 · 社交生态与数字内容",
+        "en": "Internet Platform · Social Ecosystem & Digital Content"
+      },
+      "lens": {
+        "zh": "微信生态 56.2% 毛利跃升 · Core EBIT 扣 SBC 估值 · AI 资本开支与万亿投资 SOTP",
+        "en": "Weixin 56.2% Gross Margin · SBC-Inclusive Core EBIT · AI CapEx & Investment SOTP"
+      },
+      "market": "HKEX",
+      "dataPath": "../data/companies/0700.HK.json",
+      "auditTrail": {
+        "reportPath": "../research/raw-notes/tencent_ecosystem_and_audit_report.md",
+        "jsonPath": "../data/companies/0700.HK.json",
+        "validatorPath": "../research/scripts/validate_tencent.py"
+      },
+      "status": "live"
+    },
+    {
+      "ticker": "NVDA.US",
+      "name": {
+        "zh": "英伟达 NVIDIA",
+        "en": "NVIDIA Corp."
+      },
+      "sector": {
+        "zh": "AI 算力半导体 · 加速计算与全栈生态",
+        "en": "AI Semiconductors · Accelerated Computing & Full-Stack Platform"
+      },
+      "lens": {
+        "zh": "CUDA 全栈壁垒 · 71.1% 毛利与 H20 减值 · 1.52x 表外供应承诺与客户集中排雷",
+        "en": "CUDA Full-Stack Moat · 71.1% Margin & H20 Charge · 1.52x Supply Commitments & Concentration"
+      },
+      "market": "NASDAQ",
+      "dataPath": "../data/companies/NVDA.US.json",
+      "auditTrail": {
+        "reportPath": "../research/raw-notes/nvidia_ai_compute_and_audit_report.md",
+        "jsonPath": "../data/companies/NVDA.US.json",
+        "validatorPath": "../research/scripts/validate_nvda.py"
+      },
+      "status": "live"
     }
   ]
 }

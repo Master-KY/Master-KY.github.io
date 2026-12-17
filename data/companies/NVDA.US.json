@@ -1,0 +1,4443 @@
+{
+  "meta": {
+    "schemaVersion": "2.0",
+    "ticker": "NVDA.US",
+    "name": {
+      "zh": "英伟达",
+      "en": "NVIDIA Corp."
+    },
+    "sector": {
+      "zh": "AI 算力半导体 · 加速计算与全栈生态",
+      "en": "AI Semiconductors · Accelerated Computing & Full-Stack Platform"
+    },
+    "tagline": {
+      "zh": "CUDA 全栈生态锁定数据中心高毛利引擎，同时审计近千亿美元表外供应承诺、客户集中与 SBC 真实现金转化",
+      "en": "CUDA full-stack lock-in powers Data Center margins, tested against near-US$100B supply commitments, customer concentration and SBC-adjusted cash conversion"
+    },
+    "gallerySummary": {
+      "heroMetric": "71.1%",
+      "heroMetricLabel": {
+        "zh": "FY26 毛利率",
+        "en": "FY26 GAAP gross margin"
+      },
+      "shortHook": {
+        "zh": "CUDA 全栈壁垒 × 千亿表外承诺与客户集中审计",
+        "en": "CUDA moat x off-BS commitments and customer concentration"
+      },
+      "specimenMetric": {
+        "zh": "1.52x 表外承诺",
+        "en": "1.52x Off-BS"
+      },
+      "specimenSub": {
+        "zh": "0绿3黄3红｜供应与客户双红",
+        "en": "0G/3Y/3R | Supply and clients"
+      }
+    },
+    "moatSection": {
+      "nav": {
+        "zh": "全栈护城河与影子杠杆",
+        "en": "Full-Stack Moat & Shadow Leverage"
+      },
+      "title": {
+        "zh": "为什么高毛利之外还要审计承诺、客户与真实现金",
+        "en": "Why margins require audits of commitments, customers and real cash"
+      },
+      "note": {
+        "zh": "英伟达不能只看爆发收入与 70% 以上毛利率：US$95.2B 表外供应承诺、US$27.0B 云服务协议、36.0% 前两大直接客户占比、新加坡开票口径变化、H20 减值及 SBC 后现金转化，才共同界定 CUDA 护城河的风险边界。",
+        "en": "NVIDIA cannot be understood through explosive revenue and 70%+ gross margins alone. US$95.2B of supply commitments, US$27.0B of cloud agreements, 36.0% revenue from two direct customers, changing Singapore billing geography, H20 provisions and SBC-adjusted cash conversion define the boundaries of the CUDA moat."
+      }
+    },
+    "accountingStandard": "US GAAP",
+    "reportingCurrency": "USD",
+    "tradingCurrency": "USD",
+    "fxRateRmbToHkd": 1.0,
+    "unit": "USD_Million",
+    "unitLabel": {
+      "zh": "百万美元",
+      "en": "USD Million"
+    },
+    "fiscalYears": [
+      "FY2024",
+      "FY2025",
+      "FY2026"
+    ],
+    "overviewKpis": [
+      {
+        "label": {
+          "zh": "FY2026 营业总收入",
+          "en": "FY2026 total revenue"
+        },
+        "displayValue": "US$215.9B",
+        "note": {
+          "zh": "三年由 60.9B 增至 215.9B",
+          "en": "Up from US$60.9B over three years"
+        },
+        "source": {
+          "zh": "FY2026 Form 10-K p.51。",
+          "en": "FY2026 Form 10-K p.51."
+        }
+      },
+      {
+        "label": {
+          "zh": "FY2026 GAAP 毛利率",
+          "en": "FY2026 GAAP gross margin"
+        },
+        "displayValue": "71.1%",
+        "note": {
+          "zh": "FY2025 为 75.0%（含 H20 减值）",
+          "en": "FY2025: 75.0% (incl. H20 charge)"
+        },
+        "source": {
+          "zh": "FY2026 Form 10-K p.51。",
+          "en": "FY2026 Form 10-K p.51."
+        }
+      },
+      {
+        "label": {
+          "zh": "FY2026 GAAP 经营利润率",
+          "en": "FY2026 GAAP operating margin"
+        },
+        "displayValue": "60.4%",
+        "note": {
+          "zh": "已扣研发及股份薪酬",
+          "en": "After R&D and SBC"
+        },
+        "source": {
+          "zh": "GAAP EBIT US$130,387M / 收入 US$215,938M。",
+          "en": "GAAP EBIT of US$130,387M divided by revenue of US$215,938M."
+        }
+      },
+      {
+        "label": {
+          "zh": "FY2026 官方自由现金流",
+          "en": "FY2026 official free cash flow"
+        },
+        "displayValue": "US$96.6B",
+        "note": {
+          "zh": "扣 SBC 现金转化 0.75x",
+          "en": "Ex-SBC conversion: 0.75x"
+        },
+        "source": {
+          "zh": "Q4 FY2026 官方业绩公告 FCF 调节表。",
+          "en": "Official Q4 FY2026 FCF reconciliation."
+        }
+      }
+    ],
+    "latestMarketSnapshot": {
+      "dilutedSharesMillion": 24514,
+      "referenceSharePriceHkd": 123.28,
+      "source": {
+        "zh": "摊薄股数为 FY2026 Form 10-K p.51 的全年加权平均摊薄股数 24,514 百万股，并非期末流通股数 24,304 百万股；参考股价为 Yahoo Finance 2026-12-16 NVDA 美元收盘价 123.28。字段名沿用工作台兼容键，实际币种为 USD，换算乘数 1.0。",
+        "en": "Diluted shares are FY2026 weighted-average diluted shares of 24,514 million from Form 10-K p.51, not period-end shares of 24,304 million. The reference price is Yahoo Finance's NVDA USD close of 123.28 on 2026-12-16. The legacy field name is retained for compatibility; actual currency is USD and the multiplier is 1.0."
+      }
+    },
+    "auditTrail": {
+      "reportPath": "../research/raw-notes/nvidia_ai_compute_and_audit_report.md",
+      "jsonPath": "../data/companies/NVDA.US.json",
+      "validatorPath": "../research/scripts/validate_nvda.py"
+    }
+  },
+  "historicalFinancials": {
+    "revenueMix": [
+      {
+        "label": {
+          "zh": "数据中心",
+          "en": "Data Center"
+        },
+        "value": 193737
+      },
+      {
+        "label": {
+          "zh": "游戏",
+          "en": "Gaming"
+        },
+        "value": 16042
+      },
+      {
+        "label": {
+          "zh": "专业视觉",
+          "en": "Professional Visualization"
+        },
+        "value": 3191
+      },
+      {
+        "label": {
+          "zh": "汽车",
+          "en": "Automotive"
+        },
+        "value": 2349
+      },
+      {
+        "label": {
+          "zh": "OEM 及其他",
+          "en": "OEM & Other"
+        },
+        "value": 619
+      }
+    ],
+    "revenueMixTitle": {
+      "zh": "FY2026 专业市场收入结构",
+      "en": "FY2026 Revenue by Specialized Market"
+    },
+    "incomeStatement": {
+      "revenueTotal": [
+        60922,
+        130497,
+        215938
+      ],
+      "revenueDataCenter": [
+        47525,
+        115186,
+        193737
+      ],
+      "revenueDataCenterCompute": [
+        38950,
+        102196,
+        162361
+      ],
+      "revenueDataCenterNetworking": [
+        8575,
+        12990,
+        31376
+      ],
+      "revenueGaming": [
+        10447,
+        11350,
+        16042
+      ],
+      "revenueProViz": [
+        1553,
+        1878,
+        3191
+      ],
+      "revenueAutomotive": [
+        1091,
+        1694,
+        2349
+      ],
+      "revenueOemAndOther": [
+        306,
+        389,
+        619
+      ],
+      "revenueComputeAndNetworkingSegment": [
+        47405,
+        116193,
+        193479
+      ],
+      "revenueGraphicsSegment": [
+        13517,
+        14304,
+        22459
+      ],
+      "operatingProfitComputeAndNetworkingSegment": [
+        32016,
+        82875,
+        130141
+      ],
+      "operatingProfitGraphicsSegment": [
+        5846,
+        5085,
+        9156
+      ],
+      "operatingProfitAllOther": [
+        -4890,
+        -6507,
+        -8910
+      ],
+      "costOfSales": [
+        16621,
+        32639,
+        62475
+      ],
+      "grossProfit": [
+        44301,
+        97858,
+        153463
+      ],
+      "grossMarginPct": [
+        72.7,
+        75.0,
+        71.1
+      ],
+      "grossMarginNonGaapPct": [
+        73.8,
+        75.5,
+        71.3
+      ],
+      "inventoryAndPurchaseObligationProvisions": [
+        2200,
+        3700,
+        7200
+      ],
+      "researchAndDevelopmentExp": [
+        8675,
+        12914,
+        18497
+      ],
+      "sgaExp": [
+        2654,
+        3491,
+        4579
+      ],
+      "operatingExpensesTotal": [
+        11329,
+        16405,
+        23076
+      ],
+      "operatingProfitEBIT": [
+        32972,
+        81453,
+        130387
+      ],
+      "operatingMarginPct": [
+        54.1,
+        62.4,
+        60.4
+      ],
+      "operatingProfitNonGaap": [
+        37134,
+        86789,
+        137300
+      ],
+      "interestIncome": [
+        866,
+        1786,
+        2300
+      ],
+      "interestExpense": [
+        257,
+        247,
+        259
+      ],
+      "otherIncomeExpenseNet": [
+        237,
+        1034,
+        9022
+      ],
+      "totalOtherIncomeNet": [
+        846,
+        2573,
+        11063
+      ],
+      "profitBeforeTax": [
+        33818,
+        84026,
+        141450
+      ],
+      "incomeTaxExpense": [
+        4058,
+        11146,
+        21383
+      ],
+      "netProfitIFRS": [
+        29760,
+        72880,
+        120067
+      ],
+      "netProfitNonIFRS": [
+        32312,
+        74265,
+        116997
+      ],
+      "shareBasedCompensation": [
+        3549,
+        4737,
+        6386
+      ],
+      "depreciationAndAmortization": [
+        1508,
+        1864,
+        2843
+      ]
+    },
+    "balanceSheet": {
+      "cashAndEquivalents": [
+        7280,
+        8589,
+        10605
+      ],
+      "termDepositsAndShortTermInvestments": [
+        18704,
+        34621,
+        51951
+      ],
+      "tradeReceivables": [
+        9999,
+        23065,
+        38466
+      ],
+      "inventoryNet": [
+        5282,
+        10080,
+        21403
+      ],
+      "prepaidExpensesAndOtherCurrentAssets": [
+        3080,
+        3771,
+        3180
+      ],
+      "propertyAndEquipmentNet": [
+        3914,
+        6283,
+        10383
+      ],
+      "operatingLeaseAssets": [
+        1346,
+        1793,
+        2867
+      ],
+      "nonMarketableEquitySecurities": [
+        1321,
+        3387,
+        22251
+      ],
+      "goodwillAndIntangiblesNet": [
+        5542,
+        5995,
+        24138
+      ],
+      "totalAssets": [
+        65728,
+        111601,
+        206803
+      ],
+      "tradePayables": [
+        2699,
+        6310,
+        9812
+      ],
+      "accruedAndOtherCurrentLiabilities": [
+        6682,
+        11737,
+        21352
+      ],
+      "shortTermDebt": [
+        1250,
+        0,
+        999
+      ],
+      "longTermDebt": [
+        8459,
+        8463,
+        7469
+      ],
+      "bankBorrowingsTotal": [
+        9709,
+        8463,
+        8468
+      ],
+      "operatingLeaseLiabilitiesCurrent": [
+        228,
+        288,
+        372
+      ],
+      "operatingLeaseLiabilitiesNoncurrent": [
+        1119,
+        1519,
+        2572
+      ],
+      "leaseLiabilitiesTotal_IFRS16": [
+        1347,
+        1807,
+        2944
+      ],
+      "totalLiabilities": [
+        22750,
+        32274,
+        49510
+      ],
+      "totalEquity": [
+        42978,
+        79327,
+        157293
+      ]
+    },
+    "cashFlow": {
+      "operatingCashFlow_IFRS": [
+        28090,
+        64089,
+        102718
+      ],
+      "capexPPE": [
+        1069,
+        3236,
+        6042
+      ],
+      "principalPaymentsOnPpeAndIntangibles": [
+        74,
+        129,
+        101
+      ],
+      "freeCashFlow": [
+        26947,
+        60724,
+        96575
+      ],
+      "sbcAdjustedFcf": [
+        23398,
+        55987,
+        90189
+      ],
+      "dividendsPaid": [
+        395,
+        834,
+        974
+      ],
+      "shareBuybacks": [
+        9533,
+        33706,
+        40086
+      ]
+    },
+    "operationalKPIs": {
+      "dataCenterRevenueSharePct": [
+        78.0,
+        88.3,
+        89.7
+      ],
+      "topDirectCustomersCombinedSharePct": [
+        13,
+        34,
+        36
+      ],
+      "topDirectCustomerSharePct": [
+        13,
+        12,
+        22
+      ],
+      "supplyCommitmentsTotalUsdMillion": [
+        16100,
+        30800,
+        95200
+      ],
+      "cloudServiceAgreementsUsdMillion": [
+        3500,
+        10900,
+        27000
+      ],
+      "dioDays": [
+        114.6,
+        85.9,
+        92.0
+      ],
+      "dsoDays": [
+        41.4,
+        46.2,
+        52.0
+      ],
+      "dpoDays": [
+        42.7,
+        50.4,
+        47.1
+      ],
+      "cashConversionCycleDays": [
+        113.3,
+        81.8,
+        96.9
+      ],
+      "rdToRevenuePct": [
+        14.2,
+        9.9,
+        8.6
+      ],
+      "sbcToRevenuePct": [
+        5.8,
+        3.6,
+        3.0
+      ],
+      "sbcToBuybacksPct": [
+        37.2,
+        14.1,
+        15.9
+      ],
+      "netCashUsdMillion": [
+        14928,
+        32940,
+        51144
+      ],
+      "periodEndSharesMillion": [
+        24643,
+        24477,
+        24304
+      ],
+      "dilutedSharesMillion": [
+        24940,
+        24804,
+        24514
+      ],
+      "epsDilutedGaapUsd": [
+        1.19,
+        2.94,
+        4.9
+      ],
+      "epsDilutedNonGaapUsd": [
+        1.3,
+        2.99,
+        4.77
+      ],
+      "dpsUsd": [
+        0.016,
+        0.034,
+        0.04
+      ],
+      "roePct": [
+        91.5,
+        119.2,
+        101.5
+      ]
+    },
+    "tabLabels": {
+      "incomeStatement": {
+        "zh": "利润表、毛利与 SBC",
+        "en": "Income, Margins & SBC"
+      },
+      "balanceSheet": {
+        "zh": "资产负债、净现金与战略投资",
+        "en": "Balance Sheet, Net Cash & Strategic Equity"
+      },
+      "cashFlow": {
+        "zh": "现金流、官方 FCF 与回购",
+        "en": "Cash Flow, Official FCF & Buybacks"
+      },
+      "operationalKPIs": {
+        "zh": "数据中心、周转与表外承诺 KPI",
+        "en": "Data Center, Turnover & Commitment KPIs"
+      }
+    },
+    "customFieldLabels": {
+      "revenueTotal": {
+        "zh": "营业总收入",
+        "en": "Total revenue"
+      },
+      "revenueDataCenter": {
+        "zh": "数据中心收入",
+        "en": "Data Center revenue"
+      },
+      "revenueDataCenterCompute": {
+        "zh": "数据中心计算收入",
+        "en": "Data Center Compute revenue"
+      },
+      "revenueDataCenterNetworking": {
+        "zh": "数据中心网络收入",
+        "en": "Data Center Networking revenue"
+      },
+      "revenueGaming": {
+        "zh": "游戏收入",
+        "en": "Gaming revenue"
+      },
+      "revenueProViz": {
+        "zh": "专业视觉收入",
+        "en": "Professional Visualization revenue"
+      },
+      "revenueAutomotive": {
+        "zh": "汽车收入",
+        "en": "Automotive revenue"
+      },
+      "revenueOemAndOther": {
+        "zh": "OEM 及其他收入",
+        "en": "OEM and Other revenue"
+      },
+      "revenueComputeAndNetworkingSegment": {
+        "zh": "计算与网络分部收入",
+        "en": "Compute & Networking segment revenue"
+      },
+      "revenueGraphicsSegment": {
+        "zh": "图形分部收入",
+        "en": "Graphics segment revenue"
+      },
+      "operatingProfitComputeAndNetworkingSegment": {
+        "zh": "计算与网络分部经营利润",
+        "en": "Compute & Networking segment operating income"
+      },
+      "operatingProfitGraphicsSegment": {
+        "zh": "图形分部经营利润",
+        "en": "Graphics segment operating income"
+      },
+      "operatingProfitAllOther": {
+        "zh": "未分配项目及股份薪酬调整",
+        "en": "All Other unallocated items and SBC"
+      },
+      "costOfSales": {
+        "zh": "销售成本",
+        "en": "Cost of revenue"
+      },
+      "grossProfit": {
+        "zh": "GAAP 毛利",
+        "en": "GAAP gross profit"
+      },
+      "grossMarginPct": {
+        "zh": "GAAP 毛利率",
+        "en": "GAAP gross margin"
+      },
+      "grossMarginNonGaapPct": {
+        "zh": "Non-GAAP 毛利率",
+        "en": "Non-GAAP gross margin"
+      },
+      "inventoryAndPurchaseObligationProvisions": {
+        "zh": "存货及采购承诺减值计提（约数）",
+        "en": "Inventory and purchase-obligation provisions (approximate)"
+      },
+      "researchAndDevelopmentExp": {
+        "zh": "研发费用",
+        "en": "Research and development expense"
+      },
+      "sgaExp": {
+        "zh": "销售、一般及行政费用",
+        "en": "Sales, general and administrative expense"
+      },
+      "operatingExpensesTotal": {
+        "zh": "经营费用合计",
+        "en": "Total operating expenses"
+      },
+      "operatingProfitEBIT": {
+        "zh": "GAAP 经营利润（EBIT）",
+        "en": "GAAP operating income (EBIT)"
+      },
+      "operatingMarginPct": {
+        "zh": "GAAP 经营利润率",
+        "en": "GAAP operating margin"
+      },
+      "operatingProfitNonGaap": {
+        "zh": "Non-GAAP 经营利润",
+        "en": "Non-GAAP operating income"
+      },
+      "interestIncome": {
+        "zh": "利息收入",
+        "en": "Interest income"
+      },
+      "interestExpense": {
+        "zh": "利息费用（正数绝对值）",
+        "en": "Interest expense (positive absolute value)"
+      },
+      "otherIncomeExpenseNet": {
+        "zh": "其他收入净额",
+        "en": "Other income, net"
+      },
+      "totalOtherIncomeNet": {
+        "zh": "营业外收入净额合计",
+        "en": "Total other income, net"
+      },
+      "profitBeforeTax": {
+        "zh": "税前利润",
+        "en": "Income before income tax"
+      },
+      "incomeTaxExpense": {
+        "zh": "所得税费用",
+        "en": "Income tax expense"
+      },
+      "netProfitIFRS": {
+        "zh": "US GAAP 净利润",
+        "en": "US GAAP net income"
+      },
+      "netProfitNonIFRS": {
+        "zh": "Non-GAAP 净利润",
+        "en": "Non-GAAP net income"
+      },
+      "shareBasedCompensation": {
+        "zh": "股份支付薪酬（SBC）",
+        "en": "Stock-based compensation (SBC)"
+      },
+      "depreciationAndAmortization": {
+        "zh": "折旧及摊销",
+        "en": "Depreciation and amortization"
+      },
+      "cashAndEquivalents": {
+        "zh": "现金及现金等价物",
+        "en": "Cash and cash equivalents"
+      },
+      "termDepositsAndShortTermInvestments": {
+        "zh": "资产负债表有价证券（含上市股权）",
+        "en": "Balance-sheet marketable securities (including listed equity)"
+      },
+      "tradeReceivables": {
+        "zh": "应收账款净额",
+        "en": "Accounts receivable, net"
+      },
+      "inventoryNet": {
+        "zh": "存货净额",
+        "en": "Inventories, net"
+      },
+      "prepaidExpensesAndOtherCurrentAssets": {
+        "zh": "预付费用及其他流动资产",
+        "en": "Prepaid expenses and other current assets"
+      },
+      "propertyAndEquipmentNet": {
+        "zh": "物业及设备净额",
+        "en": "Property and equipment, net"
+      },
+      "operatingLeaseAssets": {
+        "zh": "ASC 842 经营租赁使用权资产",
+        "en": "ASC 842 operating lease assets"
+      },
+      "nonMarketableEquitySecurities": {
+        "zh": "非上市战略权益证券账面值",
+        "en": "Non-marketable equity securities carrying value"
+      },
+      "goodwillAndIntangiblesNet": {
+        "zh": "商誉及无形资产净额",
+        "en": "Goodwill and intangible assets, net"
+      },
+      "totalAssets": {
+        "zh": "总资产",
+        "en": "Total assets"
+      },
+      "tradePayables": {
+        "zh": "应付账款",
+        "en": "Accounts payable"
+      },
+      "accruedAndOtherCurrentLiabilities": {
+        "zh": "应计及其他流动负债",
+        "en": "Accrued and other current liabilities"
+      },
+      "shortTermDebt": {
+        "zh": "短期债务",
+        "en": "Short-term debt"
+      },
+      "longTermDebt": {
+        "zh": "长期债务",
+        "en": "Long-term debt"
+      },
+      "bankBorrowingsTotal": {
+        "zh": "债务账面净值合计",
+        "en": "Total debt carrying value"
+      },
+      "operatingLeaseLiabilitiesCurrent": {
+        "zh": "流动经营租赁负债",
+        "en": "Current operating lease liabilities"
+      },
+      "operatingLeaseLiabilitiesNoncurrent": {
+        "zh": "非流动经营租赁负债",
+        "en": "Non-current operating lease liabilities"
+      },
+      "leaseLiabilitiesTotal_IFRS16": {
+        "zh": "ASC 842 经营租赁负债合计",
+        "en": "Total ASC 842 operating lease liabilities"
+      },
+      "totalLiabilities": {
+        "zh": "总负债",
+        "en": "Total liabilities"
+      },
+      "totalEquity": {
+        "zh": "股东权益合计",
+        "en": "Total shareholders' equity"
+      },
+      "operatingCashFlow_IFRS": {
+        "zh": "经营现金流（US GAAP）",
+        "en": "Operating cash flow (US GAAP)"
+      },
+      "capexPPE": {
+        "zh": "物业设备及无形资产购买",
+        "en": "Purchases of property, equipment and intangible assets"
+      },
+      "principalPaymentsOnPpeAndIntangibles": {
+        "zh": "物业设备及无形资产本金付款",
+        "en": "Principal payments on property, equipment and intangible assets"
+      },
+      "freeCashFlow": {
+        "zh": "官方自由现金流",
+        "en": "Official free cash flow"
+      },
+      "sbcAdjustedFcf": {
+        "zh": "扣除 SBC 后自由现金流（分析口径）",
+        "en": "FCF less SBC (analytical measure)"
+      },
+      "dividendsPaid": {
+        "zh": "已付股息（正数绝对值）",
+        "en": "Dividends paid (positive absolute value)"
+      },
+      "shareBuybacks": {
+        "zh": "股票回购现金支出（正数绝对值）",
+        "en": "Common-stock repurchase cash payments (positive absolute value)"
+      },
+      "dataCenterRevenueSharePct": {
+        "zh": "数据中心收入占比",
+        "en": "Data Center revenue share"
+      },
+      "topDirectCustomersCombinedSharePct": {
+        "zh": "披露的大客户收入占比合计",
+        "en": "Combined disclosed direct-customer revenue share"
+      },
+      "topDirectCustomerSharePct": {
+        "zh": "最大直接客户收入占比",
+        "en": "Largest direct-customer revenue share"
+      },
+      "supplyCommitmentsTotalUsdMillion": {
+        "zh": "表外供应与采购承诺",
+        "en": "Supply and purchase obligations"
+      },
+      "cloudServiceAgreementsUsdMillion": {
+        "zh": "多年度云服务协议承诺",
+        "en": "Multi-year cloud service agreements"
+      },
+      "dioDays": {
+        "zh": "存货周转天数（平均余额）",
+        "en": "Days inventory outstanding (average balance)"
+      },
+      "dsoDays": {
+        "zh": "应收账款周转天数（平均余额）",
+        "en": "Days sales outstanding (average balance)"
+      },
+      "dpoDays": {
+        "zh": "应付账款周转天数（平均余额）",
+        "en": "Days payable outstanding (average balance)"
+      },
+      "cashConversionCycleDays": {
+        "zh": "现金转换周期",
+        "en": "Cash conversion cycle"
+      },
+      "rdToRevenuePct": {
+        "zh": "研发费用占收入比",
+        "en": "R&D as a percentage of revenue"
+      },
+      "sbcToRevenuePct": {
+        "zh": "SBC 占收入比",
+        "en": "SBC as a percentage of revenue"
+      },
+      "sbcToBuybacksPct": {
+        "zh": "SBC 占回购现金支出比",
+        "en": "SBC as a percentage of buyback cash payments"
+      },
+      "netCashUsdMillion": {
+        "zh": "工作台净现金（含有价证券内上市股权）",
+        "en": "Workbench net cash (including listed equity within marketable securities)"
+      },
+      "periodEndSharesMillion": {
+        "zh": "期末流通股数（拆股后）",
+        "en": "Period-end shares outstanding (split-adjusted)"
+      },
+      "dilutedSharesMillion": {
+        "zh": "加权平均摊薄股数（拆股后）",
+        "en": "Weighted-average diluted shares (split-adjusted)"
+      },
+      "epsDilutedGaapUsd": {
+        "zh": "GAAP 摊薄每股收益",
+        "en": "GAAP diluted EPS"
+      },
+      "epsDilutedNonGaapUsd": {
+        "zh": "Non-GAAP 摊薄每股收益",
+        "en": "Non-GAAP diluted EPS"
+      },
+      "dpsUsd": {
+        "zh": "每股股息（拆股后）",
+        "en": "Dividends per share (split-adjusted)"
+      },
+      "roePct": {
+        "zh": "平均股东权益回报率",
+        "en": "Return on average shareholders' equity"
+      },
+      "supplyAndPurchaseObligations": {
+        "zh": "制造、供应及产能承诺（约数）",
+        "en": "Manufacturing, supply and capacity commitments (approximate)"
+      },
+      "prepaidSupplyAgreementsCurrent": {
+        "zh": "流动预付供应协议款（约数）",
+        "en": "Current prepaid supply agreements (approximate)"
+      },
+      "prepaidSupplyAgreementsNoncurrent": {
+        "zh": "非流动预付供应协议款",
+        "en": "Non-current prepaid supply agreements"
+      },
+      "prepaidSupplyAgreementsTotal": {
+        "zh": "预付供应协议款合计",
+        "en": "Total prepaid supply agreements"
+      },
+      "multiYearCloudServiceAgreements": {
+        "zh": "多年度云服务协议（约数）",
+        "en": "Multi-year cloud service agreements (approximate)"
+      },
+      "publiclyHeldEquitySecurities": {
+        "zh": "公开上市权益证券公允价值合计",
+        "en": "Total publicly-held equity securities at fair value"
+      },
+      "publiclyHeldEquityWithinMarketableSecurities": {
+        "zh": "有价证券内上市权益证券",
+        "en": "Listed equity within marketable securities"
+      },
+      "publiclyHeldEquityWithinOtherAssets": {
+        "zh": "其他资产内上市权益证券",
+        "en": "Listed equity within Other assets"
+      },
+      "marketableSecuritiesReported": {
+        "zh": "资产负债表有价证券原数",
+        "en": "Reported balance-sheet marketable securities"
+      },
+      "marketableSecuritiesDebtOnly": {
+        "zh": "剔除上市股权后的有价证券",
+        "en": "Marketable securities excluding listed equity"
+      },
+      "netCashExPublicEquityUsdMillion": {
+        "zh": "剔除有价证券内上市股权后的净现金",
+        "en": "Net cash excluding listed equity within marketable securities"
+      },
+      "otherNonInventoryPurchaseObligations": {
+        "zh": "其他非存货采购义务（旧口径）",
+        "en": "Other non-inventory purchase obligations (legacy basis)"
+      },
+      "totalFuturePurchaseCommitments": {
+        "zh": "未来采购承诺付款表合计（旧口径）",
+        "en": "Total future purchase commitments (legacy schedule)"
+      },
+      "otherCommitments": {
+        "zh": "其他承诺",
+        "en": "Other commitments"
+      },
+      "investmentCommitments": {
+        "zh": "附条件投资承诺",
+        "en": "Contingent investment commitments"
+      },
+      "h20ExportControlCharge": {
+        "zh": "H20 出口管制相关计提",
+        "en": "H20 export-control charge"
+      },
+      "gaapNetIncome": {
+        "zh": "GAAP 净利润（调节桥）",
+        "en": "GAAP net income (reconciliation)"
+      },
+      "adjStockBasedCompensation": {
+        "zh": "加回股份支付薪酬",
+        "en": "Add back stock-based compensation"
+      },
+      "adjAcquisitionRelatedAndOtherCosts": {
+        "zh": "收购相关及其他成本调整",
+        "en": "Acquisition-related and other costs adjustment"
+      },
+      "adjOtherOperating": {
+        "zh": "其他经营性调整净额",
+        "en": "Other operating adjustments, net"
+      },
+      "adjOtherGainsLossesInvestments": {
+        "zh": "股权投资收益调整",
+        "en": "Equity-investment gains adjustment"
+      },
+      "adjOtherNonOperating": {
+        "zh": "其他营业外调整",
+        "en": "Other non-operating adjustments"
+      },
+      "preTaxAdjustmentsTotal": {
+        "zh": "税前 Non-GAAP 调整合计",
+        "en": "Total pre-tax Non-GAAP adjustments"
+      },
+      "adjIncomeTaxImpact": {
+        "zh": "Non-GAAP 调整税务影响",
+        "en": "Income tax impact of Non-GAAP adjustments"
+      },
+      "adjObbbaTaxExpense": {
+        "zh": "OBBBA 税务费用调整",
+        "en": "OBBBA tax expense adjustment"
+      },
+      "nonGaapNetIncome": {
+        "zh": "Non-GAAP 净利润（调节桥）",
+        "en": "Non-GAAP net income (reconciliation)"
+      },
+      "averageTradeReceivables": {
+        "zh": "平均应收账款",
+        "en": "Average accounts receivable"
+      },
+      "accountsReceivableTopCustomersCombinedSharePct": {
+        "zh": "期末大客户应收账款占比合计",
+        "en": "Combined period-end customer share of accounts receivable"
+      },
+      "receivablesGrowthPct": {
+        "zh": "应收账款同比增长率",
+        "en": "Accounts receivable growth"
+      },
+      "revenueGrowthPct": {
+        "zh": "营业总收入同比增长率",
+        "en": "Total revenue growth"
+      },
+      "statementConvention": {
+        "zh": "报表与拆股口径说明",
+        "en": "Statement and split-adjustment convention"
+      },
+      "cashFlowConvention": {
+        "zh": "官方自由现金流口径",
+        "en": "Official free-cash-flow convention"
+      },
+      "nonGaapConvention": {
+        "zh": "Non-GAAP 调节与 SBC 改革",
+        "en": "Non-GAAP reconciliation and SBC policy change"
+      },
+      "netCashAndStrategicInvestmentConvention": {
+        "zh": "净现金与战略投资隔离口径",
+        "en": "Net cash and strategic-investment convention"
+      },
+      "customerAndGeographyConvention": {
+        "zh": "客户与地区收入口径",
+        "en": "Customer and geographic-revenue convention"
+      },
+      "marketPulseCompatibility": {
+        "zh": "首页行情引擎兼容契约",
+        "en": "Homepage market-engine compatibility"
+      }
+    },
+    "statementOrder": {
+      "incomeStatement": [
+        "revenueTotal",
+        "revenueDataCenter",
+        "revenueDataCenterCompute",
+        "revenueDataCenterNetworking",
+        "revenueGaming",
+        "revenueProViz",
+        "revenueAutomotive",
+        "revenueOemAndOther",
+        "revenueComputeAndNetworkingSegment",
+        "revenueGraphicsSegment",
+        "operatingProfitComputeAndNetworkingSegment",
+        "operatingProfitGraphicsSegment",
+        "operatingProfitAllOther",
+        "costOfSales",
+        "grossProfit",
+        "grossMarginPct",
+        "grossMarginNonGaapPct",
+        "inventoryAndPurchaseObligationProvisions",
+        "researchAndDevelopmentExp",
+        "sgaExp",
+        "operatingExpensesTotal",
+        "operatingProfitEBIT",
+        "operatingMarginPct",
+        "operatingProfitNonGaap",
+        "interestIncome",
+        "interestExpense",
+        "otherIncomeExpenseNet",
+        "totalOtherIncomeNet",
+        "profitBeforeTax",
+        "incomeTaxExpense",
+        "netProfitIFRS",
+        "netProfitNonIFRS",
+        "shareBasedCompensation",
+        "depreciationAndAmortization"
+      ],
+      "balanceSheet": [
+        "cashAndEquivalents",
+        "termDepositsAndShortTermInvestments",
+        "tradeReceivables",
+        "inventoryNet",
+        "prepaidExpensesAndOtherCurrentAssets",
+        "propertyAndEquipmentNet",
+        "operatingLeaseAssets",
+        "nonMarketableEquitySecurities",
+        "goodwillAndIntangiblesNet",
+        "totalAssets",
+        "tradePayables",
+        "accruedAndOtherCurrentLiabilities",
+        "shortTermDebt",
+        "longTermDebt",
+        "bankBorrowingsTotal",
+        "operatingLeaseLiabilitiesCurrent",
+        "operatingLeaseLiabilitiesNoncurrent",
+        "leaseLiabilitiesTotal_IFRS16",
+        "totalLiabilities",
+        "totalEquity"
+      ],
+      "cashFlow": [
+        "operatingCashFlow_IFRS",
+        "capexPPE",
+        "principalPaymentsOnPpeAndIntangibles",
+        "freeCashFlow",
+        "sbcAdjustedFcf",
+        "dividendsPaid",
+        "shareBuybacks"
+      ],
+      "operationalKPIs": [
+        "dataCenterRevenueSharePct",
+        "topDirectCustomersCombinedSharePct",
+        "topDirectCustomerSharePct",
+        "supplyCommitmentsTotalUsdMillion",
+        "cloudServiceAgreementsUsdMillion",
+        "dioDays",
+        "dsoDays",
+        "dpoDays",
+        "cashConversionCycleDays",
+        "rdToRevenuePct",
+        "sbcToRevenuePct",
+        "sbcToBuybacksPct",
+        "netCashUsdMillion",
+        "periodEndSharesMillion",
+        "dilutedSharesMillion",
+        "epsDilutedGaapUsd",
+        "epsDilutedNonGaapUsd",
+        "dpsUsd",
+        "roePct"
+      ]
+    }
+  },
+  "strategicInvestmentsAndCommitments": {
+    "supplyAndPurchaseObligations": [
+      16100,
+      30800,
+      95200
+    ],
+    "prepaidSupplyAgreementsCurrent": [
+      2500,
+      3300,
+      null
+    ],
+    "prepaidSupplyAgreementsNoncurrent": [
+      2458,
+      1747,
+      null
+    ],
+    "prepaidSupplyAgreementsTotal": [
+      4958,
+      5047,
+      null
+    ],
+    "multiYearCloudServiceAgreements": [
+      3500,
+      10900,
+      27000
+    ],
+    "nonMarketableEquitySecurities": [
+      1321,
+      3387,
+      22251
+    ],
+    "publiclyHeldEquitySecurities": [
+      225,
+      381,
+      17726
+    ],
+    "publiclyHeldEquityWithinMarketableSecurities": [
+      0,
+      381,
+      12886
+    ],
+    "publiclyHeldEquityWithinOtherAssets": [
+      225,
+      0,
+      4840
+    ],
+    "marketableSecuritiesReported": [
+      18704,
+      34621,
+      51951
+    ],
+    "marketableSecuritiesDebtOnly": [
+      18704,
+      34240,
+      39065
+    ],
+    "netCashExPublicEquityUsdMillion": [
+      14928,
+      32559,
+      38258
+    ],
+    "otherNonInventoryPurchaseObligations": [
+      4600,
+      14300,
+      null
+    ],
+    "totalFuturePurchaseCommitments": [
+      20707,
+      45079,
+      null
+    ],
+    "otherCommitments": [
+      null,
+      null,
+      3400
+    ],
+    "investmentCommitments": [
+      null,
+      null,
+      11400
+    ],
+    "h20ExportControlCharge": [
+      null,
+      null,
+      4500
+    ],
+    "supplyDisaggregationNote": {
+      "zh": "三年供应承诺均为官方约数，分别精确至 1 亿美元；未进一步拆分存货采购与长期产能承诺。FY2026 的 US$95.2B 不是资产负债表存货，不能直接视为已发生损失。",
+      "en": "All three supply-commitment figures are official approximations to USD 0.1 billion and are not further split between inventory purchases and long-term capacity. FY2026 USD 95.2 billion is not balance-sheet inventory and is not an incurred loss."
+    },
+    "prepaidAccountingNote": {
+      "zh": "FY2024/FY2025 预付供应协议款已分别确认为流动及非流动资产，不得再与表外采购承诺相加。FY2026 未单独披露，null 不代表零。",
+      "en": "FY2024/FY2025 prepaid supply agreements were already recognised as current and non-current assets and must not be added again to off-balance-sheet commitments. FY2026 was not separately disclosed; null does not mean zero."
+    },
+    "netCashReconciliationNote": {
+      "zh": "工作台固定净现金 = 现金 + 资产负债表 Marketable securities − 短期及长期债务 − ASC 842 流动及非流动经营租赁负债，三年为 US$14,928M、US$32,940M、US$51,144M。Marketable securities 在 FY2025/FY2026 分别含 US$381M、US$12,886M 上市权益证券，因此该固定口径并非纯债务证券净现金；剔除这部分后的分析净现金为 US$14,928M、US$32,559M、US$38,258M。Other assets 内上市股权和全部非上市股权始终不计入工作台现金桥，也不另作 SOTP 加价。",
+      "en": "Workbench net cash equals cash plus balance-sheet Marketable securities less short- and long-term debt and current and non-current ASC 842 operating lease liabilities: USD 14,928 million, USD 32,940 million and USD 51,144 million. Marketable securities included listed equity of USD 381 million and USD 12,886 million in FY2025/FY2026, so the fixed measure is not pure debt-securities net cash. Analytical net cash excluding that component is USD 14,928 million, USD 32,559 million and USD 38,258 million. Listed equity within Other assets and all non-marketable equity remain outside the workbench cash bridge and receive no separate SOTP premium."
+    }
+  },
+  "nonGaapReconciliation": {
+    "gaapNetIncome": [
+      29760,
+      72880,
+      120067
+    ],
+    "adjStockBasedCompensation": [
+      3549,
+      4737,
+      6386
+    ],
+    "adjAcquisitionRelatedAndOtherCosts": [
+      583,
+      602,
+      471
+    ],
+    "adjOtherOperating": [
+      30,
+      -3,
+      56
+    ],
+    "adjOtherGainsLossesInvestments": [
+      -238,
+      -1030,
+      -8918
+    ],
+    "adjOtherNonOperating": [
+      4,
+      4,
+      16
+    ],
+    "preTaxAdjustmentsTotal": [
+      3928,
+      4310,
+      -1989
+    ],
+    "adjIncomeTaxImpact": [
+      -1376,
+      -2925,
+      -1129
+    ],
+    "adjObbbaTaxExpense": [
+      0,
+      0,
+      48
+    ],
+    "nonGaapNetIncome": [
+      32312,
+      74265,
+      116997
+    ],
+    "accountingPolicyChangeNote": {
+      "zh": "FY2024–FY2026 采用各年度原始业绩公告口径，加回 SBC；FY2026 Non-GAAP 仍包含 H20 计提及转回净额。自 Q1 FY2027 起，Non-GAAP 不再剔除 SBC，历史比较数已重列，因此不可与旧口径直接串联。",
+      "en": "FY2024-FY2026 follows each original annual release and adds back SBC; FY2026 Non-GAAP still includes net H20 charges and releases. Beginning Q1 FY2027, Non-GAAP no longer excludes SBC and historical comparatives were recast, so the two bases must not be chained directly."
+    }
+  },
+  "customerAndGeoConcentration": {
+    "directCustomersRevenueAtLeast10Pct": {
+      "FY2024": {
+        "customers": [
+          {
+            "label": {
+              "zh": "直接客户 B",
+              "en": "Direct Customer B"
+            },
+            "revenueSharePct": 13
+          }
+        ],
+        "combinedSharePct": 13,
+        "source": {
+          "zh": "FY2024 Form 10-K，Note 17，p.79；客户字母由 FY2025 比较披露确认。",
+          "en": "FY2024 Form 10-K, Note 17, p.79; the customer letter is confirmed by the FY2025 comparative disclosure."
+        }
+      },
+      "FY2025": {
+        "customers": [
+          {
+            "label": {
+              "zh": "直接客户 A",
+              "en": "Direct Customer A"
+            },
+            "revenueSharePct": 12
+          },
+          {
+            "label": {
+              "zh": "直接客户 B",
+              "en": "Direct Customer B"
+            },
+            "revenueSharePct": 11
+          },
+          {
+            "label": {
+              "zh": "直接客户 C",
+              "en": "Direct Customer C"
+            },
+            "revenueSharePct": 11
+          }
+        ],
+        "combinedSharePct": 34,
+        "source": {
+          "zh": "FY2025 Form 10-K，Note 16，p.80。",
+          "en": "FY2025 Form 10-K, Note 16, p.80."
+        }
+      },
+      "FY2026": {
+        "customers": [
+          {
+            "label": {
+              "zh": "一名直接客户",
+              "en": "One direct customer"
+            },
+            "revenueSharePct": 22
+          },
+          {
+            "label": {
+              "zh": "另一名直接客户",
+              "en": "Another direct customer"
+            },
+            "revenueSharePct": 14
+          }
+        ],
+        "combinedSharePct": 36,
+        "source": {
+          "zh": "FY2026 Form 10-K，Note 16，p.78；原文未赋予客户字母，不推定跨年身份。",
+          "en": "FY2026 Form 10-K, Note 16, p.78; no letters were assigned and cross-year identities are not inferred."
+        }
+      }
+    },
+    "topDirectCustomersCombinedSharePct": [
+      13,
+      34,
+      36
+    ],
+    "topDirectCustomerSharePct": [
+      13,
+      12,
+      22
+    ],
+    "periodEndAccountsReceivableAtLeast10Pct": {
+      "FY2024": {
+        "customerSharesPct": [
+          24,
+          11
+        ],
+        "combinedSharePct": 35,
+        "source": {
+          "zh": "FY2024 Form 10-K，Note 10，p.68。",
+          "en": "FY2024 Form 10-K, Note 10, p.68."
+        }
+      },
+      "FY2025": {
+        "customerSharesPct": [
+          17,
+          16
+        ],
+        "combinedSharePct": 33,
+        "source": {
+          "zh": "FY2025 Form 10-K，Note 9，p.69。",
+          "en": "FY2025 Form 10-K, Note 9, p.69."
+        }
+      },
+      "FY2026": {
+        "customerSharesPct": [
+          25,
+          18,
+          13
+        ],
+        "combinedSharePct": 56,
+        "source": {
+          "zh": "FY2026 Form 10-K，Note 9，p.67。",
+          "en": "FY2026 Form 10-K, Note 9, p.67."
+        }
+      }
+    },
+    "billingLocationRevenue": {
+      "unitedStates": [
+        26966,
+        61257,
+        null
+      ],
+      "singapore": [
+        6831,
+        23684,
+        null
+      ],
+      "taiwan": [
+        13405,
+        20573,
+        null
+      ],
+      "chinaIncludingHongKong": [
+        10306,
+        17108,
+        null
+      ],
+      "other": [
+        3414,
+        7875,
+        null
+      ],
+      "totalRevenue": [
+        60922,
+        130497,
+        null
+      ],
+      "source": {
+        "zh": "FY2025 Form 10-K，Note 16，p.79；FY2026 改按直接客户总部所在地披露，故开票地数组的 FY2026 为 null，不能混用新口径。",
+        "en": "FY2025 Form 10-K, Note 16, p.79. FY2026 changed to direct-customer headquarters, so FY2026 billing-location values are null and the new basis is not substituted."
+      }
+    },
+    "customerHeadquartersRevenue": {
+      "unitedStates": [
+        31533,
+        77482,
+        149617
+      ],
+      "taiwan": [
+        14912,
+        23600,
+        42345
+      ],
+      "chinaIncludingHongKong": [
+        12330,
+        25048,
+        19677
+      ],
+      "other": [
+        2147,
+        4367,
+        4299
+      ],
+      "totalRevenue": [
+        60922,
+        130497,
+        215938
+      ],
+      "source": {
+        "zh": "FY2026 Form 10-K，Note 16，p.78；按直接客户总部所在地，前期已重列。该口径不是开票地，也不是终端需求地。",
+        "en": "FY2026 Form 10-K, Note 16, p.78; based on direct-customer headquarters with prior periods recast. This is neither billing location nor end-demand location."
+      }
+    },
+    "singaporeBillingFootnote": {
+      "zh": "FY2025 原文：新加坡按客户开票地占收入 18%，客户以新加坡集中开票，而产品几乎总是运往其他地区；实际运往新加坡不足总收入 2%。FY2026 已无同口径附注，不得把总部所在地美国占比上升解释为终端需求突然迁移。",
+      "en": "FY2025 disclosure: Singapore represented 18% of revenue by customer billing location; customers centralised invoicing there while products were almost always shipped elsewhere, and shipments to Singapore were below 2% of revenue. FY2026 has no equivalent footnote, so the higher United States headquarters share must not be read as a sudden end-demand migration."
+    },
+    "directIndirectCustomerDefinition": {
+      "zh": "直接客户包括 AIB、分销商、ODM、OEM、CSP、AI 模型商及系统集成商；间接客户通过直接客户采购，包括云厂、Neocloud、模型商、企业与公共部门。直接客户占比不能等同于已识别的终端云厂敞口。",
+      "en": "Direct customers include AIBs, distributors, ODMs, OEMs, CSPs, AI model makers and system integrators. Indirect customers buy through them and include cloud providers, Neocloud builders, model makers, enterprises and public-sector entities. Direct-customer shares are not identified end-cloud exposure."
+    },
+    "geographicBasisChangeNote": {
+      "zh": "FY2026 按台湾总部客户确认的数据中心收入中，公司估计 76% 最终归属于美国和欧洲终端客户。该估计进一步说明直接客户总部、开票地、物理交付地与终端需求地是四个不同维度。",
+      "en": "NVIDIA estimated that 76% of FY2026 Data Center revenue from Taiwan-headquartered customers was attributable to end customers in the United States and Europe. This illustrates that headquarters, billing, shipment and end demand are four distinct dimensions."
+    }
+  },
+  "forensicChecks": [
+    {
+      "id": "semi_supply_commitment_overhang",
+      "name": {
+        "zh": "表外供应链采购承诺敞口",
+        "en": "Off-balance-sheet supply commitment overhang"
+      },
+      "formula": "Supply & Purchase Obligations / Annual Cost of Revenue",
+      "direction": "lower",
+      "unit": "x",
+      "valuesByYear": [
+        0.97,
+        0.94,
+        1.52
+      ],
+      "latestValue": 1.52,
+      "thresholds": {
+        "green": 0.8,
+        "yellow": 1.3
+      },
+      "status": "red",
+      "metrics": {
+        "supplyAndPurchaseObligations": [
+          16100,
+          30800,
+          95200
+        ],
+        "costOfSales": [
+          16621,
+          32639,
+          62475
+        ]
+      },
+      "calculation": {
+        "zh": "FY2026：95,200 / 62,475 = 1.52x。",
+        "en": "FY2026: 95,200 / 62,475 = 1.52x."
+      },
+      "cpaCommentary": {
+        "zh": "表外供应承诺已达全年销售成本的 1.52x，红灯显示下行周期毁约与减值杠杆。FY2024–FY2026 承诺由 US$16.1B 升至 US$95.2B，而账面存货仅 US$21.4B；Fabless 模式把晶圆、CoWoS、HBM 与产能锁定放在附注，不能把轻资产等同于轻周期风险。压力测试应同时削减终端需求、延长交付并提高取消罚款，而非只做存货跌价。",
+        "en": "Supply commitments reached 1.52x annual cost of revenue, triggering a red flag for downside cancellation and impairment leverage. Commitments rose from US$16.1B to US$95.2B while balance-sheet inventory was only US$21.4B. Fabless accounting places wafer, packaging, memory and capacity locks in the notes, so asset-light does not mean cycle-light. Stress tests should combine demand cuts, delivery delays and cancellation penalties."
+      },
+      "source": {
+        "zh": "FY2024/FY2025/FY2026 Form 10-K：Note 13 p.72、Note 12 p.72、Note 12 p.70；销售成本见 FY2026 Form 10-K p.51。",
+        "en": "FY2024/FY2025/FY2026 Forms 10-K: Note 13 p.72, Note 12 p.72 and Note 12 p.70; cost of revenue is in FY2026 Form 10-K p.51."
+      }
+    },
+    {
+      "id": "semi_customer_concentration",
+      "name": {
+        "zh": "直接客户收入集中度",
+        "en": "Direct-customer revenue concentration"
+      },
+      "formula": "Sum of Disclosed >=10% Direct Customers Revenue Share",
+      "direction": "lower",
+      "unit": "pct",
+      "valuesByYear": [
+        13.0,
+        34.0,
+        36.0
+      ],
+      "latestValue": 36.0,
+      "thresholds": {
+        "green": 20.0,
+        "yellow": 35.0
+      },
+      "status": "red",
+      "metrics": {
+        "topDirectCustomersCombinedSharePct": [
+          13,
+          34,
+          36
+        ],
+        "topDirectCustomerSharePct": [
+          13,
+          12,
+          22
+        ],
+        "accountsReceivableTopCustomersCombinedSharePct": [
+          35,
+          33,
+          56
+        ]
+      },
+      "calculation": {
+        "zh": "FY2026：22.0% + 14.0% = 36.0%；期末应收账款前三大客户合计 25% + 18% + 13% = 56%。",
+        "en": "FY2026: 22.0% + 14.0% = 36.0%; the three largest period-end receivables customers total 25% + 18% + 13% = 56%."
+      },
+      "cpaCommentary": {
+        "zh": "前两大直接客户合计贡献 36.0% 收入，红灯反映议价与资本开支周期共振。最大客户占比由 FY2025 的 12.0% 升至 FY2026 的 22.0%，期末三大应收账款客户更占 56.0%。直接客户包括 ODM、OEM、分销商与 CSP，并非全部终端云厂；FY2025 新加坡 18% 开票收入中实际当地交付不足 2%，FY2026 又改为总部口径，禁止把地理表象当成终端需求。",
+        "en": "The two largest direct customers generated 36.0% of revenue, triggering a red flag for bargaining and cycle correlation. The largest rose from 12.0% to 22.0%, while three customers represented 56.0% of period-end receivables. Direct customers include manufacturers, distributors and cloud providers rather than only end hyperscalers. Singapore represented 18% of FY2025 billing revenue but below 2% of shipments, and FY2026 changed to headquarters geography."
+      },
+      "source": {
+        "zh": "客户收入：FY2024 Note 17 p.79、FY2025 Note 16 p.80、FY2026 Note 16 p.78；应收账款：FY2024 Note 10 p.68、FY2025 Note 9 p.69、FY2026 Note 9 p.67；新加坡：FY2025 Note 16 p.79。",
+        "en": "Customer revenue: FY2024 Note 17 p.79, FY2025 Note 16 p.80 and FY2026 Note 16 p.78; receivables: FY2024 Note 10 p.68, FY2025 Note 9 p.69 and FY2026 Note 9 p.67; Singapore: FY2025 Note 16 p.79."
+      }
+    },
+    {
+      "id": "semi_inventory_provision_drag",
+      "name": {
+        "zh": "存货与采购承诺减值侵蚀率",
+        "en": "Inventory and purchase-obligation provision drag"
+      },
+      "formula": "Inventory & Purchase Obligation Provisions / Total Revenue * 100",
+      "direction": "lower",
+      "unit": "pct",
+      "valuesByYear": [
+        3.61,
+        2.84,
+        3.33
+      ],
+      "latestValue": 3.33,
+      "thresholds": {
+        "green": 1.5,
+        "yellow": 3.5
+      },
+      "status": "yellow",
+      "metrics": {
+        "inventoryAndPurchaseObligationProvisions": [
+          2200,
+          3700,
+          7200
+        ],
+        "revenueTotal": [
+          60922,
+          130497,
+          215938
+        ]
+      },
+      "calculation": {
+        "zh": "FY2026：约 7,200 / 215,938 × 100 = 3.33%；其中 H20 计提约 4,500，已包含在总额内。",
+        "en": "FY2026: approximately 7,200 / 215,938 × 100 = 3.33%; the H20 charge of approximately 4,500 is already included."
+      },
+      "cpaCommentary": {
+        "zh": "年度存货及采购承诺计提侵蚀 3.33% 收入，黄灯提示架构迭代与出口管制双重损耗。FY2026 约 US$7.2B 总额已含 H20 US$4.5B，不能重复相加；GAAP 毛利率由 75.0% 降至 71.1%，既受 Blackwell 整机柜初期成本影响，也受政策冲击影响。官方总额仅精确至 US$0.1B，分析不得伪装成百万美元级精确披露。",
+        "en": "Inventory and purchase-obligation provisions absorbed 3.33% of revenue, triggering a yellow flag for architecture and export-control friction. The FY2026 total of approximately US$7.2B already includes the US$4.5B H20 charge and must not be added again. GAAP gross margin fell from 75.0% to 71.1% amid early rack-scale costs and policy shocks. Official totals are rounded to US$0.1B and must not be presented as million-dollar precision."
+      },
+      "source": {
+        "zh": "FY2024/FY2025/FY2026 Form 10-K，Item 7 Gross Profit and Gross Margin，pp.40、42、41；H20 见 FY2026 Item 1 p.10 与 Item 7 p.41。",
+        "en": "FY2024/FY2025/FY2026 Forms 10-K, Item 7 Gross Profit and Gross Margin, pp.40, 42 and 41; H20 is in FY2026 Item 1 p.10 and Item 7 p.41."
+      }
+    },
+    {
+      "id": "semi_sbc_adjusted_cash_conversion",
+      "name": {
+        "zh": "扣除 SBC 后真实现金转化",
+        "en": "SBC-adjusted cash conversion"
+      },
+      "formula": "(Official FCF - Share-Based Compensation) / GAAP Net Income",
+      "direction": "higher",
+      "unit": "x",
+      "valuesByYear": [
+        0.79,
+        0.77,
+        0.75
+      ],
+      "latestValue": 0.75,
+      "thresholds": {
+        "green": 0.85,
+        "yellow": 0.7
+      },
+      "status": "yellow",
+      "metrics": {
+        "freeCashFlow": [
+          26947,
+          60724,
+          96575
+        ],
+        "shareBasedCompensation": [
+          3549,
+          4737,
+          6386
+        ],
+        "sbcAdjustedFcf": [
+          23398,
+          55987,
+          90189
+        ],
+        "gaapNetIncome": [
+          29760,
+          72880,
+          120067
+        ]
+      },
+      "calculation": {
+        "zh": "FY2026：(96,575 − 6,386) / 120,067 = 0.75x。",
+        "en": "FY2026: (96,575 - 6,386) / 120,067 = 0.75x."
+      },
+      "cpaCommentary": {
+        "zh": "扣除 SBC 后现金转化仅 0.75x，黄灯说明股权激励与营运资金仍消耗真实经济价值。FY2026 官方 FCF 为 US$96.575B，减去 US$6.386B SBC 后为 US$90.189B；应收账款和存货分别增加 US$15.399B 与 US$11.324B 的经营现金流占用，也说明爆发增长并非无成本。该指标是分析口径，不是公司官方 Non-GAAP 指标。",
+        "en": "Cash conversion after deducting SBC was only 0.75x, triggering a yellow flag for economic cost and working-capital drag. FY2026 official FCF was US$96.575B, or US$90.189B after US$6.386B of SBC. Receivables and inventory also consumed US$15.399B and US$11.324B of operating cash flow. This is an analytical measure rather than an official company Non-GAAP metric."
+      },
+      "source": {
+        "zh": "FY2026 Form 10-K，Consolidated Statements of Cash Flows p.55 与 Statements of Income p.51；Q4 FY2024/FY2025/FY2026 官方业绩公告 FCF 调节表。",
+        "en": "FY2026 Form 10-K, Consolidated Statements of Cash Flows p.55 and Statements of Income p.51; official Q4 FY2024/FY2025/FY2026 FCF reconciliations."
+      }
+    },
+    {
+      "id": "semi_receivables_dso_quality",
+      "name": {
+        "zh": "应收账款周转与渠道信用质量",
+        "en": "Receivables DSO and channel credit quality"
+      },
+      "formula": "Average Accounts Receivable / Total Revenue * 365",
+      "direction": "lower",
+      "unit": "days",
+      "valuesByYear": [
+        41.4,
+        46.2,
+        52.0
+      ],
+      "latestValue": 52.0,
+      "thresholds": {
+        "green": 45.0,
+        "yellow": 60.0
+      },
+      "status": "yellow",
+      "metrics": {
+        "tradeReceivables": [
+          9999,
+          23065,
+          38466
+        ],
+        "averageTradeReceivables": [
+          6913.0,
+          16532.0,
+          30765.5
+        ],
+        "revenueTotal": [
+          60922,
+          130497,
+          215938
+        ],
+        "receivablesGrowthPct": [
+          161.3,
+          130.7,
+          66.8
+        ],
+        "revenueGrowthPct": [
+          125.9,
+          114.2,
+          65.5
+        ]
+      },
+      "calculation": {
+        "zh": "FY2026：[(23,065 + 38,466) / 2] / 215,938 × 365 = 52.0 天。",
+        "en": "FY2026: [(23,065 + 38,466) / 2] / 215,938 × 365 = 52.0 days."
+      },
+      "cpaCommentary": {
+        "zh": "DSO 升至 52.0 天且应收账款增速略快于收入，黄灯要求持续核验渠道信用质量。FY2026 应收账款增长 66.8%，收入增长 65.5%，差距不大但期末大客户应收占比已达 56.0%。平均余额法降低了年末爆发交付对单日比率的扭曲，仍不能单独证明放宽账期或渠道压货，应结合后续回款、信贷损失与客户结构核验。",
+        "en": "DSO rose to 52.0 days and receivables grew slightly faster than revenue, triggering a yellow flag for channel credit monitoring. FY2026 receivables grew 66.8% against 65.5% revenue growth, while three customers represented 56.0% of ending receivables. Average balances reduce year-end shipment distortion but cannot alone prove looser terms or channel stuffing; subsequent collections, credit losses and customer mix remain necessary evidence."
+      },
+      "source": {
+        "zh": "FY2024 Form 10-K pp.51–52；FY2025 Form 10-K p.54；FY2026 Form 10-K pp.51、53；按平均应收账款复算。",
+        "en": "FY2024 Form 10-K pp.51-52; FY2025 Form 10-K p.54; FY2026 Form 10-K pp.51 and 53; recomputed using average accounts receivable."
+      }
+    },
+    {
+      "id": "semi_cloud_and_equity_exposure",
+      "name": {
+        "zh": "云算力租约与非上市股权敞口",
+        "en": "Cloud commitments and private-equity exposure"
+      },
+      "formula": "(Multi-Year Cloud Service Agreements + Non-Marketable Equity Securities) / Total Equity * 100",
+      "direction": "lower",
+      "unit": "pct",
+      "valuesByYear": [
+        11.22,
+        18.01,
+        31.31
+      ],
+      "latestValue": 31.31,
+      "thresholds": {
+        "green": 15.0,
+        "yellow": 30.0
+      },
+      "status": "red",
+      "metrics": {
+        "multiYearCloudServiceAgreements": [
+          3500,
+          10900,
+          27000
+        ],
+        "nonMarketableEquitySecurities": [
+          1321,
+          3387,
+          22251
+        ],
+        "totalEquity": [
+          42978,
+          79327,
+          157293
+        ]
+      },
+      "calculation": {
+        "zh": "FY2026：(27,000 + 22,251) / 157,293 × 100 = 31.31%。",
+        "en": "FY2026: (27,000 + 22,251) / 157,293 × 100 = 31.31%."
+      },
+      "cpaCommentary": {
+        "zh": "云服务承诺与非上市股权合计占权益 31.31%，红灯暴露 AI 生态循环资本敞口。FY2026 多年度云服务协议为 US$27.0B，非上市股权账面值由 US$3.387B 跃升至 US$22.251B；此外上市股权公允价值 US$17.726B 不在本指标分子内。该比率不是损失预测，但要求压力测试投资减值、云容量取消条款及被投企业同时作为客户的收入质量。",
+        "en": "Cloud commitments and private equity reached 31.31% of shareholders' equity, triggering a red flag for circular AI capital exposure. FY2026 cloud agreements were US$27.0B and private-equity carrying value jumped from US$3.387B to US$22.251B. Listed equity of US$17.726B is excluded from this numerator. The ratio does not predict losses but demands stress tests for impairment, cloud cancellation rights and revenue from investee customers."
+      },
+      "source": {
+        "zh": "云协议：FY2024 Note 13 p.72、FY2025 Note 12 p.72、FY2026 Note 12 p.70；非上市股权：FY2024 Note 9 p.67、FY2025 Note 8 p.68、FY2026 Note 8 p.66；权益见各年资产负债表。",
+        "en": "Cloud agreements: FY2024 Note 13 p.72, FY2025 Note 12 p.72 and FY2026 Note 12 p.70; private equity: FY2024 Note 9 p.67, FY2025 Note 8 p.68 and FY2026 Note 8 p.66; equity is from each balance sheet."
+      }
+    }
+  ],
+  "behavioralMoat": [
+    {
+      "id": "cuda_full_stack_flywheel",
+      "title": {
+        "zh": "CUDA 全栈锁定 × 年度架构迭代飞轮",
+        "en": "CUDA Full-Stack Lock-In x Annual Architecture Flywheel"
+      },
+      "psychologyLogic": {
+        "zh": "CUDA 把开发者工具、代码库与模型工作流锁定在同一平台，迁移成本远高于单颗芯片差价。NVLink、InfiniBand、Spectrum-X、Dynamo 与机柜级协同设计进一步把竞争单位从 GPU 提升到整座 AI 工厂；客户换代越快，既有软件与网络适配越能摊薄升级摩擦，但定制 ASIC 与开放软件仍构成长期边界。",
+        "en": "CUDA embeds developer tools, code libraries and model workflows in one platform, making migration far costlier than a chip-price gap. NVLink, InfiniBand, Spectrum-X, Dynamo and rack-scale co-design move competition from a GPU to an entire AI factory. Faster refresh cycles reuse software and networking investments, although custom silicon and open software remain long-term constraints."
+      },
+      "financialImpact": {
+        "zh": "数据中心收入由 FY2024 的 US$47.5B 升至 FY2026 的 US$193.7B，占比由 78.0% 升至 89.7%。同期 GAAP 毛利率维持 71.1%–75.0%，FY2026 GAAP EBIT 达 US$130.4B；高利润不是单纯硅片稀缺租金，也来自全栈定价，但 H20 计提证明政策可穿透护城河。",
+        "en": "Data Center revenue rose from US$47.5B in FY2024 to US$193.7B in FY2026, with its share increasing from 78.0% to 89.7%. GAAP gross margin stayed between 71.1% and 75.0%, and FY2026 GAAP EBIT reached US$130.4B. Profitability reflects full-stack pricing rather than silicon scarcity alone, although the H20 charge shows that policy can penetrate the moat."
+      },
+      "source": {
+        "zh": "FY2026 Form 10-K，Item 1 pp.4–8（CUDA、网络、全栈与年度平台）；Item 8 Note 16 pp.78–79；Item 8 p.51。",
+        "en": "FY2026 Form 10-K, Item 1 pp.4-8 for CUDA, networking and the full stack; Item 8 Note 16 pp.78-79; Item 8 p.51."
+      }
+    },
+    {
+      "id": "fabless_capex_and_shadow_inventory",
+      "title": {
+        "zh": "Fabless 轻资本杠杆 × 表外影子存货",
+        "en": "Fabless Capital Leverage x Off-Balance-Sheet Shadow Inventory"
+      },
+      "psychologyLogic": {
+        "zh": "无晶圆厂模式让英伟达把重资产制造交给代工与封装伙伴，以研发、软件和系统设计换取高现金回报。代价是必须提前锁定晶圆、CoWoS、HBM 与整机产能；需求上行时这是供应保障，需求逆转时则变成不可取消采购、供应商收费和减值风险，账面存货只是冰山一角。",
+        "en": "The fabless model outsources capital-intensive fabrication and packaging while NVIDIA concentrates on research, software and system design. The trade-off is advance locking of wafers, CoWoS, HBM and system capacity. These commitments secure supply in an upswing but become non-cancellable purchases, supplier charges and impairment exposure when demand reverses; reported inventory is only the visible portion."
+      },
+      "financialImpact": {
+        "zh": "FY2026 资本开支仅占收入 2.8%，官方 FCF 达 US$96.6B；但表外供应承诺由 FY2024 的 US$16.1B 飙升至 US$95.2B，相当于 1.52x 当年销售成本。FY2026 存货及采购承诺计提约 US$7.2B，其中 H20 为 US$4.5B，说明轻 CapEx 并未消除供应链周期杠杆。",
+        "en": "FY2026 capital expenditure was only 2.8% of revenue and official FCF reached US$96.6B, yet supply commitments surged from US$16.1B in FY2024 to US$95.2B, or 1.52x annual cost of revenue. FY2026 inventory and purchase-obligation provisions were approximately US$7.2B, including US$4.5B for H20, proving that low capital expenditure does not remove supply-chain cycle leverage."
+      },
+      "source": {
+        "zh": "FY2026 Form 10-K，Item 1 pp.7–8（Fabless）；Item 7 p.41；Item 8 Note 12 p.70；Item 8 p.55。FY2024/FY2025 承诺见 Note 13/12 p.72。",
+        "en": "FY2026 Form 10-K, Item 1 pp.7-8 for fabless manufacturing; Item 7 p.41; Item 8 Note 12 p.70; Item 8 p.55. FY2024/FY2025 commitments are in Note 13/12 p.72."
+      }
+    },
+    {
+      "id": "data_center_concentration_and_capital_returns",
+      "title": {
+        "zh": "数据中心单引擎 × 回购与 AI 生态资本边界",
+        "en": "Data Center Concentration x Buybacks and AI Ecosystem Capital"
+      },
+      "psychologyLogic": {
+        "zh": "超大规模云厂与模型商的 AI 投资周期同时驱动收入、供应承诺和生态融资，繁荣期形成正反馈，放缓时也会同步反噬。巨额回购可减少股数并返还现金，但不能替代对自研 ASIC 竞争、客户集中和被投企业收入质量的审查；云算力租回与战略持股必须和主业估值分开看。",
+        "en": "Hyperscaler and model-maker AI investment drives revenue, supply commitments and ecosystem financing simultaneously, creating positive feedback in booms and correlated pressure in slowdowns. Buybacks reduce share count and return cash but do not remove custom-silicon competition, customer concentration or investee-revenue risks. Cloud capacity and strategic holdings must be assessed separately from the core valuation."
+      },
+      "financialImpact": {
+        "zh": "FY2026 数据中心占收入 89.7%，前两大直接客户合计 36.0%；回购现金支出 US$40.1B，相当于当年官方 FCF 的 41.5%。同期多年度云服务协议 US$27.0B、非上市股权 US$22.3B，合计占权益 31.31%；这些敞口与 US$51.1B 工作台净现金并存，不能只挑有利的一面定价。",
+        "en": "Data Center represented 89.7% of FY2026 revenue and the two largest direct customers 36.0%. Repurchase cash payments of US$40.1B equalled 41.5% of official FCF. Cloud agreements of US$27.0B and private equity of US$22.3B together reached 31.31% of equity. These exposures coexist with US$51.1B of workbench net cash and must not be selectively ignored in valuation."
+      },
+      "source": {
+        "zh": "FY2026 Form 10-K，Item 5 p.33、Item 8 pp.51、53、55、66、70、78；FY2026 Q4 官方业绩公告股东回报段。",
+        "en": "FY2026 Form 10-K, Item 5 p.33 and Item 8 pp.51,53,55,66,70,78; shareholder-return section of the official Q4 FY2026 release."
+      }
+    }
+  ],
+  "dcfAssumptionsBase": {
+    "valuationModel": "fcff",
+    "projectionYears": 5,
+    "revenueCagr5YrBasePct": 16.0,
+    "grossMarginTargetPct": 70.0,
+    "ebitMarginTargetPct": 53.0,
+    "effectiveTaxRatePct": 16.5,
+    "capexPctOfRevenue": 3.0,
+    "daPctOfRevenue": 1.5,
+    "nwcChangePctOfRevenueDelta": 8.0,
+    "waccBasePct": 10.5,
+    "terminalGrowthPct": 3.5,
+    "comparableMultiples": {
+      "peers": [
+        "Broadcom Inc. (AVGO.US)",
+        "AMD (AMD.US)",
+        "TSMC (TSM.US)",
+        "Marvell Technology (MRVL.US)"
+      ],
+      "targetPERange": [
+        22.0,
+        32.0
+      ],
+      "targetEvEbitdaRange": [
+        18.0,
+        26.0
+      ]
+    },
+    "rationale": {
+      "zh": "本情景以 GAAP EBIT 为估值起点，已扣除研发与 SBC，不用 Non-GAAP 利润虚增主业价值。FY2026 收入 US$215,938M 以 16.0% 五年复合增速减速增长，GAAP EBIT 率由 60.4% 线性回归至 53.0%，反映定制 ASIC、AMD 与机柜系统成本；目标毛利率 70.0% 仅作经营参照，不直接参与 FCFF。税率 16.5%、CapEx/收入 3.0%、折旧摊销/收入 1.5%、营运资金占收入增量 8.0%，WACC 10.5% 与永续增长 3.5% 反映半导体高 Beta、客户集中和出口风险。按年末折现，显性期 FCFF 现值 US$550,928.0M，终值现值 US$1,695,434.9M，企业价值 US$2,246,362.9M；加固定口径净现金 US$51,144.0M 得股权价值 US$2,297,506.9M，除以 FY2026 加权平均摊薄股数 24,514M，得每股 US$93.72。相对 2026-12-16 参考股价 US$123.28 为 -24.0% 情景差，不是目标价或投资建议。固定净现金含 Marketable securities 内 US$12,886M 上市股权；剔除后每股减少约 US$0.53，非上市股权不另加价。",
+      "en": "This scenario starts from GAAP EBIT after research and SBC rather than inflating core value with Non-GAAP profit. FY2026 revenue of US$215,938 million compounds at a decelerating 16.0% for five years, while GAAP EBIT margin fades linearly from 60.4% to 53.0% for custom silicon, AMD and rack-scale costs. The 70.0% gross-margin target is contextual and does not enter FCFF. Assumptions are a 16.5% tax rate, 3.0% capital expenditure, 1.5% depreciation and amortisation, working capital at 8.0% of revenue growth, a 10.5% WACC and 3.5% terminal growth. Year-end discounting gives explicit-period FCFF present value of US$550,928.0 million, terminal present value of US$1,695,434.9 million and enterprise value of US$2,246,362.9 million. Adding fixed-basis net cash of US$51,144.0 million gives equity value of US$2,297,506.9 million, or US$93.72 per share using 24,514 million weighted-average diluted shares. This is a -24.0% scenario difference from the US$123.28 reference close on 2026-12-16, not a target price or investment advice. Fixed net cash includes US$12,886 million of listed equity within marketable securities; excluding it reduces value by about US$0.53 per share, while private equity receives no separate premium."
+    }
+  },
+  "managementCredibility": {
+    "overallScorePct": 90.9,
+    "verdict": {
+      "zh": "14 条承诺中 11 条已到期，10 条兑现或超额、1 条未达，评分 90.9；3 条 ongoing 不计分。H20 导致的毛利率 miss 保留零分，避免只用成功样本美化管理层记录。",
+      "en": "Of 14 commitments, 11 matured: ten were met or exceeded and one missed, producing 90.9. Three ongoing items are unscored. The H20-related margin miss remains zero to avoid a success-only sample."
+    },
+    "promises": [
+      {
+        "id": "P01",
+        "dateOrReportMade": {
+          "zh": "2024-02-21",
+          "en": "2024-02-21"
+        },
+        "executive": {
+          "zh": "黄仁勋、Colette Kress 及董事会",
+          "en": "Jensen Huang, Colette Kress and the Board"
+        },
+        "category": {
+          "zh": "季度收入与毛利率指引",
+          "en": "Quarterly revenue and margin guidance"
+        },
+        "promiseStatement": {
+          "zh": "Q1 FY2025 收入 US$24.0B ±2%，GAAP／Non-GAAP 毛利率 76.3%／77.0% ±50bps。",
+          "en": "Q1 FY2025 revenue of US$24.0B plus or minus 2%, with GAAP/Non-GAAP gross margins of 76.3%/77.0% plus or minus 50 basis points."
+        },
+        "targetPeriod": {
+          "zh": "FY2025",
+          "en": "FY2025"
+        },
+        "targetMetric": {
+          "zh": "Q1 FY2025 收入 US$24.0B ±2%，GAAP／Non-GAAP 毛利率 76.3%／77.0% ±50bps。",
+          "en": "Q1 FY2025 revenue of US$24.0B plus or minus 2%, with GAAP/Non-GAAP gross margins of 76.3%/77.0% plus or minus 50 basis points."
+        },
+        "actualResult": {
+          "zh": "实际收入 US$26.044B，毛利率 78.4%／78.9%，均高于指引上限。",
+          "en": "Actual revenue was US$26.044B and gross margins were 78.4%/78.9%, all above the guidance ranges."
+        },
+        "achievementRatioPct": null,
+        "status": "exceeded",
+        "sourcePromise": {
+          "zh": "Q4 FY2024 Earnings Release，Outlook。",
+          "en": "Q4 FY2024 Earnings Release, Outlook."
+        },
+        "sourceActual": {
+          "zh": "Q1 FY2025 Earnings Release，Summary。",
+          "en": "Q1 FY2025 Earnings Release, Summary."
+        },
+        "evidenceTier": "T1",
+        "verificationNote": {
+          "zh": "仅核验可观察承诺；无到期日回购及未届满指引不计分。",
+          "en": "Only observable commitments are assessed; open-ended authorisations and immature guidance are unscored."
+        },
+        "scoringMethod": {
+          "zh": "exceeded/met=100，partial=50，missed/delayed=0；ongoing/pending 剔除分母。",
+          "en": "exceeded/met=100, partial=50, missed/delayed=0; ongoing/pending are excluded from the denominator."
+        }
+      },
+      {
+        "id": "P02",
+        "dateOrReportMade": {
+          "zh": "2024-08-28",
+          "en": "2024-08-28"
+        },
+        "executive": {
+          "zh": "黄仁勋、Colette Kress 及董事会",
+          "en": "Jensen Huang, Colette Kress and the Board"
+        },
+        "category": {
+          "zh": "全年毛利率指引",
+          "en": "Full-year gross-margin guidance"
+        },
+        "promiseStatement": {
+          "zh": "FY2025 全年毛利率处于 70% 中段区间。",
+          "en": "FY2025 gross margin in the mid-70% range."
+        },
+        "targetPeriod": {
+          "zh": "FY2025",
+          "en": "FY2025"
+        },
+        "targetMetric": {
+          "zh": "FY2025 全年毛利率处于 70% 中段区间。",
+          "en": "FY2025 gross margin in the mid-70% range."
+        },
+        "actualResult": {
+          "zh": "GAAP／Non-GAAP 毛利率分别为 75.0%／75.5%，落在指引区间。",
+          "en": "GAAP/Non-GAAP gross margins were 75.0%/75.5%, within the guided range."
+        },
+        "achievementRatioPct": null,
+        "status": "met",
+        "sourcePromise": {
+          "zh": "Q2 FY2025 CFO Commentary。",
+          "en": "Q2 FY2025 CFO Commentary."
+        },
+        "sourceActual": {
+          "zh": "Q4 FY2025 Earnings Release，Fiscal 2025 Summary。",
+          "en": "Q4 FY2025 Earnings Release, Fiscal 2025 Summary."
+        },
+        "evidenceTier": "T1",
+        "verificationNote": {
+          "zh": "仅核验可观察承诺；无到期日回购及未届满指引不计分。",
+          "en": "Only observable commitments are assessed; open-ended authorisations and immature guidance are unscored."
+        },
+        "scoringMethod": {
+          "zh": "exceeded/met=100，partial=50，missed/delayed=0；ongoing/pending 剔除分母。",
+          "en": "exceeded/met=100, partial=50, missed/delayed=0; ongoing/pending are excluded from the denominator."
+        }
+      },
+      {
+        "id": "P03",
+        "dateOrReportMade": {
+          "zh": "2024-08-28",
+          "en": "2024-08-28"
+        },
+        "executive": {
+          "zh": "黄仁勋、Colette Kress 及董事会",
+          "en": "Jensen Huang, Colette Kress and the Board"
+        },
+        "category": {
+          "zh": "Blackwell 量产爬坡",
+          "en": "Blackwell production ramp"
+        },
+        "promiseStatement": {
+          "zh": "掩膜调整后，Q4 FY2025 开始量产爬坡并实现数十亿美元收入。",
+          "en": "After the mask change, begin the Q4 FY2025 production ramp and generate several billion dollars of revenue."
+        },
+        "targetPeriod": {
+          "zh": "FY2025–FY2026",
+          "en": "FY2025-FY2026"
+        },
+        "targetMetric": {
+          "zh": "掩膜调整后，Q4 FY2025 开始量产爬坡并实现数十亿美元收入。",
+          "en": "After the mask change, begin the Q4 FY2025 production ramp and generate several billion dollars of revenue."
+        },
+        "actualResult": {
+          "zh": "Q4 Blackwell 收入 US$11.0B 并开始生产系统出货；同时保留低良率库存减值与整机成本压毛利背景。",
+          "en": "Q4 Blackwell revenue reached US$11.0B with production system shipments; low-yield inventory reserves and rack-cost margin pressure remain part of the record."
+        },
+        "achievementRatioPct": null,
+        "status": "exceeded",
+        "sourcePromise": {
+          "zh": "Q2 FY2025 CFO Commentary 与 Form 10-Q，Item 2。",
+          "en": "Q2 FY2025 CFO Commentary and Form 10-Q, Item 2."
+        },
+        "sourceActual": {
+          "zh": "Q4 FY2025 CFO Commentary，Revenue — Data Center。",
+          "en": "Q4 FY2025 CFO Commentary, Revenue - Data Center."
+        },
+        "evidenceTier": "T1",
+        "verificationNote": {
+          "zh": "仅核验可观察承诺；无到期日回购及未届满指引不计分。",
+          "en": "Only observable commitments are assessed; open-ended authorisations and immature guidance are unscored."
+        },
+        "scoringMethod": {
+          "zh": "exceeded/met=100，partial=50，missed/delayed=0；ongoing/pending 剔除分母。",
+          "en": "exceeded/met=100, partial=50, missed/delayed=0; ongoing/pending are excluded from the denominator."
+        }
+      },
+      {
+        "id": "P04",
+        "dateOrReportMade": {
+          "zh": "2024-11-20",
+          "en": "2024-11-20"
+        },
+        "executive": {
+          "zh": "黄仁勋、Colette Kress 及董事会",
+          "en": "Jensen Huang, Colette Kress and the Board"
+        },
+        "category": {
+          "zh": "季度收入与毛利率指引",
+          "en": "Quarterly revenue and margin guidance"
+        },
+        "promiseStatement": {
+          "zh": "Q4 FY2025 收入 US$37.5B ±2%，GAAP／Non-GAAP 毛利率 73.0%／73.5% ±50bps。",
+          "en": "Q4 FY2025 revenue of US$37.5B plus or minus 2%, with GAAP/Non-GAAP gross margins of 73.0%/73.5% plus or minus 50 basis points."
+        },
+        "targetPeriod": {
+          "zh": "FY2025–FY2026",
+          "en": "FY2025-FY2026"
+        },
+        "targetMetric": {
+          "zh": "Q4 FY2025 收入 US$37.5B ±2%，GAAP／Non-GAAP 毛利率 73.0%／73.5% ±50bps。",
+          "en": "Q4 FY2025 revenue of US$37.5B plus or minus 2%, with GAAP/Non-GAAP gross margins of 73.0%/73.5% plus or minus 50 basis points."
+        },
+        "actualResult": {
+          "zh": "实际收入 US$39.331B，毛利率 73.0%／73.5%；收入超额且利润率达标。",
+          "en": "Actual revenue was US$39.331B and gross margins were 73.0%/73.5%; revenue exceeded guidance and margins were met."
+        },
+        "achievementRatioPct": null,
+        "status": "exceeded",
+        "sourcePromise": {
+          "zh": "Q3 FY2025 Earnings Release，Outlook。",
+          "en": "Q3 FY2025 Earnings Release, Outlook."
+        },
+        "sourceActual": {
+          "zh": "Q4 FY2025 Earnings Release，Summary。",
+          "en": "Q4 FY2025 Earnings Release, Summary."
+        },
+        "evidenceTier": "T1",
+        "verificationNote": {
+          "zh": "仅核验可观察承诺；无到期日回购及未届满指引不计分。",
+          "en": "Only observable commitments are assessed; open-ended authorisations and immature guidance are unscored."
+        },
+        "scoringMethod": {
+          "zh": "exceeded/met=100，partial=50，missed/delayed=0；ongoing/pending 剔除分母。",
+          "en": "exceeded/met=100, partial=50, missed/delayed=0; ongoing/pending are excluded from the denominator."
+        }
+      },
+      {
+        "id": "P05",
+        "dateOrReportMade": {
+          "zh": "2025-02-26",
+          "en": "2025-02-26"
+        },
+        "executive": {
+          "zh": "黄仁勋、Colette Kress 及董事会",
+          "en": "Jensen Huang, Colette Kress and the Board"
+        },
+        "category": {
+          "zh": "季度收入指引",
+          "en": "Quarterly revenue guidance"
+        },
+        "promiseStatement": {
+          "zh": "Q1 FY2026 收入 US$43.0B ±2%。",
+          "en": "Q1 FY2026 revenue of US$43.0B plus or minus 2%."
+        },
+        "targetPeriod": {
+          "zh": "FY2025–FY2026",
+          "en": "FY2025-FY2026"
+        },
+        "targetMetric": {
+          "zh": "Q1 FY2026 收入 US$43.0B ±2%。",
+          "en": "Q1 FY2026 revenue of US$43.0B plus or minus 2%."
+        },
+        "actualResult": {
+          "zh": "实际收入 US$44.062B，高于 US$43.86B 指引上限。",
+          "en": "Actual revenue was US$44.062B, above the US$43.86B upper bound."
+        },
+        "achievementRatioPct": null,
+        "status": "exceeded",
+        "sourcePromise": {
+          "zh": "Q4 FY2025 Earnings Release，Outlook。",
+          "en": "Q4 FY2025 Earnings Release, Outlook."
+        },
+        "sourceActual": {
+          "zh": "Q1 FY2026 Earnings Release，Summary。",
+          "en": "Q1 FY2026 Earnings Release, Summary."
+        },
+        "evidenceTier": "T1",
+        "verificationNote": {
+          "zh": "仅核验可观察承诺；无到期日回购及未届满指引不计分。",
+          "en": "Only observable commitments are assessed; open-ended authorisations and immature guidance are unscored."
+        },
+        "scoringMethod": {
+          "zh": "exceeded/met=100，partial=50，missed/delayed=0；ongoing/pending 剔除分母。",
+          "en": "exceeded/met=100, partial=50, missed/delayed=0; ongoing/pending are excluded from the denominator."
+        }
+      },
+      {
+        "id": "P06",
+        "dateOrReportMade": {
+          "zh": "2025-02-26",
+          "en": "2025-02-26"
+        },
+        "executive": {
+          "zh": "黄仁勋、Colette Kress 及董事会",
+          "en": "Jensen Huang, Colette Kress and the Board"
+        },
+        "category": {
+          "zh": "季度毛利率指引",
+          "en": "Quarterly gross-margin guidance"
+        },
+        "promiseStatement": {
+          "zh": "Q1 FY2026 GAAP／Non-GAAP 毛利率 70.6%／71.0% ±50bps。",
+          "en": "Q1 FY2026 GAAP/Non-GAAP gross margins of 70.6%/71.0% plus or minus 50 basis points."
+        },
+        "targetPeriod": {
+          "zh": "FY2025–FY2026",
+          "en": "FY2025-FY2026"
+        },
+        "targetMetric": {
+          "zh": "Q1 FY2026 GAAP／Non-GAAP 毛利率 70.6%／71.0% ±50bps。",
+          "en": "Q1 FY2026 GAAP/Non-GAAP gross margins of 70.6%/71.0% plus or minus 50 basis points."
+        },
+        "actualResult": {
+          "zh": "实际为 60.5%／61.0%，受 H20 US$4.5B 计提影响；剔除 H20 的解释不改写 as-reported 未达标。",
+          "en": "Actual margins were 60.5%/61.0% after the US$4.5B H20 charge; an ex-H20 explanation does not change the as-reported miss."
+        },
+        "achievementRatioPct": null,
+        "status": "missed",
+        "sourcePromise": {
+          "zh": "Q4 FY2025 Earnings Release，Outlook。",
+          "en": "Q4 FY2025 Earnings Release, Outlook."
+        },
+        "sourceActual": {
+          "zh": "Q1 FY2026 Earnings Release，Summary 与 H20 段。",
+          "en": "Q1 FY2026 Earnings Release, Summary and H20 section."
+        },
+        "evidenceTier": "T1",
+        "verificationNote": {
+          "zh": "仅核验可观察承诺；无到期日回购及未届满指引不计分。",
+          "en": "Only observable commitments are assessed; open-ended authorisations and immature guidance are unscored."
+        },
+        "scoringMethod": {
+          "zh": "exceeded/met=100，partial=50，missed/delayed=0；ongoing/pending 剔除分母。",
+          "en": "exceeded/met=100, partial=50, missed/delayed=0; ongoing/pending are excluded from the denominator."
+        }
+      },
+      {
+        "id": "P07",
+        "dateOrReportMade": {
+          "zh": "2024-08-28",
+          "en": "2024-08-28"
+        },
+        "executive": {
+          "zh": "黄仁勋、Colette Kress 及董事会",
+          "en": "Jensen Huang, Colette Kress and the Board"
+        },
+        "category": {
+          "zh": "年度架构迭代",
+          "en": "Annual architecture cadence"
+        },
+        "promiseStatement": {
+          "zh": "寻求每年完成一代新 GPU 架构，并推动 Blackwell Ultra 落地。",
+          "en": "Target an annual GPU architecture cadence and deliver Blackwell Ultra."
+        },
+        "targetPeriod": {
+          "zh": "FY2025–FY2026",
+          "en": "FY2025-FY2026"
+        },
+        "targetMetric": {
+          "zh": "寻求每年完成一代新 GPU 架构，并推动 Blackwell Ultra 落地。",
+          "en": "Target an annual GPU architecture cadence and deliver Blackwell Ultra."
+        },
+        "actualResult": {
+          "zh": "Blackwell Ultra 已发布并放量，GB300 于 Q2 FY2026 开始生产出货；不外推未来每年必然兑现。",
+          "en": "Blackwell Ultra launched and scaled, with GB300 production shipments beginning in Q2 FY2026; future annual delivery is not assumed."
+        },
+        "achievementRatioPct": null,
+        "status": "met",
+        "sourcePromise": {
+          "zh": "Q2 FY2025 Form 10-Q，Item 2。",
+          "en": "Q2 FY2025 Form 10-Q, Item 2."
+        },
+        "sourceActual": {
+          "zh": "FY2026 Form 10-K，Item 1 pp.4–6。",
+          "en": "FY2026 Form 10-K, Item 1 pp.4-6."
+        },
+        "evidenceTier": "T1",
+        "verificationNote": {
+          "zh": "仅核验可观察承诺；无到期日回购及未届满指引不计分。",
+          "en": "Only observable commitments are assessed; open-ended authorisations and immature guidance are unscored."
+        },
+        "scoringMethod": {
+          "zh": "exceeded/met=100，partial=50，missed/delayed=0；ongoing/pending 剔除分母。",
+          "en": "exceeded/met=100, partial=50, missed/delayed=0; ongoing/pending are excluded from the denominator."
+        }
+      },
+      {
+        "id": "P08",
+        "dateOrReportMade": {
+          "zh": "2026-02-25",
+          "en": "2026-02-25"
+        },
+        "executive": {
+          "zh": "黄仁勋、Colette Kress 及董事会",
+          "en": "Jensen Huang, Colette Kress and the Board"
+        },
+        "category": {
+          "zh": "Rubin 生产出货",
+          "en": "Rubin production shipments"
+        },
+        "promiseStatement": {
+          "zh": "Rubin 于 FY2027 下半年开始生产出货。",
+          "en": "Begin Rubin production shipments in the second half of FY2027."
+        },
+        "targetPeriod": {
+          "zh": "FY2027",
+          "en": "FY2027"
+        },
+        "targetMetric": {
+          "zh": "Rubin 于 FY2027 下半年开始生产出货。",
+          "en": "Begin Rubin production shipments in the second half of FY2027."
+        },
+        "actualResult": {
+          "zh": "Q3 FY2027 已开始向客户生产出货，NVL72 已交付；开始出货不等同全面放量。",
+          "en": "Production shipments to customers began by Q3 FY2027 and NVL72 was delivered; initial shipment is not full-scale ramping."
+        },
+        "achievementRatioPct": null,
+        "status": "met",
+        "sourcePromise": {
+          "zh": "FY2026 Form 10-K，Item 1 p.5。",
+          "en": "FY2026 Form 10-K, Item 1 p.5."
+        },
+        "sourceActual": {
+          "zh": "Q3 FY2027 Form 10-Q，Item 2；Q3 FY2027 Earnings Release。",
+          "en": "Q3 FY2027 Form 10-Q, Item 2; Q3 FY2027 Earnings Release."
+        },
+        "evidenceTier": "T1",
+        "verificationNote": {
+          "zh": "仅核验可观察承诺；无到期日回购及未届满指引不计分。",
+          "en": "Only observable commitments are assessed; open-ended authorisations and immature guidance are unscored."
+        },
+        "scoringMethod": {
+          "zh": "exceeded/met=100，partial=50，missed/delayed=0；ongoing/pending 剔除分母。",
+          "en": "exceeded/met=100, partial=50, missed/delayed=0; ongoing/pending are excluded from the denominator."
+        }
+      },
+      {
+        "id": "P09",
+        "dateOrReportMade": {
+          "zh": "2024-08-26",
+          "en": "2024-08-26"
+        },
+        "executive": {
+          "zh": "黄仁勋、Colette Kress 及董事会",
+          "en": "Jensen Huang, Colette Kress and the Board"
+        },
+        "category": {
+          "zh": "股票回购授权",
+          "en": "Share repurchase authorisation"
+        },
+        "promiseStatement": {
+          "zh": "新增 US$50B 回购授权，无到期日。",
+          "en": "A new US$50B repurchase authorisation with no expiry."
+        },
+        "targetPeriod": {
+          "zh": "FY2025",
+          "en": "FY2025"
+        },
+        "targetMetric": {
+          "zh": "新增 US$50B 回购授权，无到期日。",
+          "en": "A new US$50B repurchase authorisation with no expiry."
+        },
+        "actualResult": {
+          "zh": "FY2025 回购 310M 股、成本 US$34.0B；期末总剩余授权 US$38.7B，授权继续执行。",
+          "en": "FY2025 repurchases were 310 million shares for US$34.0B; total remaining authorisation was US$38.7B and execution continues."
+        },
+        "achievementRatioPct": null,
+        "status": "ongoing",
+        "sourcePromise": {
+          "zh": "FY2025 Form 10-K，Item 5，p.33。",
+          "en": "FY2025 Form 10-K, Item 5, p.33."
+        },
+        "sourceActual": {
+          "zh": "FY2025 Form 10-K，Item 5 与股东权益表。",
+          "en": "FY2025 Form 10-K, Item 5 and shareholders' equity statement."
+        },
+        "evidenceTier": "T1",
+        "verificationNote": {
+          "zh": "仅核验可观察承诺；无到期日回购及未届满指引不计分。",
+          "en": "Only observable commitments are assessed; open-ended authorisations and immature guidance are unscored."
+        },
+        "scoringMethod": {
+          "zh": "exceeded/met=100，partial=50，missed/delayed=0；ongoing/pending 剔除分母。",
+          "en": "exceeded/met=100, partial=50, missed/delayed=0; ongoing/pending are excluded from the denominator."
+        }
+      },
+      {
+        "id": "P10",
+        "dateOrReportMade": {
+          "zh": "2025-08-26",
+          "en": "2025-08-26"
+        },
+        "executive": {
+          "zh": "黄仁勋、Colette Kress 及董事会",
+          "en": "Jensen Huang, Colette Kress and the Board"
+        },
+        "category": {
+          "zh": "股票回购授权",
+          "en": "Share repurchase authorisation"
+        },
+        "promiseStatement": {
+          "zh": "新增 US$60B 回购授权，无到期日。",
+          "en": "A new US$60B repurchase authorisation with no expiry."
+        },
+        "targetPeriod": {
+          "zh": "FY2025–FY2026",
+          "en": "FY2025-FY2026"
+        },
+        "targetMetric": {
+          "zh": "新增 US$60B 回购授权，无到期日。",
+          "en": "A new US$60B repurchase authorisation with no expiry."
+        },
+        "actualResult": {
+          "zh": "FY2026 回购 282M 股、成本 US$40.4B；期末总剩余授权 US$58.5B，未到强制完成期限。",
+          "en": "FY2026 repurchases were 282 million shares for US$40.4B; total remaining authorisation was US$58.5B with no mandatory completion date."
+        },
+        "achievementRatioPct": null,
+        "status": "ongoing",
+        "sourcePromise": {
+          "zh": "FY2026 Form 10-K，Item 5，p.33。",
+          "en": "FY2026 Form 10-K, Item 5, p.33."
+        },
+        "sourceActual": {
+          "zh": "FY2026 Form 10-K，Item 5；Q4 FY2026 Earnings Release。",
+          "en": "FY2026 Form 10-K, Item 5; Q4 FY2026 Earnings Release."
+        },
+        "evidenceTier": "T1",
+        "verificationNote": {
+          "zh": "仅核验可观察承诺；无到期日回购及未届满指引不计分。",
+          "en": "Only observable commitments are assessed; open-ended authorisations and immature guidance are unscored."
+        },
+        "scoringMethod": {
+          "zh": "exceeded/met=100，partial=50，missed/delayed=0；ongoing/pending 剔除分母。",
+          "en": "exceeded/met=100, partial=50, missed/delayed=0; ongoing/pending are excluded from the denominator."
+        }
+      },
+      {
+        "id": "P11",
+        "dateOrReportMade": {
+          "zh": "2026-02-25",
+          "en": "2026-02-25"
+        },
+        "executive": {
+          "zh": "黄仁勋、Colette Kress 及董事会",
+          "en": "Jensen Huang, Colette Kress and the Board"
+        },
+        "category": {
+          "zh": "Non-GAAP 治理改革",
+          "en": "Non-GAAP governance reform"
+        },
+        "promiseStatement": {
+          "zh": "自 Q1 FY2027 起 Non-GAAP 指标纳入 SBC。",
+          "en": "Include SBC in Non-GAAP measures beginning Q1 FY2027."
+        },
+        "targetPeriod": {
+          "zh": "FY2027",
+          "en": "FY2027"
+        },
+        "targetMetric": {
+          "zh": "自 Q1 FY2027 起 Non-GAAP 指标纳入 SBC。",
+          "en": "Include SBC in Non-GAAP measures beginning Q1 FY2027."
+        },
+        "actualResult": {
+          "zh": "Q1 FY2027 已实施并重列历史 Non-GAAP；Q4 FY2026 Non-GAAP 净利润由 US$39.552B 重列为 US$38.969B。",
+          "en": "Q1 FY2027 implemented the change and recast history; Q4 FY2026 Non-GAAP net income changed from US$39.552B to US$38.969B."
+        },
+        "achievementRatioPct": null,
+        "status": "met",
+        "sourcePromise": {
+          "zh": "Q4 FY2026 Earnings Release，Non-GAAP Measures。",
+          "en": "Q4 FY2026 Earnings Release, Non-GAAP Measures."
+        },
+        "sourceActual": {
+          "zh": "Q1 FY2027 Earnings Release，Non-GAAP Measures。",
+          "en": "Q1 FY2027 Earnings Release, Non-GAAP Measures."
+        },
+        "evidenceTier": "T1",
+        "verificationNote": {
+          "zh": "仅核验可观察承诺；无到期日回购及未届满指引不计分。",
+          "en": "Only observable commitments are assessed; open-ended authorisations and immature guidance are unscored."
+        },
+        "scoringMethod": {
+          "zh": "exceeded/met=100，partial=50，missed/delayed=0；ongoing/pending 剔除分母。",
+          "en": "exceeded/met=100, partial=50, missed/delayed=0; ongoing/pending are excluded from the denominator."
+        }
+      },
+      {
+        "id": "P12",
+        "dateOrReportMade": {
+          "zh": "2026-02-25",
+          "en": "2026-02-25"
+        },
+        "executive": {
+          "zh": "黄仁勋、Colette Kress 及董事会",
+          "en": "Jensen Huang, Colette Kress and the Board"
+        },
+        "category": {
+          "zh": "季度收入与毛利率指引",
+          "en": "Quarterly revenue and margin guidance"
+        },
+        "promiseStatement": {
+          "zh": "Q1 FY2027 收入 US$78.0B ±2%，GAAP／Non-GAAP 毛利率 74.9%／75.0% ±50bps，纳入 SBC。",
+          "en": "Q1 FY2027 revenue of US$78.0B plus or minus 2%, with GAAP/Non-GAAP gross margins of 74.9%/75.0% plus or minus 50 basis points, including SBC."
+        },
+        "targetPeriod": {
+          "zh": "FY2027",
+          "en": "FY2027"
+        },
+        "targetMetric": {
+          "zh": "Q1 FY2027 收入 US$78.0B ±2%，GAAP／Non-GAAP 毛利率 74.9%／75.0% ±50bps，纳入 SBC。",
+          "en": "Q1 FY2027 revenue of US$78.0B plus or minus 2%, with GAAP/Non-GAAP gross margins of 74.9%/75.0% plus or minus 50 basis points, including SBC."
+        },
+        "actualResult": {
+          "zh": "实际收入 US$81.615B，毛利率 74.9%／75.0%；收入超额且利润率达标。",
+          "en": "Actual revenue was US$81.615B and gross margins were 74.9%/75.0%; revenue exceeded guidance and margins were met."
+        },
+        "achievementRatioPct": null,
+        "status": "exceeded",
+        "sourcePromise": {
+          "zh": "Q4 FY2026 Earnings Release，Outlook。",
+          "en": "Q4 FY2026 Earnings Release, Outlook."
+        },
+        "sourceActual": {
+          "zh": "Q1 FY2027 Earnings Release，Summary。",
+          "en": "Q1 FY2027 Earnings Release, Summary."
+        },
+        "evidenceTier": "T1",
+        "verificationNote": {
+          "zh": "仅核验可观察承诺；无到期日回购及未届满指引不计分。",
+          "en": "Only observable commitments are assessed; open-ended authorisations and immature guidance are unscored."
+        },
+        "scoringMethod": {
+          "zh": "exceeded/met=100，partial=50，missed/delayed=0；ongoing/pending 剔除分母。",
+          "en": "exceeded/met=100, partial=50, missed/delayed=0; ongoing/pending are excluded from the denominator."
+        }
+      },
+      {
+        "id": "P13",
+        "dateOrReportMade": {
+          "zh": "2026-08-26",
+          "en": "2026-08-26"
+        },
+        "executive": {
+          "zh": "黄仁勋、Colette Kress 及董事会",
+          "en": "Jensen Huang, Colette Kress and the Board"
+        },
+        "category": {
+          "zh": "季度收入与毛利率指引",
+          "en": "Quarterly revenue and margin guidance"
+        },
+        "promiseStatement": {
+          "zh": "Q3 FY2027 收入 US$108.0B ±2%，GAAP／Non-GAAP 毛利率均 74.0% ±50bps。",
+          "en": "Q3 FY2027 revenue of US$108.0B plus or minus 2%, with both GAAP and Non-GAAP gross margins at 74.0% plus or minus 50 basis points."
+        },
+        "targetPeriod": {
+          "zh": "FY2027",
+          "en": "FY2027"
+        },
+        "targetMetric": {
+          "zh": "Q3 FY2027 收入 US$108.0B ±2%，GAAP／Non-GAAP 毛利率均 74.0% ±50bps。",
+          "en": "Q3 FY2027 revenue of US$108.0B plus or minus 2%, with both GAAP and Non-GAAP gross margins at 74.0% plus or minus 50 basis points."
+        },
+        "actualResult": {
+          "zh": "实际收入 US$115.844B，毛利率 74.8%／74.9%，均高于指引。",
+          "en": "Actual revenue was US$115.844B and gross margins were 74.8%/74.9%, all above guidance."
+        },
+        "achievementRatioPct": null,
+        "status": "exceeded",
+        "sourcePromise": {
+          "zh": "Q2 FY2027 Earnings Release，Outlook。",
+          "en": "Q2 FY2027 Earnings Release, Outlook."
+        },
+        "sourceActual": {
+          "zh": "Q3 FY2027 Earnings Release，Summary。",
+          "en": "Q3 FY2027 Earnings Release, Summary."
+        },
+        "evidenceTier": "T1",
+        "verificationNote": {
+          "zh": "仅核验可观察承诺；无到期日回购及未届满指引不计分。",
+          "en": "Only observable commitments are assessed; open-ended authorisations and immature guidance are unscored."
+        },
+        "scoringMethod": {
+          "zh": "exceeded/met=100，partial=50，missed/delayed=0；ongoing/pending 剔除分母。",
+          "en": "exceeded/met=100, partial=50, missed/delayed=0; ongoing/pending are excluded from the denominator."
+        }
+      },
+      {
+        "id": "P14",
+        "dateOrReportMade": {
+          "zh": "2026-11-17",
+          "en": "2026-11-17"
+        },
+        "executive": {
+          "zh": "黄仁勋、Colette Kress 及董事会",
+          "en": "Jensen Huang, Colette Kress and the Board"
+        },
+        "category": {
+          "zh": "季度收入与毛利率指引",
+          "en": "Quarterly revenue and margin guidance"
+        },
+        "promiseStatement": {
+          "zh": "Q4 FY2027 收入 US$130.0B ±3%，GAAP／Non-GAAP 毛利率均 71%–72%。",
+          "en": "Q4 FY2027 revenue of US$130.0B plus or minus 3%, with both GAAP and Non-GAAP gross margins at 71%-72%."
+        },
+        "targetPeriod": {
+          "zh": "FY2027",
+          "en": "FY2027"
+        },
+        "targetMetric": {
+          "zh": "Q4 FY2027 收入 US$130.0B ±3%，GAAP／Non-GAAP 毛利率均 71%–72%。",
+          "en": "Q4 FY2027 revenue of US$130.0B plus or minus 3%, with both GAAP and Non-GAAP gross margins at 71%-72%."
+        },
+        "actualResult": {
+          "zh": "截至核验日尚无 Q4 实际业绩；指引含额外一周且不假设中国数据中心计算收入，维持 ongoing。",
+          "en": "No Q4 actual results were available at the verification date. Guidance includes an extra week and assumes no China Data Center compute revenue, so it remains ongoing."
+        },
+        "achievementRatioPct": null,
+        "status": "ongoing",
+        "sourcePromise": {
+          "zh": "Q3 FY2027 Earnings Release，Outlook。",
+          "en": "Q3 FY2027 Earnings Release, Outlook."
+        },
+        "sourceActual": {
+          "zh": "Q3 FY2027 Earnings Release，Outlook；后续结果尚未披露。",
+          "en": "Q3 FY2027 Earnings Release, Outlook; subsequent results not yet reported."
+        },
+        "evidenceTier": "T1",
+        "verificationNote": {
+          "zh": "仅核验可观察承诺；无到期日回购及未届满指引不计分。",
+          "en": "Only observable commitments are assessed; open-ended authorisations and immature guidance are unscored."
+        },
+        "scoringMethod": {
+          "zh": "exceeded/met=100，partial=50，missed/delayed=0；ongoing/pending 剔除分母。",
+          "en": "exceeded/met=100, partial=50, missed/delayed=0; ongoing/pending are excluded from the denominator."
+        }
+      }
+    ]
+  },
+  "fieldSources": {
+    "incomeStatement": {
+      "revenueTotal": [
+        {
+          "zh": "FY2024：FY2026 Form 10-K Note 16 pp.78–79；FY2024/FY2025 为同一附注比较期。",
+          "en": "FY2024: FY2026 Form 10-K Note 16 pp.78-79; FY2024/FY2025 are comparative periods in the same note."
+        },
+        {
+          "zh": "FY2025：FY2026 Form 10-K Note 16 pp.78–79；FY2024/FY2025 为同一附注比较期。",
+          "en": "FY2025: FY2026 Form 10-K Note 16 pp.78-79; FY2024/FY2025 are comparative periods in the same note."
+        },
+        {
+          "zh": "FY2026：FY2026 Form 10-K Note 16 pp.78–79；FY2024/FY2025 为同一附注比较期。",
+          "en": "FY2026: FY2026 Form 10-K Note 16 pp.78-79; FY2024/FY2025 are comparative periods in the same note."
+        }
+      ],
+      "revenueDataCenter": [
+        {
+          "zh": "FY2024：FY2026 Form 10-K Note 16 pp.78–79；FY2024/FY2025 为同一附注比较期。",
+          "en": "FY2024: FY2026 Form 10-K Note 16 pp.78-79; FY2024/FY2025 are comparative periods in the same note."
+        },
+        {
+          "zh": "FY2025：FY2026 Form 10-K Note 16 pp.78–79；FY2024/FY2025 为同一附注比较期。",
+          "en": "FY2025: FY2026 Form 10-K Note 16 pp.78-79; FY2024/FY2025 are comparative periods in the same note."
+        },
+        {
+          "zh": "FY2026：FY2026 Form 10-K Note 16 pp.78–79；FY2024/FY2025 为同一附注比较期。",
+          "en": "FY2026: FY2026 Form 10-K Note 16 pp.78-79; FY2024/FY2025 are comparative periods in the same note."
+        }
+      ],
+      "revenueDataCenterCompute": [
+        {
+          "zh": "FY2024：FY2026 Form 10-K Note 16 pp.78–79；FY2024/FY2025 为同一附注比较期。",
+          "en": "FY2024: FY2026 Form 10-K Note 16 pp.78-79; FY2024/FY2025 are comparative periods in the same note."
+        },
+        {
+          "zh": "FY2025：FY2026 Form 10-K Note 16 pp.78–79；FY2024/FY2025 为同一附注比较期。",
+          "en": "FY2025: FY2026 Form 10-K Note 16 pp.78-79; FY2024/FY2025 are comparative periods in the same note."
+        },
+        {
+          "zh": "FY2026：FY2026 Form 10-K Note 16 pp.78–79；FY2024/FY2025 为同一附注比较期。",
+          "en": "FY2026: FY2026 Form 10-K Note 16 pp.78-79; FY2024/FY2025 are comparative periods in the same note."
+        }
+      ],
+      "revenueDataCenterNetworking": [
+        {
+          "zh": "FY2024：FY2026 Form 10-K Note 16 pp.78–79；FY2024/FY2025 为同一附注比较期。",
+          "en": "FY2024: FY2026 Form 10-K Note 16 pp.78-79; FY2024/FY2025 are comparative periods in the same note."
+        },
+        {
+          "zh": "FY2025：FY2026 Form 10-K Note 16 pp.78–79；FY2024/FY2025 为同一附注比较期。",
+          "en": "FY2025: FY2026 Form 10-K Note 16 pp.78-79; FY2024/FY2025 are comparative periods in the same note."
+        },
+        {
+          "zh": "FY2026：FY2026 Form 10-K Note 16 pp.78–79；FY2024/FY2025 为同一附注比较期。",
+          "en": "FY2026: FY2026 Form 10-K Note 16 pp.78-79; FY2024/FY2025 are comparative periods in the same note."
+        }
+      ],
+      "revenueGaming": [
+        {
+          "zh": "FY2024：FY2026 Form 10-K Note 16 pp.78–79；FY2024/FY2025 为同一附注比较期。",
+          "en": "FY2024: FY2026 Form 10-K Note 16 pp.78-79; FY2024/FY2025 are comparative periods in the same note."
+        },
+        {
+          "zh": "FY2025：FY2026 Form 10-K Note 16 pp.78–79；FY2024/FY2025 为同一附注比较期。",
+          "en": "FY2025: FY2026 Form 10-K Note 16 pp.78-79; FY2024/FY2025 are comparative periods in the same note."
+        },
+        {
+          "zh": "FY2026：FY2026 Form 10-K Note 16 pp.78–79；FY2024/FY2025 为同一附注比较期。",
+          "en": "FY2026: FY2026 Form 10-K Note 16 pp.78-79; FY2024/FY2025 are comparative periods in the same note."
+        }
+      ],
+      "revenueProViz": [
+        {
+          "zh": "FY2024：FY2026 Form 10-K Note 16 pp.78–79；FY2024/FY2025 为同一附注比较期。",
+          "en": "FY2024: FY2026 Form 10-K Note 16 pp.78-79; FY2024/FY2025 are comparative periods in the same note."
+        },
+        {
+          "zh": "FY2025：FY2026 Form 10-K Note 16 pp.78–79；FY2024/FY2025 为同一附注比较期。",
+          "en": "FY2025: FY2026 Form 10-K Note 16 pp.78-79; FY2024/FY2025 are comparative periods in the same note."
+        },
+        {
+          "zh": "FY2026：FY2026 Form 10-K Note 16 pp.78–79；FY2024/FY2025 为同一附注比较期。",
+          "en": "FY2026: FY2026 Form 10-K Note 16 pp.78-79; FY2024/FY2025 are comparative periods in the same note."
+        }
+      ],
+      "revenueAutomotive": [
+        {
+          "zh": "FY2024：FY2026 Form 10-K Note 16 pp.78–79；FY2024/FY2025 为同一附注比较期。",
+          "en": "FY2024: FY2026 Form 10-K Note 16 pp.78-79; FY2024/FY2025 are comparative periods in the same note."
+        },
+        {
+          "zh": "FY2025：FY2026 Form 10-K Note 16 pp.78–79；FY2024/FY2025 为同一附注比较期。",
+          "en": "FY2025: FY2026 Form 10-K Note 16 pp.78-79; FY2024/FY2025 are comparative periods in the same note."
+        },
+        {
+          "zh": "FY2026：FY2026 Form 10-K Note 16 pp.78–79；FY2024/FY2025 为同一附注比较期。",
+          "en": "FY2026: FY2026 Form 10-K Note 16 pp.78-79; FY2024/FY2025 are comparative periods in the same note."
+        }
+      ],
+      "revenueOemAndOther": [
+        {
+          "zh": "FY2024：FY2026 Form 10-K Note 16 pp.78–79；FY2024/FY2025 为同一附注比较期。",
+          "en": "FY2024: FY2026 Form 10-K Note 16 pp.78-79; FY2024/FY2025 are comparative periods in the same note."
+        },
+        {
+          "zh": "FY2025：FY2026 Form 10-K Note 16 pp.78–79；FY2024/FY2025 为同一附注比较期。",
+          "en": "FY2025: FY2026 Form 10-K Note 16 pp.78-79; FY2024/FY2025 are comparative periods in the same note."
+        },
+        {
+          "zh": "FY2026：FY2026 Form 10-K Note 16 pp.78–79；FY2024/FY2025 为同一附注比较期。",
+          "en": "FY2026: FY2026 Form 10-K Note 16 pp.78-79; FY2024/FY2025 are comparative periods in the same note."
+        }
+      ],
+      "revenueComputeAndNetworkingSegment": [
+        {
+          "zh": "FY2024：FY2026 Form 10-K Note 16 pp.78–79；FY2024/FY2025 为同一附注比较期。",
+          "en": "FY2024: FY2026 Form 10-K Note 16 pp.78-79; FY2024/FY2025 are comparative periods in the same note."
+        },
+        {
+          "zh": "FY2025：FY2026 Form 10-K Note 16 pp.78–79；FY2024/FY2025 为同一附注比较期。",
+          "en": "FY2025: FY2026 Form 10-K Note 16 pp.78-79; FY2024/FY2025 are comparative periods in the same note."
+        },
+        {
+          "zh": "FY2026：FY2026 Form 10-K Note 16 pp.78–79；FY2024/FY2025 为同一附注比较期。",
+          "en": "FY2026: FY2026 Form 10-K Note 16 pp.78-79; FY2024/FY2025 are comparative periods in the same note."
+        }
+      ],
+      "revenueGraphicsSegment": [
+        {
+          "zh": "FY2024：FY2026 Form 10-K Note 16 pp.78–79；FY2024/FY2025 为同一附注比较期。",
+          "en": "FY2024: FY2026 Form 10-K Note 16 pp.78-79; FY2024/FY2025 are comparative periods in the same note."
+        },
+        {
+          "zh": "FY2025：FY2026 Form 10-K Note 16 pp.78–79；FY2024/FY2025 为同一附注比较期。",
+          "en": "FY2025: FY2026 Form 10-K Note 16 pp.78-79; FY2024/FY2025 are comparative periods in the same note."
+        },
+        {
+          "zh": "FY2026：FY2026 Form 10-K Note 16 pp.78–79；FY2024/FY2025 为同一附注比较期。",
+          "en": "FY2026: FY2026 Form 10-K Note 16 pp.78-79; FY2024/FY2025 are comparative periods in the same note."
+        }
+      ],
+      "operatingProfitComputeAndNetworkingSegment": [
+        {
+          "zh": "FY2024：FY2026 Form 10-K Note 16 pp.78–79；FY2024/FY2025 为同一附注比较期。",
+          "en": "FY2024: FY2026 Form 10-K Note 16 pp.78-79; FY2024/FY2025 are comparative periods in the same note."
+        },
+        {
+          "zh": "FY2025：FY2026 Form 10-K Note 16 pp.78–79；FY2024/FY2025 为同一附注比较期。",
+          "en": "FY2025: FY2026 Form 10-K Note 16 pp.78-79; FY2024/FY2025 are comparative periods in the same note."
+        },
+        {
+          "zh": "FY2026：FY2026 Form 10-K Note 16 pp.78–79；FY2024/FY2025 为同一附注比较期。",
+          "en": "FY2026: FY2026 Form 10-K Note 16 pp.78-79; FY2024/FY2025 are comparative periods in the same note."
+        }
+      ],
+      "operatingProfitGraphicsSegment": [
+        {
+          "zh": "FY2024：FY2026 Form 10-K Note 16 pp.78–79；FY2024/FY2025 为同一附注比较期。",
+          "en": "FY2024: FY2026 Form 10-K Note 16 pp.78-79; FY2024/FY2025 are comparative periods in the same note."
+        },
+        {
+          "zh": "FY2025：FY2026 Form 10-K Note 16 pp.78–79；FY2024/FY2025 为同一附注比较期。",
+          "en": "FY2025: FY2026 Form 10-K Note 16 pp.78-79; FY2024/FY2025 are comparative periods in the same note."
+        },
+        {
+          "zh": "FY2026：FY2026 Form 10-K Note 16 pp.78–79；FY2024/FY2025 为同一附注比较期。",
+          "en": "FY2026: FY2026 Form 10-K Note 16 pp.78-79; FY2024/FY2025 are comparative periods in the same note."
+        }
+      ],
+      "operatingProfitAllOther": [
+        {
+          "zh": "FY2024：FY2026 Form 10-K Note 16 pp.78–79；FY2024/FY2025 为同一附注比较期。",
+          "en": "FY2024: FY2026 Form 10-K Note 16 pp.78-79; FY2024/FY2025 are comparative periods in the same note."
+        },
+        {
+          "zh": "FY2025：FY2026 Form 10-K Note 16 pp.78–79；FY2024/FY2025 为同一附注比较期。",
+          "en": "FY2025: FY2026 Form 10-K Note 16 pp.78-79; FY2024/FY2025 are comparative periods in the same note."
+        },
+        {
+          "zh": "FY2026：FY2026 Form 10-K Note 16 pp.78–79；FY2024/FY2025 为同一附注比较期。",
+          "en": "FY2026: FY2026 Form 10-K Note 16 pp.78-79; FY2024/FY2025 are comparative periods in the same note."
+        }
+      ],
+      "costOfSales": [
+        {
+          "zh": "FY2024：FY2026 Form 10-K，Item 8 Consolidated Statements of Income p.51；FY2024/FY2025 为同一报表比较期。",
+          "en": "FY2024: FY2026 Form 10-K, Item 8 Consolidated Statements of Income p.51; FY2024/FY2025 are comparative periods in the same statement."
+        },
+        {
+          "zh": "FY2025：FY2026 Form 10-K，Item 8 Consolidated Statements of Income p.51；FY2024/FY2025 为同一报表比较期。",
+          "en": "FY2025: FY2026 Form 10-K, Item 8 Consolidated Statements of Income p.51; FY2024/FY2025 are comparative periods in the same statement."
+        },
+        {
+          "zh": "FY2026：FY2026 Form 10-K，Item 8 Consolidated Statements of Income p.51；FY2024/FY2025 为同一报表比较期。",
+          "en": "FY2026: FY2026 Form 10-K, Item 8 Consolidated Statements of Income p.51; FY2024/FY2025 are comparative periods in the same statement."
+        }
+      ],
+      "grossProfit": [
+        {
+          "zh": "FY2024：FY2026 Form 10-K，Item 8 Consolidated Statements of Income p.51；FY2024/FY2025 为同一报表比较期。",
+          "en": "FY2024: FY2026 Form 10-K, Item 8 Consolidated Statements of Income p.51; FY2024/FY2025 are comparative periods in the same statement."
+        },
+        {
+          "zh": "FY2025：FY2026 Form 10-K，Item 8 Consolidated Statements of Income p.51；FY2024/FY2025 为同一报表比较期。",
+          "en": "FY2025: FY2026 Form 10-K, Item 8 Consolidated Statements of Income p.51; FY2024/FY2025 are comparative periods in the same statement."
+        },
+        {
+          "zh": "FY2026：FY2026 Form 10-K，Item 8 Consolidated Statements of Income p.51；FY2024/FY2025 为同一报表比较期。",
+          "en": "FY2026: FY2026 Form 10-K, Item 8 Consolidated Statements of Income p.51; FY2024/FY2025 are comparative periods in the same statement."
+        }
+      ],
+      "grossMarginPct": [
+        {
+          "zh": "FY2024：FY2026 Form 10-K，Item 8 Consolidated Statements of Income p.51；FY2024/FY2025 为同一报表比较期。",
+          "en": "FY2024: FY2026 Form 10-K, Item 8 Consolidated Statements of Income p.51; FY2024/FY2025 are comparative periods in the same statement."
+        },
+        {
+          "zh": "FY2025：FY2026 Form 10-K，Item 8 Consolidated Statements of Income p.51；FY2024/FY2025 为同一报表比较期。",
+          "en": "FY2025: FY2026 Form 10-K, Item 8 Consolidated Statements of Income p.51; FY2024/FY2025 are comparative periods in the same statement."
+        },
+        {
+          "zh": "FY2026：FY2026 Form 10-K，Item 8 Consolidated Statements of Income p.51；FY2024/FY2025 为同一报表比较期。",
+          "en": "FY2026: FY2026 Form 10-K, Item 8 Consolidated Statements of Income p.51; FY2024/FY2025 are comparative periods in the same statement."
+        }
+      ],
+      "grossMarginNonGaapPct": [
+        {
+          "zh": "FY2024：Q4 FY2024/FY2025/FY2026 官方业绩公告年度 Non-GAAP 调节表；SEC HTML 无印刷页码。",
+          "en": "FY2024: Annual Non-GAAP reconciliations in official Q4 FY2024/FY2025/FY2026 releases; SEC HTML has no printed pages."
+        },
+        {
+          "zh": "FY2025：Q4 FY2024/FY2025/FY2026 官方业绩公告年度 Non-GAAP 调节表；SEC HTML 无印刷页码。",
+          "en": "FY2025: Annual Non-GAAP reconciliations in official Q4 FY2024/FY2025/FY2026 releases; SEC HTML has no printed pages."
+        },
+        {
+          "zh": "FY2026：Q4 FY2024/FY2025/FY2026 官方业绩公告年度 Non-GAAP 调节表；SEC HTML 无印刷页码。",
+          "en": "FY2026: Annual Non-GAAP reconciliations in official Q4 FY2024/FY2025/FY2026 releases; SEC HTML has no printed pages."
+        }
+      ],
+      "inventoryAndPurchaseObligationProvisions": [
+        {
+          "zh": "FY2024：各年 Form 10-K Item 7 Gross Profit and Gross Margin pp.40/42/41；官方约数至 US$0.1B。",
+          "en": "FY2024: Item 7 Gross Profit and Gross Margin in each Form 10-K, pp.40/42/41; official approximations to US$0.1B."
+        },
+        {
+          "zh": "FY2025：各年 Form 10-K Item 7 Gross Profit and Gross Margin pp.40/42/41；官方约数至 US$0.1B。",
+          "en": "FY2025: Item 7 Gross Profit and Gross Margin in each Form 10-K, pp.40/42/41; official approximations to US$0.1B."
+        },
+        {
+          "zh": "FY2026：各年 Form 10-K Item 7 Gross Profit and Gross Margin pp.40/42/41；官方约数至 US$0.1B。",
+          "en": "FY2026: Item 7 Gross Profit and Gross Margin in each Form 10-K, pp.40/42/41; official approximations to US$0.1B."
+        }
+      ],
+      "researchAndDevelopmentExp": [
+        {
+          "zh": "FY2024：FY2026 Form 10-K，Item 8 Consolidated Statements of Income p.51；FY2024/FY2025 为同一报表比较期。",
+          "en": "FY2024: FY2026 Form 10-K, Item 8 Consolidated Statements of Income p.51; FY2024/FY2025 are comparative periods in the same statement."
+        },
+        {
+          "zh": "FY2025：FY2026 Form 10-K，Item 8 Consolidated Statements of Income p.51；FY2024/FY2025 为同一报表比较期。",
+          "en": "FY2025: FY2026 Form 10-K, Item 8 Consolidated Statements of Income p.51; FY2024/FY2025 are comparative periods in the same statement."
+        },
+        {
+          "zh": "FY2026：FY2026 Form 10-K，Item 8 Consolidated Statements of Income p.51；FY2024/FY2025 为同一报表比较期。",
+          "en": "FY2026: FY2026 Form 10-K, Item 8 Consolidated Statements of Income p.51; FY2024/FY2025 are comparative periods in the same statement."
+        }
+      ],
+      "sgaExp": [
+        {
+          "zh": "FY2024：FY2026 Form 10-K，Item 8 Consolidated Statements of Income p.51；FY2024/FY2025 为同一报表比较期。",
+          "en": "FY2024: FY2026 Form 10-K, Item 8 Consolidated Statements of Income p.51; FY2024/FY2025 are comparative periods in the same statement."
+        },
+        {
+          "zh": "FY2025：FY2026 Form 10-K，Item 8 Consolidated Statements of Income p.51；FY2024/FY2025 为同一报表比较期。",
+          "en": "FY2025: FY2026 Form 10-K, Item 8 Consolidated Statements of Income p.51; FY2024/FY2025 are comparative periods in the same statement."
+        },
+        {
+          "zh": "FY2026：FY2026 Form 10-K，Item 8 Consolidated Statements of Income p.51；FY2024/FY2025 为同一报表比较期。",
+          "en": "FY2026: FY2026 Form 10-K, Item 8 Consolidated Statements of Income p.51; FY2024/FY2025 are comparative periods in the same statement."
+        }
+      ],
+      "operatingExpensesTotal": [
+        {
+          "zh": "FY2024：FY2026 Form 10-K，Item 8 Consolidated Statements of Income p.51；FY2024/FY2025 为同一报表比较期。",
+          "en": "FY2024: FY2026 Form 10-K, Item 8 Consolidated Statements of Income p.51; FY2024/FY2025 are comparative periods in the same statement."
+        },
+        {
+          "zh": "FY2025：FY2026 Form 10-K，Item 8 Consolidated Statements of Income p.51；FY2024/FY2025 为同一报表比较期。",
+          "en": "FY2025: FY2026 Form 10-K, Item 8 Consolidated Statements of Income p.51; FY2024/FY2025 are comparative periods in the same statement."
+        },
+        {
+          "zh": "FY2026：FY2026 Form 10-K，Item 8 Consolidated Statements of Income p.51；FY2024/FY2025 为同一报表比较期。",
+          "en": "FY2026: FY2026 Form 10-K, Item 8 Consolidated Statements of Income p.51; FY2024/FY2025 are comparative periods in the same statement."
+        }
+      ],
+      "operatingProfitEBIT": [
+        {
+          "zh": "FY2024：FY2026 Form 10-K，Item 8 Consolidated Statements of Income p.51；FY2024/FY2025 为同一报表比较期。",
+          "en": "FY2024: FY2026 Form 10-K, Item 8 Consolidated Statements of Income p.51; FY2024/FY2025 are comparative periods in the same statement."
+        },
+        {
+          "zh": "FY2025：FY2026 Form 10-K，Item 8 Consolidated Statements of Income p.51；FY2024/FY2025 为同一报表比较期。",
+          "en": "FY2025: FY2026 Form 10-K, Item 8 Consolidated Statements of Income p.51; FY2024/FY2025 are comparative periods in the same statement."
+        },
+        {
+          "zh": "FY2026：FY2026 Form 10-K，Item 8 Consolidated Statements of Income p.51；FY2024/FY2025 为同一报表比较期。",
+          "en": "FY2026: FY2026 Form 10-K, Item 8 Consolidated Statements of Income p.51; FY2024/FY2025 are comparative periods in the same statement."
+        }
+      ],
+      "operatingMarginPct": [
+        {
+          "zh": "FY2024：FY2026 Form 10-K，Item 8 Consolidated Statements of Income p.51；FY2024/FY2025 为同一报表比较期。",
+          "en": "FY2024: FY2026 Form 10-K, Item 8 Consolidated Statements of Income p.51; FY2024/FY2025 are comparative periods in the same statement."
+        },
+        {
+          "zh": "FY2025：FY2026 Form 10-K，Item 8 Consolidated Statements of Income p.51；FY2024/FY2025 为同一报表比较期。",
+          "en": "FY2025: FY2026 Form 10-K, Item 8 Consolidated Statements of Income p.51; FY2024/FY2025 are comparative periods in the same statement."
+        },
+        {
+          "zh": "FY2026：FY2026 Form 10-K，Item 8 Consolidated Statements of Income p.51；FY2024/FY2025 为同一报表比较期。",
+          "en": "FY2026: FY2026 Form 10-K, Item 8 Consolidated Statements of Income p.51; FY2024/FY2025 are comparative periods in the same statement."
+        }
+      ],
+      "operatingProfitNonGaap": [
+        {
+          "zh": "FY2024：Q4 FY2024/FY2025/FY2026 官方业绩公告年度 Non-GAAP 调节表；SEC HTML 无印刷页码。",
+          "en": "FY2024: Annual Non-GAAP reconciliations in official Q4 FY2024/FY2025/FY2026 releases; SEC HTML has no printed pages."
+        },
+        {
+          "zh": "FY2025：Q4 FY2024/FY2025/FY2026 官方业绩公告年度 Non-GAAP 调节表；SEC HTML 无印刷页码。",
+          "en": "FY2025: Annual Non-GAAP reconciliations in official Q4 FY2024/FY2025/FY2026 releases; SEC HTML has no printed pages."
+        },
+        {
+          "zh": "FY2026：Q4 FY2024/FY2025/FY2026 官方业绩公告年度 Non-GAAP 调节表；SEC HTML 无印刷页码。",
+          "en": "FY2026: Annual Non-GAAP reconciliations in official Q4 FY2024/FY2025/FY2026 releases; SEC HTML has no printed pages."
+        }
+      ],
+      "interestIncome": [
+        {
+          "zh": "FY2024：FY2026 Form 10-K，Item 8 Consolidated Statements of Income p.51；FY2024/FY2025 为同一报表比较期。",
+          "en": "FY2024: FY2026 Form 10-K, Item 8 Consolidated Statements of Income p.51; FY2024/FY2025 are comparative periods in the same statement."
+        },
+        {
+          "zh": "FY2025：FY2026 Form 10-K，Item 8 Consolidated Statements of Income p.51；FY2024/FY2025 为同一报表比较期。",
+          "en": "FY2025: FY2026 Form 10-K, Item 8 Consolidated Statements of Income p.51; FY2024/FY2025 are comparative periods in the same statement."
+        },
+        {
+          "zh": "FY2026：FY2026 Form 10-K，Item 8 Consolidated Statements of Income p.51；FY2024/FY2025 为同一报表比较期。",
+          "en": "FY2026: FY2026 Form 10-K, Item 8 Consolidated Statements of Income p.51; FY2024/FY2025 are comparative periods in the same statement."
+        }
+      ],
+      "interestExpense": [
+        {
+          "zh": "FY2024：FY2026 Form 10-K，Item 8 Consolidated Statements of Income p.51；FY2024/FY2025 为同一报表比较期。",
+          "en": "FY2024: FY2026 Form 10-K, Item 8 Consolidated Statements of Income p.51; FY2024/FY2025 are comparative periods in the same statement."
+        },
+        {
+          "zh": "FY2025：FY2026 Form 10-K，Item 8 Consolidated Statements of Income p.51；FY2024/FY2025 为同一报表比较期。",
+          "en": "FY2025: FY2026 Form 10-K, Item 8 Consolidated Statements of Income p.51; FY2024/FY2025 are comparative periods in the same statement."
+        },
+        {
+          "zh": "FY2026：FY2026 Form 10-K，Item 8 Consolidated Statements of Income p.51；FY2024/FY2025 为同一报表比较期。",
+          "en": "FY2026: FY2026 Form 10-K, Item 8 Consolidated Statements of Income p.51; FY2024/FY2025 are comparative periods in the same statement."
+        }
+      ],
+      "otherIncomeExpenseNet": [
+        {
+          "zh": "FY2024：FY2026 Form 10-K，Item 8 Consolidated Statements of Income p.51；FY2024/FY2025 为同一报表比较期。",
+          "en": "FY2024: FY2026 Form 10-K, Item 8 Consolidated Statements of Income p.51; FY2024/FY2025 are comparative periods in the same statement."
+        },
+        {
+          "zh": "FY2025：FY2026 Form 10-K，Item 8 Consolidated Statements of Income p.51；FY2024/FY2025 为同一报表比较期。",
+          "en": "FY2025: FY2026 Form 10-K, Item 8 Consolidated Statements of Income p.51; FY2024/FY2025 are comparative periods in the same statement."
+        },
+        {
+          "zh": "FY2026：FY2026 Form 10-K，Item 8 Consolidated Statements of Income p.51；FY2024/FY2025 为同一报表比较期。",
+          "en": "FY2026: FY2026 Form 10-K, Item 8 Consolidated Statements of Income p.51; FY2024/FY2025 are comparative periods in the same statement."
+        }
+      ],
+      "totalOtherIncomeNet": [
+        {
+          "zh": "FY2024：FY2026 Form 10-K，Item 8 Consolidated Statements of Income p.51；FY2024/FY2025 为同一报表比较期。",
+          "en": "FY2024: FY2026 Form 10-K, Item 8 Consolidated Statements of Income p.51; FY2024/FY2025 are comparative periods in the same statement."
+        },
+        {
+          "zh": "FY2025：FY2026 Form 10-K，Item 8 Consolidated Statements of Income p.51；FY2024/FY2025 为同一报表比较期。",
+          "en": "FY2025: FY2026 Form 10-K, Item 8 Consolidated Statements of Income p.51; FY2024/FY2025 are comparative periods in the same statement."
+        },
+        {
+          "zh": "FY2026：FY2026 Form 10-K，Item 8 Consolidated Statements of Income p.51；FY2024/FY2025 为同一报表比较期。",
+          "en": "FY2026: FY2026 Form 10-K, Item 8 Consolidated Statements of Income p.51; FY2024/FY2025 are comparative periods in the same statement."
+        }
+      ],
+      "profitBeforeTax": [
+        {
+          "zh": "FY2024：FY2026 Form 10-K，Item 8 Consolidated Statements of Income p.51；FY2024/FY2025 为同一报表比较期。",
+          "en": "FY2024: FY2026 Form 10-K, Item 8 Consolidated Statements of Income p.51; FY2024/FY2025 are comparative periods in the same statement."
+        },
+        {
+          "zh": "FY2025：FY2026 Form 10-K，Item 8 Consolidated Statements of Income p.51；FY2024/FY2025 为同一报表比较期。",
+          "en": "FY2025: FY2026 Form 10-K, Item 8 Consolidated Statements of Income p.51; FY2024/FY2025 are comparative periods in the same statement."
+        },
+        {
+          "zh": "FY2026：FY2026 Form 10-K，Item 8 Consolidated Statements of Income p.51；FY2024/FY2025 为同一报表比较期。",
+          "en": "FY2026: FY2026 Form 10-K, Item 8 Consolidated Statements of Income p.51; FY2024/FY2025 are comparative periods in the same statement."
+        }
+      ],
+      "incomeTaxExpense": [
+        {
+          "zh": "FY2024：FY2026 Form 10-K，Item 8 Consolidated Statements of Income p.51；FY2024/FY2025 为同一报表比较期。",
+          "en": "FY2024: FY2026 Form 10-K, Item 8 Consolidated Statements of Income p.51; FY2024/FY2025 are comparative periods in the same statement."
+        },
+        {
+          "zh": "FY2025：FY2026 Form 10-K，Item 8 Consolidated Statements of Income p.51；FY2024/FY2025 为同一报表比较期。",
+          "en": "FY2025: FY2026 Form 10-K, Item 8 Consolidated Statements of Income p.51; FY2024/FY2025 are comparative periods in the same statement."
+        },
+        {
+          "zh": "FY2026：FY2026 Form 10-K，Item 8 Consolidated Statements of Income p.51；FY2024/FY2025 为同一报表比较期。",
+          "en": "FY2026: FY2026 Form 10-K, Item 8 Consolidated Statements of Income p.51; FY2024/FY2025 are comparative periods in the same statement."
+        }
+      ],
+      "netProfitIFRS": [
+        {
+          "zh": "FY2024：FY2026 Form 10-K，Item 8 Consolidated Statements of Income p.51；FY2024/FY2025 为同一报表比较期。",
+          "en": "FY2024: FY2026 Form 10-K, Item 8 Consolidated Statements of Income p.51; FY2024/FY2025 are comparative periods in the same statement."
+        },
+        {
+          "zh": "FY2025：FY2026 Form 10-K，Item 8 Consolidated Statements of Income p.51；FY2024/FY2025 为同一报表比较期。",
+          "en": "FY2025: FY2026 Form 10-K, Item 8 Consolidated Statements of Income p.51; FY2024/FY2025 are comparative periods in the same statement."
+        },
+        {
+          "zh": "FY2026：FY2026 Form 10-K，Item 8 Consolidated Statements of Income p.51；FY2024/FY2025 为同一报表比较期。",
+          "en": "FY2026: FY2026 Form 10-K, Item 8 Consolidated Statements of Income p.51; FY2024/FY2025 are comparative periods in the same statement."
+        }
+      ],
+      "netProfitNonIFRS": [
+        {
+          "zh": "FY2024：Q4 FY2024/FY2025/FY2026 官方业绩公告年度 Non-GAAP 调节表；SEC HTML 无印刷页码。",
+          "en": "FY2024: Annual Non-GAAP reconciliations in official Q4 FY2024/FY2025/FY2026 releases; SEC HTML has no printed pages."
+        },
+        {
+          "zh": "FY2025：Q4 FY2024/FY2025/FY2026 官方业绩公告年度 Non-GAAP 调节表；SEC HTML 无印刷页码。",
+          "en": "FY2025: Annual Non-GAAP reconciliations in official Q4 FY2024/FY2025/FY2026 releases; SEC HTML has no printed pages."
+        },
+        {
+          "zh": "FY2026：Q4 FY2024/FY2025/FY2026 官方业绩公告年度 Non-GAAP 调节表；SEC HTML 无印刷页码。",
+          "en": "FY2026: Annual Non-GAAP reconciliations in official Q4 FY2024/FY2025/FY2026 releases; SEC HTML has no printed pages."
+        }
+      ],
+      "shareBasedCompensation": [
+        {
+          "zh": "FY2024：FY2026 Form 10-K p.55 及业绩公告 SBC 附注；现金流量表原数。",
+          "en": "FY2024: FY2026 Form 10-K p.55 and release SBC notes; cash-flow statement amounts."
+        },
+        {
+          "zh": "FY2025：FY2026 Form 10-K p.55 及业绩公告 SBC 附注；现金流量表原数。",
+          "en": "FY2025: FY2026 Form 10-K p.55 and release SBC notes; cash-flow statement amounts."
+        },
+        {
+          "zh": "FY2026：FY2026 Form 10-K p.55 及业绩公告 SBC 附注；现金流量表原数。",
+          "en": "FY2026: FY2026 Form 10-K p.55 and release SBC notes; cash-flow statement amounts."
+        }
+      ],
+      "depreciationAndAmortization": [
+        {
+          "zh": "FY2024：FY2026 Form 10-K，Item 8 Consolidated Statements of Income p.51；FY2024/FY2025 为同一报表比较期。",
+          "en": "FY2024: FY2026 Form 10-K, Item 8 Consolidated Statements of Income p.51; FY2024/FY2025 are comparative periods in the same statement."
+        },
+        {
+          "zh": "FY2025：FY2026 Form 10-K，Item 8 Consolidated Statements of Income p.51；FY2024/FY2025 为同一报表比较期。",
+          "en": "FY2025: FY2026 Form 10-K, Item 8 Consolidated Statements of Income p.51; FY2024/FY2025 are comparative periods in the same statement."
+        },
+        {
+          "zh": "FY2026：FY2026 Form 10-K，Item 8 Consolidated Statements of Income p.51；FY2024/FY2025 为同一报表比较期。",
+          "en": "FY2026: FY2026 Form 10-K, Item 8 Consolidated Statements of Income p.51; FY2024/FY2025 are comparative periods in the same statement."
+        }
+      ]
+    },
+    "balanceSheet": {
+      "cashAndEquivalents": [
+        {
+          "zh": "FY2024：FY2024 余额见 FY2025 Form 10-K p.54；FY2025/FY2026 见 FY2026 Form 10-K p.53；派生项按报表原数勾稽。",
+          "en": "FY2024: FY2024 balances are in FY2025 Form 10-K p.54; FY2025/FY2026 are in FY2026 Form 10-K p.53; derived items reconcile to reported amounts."
+        },
+        {
+          "zh": "FY2025：FY2024 余额见 FY2025 Form 10-K p.54；FY2025/FY2026 见 FY2026 Form 10-K p.53；派生项按报表原数勾稽。",
+          "en": "FY2025: FY2024 balances are in FY2025 Form 10-K p.54; FY2025/FY2026 are in FY2026 Form 10-K p.53; derived items reconcile to reported amounts."
+        },
+        {
+          "zh": "FY2026：FY2024 余额见 FY2025 Form 10-K p.54；FY2025/FY2026 见 FY2026 Form 10-K p.53；派生项按报表原数勾稽。",
+          "en": "FY2026: FY2024 balances are in FY2025 Form 10-K p.54; FY2025/FY2026 are in FY2026 Form 10-K p.53; derived items reconcile to reported amounts."
+        }
+      ],
+      "termDepositsAndShortTermInvestments": [
+        {
+          "zh": "FY2024：FY2024 余额见 FY2025 Form 10-K p.54；FY2025/FY2026 见 FY2026 Form 10-K p.53；派生项按报表原数勾稽。",
+          "en": "FY2024: FY2024 balances are in FY2025 Form 10-K p.54; FY2025/FY2026 are in FY2026 Form 10-K p.53; derived items reconcile to reported amounts."
+        },
+        {
+          "zh": "FY2025：FY2024 余额见 FY2025 Form 10-K p.54；FY2025/FY2026 见 FY2026 Form 10-K p.53；派生项按报表原数勾稽。",
+          "en": "FY2025: FY2024 balances are in FY2025 Form 10-K p.54; FY2025/FY2026 are in FY2026 Form 10-K p.53; derived items reconcile to reported amounts."
+        },
+        {
+          "zh": "FY2026：FY2024 余额见 FY2025 Form 10-K p.54；FY2025/FY2026 见 FY2026 Form 10-K p.53；派生项按报表原数勾稽。",
+          "en": "FY2026: FY2024 balances are in FY2025 Form 10-K p.54; FY2025/FY2026 are in FY2026 Form 10-K p.53; derived items reconcile to reported amounts."
+        }
+      ],
+      "tradeReceivables": [
+        {
+          "zh": "FY2024：FY2024 余额见 FY2025 Form 10-K p.54；FY2025/FY2026 见 FY2026 Form 10-K p.53；派生项按报表原数勾稽。",
+          "en": "FY2024: FY2024 balances are in FY2025 Form 10-K p.54; FY2025/FY2026 are in FY2026 Form 10-K p.53; derived items reconcile to reported amounts."
+        },
+        {
+          "zh": "FY2025：FY2024 余额见 FY2025 Form 10-K p.54；FY2025/FY2026 见 FY2026 Form 10-K p.53；派生项按报表原数勾稽。",
+          "en": "FY2025: FY2024 balances are in FY2025 Form 10-K p.54; FY2025/FY2026 are in FY2026 Form 10-K p.53; derived items reconcile to reported amounts."
+        },
+        {
+          "zh": "FY2026：FY2024 余额见 FY2025 Form 10-K p.54；FY2025/FY2026 见 FY2026 Form 10-K p.53；派生项按报表原数勾稽。",
+          "en": "FY2026: FY2024 balances are in FY2025 Form 10-K p.54; FY2025/FY2026 are in FY2026 Form 10-K p.53; derived items reconcile to reported amounts."
+        }
+      ],
+      "inventoryNet": [
+        {
+          "zh": "FY2024：FY2024 余额见 FY2025 Form 10-K p.54；FY2025/FY2026 见 FY2026 Form 10-K p.53；派生项按报表原数勾稽。",
+          "en": "FY2024: FY2024 balances are in FY2025 Form 10-K p.54; FY2025/FY2026 are in FY2026 Form 10-K p.53; derived items reconcile to reported amounts."
+        },
+        {
+          "zh": "FY2025：FY2024 余额见 FY2025 Form 10-K p.54；FY2025/FY2026 见 FY2026 Form 10-K p.53；派生项按报表原数勾稽。",
+          "en": "FY2025: FY2024 balances are in FY2025 Form 10-K p.54; FY2025/FY2026 are in FY2026 Form 10-K p.53; derived items reconcile to reported amounts."
+        },
+        {
+          "zh": "FY2026：FY2024 余额见 FY2025 Form 10-K p.54；FY2025/FY2026 见 FY2026 Form 10-K p.53；派生项按报表原数勾稽。",
+          "en": "FY2026: FY2024 balances are in FY2025 Form 10-K p.54; FY2025/FY2026 are in FY2026 Form 10-K p.53; derived items reconcile to reported amounts."
+        }
+      ],
+      "prepaidExpensesAndOtherCurrentAssets": [
+        {
+          "zh": "FY2024：FY2024 余额见 FY2025 Form 10-K p.54；FY2025/FY2026 见 FY2026 Form 10-K p.53；派生项按报表原数勾稽。",
+          "en": "FY2024: FY2024 balances are in FY2025 Form 10-K p.54; FY2025/FY2026 are in FY2026 Form 10-K p.53; derived items reconcile to reported amounts."
+        },
+        {
+          "zh": "FY2025：FY2024 余额见 FY2025 Form 10-K p.54；FY2025/FY2026 见 FY2026 Form 10-K p.53；派生项按报表原数勾稽。",
+          "en": "FY2025: FY2024 balances are in FY2025 Form 10-K p.54; FY2025/FY2026 are in FY2026 Form 10-K p.53; derived items reconcile to reported amounts."
+        },
+        {
+          "zh": "FY2026：FY2024 余额见 FY2025 Form 10-K p.54；FY2025/FY2026 见 FY2026 Form 10-K p.53；派生项按报表原数勾稽。",
+          "en": "FY2026: FY2024 balances are in FY2025 Form 10-K p.54; FY2025/FY2026 are in FY2026 Form 10-K p.53; derived items reconcile to reported amounts."
+        }
+      ],
+      "propertyAndEquipmentNet": [
+        {
+          "zh": "FY2024：FY2024 余额见 FY2025 Form 10-K p.54；FY2025/FY2026 见 FY2026 Form 10-K p.53；派生项按报表原数勾稽。",
+          "en": "FY2024: FY2024 balances are in FY2025 Form 10-K p.54; FY2025/FY2026 are in FY2026 Form 10-K p.53; derived items reconcile to reported amounts."
+        },
+        {
+          "zh": "FY2025：FY2024 余额见 FY2025 Form 10-K p.54；FY2025/FY2026 见 FY2026 Form 10-K p.53；派生项按报表原数勾稽。",
+          "en": "FY2025: FY2024 balances are in FY2025 Form 10-K p.54; FY2025/FY2026 are in FY2026 Form 10-K p.53; derived items reconcile to reported amounts."
+        },
+        {
+          "zh": "FY2026：FY2024 余额见 FY2025 Form 10-K p.54；FY2025/FY2026 见 FY2026 Form 10-K p.53；派生项按报表原数勾稽。",
+          "en": "FY2026: FY2024 balances are in FY2025 Form 10-K p.54; FY2025/FY2026 are in FY2026 Form 10-K p.53; derived items reconcile to reported amounts."
+        }
+      ],
+      "operatingLeaseAssets": [
+        {
+          "zh": "FY2024：FY2024 余额见 FY2025 Form 10-K p.54；FY2025/FY2026 见 FY2026 Form 10-K p.53；派生项按报表原数勾稽。",
+          "en": "FY2024: FY2024 balances are in FY2025 Form 10-K p.54; FY2025/FY2026 are in FY2026 Form 10-K p.53; derived items reconcile to reported amounts."
+        },
+        {
+          "zh": "FY2025：FY2024 余额见 FY2025 Form 10-K p.54；FY2025/FY2026 见 FY2026 Form 10-K p.53；派生项按报表原数勾稽。",
+          "en": "FY2025: FY2024 balances are in FY2025 Form 10-K p.54; FY2025/FY2026 are in FY2026 Form 10-K p.53; derived items reconcile to reported amounts."
+        },
+        {
+          "zh": "FY2026：FY2024 余额见 FY2025 Form 10-K p.54；FY2025/FY2026 见 FY2026 Form 10-K p.53；派生项按报表原数勾稽。",
+          "en": "FY2026: FY2024 balances are in FY2025 Form 10-K p.54; FY2025/FY2026 are in FY2026 Form 10-K p.53; derived items reconcile to reported amounts."
+        }
+      ],
+      "nonMarketableEquitySecurities": [
+        {
+          "zh": "FY2024：FY2024 Note 9 p.67、FY2025 Note 8 p.68、FY2026 Note 8 p.66；非上市股权账面值，不计入现金桥。",
+          "en": "FY2024: FY2024 Note 9 p.67, FY2025 Note 8 p.68 and FY2026 Note 8 p.66; private-equity carrying value excluded from the cash bridge."
+        },
+        {
+          "zh": "FY2025：FY2024 Note 9 p.67、FY2025 Note 8 p.68、FY2026 Note 8 p.66；非上市股权账面值，不计入现金桥。",
+          "en": "FY2025: FY2024 Note 9 p.67, FY2025 Note 8 p.68 and FY2026 Note 8 p.66; private-equity carrying value excluded from the cash bridge."
+        },
+        {
+          "zh": "FY2026：FY2024 Note 9 p.67、FY2025 Note 8 p.68、FY2026 Note 8 p.66；非上市股权账面值，不计入现金桥。",
+          "en": "FY2026: FY2024 Note 9 p.67, FY2025 Note 8 p.68 and FY2026 Note 8 p.66; private-equity carrying value excluded from the cash bridge."
+        }
+      ],
+      "goodwillAndIntangiblesNet": [
+        {
+          "zh": "FY2024：FY2024 余额见 FY2025 Form 10-K p.54；FY2025/FY2026 见 FY2026 Form 10-K p.53；派生项按报表原数勾稽。",
+          "en": "FY2024: FY2024 balances are in FY2025 Form 10-K p.54; FY2025/FY2026 are in FY2026 Form 10-K p.53; derived items reconcile to reported amounts."
+        },
+        {
+          "zh": "FY2025：FY2024 余额见 FY2025 Form 10-K p.54；FY2025/FY2026 见 FY2026 Form 10-K p.53；派生项按报表原数勾稽。",
+          "en": "FY2025: FY2024 balances are in FY2025 Form 10-K p.54; FY2025/FY2026 are in FY2026 Form 10-K p.53; derived items reconcile to reported amounts."
+        },
+        {
+          "zh": "FY2026：FY2024 余额见 FY2025 Form 10-K p.54；FY2025/FY2026 见 FY2026 Form 10-K p.53；派生项按报表原数勾稽。",
+          "en": "FY2026: FY2024 balances are in FY2025 Form 10-K p.54; FY2025/FY2026 are in FY2026 Form 10-K p.53; derived items reconcile to reported amounts."
+        }
+      ],
+      "totalAssets": [
+        {
+          "zh": "FY2024：FY2024 余额见 FY2025 Form 10-K p.54；FY2025/FY2026 见 FY2026 Form 10-K p.53；派生项按报表原数勾稽。",
+          "en": "FY2024: FY2024 balances are in FY2025 Form 10-K p.54; FY2025/FY2026 are in FY2026 Form 10-K p.53; derived items reconcile to reported amounts."
+        },
+        {
+          "zh": "FY2025：FY2024 余额见 FY2025 Form 10-K p.54；FY2025/FY2026 见 FY2026 Form 10-K p.53；派生项按报表原数勾稽。",
+          "en": "FY2025: FY2024 balances are in FY2025 Form 10-K p.54; FY2025/FY2026 are in FY2026 Form 10-K p.53; derived items reconcile to reported amounts."
+        },
+        {
+          "zh": "FY2026：FY2024 余额见 FY2025 Form 10-K p.54；FY2025/FY2026 见 FY2026 Form 10-K p.53；派生项按报表原数勾稽。",
+          "en": "FY2026: FY2024 balances are in FY2025 Form 10-K p.54; FY2025/FY2026 are in FY2026 Form 10-K p.53; derived items reconcile to reported amounts."
+        }
+      ],
+      "tradePayables": [
+        {
+          "zh": "FY2024：FY2024 余额见 FY2025 Form 10-K p.54；FY2025/FY2026 见 FY2026 Form 10-K p.53；派生项按报表原数勾稽。",
+          "en": "FY2024: FY2024 balances are in FY2025 Form 10-K p.54; FY2025/FY2026 are in FY2026 Form 10-K p.53; derived items reconcile to reported amounts."
+        },
+        {
+          "zh": "FY2025：FY2024 余额见 FY2025 Form 10-K p.54；FY2025/FY2026 见 FY2026 Form 10-K p.53；派生项按报表原数勾稽。",
+          "en": "FY2025: FY2024 balances are in FY2025 Form 10-K p.54; FY2025/FY2026 are in FY2026 Form 10-K p.53; derived items reconcile to reported amounts."
+        },
+        {
+          "zh": "FY2026：FY2024 余额见 FY2025 Form 10-K p.54；FY2025/FY2026 见 FY2026 Form 10-K p.53；派生项按报表原数勾稽。",
+          "en": "FY2026: FY2024 balances are in FY2025 Form 10-K p.54; FY2025/FY2026 are in FY2026 Form 10-K p.53; derived items reconcile to reported amounts."
+        }
+      ],
+      "accruedAndOtherCurrentLiabilities": [
+        {
+          "zh": "FY2024：FY2024 余额见 FY2025 Form 10-K p.54；FY2025/FY2026 见 FY2026 Form 10-K p.53；派生项按报表原数勾稽。",
+          "en": "FY2024: FY2024 balances are in FY2025 Form 10-K p.54; FY2025/FY2026 are in FY2026 Form 10-K p.53; derived items reconcile to reported amounts."
+        },
+        {
+          "zh": "FY2025：FY2024 余额见 FY2025 Form 10-K p.54；FY2025/FY2026 见 FY2026 Form 10-K p.53；派生项按报表原数勾稽。",
+          "en": "FY2025: FY2024 balances are in FY2025 Form 10-K p.54; FY2025/FY2026 are in FY2026 Form 10-K p.53; derived items reconcile to reported amounts."
+        },
+        {
+          "zh": "FY2026：FY2024 余额见 FY2025 Form 10-K p.54；FY2025/FY2026 见 FY2026 Form 10-K p.53；派生项按报表原数勾稽。",
+          "en": "FY2026: FY2024 balances are in FY2025 Form 10-K p.54; FY2025/FY2026 are in FY2026 Form 10-K p.53; derived items reconcile to reported amounts."
+        }
+      ],
+      "shortTermDebt": [
+        {
+          "zh": "FY2024：FY2024 余额见 FY2025 Form 10-K p.54；FY2025/FY2026 见 FY2026 Form 10-K p.53；派生项按报表原数勾稽。",
+          "en": "FY2024: FY2024 balances are in FY2025 Form 10-K p.54; FY2025/FY2026 are in FY2026 Form 10-K p.53; derived items reconcile to reported amounts."
+        },
+        {
+          "zh": "FY2025：FY2024 余额见 FY2025 Form 10-K p.54；FY2025/FY2026 见 FY2026 Form 10-K p.53；派生项按报表原数勾稽。",
+          "en": "FY2025: FY2024 balances are in FY2025 Form 10-K p.54; FY2025/FY2026 are in FY2026 Form 10-K p.53; derived items reconcile to reported amounts."
+        },
+        {
+          "zh": "FY2026：FY2024 余额见 FY2025 Form 10-K p.54；FY2025/FY2026 见 FY2026 Form 10-K p.53；派生项按报表原数勾稽。",
+          "en": "FY2026: FY2024 balances are in FY2025 Form 10-K p.54; FY2025/FY2026 are in FY2026 Form 10-K p.53; derived items reconcile to reported amounts."
+        }
+      ],
+      "longTermDebt": [
+        {
+          "zh": "FY2024：FY2024 余额见 FY2025 Form 10-K p.54；FY2025/FY2026 见 FY2026 Form 10-K p.53；派生项按报表原数勾稽。",
+          "en": "FY2024: FY2024 balances are in FY2025 Form 10-K p.54; FY2025/FY2026 are in FY2026 Form 10-K p.53; derived items reconcile to reported amounts."
+        },
+        {
+          "zh": "FY2025：FY2024 余额见 FY2025 Form 10-K p.54；FY2025/FY2026 见 FY2026 Form 10-K p.53；派生项按报表原数勾稽。",
+          "en": "FY2025: FY2024 balances are in FY2025 Form 10-K p.54; FY2025/FY2026 are in FY2026 Form 10-K p.53; derived items reconcile to reported amounts."
+        },
+        {
+          "zh": "FY2026：FY2024 余额见 FY2025 Form 10-K p.54；FY2025/FY2026 见 FY2026 Form 10-K p.53；派生项按报表原数勾稽。",
+          "en": "FY2026: FY2024 balances are in FY2025 Form 10-K p.54; FY2025/FY2026 are in FY2026 Form 10-K p.53; derived items reconcile to reported amounts."
+        }
+      ],
+      "bankBorrowingsTotal": [
+        {
+          "zh": "FY2024：FY2024 余额见 FY2025 Form 10-K p.54；FY2025/FY2026 见 FY2026 Form 10-K p.53；派生项按报表原数勾稽。",
+          "en": "FY2024: FY2024 balances are in FY2025 Form 10-K p.54; FY2025/FY2026 are in FY2026 Form 10-K p.53; derived items reconcile to reported amounts."
+        },
+        {
+          "zh": "FY2025：FY2024 余额见 FY2025 Form 10-K p.54；FY2025/FY2026 见 FY2026 Form 10-K p.53；派生项按报表原数勾稽。",
+          "en": "FY2025: FY2024 balances are in FY2025 Form 10-K p.54; FY2025/FY2026 are in FY2026 Form 10-K p.53; derived items reconcile to reported amounts."
+        },
+        {
+          "zh": "FY2026：FY2024 余额见 FY2025 Form 10-K p.54；FY2025/FY2026 见 FY2026 Form 10-K p.53；派生项按报表原数勾稽。",
+          "en": "FY2026: FY2024 balances are in FY2025 Form 10-K p.54; FY2025/FY2026 are in FY2026 Form 10-K p.53; derived items reconcile to reported amounts."
+        }
+      ],
+      "operatingLeaseLiabilitiesCurrent": [
+        {
+          "zh": "FY2024：FY2024 Note 3 p.60、FY2025 Note 17 p.81、FY2026 Note 17 p.79；流动部分含于应计及其他流动负债。",
+          "en": "FY2024: FY2024 Note 3 p.60, FY2025 Note 17 p.81 and FY2026 Note 17 p.79; the current portion is within accrued and other current liabilities."
+        },
+        {
+          "zh": "FY2025：FY2024 Note 3 p.60、FY2025 Note 17 p.81、FY2026 Note 17 p.79；流动部分含于应计及其他流动负债。",
+          "en": "FY2025: FY2024 Note 3 p.60, FY2025 Note 17 p.81 and FY2026 Note 17 p.79; the current portion is within accrued and other current liabilities."
+        },
+        {
+          "zh": "FY2026：FY2024 Note 3 p.60、FY2025 Note 17 p.81、FY2026 Note 17 p.79；流动部分含于应计及其他流动负债。",
+          "en": "FY2026: FY2024 Note 3 p.60, FY2025 Note 17 p.81 and FY2026 Note 17 p.79; the current portion is within accrued and other current liabilities."
+        }
+      ],
+      "operatingLeaseLiabilitiesNoncurrent": [
+        {
+          "zh": "FY2024：FY2024 Note 3 p.60、FY2025 Note 17 p.81、FY2026 Note 17 p.79；流动部分含于应计及其他流动负债。",
+          "en": "FY2024: FY2024 Note 3 p.60, FY2025 Note 17 p.81 and FY2026 Note 17 p.79; the current portion is within accrued and other current liabilities."
+        },
+        {
+          "zh": "FY2025：FY2024 Note 3 p.60、FY2025 Note 17 p.81、FY2026 Note 17 p.79；流动部分含于应计及其他流动负债。",
+          "en": "FY2025: FY2024 Note 3 p.60, FY2025 Note 17 p.81 and FY2026 Note 17 p.79; the current portion is within accrued and other current liabilities."
+        },
+        {
+          "zh": "FY2026：FY2024 Note 3 p.60、FY2025 Note 17 p.81、FY2026 Note 17 p.79；流动部分含于应计及其他流动负债。",
+          "en": "FY2026: FY2024 Note 3 p.60, FY2025 Note 17 p.81 and FY2026 Note 17 p.79; the current portion is within accrued and other current liabilities."
+        }
+      ],
+      "leaseLiabilitiesTotal_IFRS16": [
+        {
+          "zh": "FY2024：FY2024 Note 3 p.60、FY2025 Note 17 p.81、FY2026 Note 17 p.79；流动部分含于应计及其他流动负债。",
+          "en": "FY2024: FY2024 Note 3 p.60, FY2025 Note 17 p.81 and FY2026 Note 17 p.79; the current portion is within accrued and other current liabilities."
+        },
+        {
+          "zh": "FY2025：FY2024 Note 3 p.60、FY2025 Note 17 p.81、FY2026 Note 17 p.79；流动部分含于应计及其他流动负债。",
+          "en": "FY2025: FY2024 Note 3 p.60, FY2025 Note 17 p.81 and FY2026 Note 17 p.79; the current portion is within accrued and other current liabilities."
+        },
+        {
+          "zh": "FY2026：FY2024 Note 3 p.60、FY2025 Note 17 p.81、FY2026 Note 17 p.79；流动部分含于应计及其他流动负债。",
+          "en": "FY2026: FY2024 Note 3 p.60, FY2025 Note 17 p.81 and FY2026 Note 17 p.79; the current portion is within accrued and other current liabilities."
+        }
+      ],
+      "totalLiabilities": [
+        {
+          "zh": "FY2024：FY2024 余额见 FY2025 Form 10-K p.54；FY2025/FY2026 见 FY2026 Form 10-K p.53；派生项按报表原数勾稽。",
+          "en": "FY2024: FY2024 balances are in FY2025 Form 10-K p.54; FY2025/FY2026 are in FY2026 Form 10-K p.53; derived items reconcile to reported amounts."
+        },
+        {
+          "zh": "FY2025：FY2024 余额见 FY2025 Form 10-K p.54；FY2025/FY2026 见 FY2026 Form 10-K p.53；派生项按报表原数勾稽。",
+          "en": "FY2025: FY2024 balances are in FY2025 Form 10-K p.54; FY2025/FY2026 are in FY2026 Form 10-K p.53; derived items reconcile to reported amounts."
+        },
+        {
+          "zh": "FY2026：FY2024 余额见 FY2025 Form 10-K p.54；FY2025/FY2026 见 FY2026 Form 10-K p.53；派生项按报表原数勾稽。",
+          "en": "FY2026: FY2024 balances are in FY2025 Form 10-K p.54; FY2025/FY2026 are in FY2026 Form 10-K p.53; derived items reconcile to reported amounts."
+        }
+      ],
+      "totalEquity": [
+        {
+          "zh": "FY2024：FY2024 余额见 FY2025 Form 10-K p.54；FY2025/FY2026 见 FY2026 Form 10-K p.53；派生项按报表原数勾稽。",
+          "en": "FY2024: FY2024 balances are in FY2025 Form 10-K p.54; FY2025/FY2026 are in FY2026 Form 10-K p.53; derived items reconcile to reported amounts."
+        },
+        {
+          "zh": "FY2025：FY2024 余额见 FY2025 Form 10-K p.54；FY2025/FY2026 见 FY2026 Form 10-K p.53；派生项按报表原数勾稽。",
+          "en": "FY2025: FY2024 balances are in FY2025 Form 10-K p.54; FY2025/FY2026 are in FY2026 Form 10-K p.53; derived items reconcile to reported amounts."
+        },
+        {
+          "zh": "FY2026：FY2024 余额见 FY2025 Form 10-K p.54；FY2025/FY2026 见 FY2026 Form 10-K p.53；派生项按报表原数勾稽。",
+          "en": "FY2026: FY2024 balances are in FY2025 Form 10-K p.54; FY2025/FY2026 are in FY2026 Form 10-K p.53; derived items reconcile to reported amounts."
+        }
+      ]
+    },
+    "cashFlow": {
+      "operatingCashFlow_IFRS": [
+        {
+          "zh": "FY2024：FY2026 Form 10-K，Consolidated Statements of Cash Flows p.55；现金流出以正数绝对值保存，官方 FCF 与 Q4 业绩公告勾稽。",
+          "en": "FY2024: FY2026 Form 10-K, Consolidated Statements of Cash Flows p.55; outflows are stored as positive absolute values and official FCF reconciles to Q4 releases."
+        },
+        {
+          "zh": "FY2025：FY2026 Form 10-K，Consolidated Statements of Cash Flows p.55；现金流出以正数绝对值保存，官方 FCF 与 Q4 业绩公告勾稽。",
+          "en": "FY2025: FY2026 Form 10-K, Consolidated Statements of Cash Flows p.55; outflows are stored as positive absolute values and official FCF reconciles to Q4 releases."
+        },
+        {
+          "zh": "FY2026：FY2026 Form 10-K，Consolidated Statements of Cash Flows p.55；现金流出以正数绝对值保存，官方 FCF 与 Q4 业绩公告勾稽。",
+          "en": "FY2026: FY2026 Form 10-K, Consolidated Statements of Cash Flows p.55; outflows are stored as positive absolute values and official FCF reconciles to Q4 releases."
+        }
+      ],
+      "capexPPE": [
+        {
+          "zh": "FY2024：FY2026 Form 10-K，Consolidated Statements of Cash Flows p.55；现金流出以正数绝对值保存，官方 FCF 与 Q4 业绩公告勾稽。",
+          "en": "FY2024: FY2026 Form 10-K, Consolidated Statements of Cash Flows p.55; outflows are stored as positive absolute values and official FCF reconciles to Q4 releases."
+        },
+        {
+          "zh": "FY2025：FY2026 Form 10-K，Consolidated Statements of Cash Flows p.55；现金流出以正数绝对值保存，官方 FCF 与 Q4 业绩公告勾稽。",
+          "en": "FY2025: FY2026 Form 10-K, Consolidated Statements of Cash Flows p.55; outflows are stored as positive absolute values and official FCF reconciles to Q4 releases."
+        },
+        {
+          "zh": "FY2026：FY2026 Form 10-K，Consolidated Statements of Cash Flows p.55；现金流出以正数绝对值保存，官方 FCF 与 Q4 业绩公告勾稽。",
+          "en": "FY2026: FY2026 Form 10-K, Consolidated Statements of Cash Flows p.55; outflows are stored as positive absolute values and official FCF reconciles to Q4 releases."
+        }
+      ],
+      "principalPaymentsOnPpeAndIntangibles": [
+        {
+          "zh": "FY2024：FY2026 Form 10-K，Consolidated Statements of Cash Flows p.55；现金流出以正数绝对值保存，官方 FCF 与 Q4 业绩公告勾稽。",
+          "en": "FY2024: FY2026 Form 10-K, Consolidated Statements of Cash Flows p.55; outflows are stored as positive absolute values and official FCF reconciles to Q4 releases."
+        },
+        {
+          "zh": "FY2025：FY2026 Form 10-K，Consolidated Statements of Cash Flows p.55；现金流出以正数绝对值保存，官方 FCF 与 Q4 业绩公告勾稽。",
+          "en": "FY2025: FY2026 Form 10-K, Consolidated Statements of Cash Flows p.55; outflows are stored as positive absolute values and official FCF reconciles to Q4 releases."
+        },
+        {
+          "zh": "FY2026：FY2026 Form 10-K，Consolidated Statements of Cash Flows p.55；现金流出以正数绝对值保存，官方 FCF 与 Q4 业绩公告勾稽。",
+          "en": "FY2026: FY2026 Form 10-K, Consolidated Statements of Cash Flows p.55; outflows are stored as positive absolute values and official FCF reconciles to Q4 releases."
+        }
+      ],
+      "freeCashFlow": [
+        {
+          "zh": "FY2024：FY2026 Form 10-K，Consolidated Statements of Cash Flows p.55；现金流出以正数绝对值保存，官方 FCF 与 Q4 业绩公告勾稽。",
+          "en": "FY2024: FY2026 Form 10-K, Consolidated Statements of Cash Flows p.55; outflows are stored as positive absolute values and official FCF reconciles to Q4 releases."
+        },
+        {
+          "zh": "FY2025：FY2026 Form 10-K，Consolidated Statements of Cash Flows p.55；现金流出以正数绝对值保存，官方 FCF 与 Q4 业绩公告勾稽。",
+          "en": "FY2025: FY2026 Form 10-K, Consolidated Statements of Cash Flows p.55; outflows are stored as positive absolute values and official FCF reconciles to Q4 releases."
+        },
+        {
+          "zh": "FY2026：FY2026 Form 10-K，Consolidated Statements of Cash Flows p.55；现金流出以正数绝对值保存，官方 FCF 与 Q4 业绩公告勾稽。",
+          "en": "FY2026: FY2026 Form 10-K, Consolidated Statements of Cash Flows p.55; outflows are stored as positive absolute values and official FCF reconciles to Q4 releases."
+        }
+      ],
+      "sbcAdjustedFcf": [
+        {
+          "zh": "FY2024：FY2026 Form 10-K，Consolidated Statements of Cash Flows p.55；现金流出以正数绝对值保存，官方 FCF 与 Q4 业绩公告勾稽。",
+          "en": "FY2024: FY2026 Form 10-K, Consolidated Statements of Cash Flows p.55; outflows are stored as positive absolute values and official FCF reconciles to Q4 releases."
+        },
+        {
+          "zh": "FY2025：FY2026 Form 10-K，Consolidated Statements of Cash Flows p.55；现金流出以正数绝对值保存，官方 FCF 与 Q4 业绩公告勾稽。",
+          "en": "FY2025: FY2026 Form 10-K, Consolidated Statements of Cash Flows p.55; outflows are stored as positive absolute values and official FCF reconciles to Q4 releases."
+        },
+        {
+          "zh": "FY2026：FY2026 Form 10-K，Consolidated Statements of Cash Flows p.55；现金流出以正数绝对值保存，官方 FCF 与 Q4 业绩公告勾稽。",
+          "en": "FY2026: FY2026 Form 10-K, Consolidated Statements of Cash Flows p.55; outflows are stored as positive absolute values and official FCF reconciles to Q4 releases."
+        }
+      ],
+      "dividendsPaid": [
+        {
+          "zh": "FY2024：FY2026 Form 10-K，Consolidated Statements of Cash Flows p.55；现金流出以正数绝对值保存，官方 FCF 与 Q4 业绩公告勾稽。",
+          "en": "FY2024: FY2026 Form 10-K, Consolidated Statements of Cash Flows p.55; outflows are stored as positive absolute values and official FCF reconciles to Q4 releases."
+        },
+        {
+          "zh": "FY2025：FY2026 Form 10-K，Consolidated Statements of Cash Flows p.55；现金流出以正数绝对值保存，官方 FCF 与 Q4 业绩公告勾稽。",
+          "en": "FY2025: FY2026 Form 10-K, Consolidated Statements of Cash Flows p.55; outflows are stored as positive absolute values and official FCF reconciles to Q4 releases."
+        },
+        {
+          "zh": "FY2026：FY2026 Form 10-K，Consolidated Statements of Cash Flows p.55；现金流出以正数绝对值保存，官方 FCF 与 Q4 业绩公告勾稽。",
+          "en": "FY2026: FY2026 Form 10-K, Consolidated Statements of Cash Flows p.55; outflows are stored as positive absolute values and official FCF reconciles to Q4 releases."
+        }
+      ],
+      "shareBuybacks": [
+        {
+          "zh": "FY2024：FY2026 Form 10-K，Consolidated Statements of Cash Flows p.55；现金流出以正数绝对值保存，官方 FCF 与 Q4 业绩公告勾稽。",
+          "en": "FY2024: FY2026 Form 10-K, Consolidated Statements of Cash Flows p.55; outflows are stored as positive absolute values and official FCF reconciles to Q4 releases."
+        },
+        {
+          "zh": "FY2025：FY2026 Form 10-K，Consolidated Statements of Cash Flows p.55；现金流出以正数绝对值保存，官方 FCF 与 Q4 业绩公告勾稽。",
+          "en": "FY2025: FY2026 Form 10-K, Consolidated Statements of Cash Flows p.55; outflows are stored as positive absolute values and official FCF reconciles to Q4 releases."
+        },
+        {
+          "zh": "FY2026：FY2026 Form 10-K，Consolidated Statements of Cash Flows p.55；现金流出以正数绝对值保存，官方 FCF 与 Q4 业绩公告勾稽。",
+          "en": "FY2026: FY2026 Form 10-K, Consolidated Statements of Cash Flows p.55; outflows are stored as positive absolute values and official FCF reconciles to Q4 releases."
+        }
+      ]
+    },
+    "operationalKPIs": {
+      "dataCenterRevenueSharePct": [
+        {
+          "zh": "FY2024：以 FY2023 基数及各年 Form 10-K pp.51–55 原数独立复算；平均余额用于周转天数及 ROE。",
+          "en": "FY2024: Independently recomputed from FY2023 baselines and Forms 10-K pp.51-55; average balances are used for turnover days and ROE."
+        },
+        {
+          "zh": "FY2025：以 FY2023 基数及各年 Form 10-K pp.51–55 原数独立复算；平均余额用于周转天数及 ROE。",
+          "en": "FY2025: Independently recomputed from FY2023 baselines and Forms 10-K pp.51-55; average balances are used for turnover days and ROE."
+        },
+        {
+          "zh": "FY2026：以 FY2023 基数及各年 Form 10-K pp.51–55 原数独立复算；平均余额用于周转天数及 ROE。",
+          "en": "FY2026: Independently recomputed from FY2023 baselines and Forms 10-K pp.51-55; average balances are used for turnover days and ROE."
+        }
+      ],
+      "topDirectCustomersCombinedSharePct": [
+        {
+          "zh": "FY2024：客户收入集中度见 FY2024 Note 17 p.79、FY2025 Note 16 p.80、FY2026 Note 16 p.78。",
+          "en": "FY2024: Customer revenue concentration is in FY2024 Note 17 p.79, FY2025 Note 16 p.80 and FY2026 Note 16 p.78."
+        },
+        {
+          "zh": "FY2025：客户收入集中度见 FY2024 Note 17 p.79、FY2025 Note 16 p.80、FY2026 Note 16 p.78。",
+          "en": "FY2025: Customer revenue concentration is in FY2024 Note 17 p.79, FY2025 Note 16 p.80 and FY2026 Note 16 p.78."
+        },
+        {
+          "zh": "FY2026：客户收入集中度见 FY2024 Note 17 p.79、FY2025 Note 16 p.80、FY2026 Note 16 p.78。",
+          "en": "FY2026: Customer revenue concentration is in FY2024 Note 17 p.79, FY2025 Note 16 p.80 and FY2026 Note 16 p.78."
+        }
+      ],
+      "topDirectCustomerSharePct": [
+        {
+          "zh": "FY2024：客户收入集中度见 FY2024 Note 17 p.79、FY2025 Note 16 p.80、FY2026 Note 16 p.78。",
+          "en": "FY2024: Customer revenue concentration is in FY2024 Note 17 p.79, FY2025 Note 16 p.80 and FY2026 Note 16 p.78."
+        },
+        {
+          "zh": "FY2025：客户收入集中度见 FY2024 Note 17 p.79、FY2025 Note 16 p.80、FY2026 Note 16 p.78。",
+          "en": "FY2025: Customer revenue concentration is in FY2024 Note 17 p.79, FY2025 Note 16 p.80 and FY2026 Note 16 p.78."
+        },
+        {
+          "zh": "FY2026：客户收入集中度见 FY2024 Note 17 p.79、FY2025 Note 16 p.80、FY2026 Note 16 p.78。",
+          "en": "FY2026: Customer revenue concentration is in FY2024 Note 17 p.79, FY2025 Note 16 p.80 and FY2026 Note 16 p.78."
+        }
+      ],
+      "supplyCommitmentsTotalUsdMillion": [
+        {
+          "zh": "FY2024：承诺见 FY2024 Note 13 p.72、FY2025 Note 12 p.72、FY2026 Note 12 p.70；官方约数。",
+          "en": "FY2024: Commitments are in FY2024 Note 13 p.72, FY2025 Note 12 p.72 and FY2026 Note 12 p.70; official approximations."
+        },
+        {
+          "zh": "FY2025：承诺见 FY2024 Note 13 p.72、FY2025 Note 12 p.72、FY2026 Note 12 p.70；官方约数。",
+          "en": "FY2025: Commitments are in FY2024 Note 13 p.72, FY2025 Note 12 p.72 and FY2026 Note 12 p.70; official approximations."
+        },
+        {
+          "zh": "FY2026：承诺见 FY2024 Note 13 p.72、FY2025 Note 12 p.72、FY2026 Note 12 p.70；官方约数。",
+          "en": "FY2026: Commitments are in FY2024 Note 13 p.72, FY2025 Note 12 p.72 and FY2026 Note 12 p.70; official approximations."
+        }
+      ],
+      "cloudServiceAgreementsUsdMillion": [
+        {
+          "zh": "FY2024：承诺见 FY2024 Note 13 p.72、FY2025 Note 12 p.72、FY2026 Note 12 p.70；官方约数。",
+          "en": "FY2024: Commitments are in FY2024 Note 13 p.72, FY2025 Note 12 p.72 and FY2026 Note 12 p.70; official approximations."
+        },
+        {
+          "zh": "FY2025：承诺见 FY2024 Note 13 p.72、FY2025 Note 12 p.72、FY2026 Note 12 p.70；官方约数。",
+          "en": "FY2025: Commitments are in FY2024 Note 13 p.72, FY2025 Note 12 p.72 and FY2026 Note 12 p.70; official approximations."
+        },
+        {
+          "zh": "FY2026：承诺见 FY2024 Note 13 p.72、FY2025 Note 12 p.72、FY2026 Note 12 p.70；官方约数。",
+          "en": "FY2026: Commitments are in FY2024 Note 13 p.72, FY2025 Note 12 p.72 and FY2026 Note 12 p.70; official approximations."
+        }
+      ],
+      "dioDays": [
+        {
+          "zh": "FY2024：以 FY2023 基数及各年 Form 10-K pp.51–55 原数独立复算；平均余额用于周转天数及 ROE。",
+          "en": "FY2024: Independently recomputed from FY2023 baselines and Forms 10-K pp.51-55; average balances are used for turnover days and ROE."
+        },
+        {
+          "zh": "FY2025：以 FY2023 基数及各年 Form 10-K pp.51–55 原数独立复算；平均余额用于周转天数及 ROE。",
+          "en": "FY2025: Independently recomputed from FY2023 baselines and Forms 10-K pp.51-55; average balances are used for turnover days and ROE."
+        },
+        {
+          "zh": "FY2026：以 FY2023 基数及各年 Form 10-K pp.51–55 原数独立复算；平均余额用于周转天数及 ROE。",
+          "en": "FY2026: Independently recomputed from FY2023 baselines and Forms 10-K pp.51-55; average balances are used for turnover days and ROE."
+        }
+      ],
+      "dsoDays": [
+        {
+          "zh": "FY2024：以 FY2023 基数及各年 Form 10-K pp.51–55 原数独立复算；平均余额用于周转天数及 ROE。",
+          "en": "FY2024: Independently recomputed from FY2023 baselines and Forms 10-K pp.51-55; average balances are used for turnover days and ROE."
+        },
+        {
+          "zh": "FY2025：以 FY2023 基数及各年 Form 10-K pp.51–55 原数独立复算；平均余额用于周转天数及 ROE。",
+          "en": "FY2025: Independently recomputed from FY2023 baselines and Forms 10-K pp.51-55; average balances are used for turnover days and ROE."
+        },
+        {
+          "zh": "FY2026：以 FY2023 基数及各年 Form 10-K pp.51–55 原数独立复算；平均余额用于周转天数及 ROE。",
+          "en": "FY2026: Independently recomputed from FY2023 baselines and Forms 10-K pp.51-55; average balances are used for turnover days and ROE."
+        }
+      ],
+      "dpoDays": [
+        {
+          "zh": "FY2024：以 FY2023 基数及各年 Form 10-K pp.51–55 原数独立复算；平均余额用于周转天数及 ROE。",
+          "en": "FY2024: Independently recomputed from FY2023 baselines and Forms 10-K pp.51-55; average balances are used for turnover days and ROE."
+        },
+        {
+          "zh": "FY2025：以 FY2023 基数及各年 Form 10-K pp.51–55 原数独立复算；平均余额用于周转天数及 ROE。",
+          "en": "FY2025: Independently recomputed from FY2023 baselines and Forms 10-K pp.51-55; average balances are used for turnover days and ROE."
+        },
+        {
+          "zh": "FY2026：以 FY2023 基数及各年 Form 10-K pp.51–55 原数独立复算；平均余额用于周转天数及 ROE。",
+          "en": "FY2026: Independently recomputed from FY2023 baselines and Forms 10-K pp.51-55; average balances are used for turnover days and ROE."
+        }
+      ],
+      "cashConversionCycleDays": [
+        {
+          "zh": "FY2024：以 FY2023 基数及各年 Form 10-K pp.51–55 原数独立复算；平均余额用于周转天数及 ROE。",
+          "en": "FY2024: Independently recomputed from FY2023 baselines and Forms 10-K pp.51-55; average balances are used for turnover days and ROE."
+        },
+        {
+          "zh": "FY2025：以 FY2023 基数及各年 Form 10-K pp.51–55 原数独立复算；平均余额用于周转天数及 ROE。",
+          "en": "FY2025: Independently recomputed from FY2023 baselines and Forms 10-K pp.51-55; average balances are used for turnover days and ROE."
+        },
+        {
+          "zh": "FY2026：以 FY2023 基数及各年 Form 10-K pp.51–55 原数独立复算；平均余额用于周转天数及 ROE。",
+          "en": "FY2026: Independently recomputed from FY2023 baselines and Forms 10-K pp.51-55; average balances are used for turnover days and ROE."
+        }
+      ],
+      "rdToRevenuePct": [
+        {
+          "zh": "FY2024：以 FY2023 基数及各年 Form 10-K pp.51–55 原数独立复算；平均余额用于周转天数及 ROE。",
+          "en": "FY2024: Independently recomputed from FY2023 baselines and Forms 10-K pp.51-55; average balances are used for turnover days and ROE."
+        },
+        {
+          "zh": "FY2025：以 FY2023 基数及各年 Form 10-K pp.51–55 原数独立复算；平均余额用于周转天数及 ROE。",
+          "en": "FY2025: Independently recomputed from FY2023 baselines and Forms 10-K pp.51-55; average balances are used for turnover days and ROE."
+        },
+        {
+          "zh": "FY2026：以 FY2023 基数及各年 Form 10-K pp.51–55 原数独立复算；平均余额用于周转天数及 ROE。",
+          "en": "FY2026: Independently recomputed from FY2023 baselines and Forms 10-K pp.51-55; average balances are used for turnover days and ROE."
+        }
+      ],
+      "sbcToRevenuePct": [
+        {
+          "zh": "FY2024：以 FY2023 基数及各年 Form 10-K pp.51–55 原数独立复算；平均余额用于周转天数及 ROE。",
+          "en": "FY2024: Independently recomputed from FY2023 baselines and Forms 10-K pp.51-55; average balances are used for turnover days and ROE."
+        },
+        {
+          "zh": "FY2025：以 FY2023 基数及各年 Form 10-K pp.51–55 原数独立复算；平均余额用于周转天数及 ROE。",
+          "en": "FY2025: Independently recomputed from FY2023 baselines and Forms 10-K pp.51-55; average balances are used for turnover days and ROE."
+        },
+        {
+          "zh": "FY2026：以 FY2023 基数及各年 Form 10-K pp.51–55 原数独立复算；平均余额用于周转天数及 ROE。",
+          "en": "FY2026: Independently recomputed from FY2023 baselines and Forms 10-K pp.51-55; average balances are used for turnover days and ROE."
+        }
+      ],
+      "sbcToBuybacksPct": [
+        {
+          "zh": "FY2024：以 FY2023 基数及各年 Form 10-K pp.51–55 原数独立复算；平均余额用于周转天数及 ROE。",
+          "en": "FY2024: Independently recomputed from FY2023 baselines and Forms 10-K pp.51-55; average balances are used for turnover days and ROE."
+        },
+        {
+          "zh": "FY2025：以 FY2023 基数及各年 Form 10-K pp.51–55 原数独立复算；平均余额用于周转天数及 ROE。",
+          "en": "FY2025: Independently recomputed from FY2023 baselines and Forms 10-K pp.51-55; average balances are used for turnover days and ROE."
+        },
+        {
+          "zh": "FY2026：以 FY2023 基数及各年 Form 10-K pp.51–55 原数独立复算；平均余额用于周转天数及 ROE。",
+          "en": "FY2026: Independently recomputed from FY2023 baselines and Forms 10-K pp.51-55; average balances are used for turnover days and ROE."
+        }
+      ],
+      "netCashUsdMillion": [
+        {
+          "zh": "FY2024：以 FY2023 基数及各年 Form 10-K pp.51–55 原数独立复算；平均余额用于周转天数及 ROE。",
+          "en": "FY2024: Independently recomputed from FY2023 baselines and Forms 10-K pp.51-55; average balances are used for turnover days and ROE."
+        },
+        {
+          "zh": "FY2025：以 FY2023 基数及各年 Form 10-K pp.51–55 原数独立复算；平均余额用于周转天数及 ROE。",
+          "en": "FY2025: Independently recomputed from FY2023 baselines and Forms 10-K pp.51-55; average balances are used for turnover days and ROE."
+        },
+        {
+          "zh": "FY2026：以 FY2023 基数及各年 Form 10-K pp.51–55 原数独立复算；平均余额用于周转天数及 ROE。",
+          "en": "FY2026: Independently recomputed from FY2023 baselines and Forms 10-K pp.51-55; average balances are used for turnover days and ROE."
+        }
+      ],
+      "periodEndSharesMillion": [
+        {
+          "zh": "FY2024：FY2026 Form 10-K，Consolidated Statements of Shareholders' Equity p.54；FY2024 已按 10 拆 1 追溯调整。",
+          "en": "FY2024: FY2026 Form 10-K, Consolidated Statements of Shareholders' Equity p.54; FY2024 is retrospectively adjusted for the ten-for-one split."
+        },
+        {
+          "zh": "FY2025：FY2026 Form 10-K，Consolidated Statements of Shareholders' Equity p.54；FY2024 已按 10 拆 1 追溯调整。",
+          "en": "FY2025: FY2026 Form 10-K, Consolidated Statements of Shareholders' Equity p.54; FY2024 is retrospectively adjusted for the ten-for-one split."
+        },
+        {
+          "zh": "FY2026：FY2026 Form 10-K，Consolidated Statements of Shareholders' Equity p.54；FY2024 已按 10 拆 1 追溯调整。",
+          "en": "FY2026: FY2026 Form 10-K, Consolidated Statements of Shareholders' Equity p.54; FY2024 is retrospectively adjusted for the ten-for-one split."
+        }
+      ],
+      "dilutedSharesMillion": [
+        {
+          "zh": "FY2024：FY2026 Form 10-K p.51；加权平均摊薄股数及 EPS 均为拆股后口径。",
+          "en": "FY2024: FY2026 Form 10-K p.51; weighted-average diluted shares and EPS are split-adjusted."
+        },
+        {
+          "zh": "FY2025：FY2026 Form 10-K p.51；加权平均摊薄股数及 EPS 均为拆股后口径。",
+          "en": "FY2025: FY2026 Form 10-K p.51; weighted-average diluted shares and EPS are split-adjusted."
+        },
+        {
+          "zh": "FY2026：FY2026 Form 10-K p.51；加权平均摊薄股数及 EPS 均为拆股后口径。",
+          "en": "FY2026: FY2026 Form 10-K p.51; weighted-average diluted shares and EPS are split-adjusted."
+        }
+      ],
+      "epsDilutedGaapUsd": [
+        {
+          "zh": "FY2024：FY2026 Form 10-K p.51；加权平均摊薄股数及 EPS 均为拆股后口径。",
+          "en": "FY2024: FY2026 Form 10-K p.51; weighted-average diluted shares and EPS are split-adjusted."
+        },
+        {
+          "zh": "FY2025：FY2026 Form 10-K p.51；加权平均摊薄股数及 EPS 均为拆股后口径。",
+          "en": "FY2025: FY2026 Form 10-K p.51; weighted-average diluted shares and EPS are split-adjusted."
+        },
+        {
+          "zh": "FY2026：FY2026 Form 10-K p.51；加权平均摊薄股数及 EPS 均为拆股后口径。",
+          "en": "FY2026: FY2026 Form 10-K p.51; weighted-average diluted shares and EPS are split-adjusted."
+        }
+      ],
+      "epsDilutedNonGaapUsd": [
+        {
+          "zh": "FY2024：Q4 官方业绩公告年度 Non-GAAP 调节表；FY2024 采用 FY2025 公告追溯拆股后的 US$1.30；SEC HTML 无印刷页码。",
+          "en": "FY2024: Annual Non-GAAP reconciliations in official Q4 releases; FY2024 uses split-adjusted US$1.30 in the FY2025 release; SEC HTML has no printed pages."
+        },
+        {
+          "zh": "FY2025：Q4 官方业绩公告年度 Non-GAAP 调节表；FY2024 采用 FY2025 公告追溯拆股后的 US$1.30；SEC HTML 无印刷页码。",
+          "en": "FY2025: Annual Non-GAAP reconciliations in official Q4 releases; FY2024 uses split-adjusted US$1.30 in the FY2025 release; SEC HTML has no printed pages."
+        },
+        {
+          "zh": "FY2026：Q4 官方业绩公告年度 Non-GAAP 调节表；FY2024 采用 FY2025 公告追溯拆股后的 US$1.30；SEC HTML 无印刷页码。",
+          "en": "FY2026: Annual Non-GAAP reconciliations in official Q4 releases; FY2024 uses split-adjusted US$1.30 in the FY2025 release; SEC HTML has no printed pages."
+        }
+      ],
+      "dpsUsd": [
+        {
+          "zh": "FY2024：FY2026 Form 10-K，Consolidated Statements of Shareholders' Equity p.54；FY2024 已按 10 拆 1 追溯调整。",
+          "en": "FY2024: FY2026 Form 10-K, Consolidated Statements of Shareholders' Equity p.54; FY2024 is retrospectively adjusted for the ten-for-one split."
+        },
+        {
+          "zh": "FY2025：FY2026 Form 10-K，Consolidated Statements of Shareholders' Equity p.54；FY2024 已按 10 拆 1 追溯调整。",
+          "en": "FY2025: FY2026 Form 10-K, Consolidated Statements of Shareholders' Equity p.54; FY2024 is retrospectively adjusted for the ten-for-one split."
+        },
+        {
+          "zh": "FY2026：FY2026 Form 10-K，Consolidated Statements of Shareholders' Equity p.54；FY2024 已按 10 拆 1 追溯调整。",
+          "en": "FY2026: FY2026 Form 10-K, Consolidated Statements of Shareholders' Equity p.54; FY2024 is retrospectively adjusted for the ten-for-one split."
+        }
+      ],
+      "roePct": [
+        {
+          "zh": "FY2024：以 FY2023 基数及各年 Form 10-K pp.51–55 原数独立复算；平均余额用于周转天数及 ROE。",
+          "en": "FY2024: Independently recomputed from FY2023 baselines and Forms 10-K pp.51-55; average balances are used for turnover days and ROE."
+        },
+        {
+          "zh": "FY2025：以 FY2023 基数及各年 Form 10-K pp.51–55 原数独立复算；平均余额用于周转天数及 ROE。",
+          "en": "FY2025: Independently recomputed from FY2023 baselines and Forms 10-K pp.51-55; average balances are used for turnover days and ROE."
+        },
+        {
+          "zh": "FY2026：以 FY2023 基数及各年 Form 10-K pp.51–55 原数独立复算；平均余额用于周转天数及 ROE。",
+          "en": "FY2026: Independently recomputed from FY2023 baselines and Forms 10-K pp.51-55; average balances are used for turnover days and ROE."
+        }
+      ]
+    },
+    "strategicInvestmentsAndCommitments": {
+      "supplyAndPurchaseObligations": [
+        {
+          "zh": "FY2024：FY2024 Note 13 p.72、FY2025 Note 12 p.72、FY2026 Note 12 p.70；null 表示该年无可比单独披露。",
+          "en": "FY2024: FY2024 Note 13 p.72, FY2025 Note 12 p.72 and FY2026 Note 12 p.70; null means no comparable separate disclosure for that year."
+        },
+        {
+          "zh": "FY2025：FY2024 Note 13 p.72、FY2025 Note 12 p.72、FY2026 Note 12 p.70；null 表示该年无可比单独披露。",
+          "en": "FY2025: FY2024 Note 13 p.72, FY2025 Note 12 p.72 and FY2026 Note 12 p.70; null means no comparable separate disclosure for that year."
+        },
+        {
+          "zh": "FY2026：FY2024 Note 13 p.72、FY2025 Note 12 p.72、FY2026 Note 12 p.70；null 表示该年无可比单独披露。",
+          "en": "FY2026: FY2024 Note 13 p.72, FY2025 Note 12 p.72 and FY2026 Note 12 p.70; null means no comparable separate disclosure for that year."
+        }
+      ],
+      "prepaidSupplyAgreementsCurrent": [
+        {
+          "zh": "FY2024：FY2024 Note 10 p.69 与 FY2025 Note 9 p.70；FY2026 未单独披露，故为 null。",
+          "en": "FY2024: FY2024 Note 10 p.69 and FY2025 Note 9 p.70; FY2026 was not separately disclosed and is null."
+        },
+        {
+          "zh": "FY2025：FY2024 Note 10 p.69 与 FY2025 Note 9 p.70；FY2026 未单独披露，故为 null。",
+          "en": "FY2025: FY2024 Note 10 p.69 and FY2025 Note 9 p.70; FY2026 was not separately disclosed and is null."
+        },
+        {
+          "zh": "FY2026：FY2024 Note 10 p.69 与 FY2025 Note 9 p.70；FY2026 未单独披露，故为 null。",
+          "en": "FY2026: FY2024 Note 10 p.69 and FY2025 Note 9 p.70; FY2026 was not separately disclosed and is null."
+        }
+      ],
+      "prepaidSupplyAgreementsNoncurrent": [
+        {
+          "zh": "FY2024：FY2024 Note 10 p.69 与 FY2025 Note 9 p.70；FY2026 未单独披露，故为 null。",
+          "en": "FY2024: FY2024 Note 10 p.69 and FY2025 Note 9 p.70; FY2026 was not separately disclosed and is null."
+        },
+        {
+          "zh": "FY2025：FY2024 Note 10 p.69 与 FY2025 Note 9 p.70；FY2026 未单独披露，故为 null。",
+          "en": "FY2025: FY2024 Note 10 p.69 and FY2025 Note 9 p.70; FY2026 was not separately disclosed and is null."
+        },
+        {
+          "zh": "FY2026：FY2024 Note 10 p.69 与 FY2025 Note 9 p.70；FY2026 未单独披露，故为 null。",
+          "en": "FY2026: FY2024 Note 10 p.69 and FY2025 Note 9 p.70; FY2026 was not separately disclosed and is null."
+        }
+      ],
+      "prepaidSupplyAgreementsTotal": [
+        {
+          "zh": "FY2024：FY2024 Note 10 p.69 与 FY2025 Note 9 p.70；FY2026 未单独披露，故为 null。",
+          "en": "FY2024: FY2024 Note 10 p.69 and FY2025 Note 9 p.70; FY2026 was not separately disclosed and is null."
+        },
+        {
+          "zh": "FY2025：FY2024 Note 10 p.69 与 FY2025 Note 9 p.70；FY2026 未单独披露，故为 null。",
+          "en": "FY2025: FY2024 Note 10 p.69 and FY2025 Note 9 p.70; FY2026 was not separately disclosed and is null."
+        },
+        {
+          "zh": "FY2026：FY2024 Note 10 p.69 与 FY2025 Note 9 p.70；FY2026 未单独披露，故为 null。",
+          "en": "FY2026: FY2024 Note 10 p.69 and FY2025 Note 9 p.70; FY2026 was not separately disclosed and is null."
+        }
+      ],
+      "multiYearCloudServiceAgreements": [
+        {
+          "zh": "FY2024：FY2024 Note 13 p.72、FY2025 Note 12 p.72、FY2026 Note 12 p.70；null 表示该年无可比单独披露。",
+          "en": "FY2024: FY2024 Note 13 p.72, FY2025 Note 12 p.72 and FY2026 Note 12 p.70; null means no comparable separate disclosure for that year."
+        },
+        {
+          "zh": "FY2025：FY2024 Note 13 p.72、FY2025 Note 12 p.72、FY2026 Note 12 p.70；null 表示该年无可比单独披露。",
+          "en": "FY2025: FY2024 Note 13 p.72, FY2025 Note 12 p.72 and FY2026 Note 12 p.70; null means no comparable separate disclosure for that year."
+        },
+        {
+          "zh": "FY2026：FY2024 Note 13 p.72、FY2025 Note 12 p.72、FY2026 Note 12 p.70；null 表示该年无可比单独披露。",
+          "en": "FY2026: FY2024 Note 13 p.72, FY2025 Note 12 p.72 and FY2026 Note 12 p.70; null means no comparable separate disclosure for that year."
+        }
+      ],
+      "nonMarketableEquitySecurities": [
+        {
+          "zh": "FY2024：FY2024 Note 9 p.67、FY2025 Note 8 p.68、FY2026 Note 8 p.66。",
+          "en": "FY2024: FY2024 Note 9 p.67, FY2025 Note 8 p.68 and FY2026 Note 8 p.66."
+        },
+        {
+          "zh": "FY2025：FY2024 Note 9 p.67、FY2025 Note 8 p.68、FY2026 Note 8 p.66。",
+          "en": "FY2025: FY2024 Note 9 p.67, FY2025 Note 8 p.68 and FY2026 Note 8 p.66."
+        },
+        {
+          "zh": "FY2026：FY2024 Note 9 p.67、FY2025 Note 8 p.68、FY2026 Note 8 p.66。",
+          "en": "FY2026: FY2024 Note 9 p.67, FY2025 Note 8 p.68 and FY2026 Note 8 p.66."
+        }
+      ],
+      "publiclyHeldEquitySecurities": [
+        {
+          "zh": "FY2024：FY2024 Note 8/9 pp.65–67、FY2025 Note 7/8 pp.66–68、FY2026 Note 7 p.65；派生值按披露原数勾稽。",
+          "en": "FY2024: FY2024 Notes 8/9 pp.65-67, FY2025 Notes 7/8 pp.66-68 and FY2026 Note 7 p.65; derived values reconcile to disclosures."
+        },
+        {
+          "zh": "FY2025：FY2024 Note 8/9 pp.65–67、FY2025 Note 7/8 pp.66–68、FY2026 Note 7 p.65；派生值按披露原数勾稽。",
+          "en": "FY2025: FY2024 Notes 8/9 pp.65-67, FY2025 Notes 7/8 pp.66-68 and FY2026 Note 7 p.65; derived values reconcile to disclosures."
+        },
+        {
+          "zh": "FY2026：FY2024 Note 8/9 pp.65–67、FY2025 Note 7/8 pp.66–68、FY2026 Note 7 p.65；派生值按披露原数勾稽。",
+          "en": "FY2026: FY2024 Notes 8/9 pp.65-67, FY2025 Notes 7/8 pp.66-68 and FY2026 Note 7 p.65; derived values reconcile to disclosures."
+        }
+      ],
+      "publiclyHeldEquityWithinMarketableSecurities": [
+        {
+          "zh": "FY2024：FY2024 Note 8/9 pp.65–67、FY2025 Note 7/8 pp.66–68、FY2026 Note 7 p.65；派生值按披露原数勾稽。",
+          "en": "FY2024: FY2024 Notes 8/9 pp.65-67, FY2025 Notes 7/8 pp.66-68 and FY2026 Note 7 p.65; derived values reconcile to disclosures."
+        },
+        {
+          "zh": "FY2025：FY2024 Note 8/9 pp.65–67、FY2025 Note 7/8 pp.66–68、FY2026 Note 7 p.65；派生值按披露原数勾稽。",
+          "en": "FY2025: FY2024 Notes 8/9 pp.65-67, FY2025 Notes 7/8 pp.66-68 and FY2026 Note 7 p.65; derived values reconcile to disclosures."
+        },
+        {
+          "zh": "FY2026：FY2024 Note 8/9 pp.65–67、FY2025 Note 7/8 pp.66–68、FY2026 Note 7 p.65；派生值按披露原数勾稽。",
+          "en": "FY2026: FY2024 Notes 8/9 pp.65-67, FY2025 Notes 7/8 pp.66-68 and FY2026 Note 7 p.65; derived values reconcile to disclosures."
+        }
+      ],
+      "publiclyHeldEquityWithinOtherAssets": [
+        {
+          "zh": "FY2024：FY2024 Note 8/9 pp.65–67、FY2025 Note 7/8 pp.66–68、FY2026 Note 7 p.65；派生值按披露原数勾稽。",
+          "en": "FY2024: FY2024 Notes 8/9 pp.65-67, FY2025 Notes 7/8 pp.66-68 and FY2026 Note 7 p.65; derived values reconcile to disclosures."
+        },
+        {
+          "zh": "FY2025：FY2024 Note 8/9 pp.65–67、FY2025 Note 7/8 pp.66–68、FY2026 Note 7 p.65；派生值按披露原数勾稽。",
+          "en": "FY2025: FY2024 Notes 8/9 pp.65-67, FY2025 Notes 7/8 pp.66-68 and FY2026 Note 7 p.65; derived values reconcile to disclosures."
+        },
+        {
+          "zh": "FY2026：FY2024 Note 8/9 pp.65–67、FY2025 Note 7/8 pp.66–68、FY2026 Note 7 p.65；派生值按披露原数勾稽。",
+          "en": "FY2026: FY2024 Notes 8/9 pp.65-67, FY2025 Notes 7/8 pp.66-68 and FY2026 Note 7 p.65; derived values reconcile to disclosures."
+        }
+      ],
+      "marketableSecuritiesReported": [
+        {
+          "zh": "FY2024：FY2024 Note 8/9 pp.65–67、FY2025 Note 7/8 pp.66–68、FY2026 Note 7 p.65；派生值按披露原数勾稽。",
+          "en": "FY2024: FY2024 Notes 8/9 pp.65-67, FY2025 Notes 7/8 pp.66-68 and FY2026 Note 7 p.65; derived values reconcile to disclosures."
+        },
+        {
+          "zh": "FY2025：FY2024 Note 8/9 pp.65–67、FY2025 Note 7/8 pp.66–68、FY2026 Note 7 p.65；派生值按披露原数勾稽。",
+          "en": "FY2025: FY2024 Notes 8/9 pp.65-67, FY2025 Notes 7/8 pp.66-68 and FY2026 Note 7 p.65; derived values reconcile to disclosures."
+        },
+        {
+          "zh": "FY2026：FY2024 Note 8/9 pp.65–67、FY2025 Note 7/8 pp.66–68、FY2026 Note 7 p.65；派生值按披露原数勾稽。",
+          "en": "FY2026: FY2024 Notes 8/9 pp.65-67, FY2025 Notes 7/8 pp.66-68 and FY2026 Note 7 p.65; derived values reconcile to disclosures."
+        }
+      ],
+      "marketableSecuritiesDebtOnly": [
+        {
+          "zh": "FY2024：FY2024 Note 8/9 pp.65–67、FY2025 Note 7/8 pp.66–68、FY2026 Note 7 p.65；派生值按披露原数勾稽。",
+          "en": "FY2024: FY2024 Notes 8/9 pp.65-67, FY2025 Notes 7/8 pp.66-68 and FY2026 Note 7 p.65; derived values reconcile to disclosures."
+        },
+        {
+          "zh": "FY2025：FY2024 Note 8/9 pp.65–67、FY2025 Note 7/8 pp.66–68、FY2026 Note 7 p.65；派生值按披露原数勾稽。",
+          "en": "FY2025: FY2024 Notes 8/9 pp.65-67, FY2025 Notes 7/8 pp.66-68 and FY2026 Note 7 p.65; derived values reconcile to disclosures."
+        },
+        {
+          "zh": "FY2026：FY2024 Note 8/9 pp.65–67、FY2025 Note 7/8 pp.66–68、FY2026 Note 7 p.65；派生值按披露原数勾稽。",
+          "en": "FY2026: FY2024 Notes 8/9 pp.65-67, FY2025 Notes 7/8 pp.66-68 and FY2026 Note 7 p.65; derived values reconcile to disclosures."
+        }
+      ],
+      "netCashExPublicEquityUsdMillion": [
+        {
+          "zh": "FY2024：FY2024 Note 8/9 pp.65–67、FY2025 Note 7/8 pp.66–68、FY2026 Note 7 p.65；派生值按披露原数勾稽。",
+          "en": "FY2024: FY2024 Notes 8/9 pp.65-67, FY2025 Notes 7/8 pp.66-68 and FY2026 Note 7 p.65; derived values reconcile to disclosures."
+        },
+        {
+          "zh": "FY2025：FY2024 Note 8/9 pp.65–67、FY2025 Note 7/8 pp.66–68、FY2026 Note 7 p.65；派生值按披露原数勾稽。",
+          "en": "FY2025: FY2024 Notes 8/9 pp.65-67, FY2025 Notes 7/8 pp.66-68 and FY2026 Note 7 p.65; derived values reconcile to disclosures."
+        },
+        {
+          "zh": "FY2026：FY2024 Note 8/9 pp.65–67、FY2025 Note 7/8 pp.66–68、FY2026 Note 7 p.65；派生值按披露原数勾稽。",
+          "en": "FY2026: FY2024 Notes 8/9 pp.65-67, FY2025 Notes 7/8 pp.66-68 and FY2026 Note 7 p.65; derived values reconcile to disclosures."
+        }
+      ],
+      "otherNonInventoryPurchaseObligations": [
+        {
+          "zh": "FY2024：FY2024 Note 13 p.72、FY2025 Note 12 p.72、FY2026 Note 12 p.70；null 表示该年无可比单独披露。",
+          "en": "FY2024: FY2024 Note 13 p.72, FY2025 Note 12 p.72 and FY2026 Note 12 p.70; null means no comparable separate disclosure for that year."
+        },
+        {
+          "zh": "FY2025：FY2024 Note 13 p.72、FY2025 Note 12 p.72、FY2026 Note 12 p.70；null 表示该年无可比单独披露。",
+          "en": "FY2025: FY2024 Note 13 p.72, FY2025 Note 12 p.72 and FY2026 Note 12 p.70; null means no comparable separate disclosure for that year."
+        },
+        {
+          "zh": "FY2026：FY2024 Note 13 p.72、FY2025 Note 12 p.72、FY2026 Note 12 p.70；null 表示该年无可比单独披露。",
+          "en": "FY2026: FY2024 Note 13 p.72, FY2025 Note 12 p.72 and FY2026 Note 12 p.70; null means no comparable separate disclosure for that year."
+        }
+      ],
+      "totalFuturePurchaseCommitments": [
+        {
+          "zh": "FY2024：FY2024 Note 13 p.72、FY2025 Note 12 p.72、FY2026 Note 12 p.70；null 表示该年无可比单独披露。",
+          "en": "FY2024: FY2024 Note 13 p.72, FY2025 Note 12 p.72 and FY2026 Note 12 p.70; null means no comparable separate disclosure for that year."
+        },
+        {
+          "zh": "FY2025：FY2024 Note 13 p.72、FY2025 Note 12 p.72、FY2026 Note 12 p.70；null 表示该年无可比单独披露。",
+          "en": "FY2025: FY2024 Note 13 p.72, FY2025 Note 12 p.72 and FY2026 Note 12 p.70; null means no comparable separate disclosure for that year."
+        },
+        {
+          "zh": "FY2026：FY2024 Note 13 p.72、FY2025 Note 12 p.72、FY2026 Note 12 p.70；null 表示该年无可比单独披露。",
+          "en": "FY2026: FY2024 Note 13 p.72, FY2025 Note 12 p.72 and FY2026 Note 12 p.70; null means no comparable separate disclosure for that year."
+        }
+      ],
+      "otherCommitments": [
+        {
+          "zh": "FY2024：FY2024 Note 13 p.72、FY2025 Note 12 p.72、FY2026 Note 12 p.70；null 表示该年无可比单独披露。",
+          "en": "FY2024: FY2024 Note 13 p.72, FY2025 Note 12 p.72 and FY2026 Note 12 p.70; null means no comparable separate disclosure for that year."
+        },
+        {
+          "zh": "FY2025：FY2024 Note 13 p.72、FY2025 Note 12 p.72、FY2026 Note 12 p.70；null 表示该年无可比单独披露。",
+          "en": "FY2025: FY2024 Note 13 p.72, FY2025 Note 12 p.72 and FY2026 Note 12 p.70; null means no comparable separate disclosure for that year."
+        },
+        {
+          "zh": "FY2026：FY2024 Note 13 p.72、FY2025 Note 12 p.72、FY2026 Note 12 p.70；null 表示该年无可比单独披露。",
+          "en": "FY2026: FY2024 Note 13 p.72, FY2025 Note 12 p.72 and FY2026 Note 12 p.70; null means no comparable separate disclosure for that year."
+        }
+      ],
+      "investmentCommitments": [
+        {
+          "zh": "FY2024：FY2024 Note 13 p.72、FY2025 Note 12 p.72、FY2026 Note 12 p.70；null 表示该年无可比单独披露。",
+          "en": "FY2024: FY2024 Note 13 p.72, FY2025 Note 12 p.72 and FY2026 Note 12 p.70; null means no comparable separate disclosure for that year."
+        },
+        {
+          "zh": "FY2025：FY2024 Note 13 p.72、FY2025 Note 12 p.72、FY2026 Note 12 p.70；null 表示该年无可比单独披露。",
+          "en": "FY2025: FY2024 Note 13 p.72, FY2025 Note 12 p.72 and FY2026 Note 12 p.70; null means no comparable separate disclosure for that year."
+        },
+        {
+          "zh": "FY2026：FY2024 Note 13 p.72、FY2025 Note 12 p.72、FY2026 Note 12 p.70；null 表示该年无可比单独披露。",
+          "en": "FY2026: FY2024 Note 13 p.72, FY2025 Note 12 p.72 and FY2026 Note 12 p.70; null means no comparable separate disclosure for that year."
+        }
+      ],
+      "h20ExportControlCharge": [
+        {
+          "zh": "FY2024：FY2026 Item 1 p.10 与 Item 7 p.41；前两年未披露不等于零，故为 null。",
+          "en": "FY2024: FY2026 Item 1 p.10 and Item 7 p.41; prior-year non-disclosure does not mean zero, so values are null."
+        },
+        {
+          "zh": "FY2025：FY2026 Item 1 p.10 与 Item 7 p.41；前两年未披露不等于零，故为 null。",
+          "en": "FY2025: FY2026 Item 1 p.10 and Item 7 p.41; prior-year non-disclosure does not mean zero, so values are null."
+        },
+        {
+          "zh": "FY2026：FY2026 Item 1 p.10 与 Item 7 p.41；前两年未披露不等于零，故为 null。",
+          "en": "FY2026: FY2026 Item 1 p.10 and Item 7 p.41; prior-year non-disclosure does not mean zero, so values are null."
+        }
+      ]
+    },
+    "nonGaapReconciliation": {
+      "gaapNetIncome": [
+        {
+          "zh": "FY2024：各年 Q4 官方业绩公告，Reconciliation of GAAP to Non-GAAP Financial Measures，Twelve Months Ended；HTML 无印刷页码。",
+          "en": "FY2024: Official Q4 releases, Reconciliation of GAAP to Non-GAAP Financial Measures, Twelve Months Ended; HTML has no printed pages."
+        },
+        {
+          "zh": "FY2025：各年 Q4 官方业绩公告，Reconciliation of GAAP to Non-GAAP Financial Measures，Twelve Months Ended；HTML 无印刷页码。",
+          "en": "FY2025: Official Q4 releases, Reconciliation of GAAP to Non-GAAP Financial Measures, Twelve Months Ended; HTML has no printed pages."
+        },
+        {
+          "zh": "FY2026：各年 Q4 官方业绩公告，Reconciliation of GAAP to Non-GAAP Financial Measures，Twelve Months Ended；HTML 无印刷页码。",
+          "en": "FY2026: Official Q4 releases, Reconciliation of GAAP to Non-GAAP Financial Measures, Twelve Months Ended; HTML has no printed pages."
+        }
+      ],
+      "adjStockBasedCompensation": [
+        {
+          "zh": "FY2024：各年 Q4 官方业绩公告，Reconciliation of GAAP to Non-GAAP Financial Measures，Twelve Months Ended；HTML 无印刷页码。",
+          "en": "FY2024: Official Q4 releases, Reconciliation of GAAP to Non-GAAP Financial Measures, Twelve Months Ended; HTML has no printed pages."
+        },
+        {
+          "zh": "FY2025：各年 Q4 官方业绩公告，Reconciliation of GAAP to Non-GAAP Financial Measures，Twelve Months Ended；HTML 无印刷页码。",
+          "en": "FY2025: Official Q4 releases, Reconciliation of GAAP to Non-GAAP Financial Measures, Twelve Months Ended; HTML has no printed pages."
+        },
+        {
+          "zh": "FY2026：各年 Q4 官方业绩公告，Reconciliation of GAAP to Non-GAAP Financial Measures，Twelve Months Ended；HTML 无印刷页码。",
+          "en": "FY2026: Official Q4 releases, Reconciliation of GAAP to Non-GAAP Financial Measures, Twelve Months Ended; HTML has no printed pages."
+        }
+      ],
+      "adjAcquisitionRelatedAndOtherCosts": [
+        {
+          "zh": "FY2024：各年 Q4 官方业绩公告，Reconciliation of GAAP to Non-GAAP Financial Measures，Twelve Months Ended；HTML 无印刷页码。",
+          "en": "FY2024: Official Q4 releases, Reconciliation of GAAP to Non-GAAP Financial Measures, Twelve Months Ended; HTML has no printed pages."
+        },
+        {
+          "zh": "FY2025：各年 Q4 官方业绩公告，Reconciliation of GAAP to Non-GAAP Financial Measures，Twelve Months Ended；HTML 无印刷页码。",
+          "en": "FY2025: Official Q4 releases, Reconciliation of GAAP to Non-GAAP Financial Measures, Twelve Months Ended; HTML has no printed pages."
+        },
+        {
+          "zh": "FY2026：各年 Q4 官方业绩公告，Reconciliation of GAAP to Non-GAAP Financial Measures，Twelve Months Ended；HTML 无印刷页码。",
+          "en": "FY2026: Official Q4 releases, Reconciliation of GAAP to Non-GAAP Financial Measures, Twelve Months Ended; HTML has no printed pages."
+        }
+      ],
+      "adjOtherOperating": [
+        {
+          "zh": "FY2024：各年 Q4 官方业绩公告，Reconciliation of GAAP to Non-GAAP Financial Measures，Twelve Months Ended；HTML 无印刷页码。",
+          "en": "FY2024: Official Q4 releases, Reconciliation of GAAP to Non-GAAP Financial Measures, Twelve Months Ended; HTML has no printed pages."
+        },
+        {
+          "zh": "FY2025：各年 Q4 官方业绩公告，Reconciliation of GAAP to Non-GAAP Financial Measures，Twelve Months Ended；HTML 无印刷页码。",
+          "en": "FY2025: Official Q4 releases, Reconciliation of GAAP to Non-GAAP Financial Measures, Twelve Months Ended; HTML has no printed pages."
+        },
+        {
+          "zh": "FY2026：各年 Q4 官方业绩公告，Reconciliation of GAAP to Non-GAAP Financial Measures，Twelve Months Ended；HTML 无印刷页码。",
+          "en": "FY2026: Official Q4 releases, Reconciliation of GAAP to Non-GAAP Financial Measures, Twelve Months Ended; HTML has no printed pages."
+        }
+      ],
+      "adjOtherGainsLossesInvestments": [
+        {
+          "zh": "FY2024：各年 Q4 官方业绩公告，Reconciliation of GAAP to Non-GAAP Financial Measures，Twelve Months Ended；HTML 无印刷页码。",
+          "en": "FY2024: Official Q4 releases, Reconciliation of GAAP to Non-GAAP Financial Measures, Twelve Months Ended; HTML has no printed pages."
+        },
+        {
+          "zh": "FY2025：各年 Q4 官方业绩公告，Reconciliation of GAAP to Non-GAAP Financial Measures，Twelve Months Ended；HTML 无印刷页码。",
+          "en": "FY2025: Official Q4 releases, Reconciliation of GAAP to Non-GAAP Financial Measures, Twelve Months Ended; HTML has no printed pages."
+        },
+        {
+          "zh": "FY2026：各年 Q4 官方业绩公告，Reconciliation of GAAP to Non-GAAP Financial Measures，Twelve Months Ended；HTML 无印刷页码。",
+          "en": "FY2026: Official Q4 releases, Reconciliation of GAAP to Non-GAAP Financial Measures, Twelve Months Ended; HTML has no printed pages."
+        }
+      ],
+      "adjOtherNonOperating": [
+        {
+          "zh": "FY2024：各年 Q4 官方业绩公告，Reconciliation of GAAP to Non-GAAP Financial Measures，Twelve Months Ended；HTML 无印刷页码。",
+          "en": "FY2024: Official Q4 releases, Reconciliation of GAAP to Non-GAAP Financial Measures, Twelve Months Ended; HTML has no printed pages."
+        },
+        {
+          "zh": "FY2025：各年 Q4 官方业绩公告，Reconciliation of GAAP to Non-GAAP Financial Measures，Twelve Months Ended；HTML 无印刷页码。",
+          "en": "FY2025: Official Q4 releases, Reconciliation of GAAP to Non-GAAP Financial Measures, Twelve Months Ended; HTML has no printed pages."
+        },
+        {
+          "zh": "FY2026：各年 Q4 官方业绩公告，Reconciliation of GAAP to Non-GAAP Financial Measures，Twelve Months Ended；HTML 无印刷页码。",
+          "en": "FY2026: Official Q4 releases, Reconciliation of GAAP to Non-GAAP Financial Measures, Twelve Months Ended; HTML has no printed pages."
+        }
+      ],
+      "preTaxAdjustmentsTotal": [
+        {
+          "zh": "FY2024：各年 Q4 官方业绩公告，Reconciliation of GAAP to Non-GAAP Financial Measures，Twelve Months Ended；HTML 无印刷页码。",
+          "en": "FY2024: Official Q4 releases, Reconciliation of GAAP to Non-GAAP Financial Measures, Twelve Months Ended; HTML has no printed pages."
+        },
+        {
+          "zh": "FY2025：各年 Q4 官方业绩公告，Reconciliation of GAAP to Non-GAAP Financial Measures，Twelve Months Ended；HTML 无印刷页码。",
+          "en": "FY2025: Official Q4 releases, Reconciliation of GAAP to Non-GAAP Financial Measures, Twelve Months Ended; HTML has no printed pages."
+        },
+        {
+          "zh": "FY2026：各年 Q4 官方业绩公告，Reconciliation of GAAP to Non-GAAP Financial Measures，Twelve Months Ended；HTML 无印刷页码。",
+          "en": "FY2026: Official Q4 releases, Reconciliation of GAAP to Non-GAAP Financial Measures, Twelve Months Ended; HTML has no printed pages."
+        }
+      ],
+      "adjIncomeTaxImpact": [
+        {
+          "zh": "FY2024：各年 Q4 官方业绩公告，Reconciliation of GAAP to Non-GAAP Financial Measures，Twelve Months Ended；HTML 无印刷页码。",
+          "en": "FY2024: Official Q4 releases, Reconciliation of GAAP to Non-GAAP Financial Measures, Twelve Months Ended; HTML has no printed pages."
+        },
+        {
+          "zh": "FY2025：各年 Q4 官方业绩公告，Reconciliation of GAAP to Non-GAAP Financial Measures，Twelve Months Ended；HTML 无印刷页码。",
+          "en": "FY2025: Official Q4 releases, Reconciliation of GAAP to Non-GAAP Financial Measures, Twelve Months Ended; HTML has no printed pages."
+        },
+        {
+          "zh": "FY2026：各年 Q4 官方业绩公告，Reconciliation of GAAP to Non-GAAP Financial Measures，Twelve Months Ended；HTML 无印刷页码。",
+          "en": "FY2026: Official Q4 releases, Reconciliation of GAAP to Non-GAAP Financial Measures, Twelve Months Ended; HTML has no printed pages."
+        }
+      ],
+      "adjObbbaTaxExpense": [
+        {
+          "zh": "FY2024：各年 Q4 官方业绩公告，Reconciliation of GAAP to Non-GAAP Financial Measures，Twelve Months Ended；HTML 无印刷页码。",
+          "en": "FY2024: Official Q4 releases, Reconciliation of GAAP to Non-GAAP Financial Measures, Twelve Months Ended; HTML has no printed pages."
+        },
+        {
+          "zh": "FY2025：各年 Q4 官方业绩公告，Reconciliation of GAAP to Non-GAAP Financial Measures，Twelve Months Ended；HTML 无印刷页码。",
+          "en": "FY2025: Official Q4 releases, Reconciliation of GAAP to Non-GAAP Financial Measures, Twelve Months Ended; HTML has no printed pages."
+        },
+        {
+          "zh": "FY2026：各年 Q4 官方业绩公告，Reconciliation of GAAP to Non-GAAP Financial Measures，Twelve Months Ended；HTML 无印刷页码。",
+          "en": "FY2026: Official Q4 releases, Reconciliation of GAAP to Non-GAAP Financial Measures, Twelve Months Ended; HTML has no printed pages."
+        }
+      ],
+      "nonGaapNetIncome": [
+        {
+          "zh": "FY2024：各年 Q4 官方业绩公告，Reconciliation of GAAP to Non-GAAP Financial Measures，Twelve Months Ended；HTML 无印刷页码。",
+          "en": "FY2024: Official Q4 releases, Reconciliation of GAAP to Non-GAAP Financial Measures, Twelve Months Ended; HTML has no printed pages."
+        },
+        {
+          "zh": "FY2025：各年 Q4 官方业绩公告，Reconciliation of GAAP to Non-GAAP Financial Measures，Twelve Months Ended；HTML 无印刷页码。",
+          "en": "FY2025: Official Q4 releases, Reconciliation of GAAP to Non-GAAP Financial Measures, Twelve Months Ended; HTML has no printed pages."
+        },
+        {
+          "zh": "FY2026：各年 Q4 官方业绩公告，Reconciliation of GAAP to Non-GAAP Financial Measures，Twelve Months Ended；HTML 无印刷页码。",
+          "en": "FY2026: Official Q4 releases, Reconciliation of GAAP to Non-GAAP Financial Measures, Twelve Months Ended; HTML has no printed pages."
+        }
+      ]
+    },
+    "customerAndGeoConcentration": {
+      "topDirectCustomersCombinedSharePct": [
+        {
+          "zh": "FY2024：客户收入集中度见 FY2024 Note 17 p.79、FY2025 Note 16 p.80、FY2026 Note 16 p.78。",
+          "en": "FY2024: Customer revenue concentration is in FY2024 Note 17 p.79, FY2025 Note 16 p.80 and FY2026 Note 16 p.78."
+        },
+        {
+          "zh": "FY2025：客户收入集中度见 FY2024 Note 17 p.79、FY2025 Note 16 p.80、FY2026 Note 16 p.78。",
+          "en": "FY2025: Customer revenue concentration is in FY2024 Note 17 p.79, FY2025 Note 16 p.80 and FY2026 Note 16 p.78."
+        },
+        {
+          "zh": "FY2026：客户收入集中度见 FY2024 Note 17 p.79、FY2025 Note 16 p.80、FY2026 Note 16 p.78。",
+          "en": "FY2026: Customer revenue concentration is in FY2024 Note 17 p.79, FY2025 Note 16 p.80 and FY2026 Note 16 p.78."
+        }
+      ],
+      "topDirectCustomerSharePct": [
+        {
+          "zh": "FY2024：客户收入集中度见 FY2024 Note 17 p.79、FY2025 Note 16 p.80、FY2026 Note 16 p.78。",
+          "en": "FY2024: Customer revenue concentration is in FY2024 Note 17 p.79, FY2025 Note 16 p.80 and FY2026 Note 16 p.78."
+        },
+        {
+          "zh": "FY2025：客户收入集中度见 FY2024 Note 17 p.79、FY2025 Note 16 p.80、FY2026 Note 16 p.78。",
+          "en": "FY2025: Customer revenue concentration is in FY2024 Note 17 p.79, FY2025 Note 16 p.80 and FY2026 Note 16 p.78."
+        },
+        {
+          "zh": "FY2026：客户收入集中度见 FY2024 Note 17 p.79、FY2025 Note 16 p.80、FY2026 Note 16 p.78。",
+          "en": "FY2026: Customer revenue concentration is in FY2024 Note 17 p.79, FY2025 Note 16 p.80 and FY2026 Note 16 p.78."
+        }
+      ],
+      "billingLocationRevenue": [
+        {
+          "zh": "FY2024：FY2025 Form 10-K Note 16 p.79；FY2026 改口径，故为 null。",
+          "en": "FY2024: FY2025 Form 10-K Note 16 p.79; FY2026 changed basis and is null."
+        },
+        {
+          "zh": "FY2025：FY2025 Form 10-K Note 16 p.79；FY2026 改口径，故为 null。",
+          "en": "FY2025: FY2025 Form 10-K Note 16 p.79; FY2026 changed basis and is null."
+        },
+        {
+          "zh": "FY2026：FY2025 Form 10-K Note 16 p.79；FY2026 改口径，故为 null。",
+          "en": "FY2026: FY2025 Form 10-K Note 16 p.79; FY2026 changed basis and is null."
+        }
+      ],
+      "customerHeadquartersRevenue": [
+        {
+          "zh": "FY2024：FY2026 Form 10-K Note 16 p.78；按直接客户总部所在地，前期重列。",
+          "en": "FY2024: FY2026 Form 10-K Note 16 p.78; direct-customer headquarters basis with prior periods recast."
+        },
+        {
+          "zh": "FY2025：FY2026 Form 10-K Note 16 p.78；按直接客户总部所在地，前期重列。",
+          "en": "FY2025: FY2026 Form 10-K Note 16 p.78; direct-customer headquarters basis with prior periods recast."
+        },
+        {
+          "zh": "FY2026：FY2026 Form 10-K Note 16 p.78；按直接客户总部所在地，前期重列。",
+          "en": "FY2026: FY2026 Form 10-K Note 16 p.78; direct-customer headquarters basis with prior periods recast."
+        }
+      ]
+    }
+  },
+  "calculationBaselines": {
+    "FY2023": {
+      "tradeReceivables": 3827,
+      "inventoryNet": 5159,
+      "tradePayables": 1193,
+      "totalEquity": 22101,
+      "revenueTotal": 26974,
+      "source": {
+        "zh": "FY2024 Form 10-K，Item 8，Consolidated Balance Sheets p.52 与 Statements of Income p.51；用于 FY2024 平均余额、ROE 与同比增长复算。",
+        "en": "FY2024 Form 10-K, Item 8, Consolidated Balance Sheets p.52 and Statements of Income p.51; used for FY2024 average balances, ROE and growth calculations."
+      }
+    },
+    "officialFcfConvention": {
+      "zh": "US GAAP ASC 842 经营租赁现金流出已计入 OCF，官方 FCF 不再扣租赁付款；FCF = OCF − 物业设备及无形资产购买 − 相关本金付款。sbcAdjustedFcf 仅再减 SBC，是分析口径。",
+      "en": "US GAAP ASC 842 operating lease outflows are already in OCF, so official FCF does not deduct lease payments again. FCF equals OCF less purchases of property, equipment and intangibles and related principal payments. sbcAdjustedFcf only deducts SBC and is analytical."
+    },
+    "netCashConvention": {
+      "zh": "工作台净现金保留资产负债表 Marketable securities 全额，故 FY2025/FY2026 分别含上市股权 US$381M/US$12,886M；另披露剔除该部分后的净现金。Other assets 上市股权及全部非上市股权不进入现金桥，也不作 SOTP 加价。",
+      "en": "Workbench net cash retains full balance-sheet Marketable securities, including listed equity of US$381M/US$12,886M in FY2025/FY2026; an alternative excluding that component is separately disclosed. Listed equity in Other assets and all private equity remain outside the cash bridge and receive no SOTP premium."
+    }
+  },
+  "citations": {
+    "statementConvention": {
+      "zh": "除百分比、天数、每股指标与股数外，金额均为 USD mn，顺序为 FY2024/FY2025/FY2026。FY2024 股数与 EPS 已按 2024 年 6 月 10 拆 1 追溯统一；官方以 US$0.1B 披露的减值及承诺保留约数属性。",
+      "en": "Except for percentages, days, per-share metrics and share counts, amounts are USD million in FY2024/FY2025/FY2026 order. FY2024 shares and EPS are retrospectively adjusted for the June 2024 ten-for-one split. Provisions and commitments disclosed to US$0.1B retain their approximate status."
+    },
+    "cashFlowConvention": {
+      "zh": "US GAAP ASC 842 经营租赁现金流出已计入 OCF，官方 FCF 不再扣租赁付款；FCF = OCF − 物业设备及无形资产购买 − 相关本金付款。sbcAdjustedFcf 仅再减 SBC，是分析口径。",
+      "en": "US GAAP ASC 842 operating lease outflows are already in OCF, so official FCF does not deduct lease payments again. FCF equals OCF less purchases of property, equipment and intangibles and related principal payments. sbcAdjustedFcf only deducts SBC and is analytical."
+    },
+    "nonGaapConvention": {
+      "zh": "FY2024–FY2026 原始年度 Non-GAAP 加回 SBC，并调整收购成本、其他经营项目、股权投资收益与税务影响。Q1 FY2027 起不再剔除 SBC，历史 Non-GAAP 已重列，两个 regime 不直接串联。",
+      "en": "Original FY2024-FY2026 annual Non-GAAP adds back SBC and adjusts acquisition costs, other operating items, equity-investment gains and tax effects. Beginning Q1 FY2027, SBC is no longer excluded and history was recast; the two regimes are not chained."
+    },
+    "netCashAndStrategicInvestmentConvention": {
+      "zh": "工作台净现金保留资产负债表 Marketable securities 全额，故 FY2025/FY2026 分别含上市股权 US$381M/US$12,886M；另披露剔除该部分后的净现金。Other assets 上市股权及全部非上市股权不进入现金桥，也不作 SOTP 加价。",
+      "en": "Workbench net cash retains full balance-sheet Marketable securities, including listed equity of US$381M/US$12,886M in FY2025/FY2026; an alternative excluding that component is separately disclosed. Listed equity in Other assets and all private equity remain outside the cash bridge and receive no SOTP premium."
+    },
+    "customerAndGeographyConvention": {
+      "zh": "直接客户不等于终端客户；开票地、总部所在地、物理交付地与终端需求地不可混用。FY2026 不再披露可比开票地及新加坡金额，相关数组以 null 保留，不用总部口径补填。",
+      "en": "Direct customers are not necessarily end customers. Billing location, headquarters, shipment destination and end demand are distinct. FY2026 no longer discloses comparable billing-location or Singapore amounts, so those values remain null rather than being filled with headquarters data."
+    },
+    "marketPulseCompatibility": {
+      "zh": "现金、Marketable securities、债务、ASC 842 租赁负债、收入与 GAAP EBIT 率均为三年有限数字数组，fxRateRmbToHkd=1.0；兼容键名中的 IFRS16/HKD 仅为历史接口，实际口径为 ASC 842/USD。",
+      "en": "Cash, Marketable securities, debt, ASC 842 lease liabilities, revenue and GAAP EBIT margin are finite three-year arrays and fxRateRmbToHkd equals 1.0. Legacy IFRS16/HKD key names are interface labels only; actual bases are ASC 842 and USD."
+    }
+  },
+  "evidenceSources": [
+    {
+      "title": {
+        "zh": "NVIDIA FY2024 Form 10-K",
+        "en": "NVIDIA FY2024 Form 10-K"
+      },
+      "scope": {
+        "zh": "FY2023 基数、FY2024 审计报表、租赁、承诺、客户与分部。",
+        "en": "FY2023 baselines, FY2024 audited statements, leases, commitments, customers and segments."
+      },
+      "url": "https://www.sec.gov/Archives/edgar/data/1045810/000104581024000029/nvda-20240128.htm"
+    },
+    {
+      "title": {
+        "zh": "NVIDIA FY2025 Form 10-K",
+        "en": "NVIDIA FY2025 Form 10-K"
+      },
+      "scope": {
+        "zh": "FY2024 比较资产负债表、FY2025 审计报表、新加坡开票附注、承诺与回购。",
+        "en": "FY2024 comparative balance sheet, FY2025 audited statements, Singapore billing footnote, commitments and repurchases."
+      },
+      "url": "https://www.sec.gov/Archives/edgar/data/1045810/000104581025000023/nvda-20250126.htm"
+    },
+    {
+      "title": {
+        "zh": "NVIDIA FY2026 Form 10-K",
+        "en": "NVIDIA FY2026 Form 10-K"
+      },
+      "scope": {
+        "zh": "FY2024–FY2026 三年审计报表、分部、投资、承诺、客户总部口径及 H20。",
+        "en": "Three-year audited statements, segments, investments, commitments, headquarters geography and H20."
+      },
+      "url": "https://www.sec.gov/Archives/edgar/data/1045810/000104581026000021/nvda-20260125.htm"
+    },
+    {
+      "title": {
+        "zh": "NVIDIA Q4 FY2024 官方业绩公告",
+        "en": "NVIDIA Q4 FY2024 Official Earnings Release"
+      },
+      "scope": {
+        "zh": "FY2024 Non-GAAP、FCF 与 Q1 FY2025 指引。",
+        "en": "FY2024 Non-GAAP, FCF and Q1 FY2025 guidance."
+      },
+      "url": "https://investor.nvidia.com/news/press-release-details/2024/NVIDIA-Announces-Financial-Results-for-Fourth-Quarter-and-Fiscal-2024/"
+    },
+    {
+      "title": {
+        "zh": "NVIDIA Q4 FY2025 官方业绩公告",
+        "en": "NVIDIA Q4 FY2025 Official Earnings Release"
+      },
+      "scope": {
+        "zh": "FY2025 Non-GAAP、FCF、拆股后 EPS 与 Q1 FY2026 指引。",
+        "en": "FY2025 Non-GAAP, FCF, split-adjusted EPS and Q1 FY2026 guidance."
+      },
+      "url": "https://investor.nvidia.com/news/press-release-details/2025/NVIDIA-Announces-Financial-Results-for-Fourth-Quarter-and-Fiscal-2025/"
+    },
+    {
+      "title": {
+        "zh": "NVIDIA Q4 FY2026 官方业绩公告",
+        "en": "NVIDIA Q4 FY2026 Official Earnings Release"
+      },
+      "scope": {
+        "zh": "FY2026 Non-GAAP、FCF、SBC 改革与 Q1 FY2027 指引。",
+        "en": "FY2026 Non-GAAP, FCF, SBC policy change and Q1 FY2027 guidance."
+      },
+      "url": "https://investor.nvidia.com/news/press-release-details/2026/NVIDIA-Announces-Financial-Results-for-Fourth-Quarter-and-Fiscal-2026/default.aspx"
+    },
+    {
+      "title": {
+        "zh": "NVIDIA Q1 FY2025 官方业绩公告",
+        "en": "NVIDIA Q1 FY2025 Official Earnings Release"
+      },
+      "scope": {
+        "zh": "Q1 FY2025 实际收入与毛利率。",
+        "en": "Q1 FY2025 actual revenue and gross margins."
+      },
+      "url": "https://investor.nvidia.com/news/press-release-details/2024/NVIDIA-Announces-Financial-Results-for-First-Quarter-Fiscal-2025/"
+    },
+    {
+      "title": {
+        "zh": "NVIDIA Q2 FY2025 CFO Commentary",
+        "en": "NVIDIA Q2 FY2025 CFO Commentary"
+      },
+      "scope": {
+        "zh": "全年毛利率、Blackwell 掩膜调整与量产承诺。",
+        "en": "Full-year margins, Blackwell mask change and ramp commitments."
+      },
+      "url": "https://www.sec.gov/Archives/edgar/data/1045810/000104581024000262/q2fy25cfocommentary.htm"
+    },
+    {
+      "title": {
+        "zh": "NVIDIA Q2 FY2025 Form 10-Q",
+        "en": "NVIDIA Q2 FY2025 Form 10-Q"
+      },
+      "scope": {
+        "zh": "Blackwell 生产调整与年度架构节奏。",
+        "en": "Blackwell production changes and annual architecture cadence."
+      },
+      "url": "https://www.sec.gov/Archives/edgar/data/1045810/000104581024000264/nvda-20240728.htm"
+    },
+    {
+      "title": {
+        "zh": "NVIDIA Q3 FY2025 官方业绩公告",
+        "en": "NVIDIA Q3 FY2025 Official Earnings Release"
+      },
+      "scope": {
+        "zh": "Q4 FY2025 收入与毛利率指引。",
+        "en": "Q4 FY2025 revenue and margin guidance."
+      },
+      "url": "https://investor.nvidia.com/news/press-release-details/2024/NVIDIA-Announces-Financial-Results-for-Third-Quarter-Fiscal-2025/default.aspx"
+    },
+    {
+      "title": {
+        "zh": "NVIDIA Q4 FY2025 CFO Commentary",
+        "en": "NVIDIA Q4 FY2025 CFO Commentary"
+      },
+      "scope": {
+        "zh": "Blackwell Q4 收入与生产系统出货。",
+        "en": "Q4 Blackwell revenue and production-system shipments."
+      },
+      "url": "https://www.sec.gov/Archives/edgar/data/1045810/000104581025000021/q4fy25cfocommentary.htm"
+    },
+    {
+      "title": {
+        "zh": "NVIDIA Q1 FY2026 官方业绩公告",
+        "en": "NVIDIA Q1 FY2026 Official Earnings Release"
+      },
+      "scope": {
+        "zh": "Q1 FY2026 实际业绩与 H20 影响。",
+        "en": "Q1 FY2026 actual results and H20 impact."
+      },
+      "url": "https://investor.nvidia.com/news/press-release-details/2025/NVIDIA-Announces-Financial-Results-for-First-Quarter-Fiscal-2026/"
+    },
+    {
+      "title": {
+        "zh": "NVIDIA Q2 FY2026 CFO Commentary",
+        "en": "NVIDIA Q2 FY2026 CFO Commentary"
+      },
+      "scope": {
+        "zh": "FY2026 年末毛利率目标核验。",
+        "en": "FY2026 year-end margin target verification."
+      },
+      "url": "https://www.sec.gov/Archives/edgar/data/1045810/000104581025000207/q2fy26cfocommentary.htm"
+    },
+    {
+      "title": {
+        "zh": "NVIDIA Q1 FY2027 官方业绩公告",
+        "en": "NVIDIA Q1 FY2027 Official Earnings Release"
+      },
+      "scope": {
+        "zh": "仅用于承诺核验：SBC 改革重列与 Q1 实际，不进入历史年度数组。",
+        "en": "Commitment verification only: SBC recast and Q1 actuals; excluded from historical annual arrays."
+      },
+      "url": "https://investor.nvidia.com/news/press-release-details/2026/NVIDIA-Announces-Financial-Results-for-First-Quarter-Fiscal-2027/default.aspx"
+    },
+    {
+      "title": {
+        "zh": "NVIDIA Q2 FY2027 官方业绩公告",
+        "en": "NVIDIA Q2 FY2027 Official Earnings Release"
+      },
+      "scope": {
+        "zh": "仅用于承诺核验：Q3 FY2027 指引。",
+        "en": "Commitment verification only: Q3 FY2027 guidance."
+      },
+      "url": "https://investor.nvidia.com/news/press-release-details/2026/NVIDIA-Announces-Financial-Results-for-Second-Quarter-Fiscal-2027/"
+    },
+    {
+      "title": {
+        "zh": "NVIDIA Q3 FY2027 Form 10-Q",
+        "en": "NVIDIA Q3 FY2027 Form 10-Q"
+      },
+      "scope": {
+        "zh": "仅用于承诺核验：Rubin 生产出货进度。",
+        "en": "Commitment verification only: Rubin production-shipment progress."
+      },
+      "url": "https://www.sec.gov/Archives/edgar/data/1045810/000104581026000101/nvda-20261025.htm"
+    },
+    {
+      "title": {
+        "zh": "NVIDIA Q3 FY2027 官方业绩公告",
+        "en": "NVIDIA Q3 FY2027 Official Earnings Release"
+      },
+      "scope": {
+        "zh": "仅用于承诺核验：Q3 实际、Rubin 进度与 Q4 指引。",
+        "en": "Commitment verification only: Q3 actuals, Rubin progress and Q4 guidance."
+      },
+      "url": "https://investor.nvidia.com/news/press-release-details/2026/NVIDIA-Announces-Financial-Results-for-Third-Quarter-Fiscal-2027/"
+    },
+    {
+      "title": {
+        "zh": "Yahoo Finance NVDA 历史行情",
+        "en": "Yahoo Finance NVDA Historical Prices"
+      },
+      "scope": {
+        "zh": "2026-12-16 最近交易日美元收盘价 123.28。",
+        "en": "Latest-trading-day USD close of 123.28 on 2026-12-16."
+      },
+      "url": "https://finance.yahoo.com/quote/NVDA/history/"
+    }
+  ]
+}

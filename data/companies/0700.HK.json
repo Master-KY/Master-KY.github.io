@@ -1,0 +1,3795 @@
+{
+  "meta": {
+    "schemaVersion": "2.0",
+    "ticker": "0700.HK",
+    "name": {
+      "zh": "腾讯控股",
+      "en": "Tencent Holdings"
+    },
+    "sector": {
+      "zh": "互联网平台 · 社交生态与数字内容",
+      "en": "Internet Platform · Social Ecosystem & Digital Content"
+    },
+    "tagline": {
+      "zh": "微信生态驱动高毛利变现，AI 投入、千亿回购与万亿投资组合重塑资本配置。",
+      "en": "Weixin drives high-margin monetisation while AI spending, major buybacks and a vast investment portfolio reshape capital allocation."
+    },
+    "gallerySummary": {
+      "heroMetric": "56.2%",
+      "heroMetricLabel": {
+        "zh": "FY25 整体毛利率",
+        "en": "FY25 gross margin"
+      },
+      "shortHook": {
+        "zh": "微信变现 × AI 投入 × 投资组合 SOTP",
+        "en": "Weixin monetisation, AI CapEx and investment SOTP"
+      },
+      "specimenMetric": {
+        "zh": "10.5% 资本开支比",
+        "en": "10.5% CapEx intensity"
+      },
+      "specimenSub": {
+        "zh": "1 绿 5 黄：现金转换与投资敞口",
+        "en": "1 green, 5 yellow: cash conversion and investments"
+      }
+    },
+    "moatSection": {
+      "nav": {
+        "zh": "生态、利润与资本配置",
+        "en": "Ecosystem, Earnings and Capital Allocation"
+      },
+      "title": {
+        "zh": "先拆三层利润，再评 AI 现金流与投资资产",
+        "en": "Separate three profit bases before judging AI cash flow and investment assets"
+      },
+      "note": {
+        "zh": "Core EBIT 保留研发及股份薪酬成本并剔除投资损益；IFRS 与 Non-IFRS 仅作对照。官方 FCF 与股权投资组合分别审计，避免把利息、投资收益或长期股权资产重复计入主业价值。",
+        "en": "Core EBIT retains R&D and SBC while excluding investment gains; IFRS and Non-IFRS are comparatives. Official FCF and the equity portfolio are audited separately to avoid double counting interest, investment gains or long-term equity assets in core value."
+      }
+    },
+    "accountingStandard": "IFRS",
+    "reportingCurrency": "RMB",
+    "tradingCurrency": "HKD",
+    "fxRateRmbToHkd": 1.1691,
+    "unit": "RMB_Million",
+    "unitLabel": {
+      "zh": "百万元人民币",
+      "en": "RMB Million"
+    },
+    "fiscalYears": [
+      "FY2023",
+      "FY2024",
+      "FY2025"
+    ],
+    "overviewKpis": [
+      {
+        "label": {
+          "zh": "FY2025 营业总收入",
+          "en": "FY2025 total revenue"
+        },
+        "displayValue": {
+          "zh": "RMB 751.8B",
+          "en": "RMB 751.8B"
+        },
+        "note": {
+          "zh": "三年由 609.0B 增至 751.8B",
+          "en": "Up from RMB609.0B over three years"
+        }
+      },
+      {
+        "label": {
+          "zh": "整体毛利率",
+          "en": "Group gross margin"
+        },
+        "displayValue": {
+          "zh": "56.2%",
+          "en": "56.2%"
+        },
+        "note": {
+          "zh": "FY2023 为 48.1%",
+          "en": "FY2023: 48.1%"
+        }
+      },
+      {
+        "label": {
+          "zh": "核心经营利润率",
+          "en": "Core EBIT margin"
+        },
+        "displayValue": {
+          "zh": "32.6%",
+          "en": "32.6%"
+        },
+        "note": {
+          "zh": "已扣研发及股份薪酬",
+          "en": "After R&D and SBC"
+        }
+      },
+      {
+        "label": {
+          "zh": "FY2025 官方自由现金流",
+          "en": "FY2025 official FCF"
+        },
+        "displayValue": {
+          "zh": "RMB 182.6B",
+          "en": "RMB 182.6B"
+        },
+        "note": {
+          "zh": "现金转化率 0.70x",
+          "en": "Cash conversion: 0.70x"
+        }
+      }
+    ],
+    "latestMarketSnapshot": {
+      "dilutedSharesMillion": 9032.821385,
+      "referenceSharePriceHkd": 342.4,
+      "source": {
+        "zh": "股价：Yahoo Finance 0700.HK，2026-12-16 收盘 HK$342.40；汇率：Yahoo Finance CNYHKD=X，2026-12-16 收盘 1 CNY=1.1691 HKD；股数：FY2025 年报 pp.243–245 期末净股数。",
+        "en": "Price: Yahoo Finance 0700.HK close of HK$342.40 on 2026-12-16; FX: Yahoo Finance CNYHKD=X close of 1 CNY=1.1691 HKD on 2026-12-16; shares: FY2025 Annual Report pp.243–245 period-end net shares."
+      }
+    },
+    "auditTrail": {
+      "reportPath": "../research/raw-notes/tencent_ecosystem_and_audit_report.md",
+      "jsonPath": "../data/companies/0700.HK.json",
+      "validatorPath": "../research/scripts/validate_tencent.py"
+    }
+  },
+  "historicalFinancials": {
+    "incomeStatement": {
+      "revenueTotal": [
+        609015,
+        660257,
+        751766
+      ],
+      "revenueVAS": [
+        298375,
+        319168,
+        369281
+      ],
+      "revenueDomesticGames": [
+        126700,
+        139700,
+        164200
+      ],
+      "revenueInternationalGames": [
+        53160,
+        58012,
+        77332
+      ],
+      "revenueSocialNetworks": [
+        118515,
+        121456,
+        127749
+      ],
+      "revenueMarketingServices": [
+        101482,
+        121374,
+        144973
+      ],
+      "revenueFinTechAndBusinessServices": [
+        203763,
+        211956,
+        229435
+      ],
+      "revenueOthers": [
+        5395,
+        7759,
+        8077
+      ],
+      "costOfSales": [
+        315906,
+        311011,
+        329173
+      ],
+      "grossProfit": [
+        293109,
+        349246,
+        422593
+      ],
+      "grossMarginPct": [
+        48.1,
+        52.9,
+        56.2
+      ],
+      "grossMarginVASPct": [
+        54,
+        57,
+        60
+      ],
+      "grossMarginMarketingPct": [
+        51,
+        55,
+        58
+      ],
+      "grossMarginFinTechPct": [
+        40,
+        47,
+        51
+      ],
+      "sellingAndMarketingExp": [
+        34211,
+        36388,
+        41727
+      ],
+      "generalAndAdminExp": [
+        103525,
+        112761,
+        136127
+      ],
+      "rdExpDisclosed": [
+        64078,
+        70686,
+        85747
+      ],
+      "operatingProfitEBIT": [
+        155373,
+        200097,
+        244739
+      ],
+      "operatingMarginPct": [
+        25.5,
+        30.3,
+        32.6
+      ],
+      "interestIncome": [
+        13808,
+        16004,
+        16909
+      ],
+      "otherGainsLossesNet": [
+        4701,
+        8002,
+        -3177
+      ],
+      "netGainsLossesInvestmentsAndOthers": [
+        -6090,
+        4187,
+        10168
+      ],
+      "operatingProfitIFRS": [
+        160074,
+        208099,
+        241562
+      ],
+      "operatingProfitNonIFRS": [
+        191886,
+        237811,
+        280656
+      ],
+      "shareOfProfitLossAssociatesJVs": [
+        5800,
+        25176,
+        23740
+      ],
+      "financeCosts": [
+        12268,
+        11981,
+        15130
+      ],
+      "profitBeforeTax": [
+        161324,
+        241485,
+        277249
+      ],
+      "incomeTaxExpense": [
+        43276,
+        45018,
+        47448
+      ],
+      "netProfitIFRS": [
+        118048,
+        196467,
+        229801
+      ],
+      "attributableProfit": [
+        115216,
+        194073,
+        224842
+      ],
+      "netProfitNonIFRS": [
+        157688,
+        222703,
+        259626
+      ],
+      "shareBasedCompensation": [
+        22782,
+        23424,
+        31859
+      ],
+      "depreciationAndAmortization": [
+        59008,
+        56213,
+        66028
+      ]
+    },
+    "balanceSheet": {
+      "cashAndEquivalents": [
+        172320,
+        132519,
+        141041
+      ],
+      "termDepositsTotal": [
+        215284,
+        270578,
+        307103
+      ],
+      "otherLiquidTreasuryAssets": [
+        15754,
+        12316,
+        46734
+      ],
+      "termDepositsAndShortTermInvestments": [
+        231038,
+        282894,
+        353837
+      ],
+      "tradeReceivables": [
+        46606,
+        48203,
+        49930
+      ],
+      "deferredRevenue": [
+        89603,
+        106333,
+        112519
+      ],
+      "investmentsInAssociates": [
+        253696,
+        290343,
+        342409
+      ],
+      "investmentsInJointVentures": [
+        7969,
+        7072,
+        6303
+      ],
+      "fvtplFinancialAssets": [
+        226048,
+        214567,
+        243086
+      ],
+      "fvtociFinancialAssets": [
+        213951,
+        305705,
+        365421
+      ],
+      "equityInvestmentPortfolioCarryingTotal": [
+        701664,
+        817687,
+        957219
+      ],
+      "listedInvestmentsFairValue": [
+        550700,
+        569800,
+        672700
+      ],
+      "totalAssets": [
+        1577246,
+        1780995,
+        2038986
+      ],
+      "borrowingsTotal": [
+        197356,
+        199406,
+        250987
+      ],
+      "notesPayableTotal": [
+        151262,
+        139209,
+        136746
+      ],
+      "bankBorrowingsTotal": [
+        348618,
+        338615,
+        387733
+      ],
+      "leaseLiabilitiesTotal_IFRS16": [
+        22622,
+        19497,
+        18666
+      ],
+      "totalLiabilities": [
+        703565,
+        727099,
+        797921
+      ],
+      "attributableEquity": [
+        808591,
+        973548,
+        1154152
+      ],
+      "totalEquity": [
+        873681,
+        1053896,
+        1241065
+      ]
+    },
+    "cashFlow": {
+      "operatingCashFlow_IFRS": [
+        221962,
+        258521,
+        303052
+      ],
+      "operatingCapex": [
+        23893,
+        76760,
+        79198
+      ],
+      "capexPaidCash": [
+        22700,
+        72100,
+        88300
+      ],
+      "mediaContentPayments": [
+        24700,
+        24000,
+        24600
+      ],
+      "leasePaymentsPaid_IFRS16": [
+        7600,
+        7100,
+        7555
+      ],
+      "freeCashFlow": [
+        166962,
+        155321,
+        182597
+      ],
+      "dividendsPaid": [
+        20983,
+        28859,
+        37535
+      ],
+      "shareBuybacks": [
+        43767,
+        102331,
+        73312
+      ]
+    },
+    "operationalKPIs": {
+      "weixinMauMillion": [
+        1343,
+        1385,
+        1418
+      ],
+      "qqMobileMauMillion": [
+        554,
+        524,
+        508
+      ],
+      "feeBasedVasSubscriptionsMillion": [
+        244,
+        262,
+        267
+      ],
+      "capexToRevenuePct": [
+        3.9,
+        11.6,
+        10.5
+      ],
+      "sbcToAttributableProfitPct": [
+        19.8,
+        12.1,
+        14.2
+      ],
+      "netCashOfficialRmbMillion": [
+        54740,
+        76798,
+        107145
+      ],
+      "periodEndNetSharesMillion": [
+        9373.379351,
+        9132.92516,
+        9032.821385
+      ],
+      "dilutedSharesMillion": [
+        9610,
+        9408,
+        9244
+      ],
+      "epsDilutedIfrsRmb": [
+        11.887,
+        20.486,
+        24.153
+      ],
+      "epsDilutedNonIfrsRmb": [
+        16.32,
+        23.505,
+        27.877
+      ],
+      "dpsHkd": [
+        3.4,
+        4.5,
+        5.3
+      ],
+      "roePct": [
+        15.1,
+        21.8,
+        21.1
+      ]
+    },
+    "revenueMix": [
+      {
+        "label": {
+          "zh": "增值服务",
+          "en": "Value-added Services"
+        },
+        "value": 369281
+      },
+      {
+        "label": {
+          "zh": "营销服务",
+          "en": "Marketing Services"
+        },
+        "value": 144973
+      },
+      {
+        "label": {
+          "zh": "金融科技及企业服务",
+          "en": "FinTech and Business Services"
+        },
+        "value": 229435
+      },
+      {
+        "label": {
+          "zh": "其他",
+          "en": "Others"
+        },
+        "value": 8077
+      }
+    ],
+    "revenueMixTitle": {
+      "zh": "FY2025 四大分部收入",
+      "en": "FY2025 revenue by four official segments"
+    },
+    "tabLabels": {
+      "incomeStatement": {
+        "zh": "利润表与 Core EBIT 调节",
+        "en": "Income Statement and Core EBIT Bridge"
+      },
+      "balanceSheet": {
+        "zh": "资产负债、净现金与投资组合",
+        "en": "Balance Sheet, Net Cash and Investments"
+      },
+      "cashFlow": {
+        "zh": "现金流、AI 资本开支与回购",
+        "en": "Cash Flow, AI CapEx and Buybacks"
+      },
+      "operationalKPIs": {
+        "zh": "微信生态与每股核心 KPI",
+        "en": "Weixin Ecosystem and Per-share KPIs"
+      }
+    },
+    "customFieldLabels": {
+      "revenueTotal": {
+        "zh": "营业总收入",
+        "en": "Total revenue"
+      },
+      "revenueVAS": {
+        "zh": "增值服务收入",
+        "en": "Value-added Services revenue"
+      },
+      "revenueDomesticGames": {
+        "zh": "本土市场游戏收入（官方约数）",
+        "en": "Domestic Games revenue (official rounded figure)"
+      },
+      "revenueInternationalGames": {
+        "zh": "国际市场游戏收入（游戏合计减本土约数）",
+        "en": "International Games revenue (derived from total games less domestic rounded figure)"
+      },
+      "revenueSocialNetworks": {
+        "zh": "社交网络收入",
+        "en": "Social Networks revenue"
+      },
+      "revenueMarketingServices": {
+        "zh": "营销服务收入",
+        "en": "Marketing Services revenue"
+      },
+      "revenueFinTechAndBusinessServices": {
+        "zh": "金融科技及企业服务收入",
+        "en": "FinTech and Business Services revenue"
+      },
+      "revenueOthers": {
+        "zh": "其他收入",
+        "en": "Others revenue"
+      },
+      "costOfSales": {
+        "zh": "销售成本",
+        "en": "Cost of sales"
+      },
+      "grossProfit": {
+        "zh": "毛利",
+        "en": "Gross profit"
+      },
+      "grossMarginPct": {
+        "zh": "整体毛利率",
+        "en": "Group gross margin"
+      },
+      "grossMarginVASPct": {
+        "zh": "增值服务毛利率",
+        "en": "VAS gross margin"
+      },
+      "grossMarginMarketingPct": {
+        "zh": "营销服务毛利率",
+        "en": "Marketing Services gross margin"
+      },
+      "grossMarginFinTechPct": {
+        "zh": "金融科技及企业服务毛利率",
+        "en": "FinTech and Business Services gross margin"
+      },
+      "sellingAndMarketingExp": {
+        "zh": "销售及市场推广开支",
+        "en": "Selling and marketing expenses"
+      },
+      "generalAndAdminExp": {
+        "zh": "一般及行政开支（含研发与股份薪酬）",
+        "en": "General and administrative expenses (including R&D and SBC)"
+      },
+      "rdExpDisclosed": {
+        "zh": "研发开支（已含于一般及行政开支，不重复扣除）",
+        "en": "R&D expenses (already in G&A; do not deduct twice)"
+      },
+      "operatingProfitEBIT": {
+        "zh": "核心经营利润 Core EBIT（毛利减销售及一般行政开支）",
+        "en": "Core EBIT (gross profit less S&M and G&A)"
+      },
+      "operatingMarginPct": {
+        "zh": "核心经营利润率",
+        "en": "Core EBIT margin"
+      },
+      "interestIncome": {
+        "zh": "利息收入（IFRS 营业利润之下）",
+        "en": "Interest income (below IFRS operating profit)"
+      },
+      "otherGainsLossesNet": {
+        "zh": "其他收益／（亏损）净额",
+        "en": "Other gains/(losses), net"
+      },
+      "netGainsLossesInvestmentsAndOthers": {
+        "zh": "投资及其他净收益／（亏损）（IFRS 营业利润之下）",
+        "en": "Net gains/(losses) from investments and others (below IFRS operating profit)"
+      },
+      "operatingProfitIFRS": {
+        "zh": "IFRS 经营盈利",
+        "en": "IFRS operating profit"
+      },
+      "operatingProfitNonIFRS": {
+        "zh": "Non-IFRS 经营盈利",
+        "en": "Non-IFRS operating profit"
+      },
+      "shareOfProfitLossAssociatesJVs": {
+        "zh": "分占联营及合营公司损益",
+        "en": "Share of profit/(loss) of associates and joint ventures"
+      },
+      "financeCosts": {
+        "zh": "财务成本（正数列示）",
+        "en": "Finance costs (shown as a positive expense)"
+      },
+      "profitBeforeTax": {
+        "zh": "除税前盈利",
+        "en": "Profit before income tax"
+      },
+      "incomeTaxExpense": {
+        "zh": "所得税开支",
+        "en": "Income tax expense"
+      },
+      "netProfitIFRS": {
+        "zh": "IFRS 年度盈利（含非控股权益）",
+        "en": "IFRS profit for the year (including NCI)"
+      },
+      "attributableProfit": {
+        "zh": "IFRS 本公司权益持有人应占盈利",
+        "en": "IFRS profit attributable to equity holders"
+      },
+      "netProfitNonIFRS": {
+        "zh": "Non-IFRS 本公司权益持有人应占盈利",
+        "en": "Non-IFRS profit attributable to equity holders"
+      },
+      "shareBasedCompensation": {
+        "zh": "股份酬金开支（费用性质附注）",
+        "en": "Share-based compensation expense (expense-by-nature note)"
+      },
+      "depreciationAndAmortization": {
+        "zh": "折旧及摊销（EBITDA 调节口径）",
+        "en": "Depreciation and amortisation (EBITDA reconciliation basis)"
+      },
+      "cashAndEquivalents": {
+        "zh": "现金及现金等价物",
+        "en": "Cash and cash equivalents"
+      },
+      "termDepositsTotal": {
+        "zh": "定期存款（流动及非流动）",
+        "en": "Term deposits (current and non-current)"
+      },
+      "otherLiquidTreasuryAssets": {
+        "zh": "其他高流动性财资资产（官方定期存款及其他之残差）",
+        "en": "Other liquid treasury assets (residual of official term deposits and others)"
+      },
+      "termDepositsAndShortTermInvestments": {
+        "zh": "定期存款及高流动性财资资产（不含股权投资）",
+        "en": "Term deposits and liquid treasury assets (excluding equity investments)"
+      },
+      "tradeReceivables": {
+        "zh": "应收账款",
+        "en": "Trade receivables"
+      },
+      "deferredRevenue": {
+        "zh": "递延收入（流动及非流动）",
+        "en": "Deferred revenue (current and non-current)"
+      },
+      "investmentsInAssociates": {
+        "zh": "于联营公司的投资",
+        "en": "Investments in associates"
+      },
+      "investmentsInJointVentures": {
+        "zh": "于合营公司的投资",
+        "en": "Investments in joint ventures"
+      },
+      "fvtplFinancialAssets": {
+        "zh": "以公允价值计量且变动计入损益的金融资产",
+        "en": "Financial assets at fair value through profit or loss"
+      },
+      "fvtociFinancialAssets": {
+        "zh": "以公允价值计量且变动计入其他全面收益的金融资产",
+        "en": "Financial assets at fair value through other comprehensive income"
+      },
+      "equityInvestmentPortfolioCarryingTotal": {
+        "zh": "官方投资组合账面总额（含财资投资）",
+        "en": "Official investment portfolio carrying total (including treasury investments)"
+      },
+      "listedInvestmentsFairValue": {
+        "zh": "上市投资组合公允价值（管理层披露约数）",
+        "en": "Listed investment portfolio fair value (management rounded disclosure)"
+      },
+      "totalAssets": {
+        "zh": "资产总额",
+        "en": "Total assets"
+      },
+      "borrowingsTotal": {
+        "zh": "借款（流动及非流动）",
+        "en": "Borrowings (current and non-current)"
+      },
+      "notesPayableTotal": {
+        "zh": "应付票据（流动及非流动）",
+        "en": "Notes payable (current and non-current)"
+      },
+      "bankBorrowingsTotal": {
+        "zh": "有息债务合计（借款加应付票据）",
+        "en": "Total debt (borrowings plus notes payable)"
+      },
+      "leaseLiabilitiesTotal_IFRS16": {
+        "zh": "IFRS 16 租赁负债（流动及非流动）",
+        "en": "IFRS 16 lease liabilities (current and non-current)"
+      },
+      "totalLiabilities": {
+        "zh": "负债总额",
+        "en": "Total liabilities"
+      },
+      "attributableEquity": {
+        "zh": "本公司权益持有人应占权益",
+        "en": "Equity attributable to equity holders"
+      },
+      "totalEquity": {
+        "zh": "权益总额",
+        "en": "Total equity"
+      },
+      "operatingCashFlow_IFRS": {
+        "zh": "经营活动所得现金流量净额（经审计）",
+        "en": "Net cash flows generated from operating activities (audited)"
+      },
+      "operatingCapex": {
+        "zh": "总资本开支（权责发生制，含非经营；非纯 AI 资本开支）",
+        "en": "Total capital expenditures (accrual basis, including non-operating; not AI-only CapEx)"
+      },
+      "capexPaidCash": {
+        "zh": "已付资本开支（官方约数）",
+        "en": "Capital expenditures paid (official rounded figure)"
+      },
+      "mediaContentPayments": {
+        "zh": "媒体内容付款（官方约数）",
+        "en": "Payments for media content (official rounded figure)"
+      },
+      "leasePaymentsPaid_IFRS16": {
+        "zh": "租赁负债付款（本金及相关利息）",
+        "en": "Lease liability payments (principal and related interest)"
+      },
+      "freeCashFlow": {
+        "zh": "官方自由现金流（按披露组件复算）",
+        "en": "Official free cash flow (recomputed from disclosed components)"
+      },
+      "dividendsPaid": {
+        "zh": "已付股息",
+        "en": "Dividends paid"
+      },
+      "shareBuybacks": {
+        "zh": "回购股份现金付款",
+        "en": "Cash payments for share buybacks"
+      },
+      "weixinMauMillion": {
+        "zh": "微信及 WeChat 合并月活跃账户（百万）",
+        "en": "Combined Weixin and WeChat MAU (million)"
+      },
+      "qqMobileMauMillion": {
+        "zh": "QQ 移动终端月活跃账户（百万）",
+        "en": "Mobile device MAU of QQ (million)"
+      },
+      "feeBasedVasSubscriptionsMillion": {
+        "zh": "收费增值服务订阅（第四季度日均，百万）",
+        "en": "Fee-based VAS subscriptions (Q4 daily average, million)"
+      },
+      "capexToRevenuePct": {
+        "zh": "资本开支占收入比",
+        "en": "Capital expenditures as % of revenue"
+      },
+      "sbcToAttributableProfitPct": {
+        "zh": "股份酬金占 IFRS 归母盈利比",
+        "en": "SBC as % of IFRS attributable profit"
+      },
+      "netCashOfficialRmbMillion": {
+        "zh": "官方净现金（未扣租赁负债）",
+        "en": "Official net cash (before lease liabilities)"
+      },
+      "periodEndNetSharesMillion": {
+        "zh": "期末净股数（扣奖励计划持股及库存股，百万股）",
+        "en": "Period-end net shares excluding award-scheme holdings and treasury shares (million)"
+      },
+      "dilutedSharesMillion": {
+        "zh": "加权平均摊薄股数（百万股）",
+        "en": "Weighted average diluted shares (million)"
+      },
+      "epsDilutedIfrsRmb": {
+        "zh": "IFRS 摊薄每股盈利（人民币元）",
+        "en": "IFRS diluted EPS (RMB)"
+      },
+      "epsDilutedNonIfrsRmb": {
+        "zh": "Non-IFRS 摊薄每股盈利（人民币元）",
+        "en": "Non-IFRS diluted EPS (RMB)"
+      },
+      "dpsHkd": {
+        "zh": "宣派每股股息（港元）",
+        "en": "Declared dividend per share (HKD)"
+      },
+      "roePct": {
+        "zh": "平均归母权益回报率",
+        "en": "Return on average attributable equity"
+      },
+      "associatesListedCarrying": {
+        "zh": "上市联营公司投资账面值",
+        "en": "Carrying value of listed associates"
+      },
+      "associatesUnlistedCarrying": {
+        "zh": "非上市联营公司投资账面值",
+        "en": "Carrying value of unlisted associates"
+      },
+      "jointVenturesCarrying": {
+        "zh": "合营公司投资账面值",
+        "en": "Carrying value of joint ventures"
+      },
+      "fvtplCurrentAndNoncurrent": {
+        "zh": "FVPL 金融资产（流动及非流动）",
+        "en": "FVPL financial assets (current and non-current)"
+      },
+      "fvtociCarrying": {
+        "zh": "FVOCI 金融资产账面值",
+        "en": "FVOCI financial assets carrying value"
+      },
+      "unlistedInvestmentsCarryingValue": {
+        "zh": "非上市投资组合账面值（管理层披露约数）",
+        "en": "Unlisted investment portfolio carrying value (management rounded disclosure)"
+      },
+      "treasuryInvestmentsWithinFvtplFvoci": {
+        "zh": "FVPL／FVOCI 内的财资投资（官方投资组合组成部分）",
+        "en": "Treasury investments within FVPL/FVOCI (component of official investment portfolio)"
+      },
+      "opIfrsOperatingProfit": {
+        "zh": "Non-IFRS 经营利润桥：IFRS 经营盈利",
+        "en": "Non-IFRS operating bridge: IFRS operating profit"
+      },
+      "opAdjShareBasedCompensation": {
+        "zh": "Non-IFRS 经营利润调整：股份酬金",
+        "en": "Non-IFRS operating adjustment: share-based compensation"
+      },
+      "opAdjAmortizationOfIntangibleAssets": {
+        "zh": "Non-IFRS 经营利润调整：无形资产摊销",
+        "en": "Non-IFRS operating adjustment: amortisation of intangible assets"
+      },
+      "opAdjSsvAndCpp": {
+        "zh": "Non-IFRS 经营利润调整：SSV 及 CPP",
+        "en": "Non-IFRS operating adjustment: SSV and CPP"
+      },
+      "opAdjOthers": {
+        "zh": "Non-IFRS 经营利润调整：其他",
+        "en": "Non-IFRS operating adjustment: others"
+      },
+      "opNonIfrsOperatingProfit": {
+        "zh": "Non-IFRS 经营利润桥：Non-IFRS 经营盈利",
+        "en": "Non-IFRS operating bridge: Non-IFRS operating profit"
+      },
+      "adjNetGainsLossesFromInvesteeCompanies": {
+        "zh": "Non-IFRS 归母调整：投资公司相关净损益",
+        "en": "Non-IFRS attributable adjustment: net gains/losses from investee companies"
+      },
+      "adjImpairmentProvisionsAndOthers": {
+        "zh": "Non-IFRS 调整：减值拨备及其他",
+        "en": "Non-IFRS adjustment: impairment provisions and others"
+      },
+      "ifrsAttributableProfit": {
+        "zh": "IFRS 本公司权益持有人应占盈利",
+        "en": "IFRS profit attributable to equity holders"
+      },
+      "adjShareBasedCompensation": {
+        "zh": "Non-IFRS 调整：股份酬金",
+        "en": "Non-IFRS adjustment: share-based compensation"
+      },
+      "adjAmortizationOfIntangibleAssets": {
+        "zh": "Non-IFRS 调整：无形资产摊销",
+        "en": "Non-IFRS adjustment: amortisation of intangible assets"
+      },
+      "adjIncomeTaxEffects": {
+        "zh": "Non-IFRS 调整：所得税影响",
+        "en": "Non-IFRS adjustment: income tax effects"
+      },
+      "nonIfrsAttributableProfit": {
+        "zh": "Non-IFRS 本公司权益持有人应占盈利",
+        "en": "Non-IFRS profit attributable to equity holders"
+      }
+    },
+    "statementOrder": {
+      "incomeStatement": [
+        "revenueTotal",
+        "revenueVAS",
+        "revenueDomesticGames",
+        "revenueInternationalGames",
+        "revenueSocialNetworks",
+        "revenueMarketingServices",
+        "revenueFinTechAndBusinessServices",
+        "revenueOthers",
+        "costOfSales",
+        "grossProfit",
+        "grossMarginPct",
+        "grossMarginVASPct",
+        "grossMarginMarketingPct",
+        "grossMarginFinTechPct",
+        "sellingAndMarketingExp",
+        "generalAndAdminExp",
+        "rdExpDisclosed",
+        "operatingProfitEBIT",
+        "operatingMarginPct",
+        "interestIncome",
+        "otherGainsLossesNet",
+        "netGainsLossesInvestmentsAndOthers",
+        "operatingProfitIFRS",
+        "operatingProfitNonIFRS",
+        "shareOfProfitLossAssociatesJVs",
+        "financeCosts",
+        "profitBeforeTax",
+        "incomeTaxExpense",
+        "netProfitIFRS",
+        "attributableProfit",
+        "netProfitNonIFRS",
+        "shareBasedCompensation",
+        "depreciationAndAmortization"
+      ],
+      "balanceSheet": [
+        "cashAndEquivalents",
+        "termDepositsTotal",
+        "otherLiquidTreasuryAssets",
+        "termDepositsAndShortTermInvestments",
+        "tradeReceivables",
+        "deferredRevenue",
+        "investmentsInAssociates",
+        "investmentsInJointVentures",
+        "fvtplFinancialAssets",
+        "fvtociFinancialAssets",
+        "equityInvestmentPortfolioCarryingTotal",
+        "listedInvestmentsFairValue",
+        "totalAssets",
+        "borrowingsTotal",
+        "notesPayableTotal",
+        "bankBorrowingsTotal",
+        "leaseLiabilitiesTotal_IFRS16",
+        "totalLiabilities",
+        "attributableEquity",
+        "totalEquity"
+      ],
+      "cashFlow": [
+        "operatingCashFlow_IFRS",
+        "operatingCapex",
+        "capexPaidCash",
+        "mediaContentPayments",
+        "leasePaymentsPaid_IFRS16",
+        "freeCashFlow",
+        "dividendsPaid",
+        "shareBuybacks"
+      ],
+      "operationalKPIs": [
+        "weixinMauMillion",
+        "qqMobileMauMillion",
+        "feeBasedVasSubscriptionsMillion",
+        "capexToRevenuePct",
+        "sbcToAttributableProfitPct",
+        "netCashOfficialRmbMillion",
+        "periodEndNetSharesMillion",
+        "dilutedSharesMillion",
+        "epsDilutedIfrsRmb",
+        "epsDilutedNonIfrsRmb",
+        "dpsHkd",
+        "roePct"
+      ]
+    }
+  },
+  "investmentPortfolioDetails": {
+    "associatesListedCarrying": [
+      132776,
+      149557,
+      182757
+    ],
+    "associatesUnlistedCarrying": [
+      120920,
+      140786,
+      159652
+    ],
+    "jointVenturesCarrying": [
+      7969,
+      7072,
+      6303
+    ],
+    "fvtplCurrentAndNoncurrent": [
+      226048,
+      214567,
+      243086
+    ],
+    "fvtociCarrying": [
+      213951,
+      305705,
+      365421
+    ],
+    "listedInvestmentsFairValue": [
+      550700,
+      569800,
+      672700
+    ],
+    "unlistedInvestmentsCarryingValue": [
+      337300,
+      335600,
+      363100
+    ],
+    "treasuryInvestmentsWithinFvtplFvoci": [
+      25848,
+      33696,
+      75573
+    ],
+    "netCashReconciliationNote": {
+      "zh": "官方净现金为现金及现金等价物加定期存款及其他高流动性财资资产，再减借款及应付票据，三年为 54,740、76,798、107,145；工作台另扣 IFRS 16 租赁负债 22,622、19,497、18,666，得到 32,118、57,301、88,479。其他财资资产仅为官方‘定期存款及其他’减资产负债表定期存款的残差，无官方逐项调节，不得视作长期股权投资。官方投资组合账面总额包含 FVPL／FVOCI 内财资投资，而净现金的‘定期存款及其他’也可能包含高流动性财资产品，两者不能默认完全互斥；Core DCF＋SOTP 使用上市／非上市持股披露值，未发现明确重复计价，但这不代表估值必然失真或必然无重叠。",
+      "en": "Official net cash equals cash and equivalents plus term deposits and other liquid treasury assets less borrowings and notes payable: 54,740, 76,798 and 107,145. The workbench additionally deducts IFRS 16 lease liabilities of 22,622, 19,497 and 18,666, resulting in 32,118, 57,301 and 88,479. Other treasury assets are only the residual of official 'term deposits and others' less balance-sheet term deposits, without an itemised official bridge, and must not be treated as long-term equity investments. The official portfolio carrying total includes treasury investments within FVPL/FVOCI, while 'term deposits and others' in net cash may also include liquid treasury products, so the two cannot be assumed mutually exclusive. Core DCF plus SOTP uses the management-disclosed listed/unlisted equity holdings values; no definite double count was identified, but that neither proves valuation distortion nor guarantees zero overlap."
+    }
+  },
+  "nonIfrsReconciliation": {
+    "opIfrsOperatingProfit": [
+      160074,
+      208099,
+      241562
+    ],
+    "opAdjShareBasedCompensation": [
+      22782,
+      23424,
+      31859
+    ],
+    "opAdjAmortizationOfIntangibleAssets": [
+      5019,
+      5294,
+      6345
+    ],
+    "opAdjSsvAndCpp": [
+      998,
+      991,
+      890
+    ],
+    "opAdjOthers": [
+      3013,
+      3,
+      0
+    ],
+    "opNonIfrsOperatingProfit": [
+      191886,
+      237811,
+      280656
+    ],
+    "ifrsAttributableProfit": [
+      115216,
+      194073,
+      224842
+    ],
+    "adjShareBasedCompensation": [
+      27100,
+      27230,
+      34711
+    ],
+    "adjNetGainsLossesFromInvesteeCompanies": [
+      -6024,
+      -18770,
+      -7896
+    ],
+    "adjAmortizationOfIntangibleAssets": [
+      9462,
+      9994,
+      11498
+    ],
+    "adjImpairmentProvisionsAndOthers": [
+      14806,
+      12409,
+      -187
+    ],
+    "adjIncomeTaxEffects": [
+      -2872,
+      -2233,
+      -3342
+    ],
+    "nonIfrsAttributableProfit": [
+      157688,
+      222703,
+      259626
+    ]
+  },
+  "forensicChecks": [
+    {
+      "id": "tech_cash_conversion_fcf",
+      "name": {
+        "zh": "自由现金流含金量",
+        "en": "FCF cash conversion"
+      },
+      "formula": "Official FCF / Non-IFRS attributable profit",
+      "direction": "higher",
+      "unit": "x",
+      "valuesByYear": [
+        1.06,
+        0.7,
+        0.7
+      ],
+      "latestValue": 0.7,
+      "thresholds": {
+        "green": 0.85,
+        "yellow": 0.65
+      },
+      "status": "yellow",
+      "metrics": {
+        "freeCashFlow": [
+          166962,
+          155321,
+          182597
+        ],
+        "netProfitNonIFRS": [
+          157688,
+          222703,
+          259626
+        ]
+      },
+      "calculation": {
+        "zh": "FY2025：182,597 / 259,626 = 0.70x；FCF 按官方定义扣除现金资本开支、媒体内容与租赁付款。",
+        "en": "FY2025: 182,597 / 259,626 = 0.70x; official FCF deducts cash CapEx, media content and lease payments."
+      },
+      "cpaCommentary": {
+        "zh": "AI 投入令现金转化率处于黄灯，盈利并未等额转成可分配现金。FY2023–FY2025 现金转化率由 1.06x 回落至 0.70x，核心在于现金资本开支由 RMB 22.7B 跃升至 RMB 88.3B，叠加每年约 RMB 24.6B 媒体内容与 RMB 7.6B 租赁付款；3Q2026 单季 FCF 转负亦提醒不可直接将 Non-IFRS 盈利等同于可自由分配现金。",
+        "en": "AI spending keeps cash conversion at a yellow light, so earnings do not translate one-for-one into distributable cash. Cash conversion fell from 1.06x in FY2023 to 0.70x in FY2024–FY2025 as cash CapEx surged from RMB 22.7B to RMB 88.3B alongside roughly RMB 24.6B in media content and RMB 7.6B in lease outflows, and negative 3Q2026 FCF confirms Non-IFRS earnings cannot be equated with distributable cash."
+      },
+      "source": {
+        "zh": "腾讯 FY2023／FY2024／FY2025 年度业绩演示分别 p.27／p.28／p.29（FCF 组件）；FY2024 年报 pp.21–22、132–133；FY2025 年报 pp.21–22、138–139（Non-IFRS 与经审计 OCF）。",
+        "en": "Tencent FY2023/FY2024/FY2025 Annual Results Presentations p.27/p.28/p.29 respectively for FCF components; FY2024 Annual Report pp.21–22 and 132–133; FY2025 Annual Report pp.21–22 and 138–139 for Non-IFRS and audited OCF."
+      }
+    },
+    {
+      "id": "tech_non_ifrs_quality_gap",
+      "name": {
+        "zh": "Non-IFRS 盈利偏离度",
+        "en": "Non-IFRS earnings quality gap"
+      },
+      "formula": "abs(Non-IFRS attributable profit - IFRS attributable profit) / IFRS attributable profit",
+      "direction": "lower",
+      "unit": "pct",
+      "valuesByYear": [
+        36.9,
+        14.8,
+        15.5
+      ],
+      "latestValue": 15.5,
+      "thresholds": {
+        "green": 15.0,
+        "yellow": 30.0
+      },
+      "status": "yellow",
+      "metrics": {
+        "netProfitNonIFRS": [
+          157688,
+          222703,
+          259626
+        ],
+        "attributableProfit": [
+          115216,
+          194073,
+          224842
+        ],
+        "shareBasedCompensation": [
+          22782,
+          23424,
+          31859
+        ],
+        "sbcToAttributableProfitPct": [
+          19.8,
+          12.1,
+          14.2
+        ],
+        "adjNetGainsLossesFromInvesteeCompanies": [
+          -6024,
+          -18770,
+          -7896
+        ],
+        "adjImpairmentProvisionsAndOthers": [
+          14806,
+          12409,
+          -187
+        ]
+      },
+      "calculation": {
+        "zh": "FY2025：|259,626 - 224,842| / 224,842 = 15.5%；同期股份酬金为 31,859，占 IFRS 归母盈利 14.2%。",
+        "en": "FY2025: |259,626 - 224,842| / 224,842 = 15.5%; SBC was 31,859, or 14.2% of IFRS attributable profit."
+      },
+      "cpaCommentary": {
+        "zh": "Non-IFRS 偏离度略越绿灯线，持续股份薪酬不能被视作零成本。FY2025 归母偏离度为 15.5%，较 FY2023 的 36.9% 大幅收敛，但股份酬金仍达 RMB 31.9B（占 IFRS 归母盈利 14.2%）且具长期重复性，而投资公司净损益与减值每年方向波动显著，因此核心估值必须以已扣 SBC 的 Core EBIT 为锚。",
+        "en": "The Non-IFRS gap narrowly misses green because recurring share compensation is not a zero-cost adjustment. Although the FY2025 attributable gap narrowed from 36.9% in FY2023 to 15.5%, SBC reached RMB 31.9B (14.2% of IFRS attributable profit) and recurs every year while investee gains and impairments swing in sign, making SBC-inclusive Core EBIT the safer valuation anchor."
+      },
+      "source": {
+        "zh": "腾讯 FY2024 年报 pp.21–22、200（Non-IFRS 调节及股份酬金附注）；FY2025 年报 pp.21–22、208。",
+        "en": "Tencent FY2024 Annual Report pp.21–22 and 200 for Non-IFRS reconciliation and SBC note; FY2025 Annual Report pp.21–22 and 208."
+      }
+    },
+    {
+      "id": "tech_ai_capex_intensity",
+      "name": {
+        "zh": "AI 资本开支密度",
+        "en": "AI capital expenditure intensity"
+      },
+      "formula": "Total capital expenditures / total revenue",
+      "direction": "lower",
+      "unit": "pct",
+      "valuesByYear": [
+        3.9,
+        11.6,
+        10.5
+      ],
+      "latestValue": 10.5,
+      "thresholds": {
+        "green": 10.0,
+        "yellow": 16.0
+      },
+      "status": "yellow",
+      "metrics": {
+        "operatingCapex": [
+          23893,
+          76760,
+          79198
+        ],
+        "revenueTotal": [
+          609015,
+          660257,
+          751766
+        ]
+      },
+      "calculation": {
+        "zh": "FY2025：79,198 / 751,766 = 10.5%，高于 FY2023 的 3.9%；估值采用 11.0% 常态化资本开支假设。该指标以总 CapEx 为代理，不代表纯 AI CapEx。",
+        "en": "FY2025: 79,198 / 751,766 = 10.5%, versus 3.9% in FY2023; valuation assumes 11.0% normalised CapEx. Total CapEx is a proxy, not AI-only CapEx."
+      },
+      "cpaCommentary": {
+        "zh": "以总资本开支为代理的资本强度由轻资产水平跃升，未来折旧将滞后考验利润率。总资本开支占收入比由 FY2023 的 3.9% 跳升至 FY2024 的 11.6% 与 FY2025 的 10.5%（FY2025 含经营 CapEx RMB 73.1B 与非经营 RMB 6.1B，并非全部属 AI 支出），GPU 与服务器资本化将在未来数年中通过折旧持续传导至毛利率。",
+        "en": "Total-CapEx intensity has stepped up from asset-light levels, creating a lagged depreciation test for future margins. Total CapEx jumped from 3.9% of revenue in FY2023 to 11.6% in FY2024 and 10.5% in FY2025 (including RMB 73.1B operating and RMB 6.1B non-operating CapEx, not all officially AI), and capitalised server and GPU spending will feed into depreciation over the coming years."
+      },
+      "source": {
+        "zh": "腾讯 FY2024 年报 pp.17、123（FY2023 比较数及 FY2024 总 CapEx、收入）；FY2025 年报 pp.17、129。",
+        "en": "Tencent FY2024 Annual Report pp.17 and 123 for FY2023 comparatives and FY2024 total CapEx and revenue; FY2025 Annual Report pp.17 and 129."
+      }
+    },
+    {
+      "id": "tech_sbc_buyback_offset",
+      "name": {
+        "zh": "股份酬金回购覆盖",
+        "en": "SBC coverage by cash buybacks"
+      },
+      "formula": "Share-based compensation / cash share buybacks",
+      "direction": "lower",
+      "unit": "pct",
+      "valuesByYear": [
+        52.1,
+        22.9,
+        43.5
+      ],
+      "latestValue": 43.5,
+      "thresholds": {
+        "green": 35.0,
+        "yellow": 60.0
+      },
+      "status": "yellow",
+      "metrics": {
+        "shareBasedCompensation": [
+          22782,
+          23424,
+          31859
+        ],
+        "shareBuybacks": [
+          43767,
+          102331,
+          73312
+        ]
+      },
+      "calculation": {
+        "zh": "FY2025：31,859 / 73,312 = 43.5%；期末净股数仍由 9,373.379351 降至 9,032.821385 百万股。",
+        "en": "FY2025: 31,859 / 73,312 = 43.5%; period-end net shares still fell from 9,373.379351mn to 9,032.821385mn."
+      },
+      "cpaCommentary": {
+        "zh": "回购仍覆盖股份酬金，但 FY2025 覆盖率回落使缩股质量亮黄灯。随着年度现金回购由 FY2024 的 RMB 102.3B 回落至 FY2025 的 RMB 73.3B（对应约 HK$80.0B）而 SBC 升至 RMB 31.9B，SBC 占比由 22.9% 升至 43.5%；叠加 Prosus 减持供给压力，净流通股数与自由现金流比回购口径更能检验真实每股复利。",
+        "en": "Buybacks still cover SBC, but weaker FY2025 coverage turns net-share-shrink quality yellow. As cash buybacks eased from RMB 102.3B in FY2024 to RMB 73.3B in FY2025 (about HK$80.0B) while SBC rose to RMB 31.9B, SBC/buybacks climbed from 22.9% to 43.5%; alongside Prosus share supply, period-end net shares and FCF are the real tests of per-share compounding."
+      },
+      "source": {
+        "zh": "腾讯 FY2024 年报 pp.132–133、200、235–237（现金流、股份酬金及股数）；FY2025 年报 pp.138–139、208、243–245。",
+        "en": "Tencent FY2024 Annual Report pp.132–133, 200 and 235–237 for cash flow, SBC and shares; FY2025 Annual Report pp.138–139, 208 and 243–245."
+      }
+    },
+    {
+      "id": "tech_deferred_revenue_buffer",
+      "name": {
+        "zh": "递延收入蓄水池",
+        "en": "Deferred revenue buffer"
+      },
+      "formula": "Total deferred revenue / VAS revenue",
+      "direction": "higher",
+      "unit": "pct",
+      "valuesByYear": [
+        30.0,
+        33.3,
+        30.5
+      ],
+      "latestValue": 30.5,
+      "thresholds": {
+        "green": 30.0,
+        "yellow": 22.0
+      },
+      "status": "green",
+      "metrics": {
+        "deferredRevenue": [
+          89603,
+          106333,
+          112519
+        ],
+        "revenueVAS": [
+          298375,
+          319168,
+          369281
+        ]
+      },
+      "calculation": {
+        "zh": "FY2025：112,519 / 369,281 = 30.5%；该指标是覆盖度而非增长保证，仍须观察流水与确认周期。",
+        "en": "FY2025: 112,519 / 369,281 = 30.5%; this is coverage, not a growth guarantee, and recognition timing still matters."
+      },
+      "cpaCommentary": {
+        "zh": "递延收入覆盖维持绿灯，为游戏与增值服务提供收入安全垫。流动及非流动递延收入合计由 FY2023 的 RMB 89.6B 稳步增至 FY2025 的 RMB 112.5B，占 VAS 收入 30.5%；但资产负债表递延收入亦包含部分非 VAS 预收款，且确认节奏取决于常青游戏生命周期假设，仍须结合流水趋势交叉核验。",
+        "en": "Deferred revenue remains green, providing a forward revenue buffer for games and VAS. Combined current and non-current deferred revenue grew from RMB 89.6B in FY2023 to RMB 112.5B in FY2025, or 30.5% of VAS revenue; however, the balance also includes non-VAS prepayments and depends on evergreen-game amortisation lives, so it must be read alongside billings."
+      },
+      "source": {
+        "zh": "腾讯 FY2024 年报 pp.125–127、187（递延收入及 VAS 收入）；FY2025 年报 pp.131–133、195。",
+        "en": "Tencent FY2024 Annual Report pp.125–127 and 187 for deferred revenue and VAS revenue; FY2025 Annual Report pp.131–133 and 195."
+      }
+    },
+    {
+      "id": "tech_investment_balance_sheet_exposure",
+      "name": {
+        "zh": "投资组合资产敞口",
+        "en": "Investment portfolio balance-sheet exposure"
+      },
+      "formula": "Equity investment portfolio carrying value / total assets",
+      "direction": "lower",
+      "unit": "pct",
+      "valuesByYear": [
+        44.5,
+        45.9,
+        46.9
+      ],
+      "latestValue": 46.9,
+      "thresholds": {
+        "green": 35.0,
+        "yellow": 50.0
+      },
+      "status": "yellow",
+      "metrics": {
+        "equityInvestmentPortfolioCarryingTotal": [
+          701664,
+          817687,
+          957219
+        ],
+        "totalAssets": [
+          1577246,
+          1780995,
+          2038986
+        ]
+      },
+      "calculation": {
+        "zh": "FY2025：957,219 / 2,038,986 = 46.9%；SOTP 另用上市公允价值加非上市账面值并作 30% 折价。",
+        "en": "FY2025: 957,219 / 2,038,986 = 46.9%; SOTP separately uses listed fair value plus unlisted carrying value with a 30% discount."
+      },
+      "cpaCommentary": {
+        "zh": "近半资产与投资组合相关，估值必须保留控股及减值折价。官方投资组合账面总额由 FY2023 的 RMB 701.7B 攀升至 FY2025 的 RMB 957.2B（占总资产 46.9%，即使扣除 FVPL/FVOCI 内 RMB 75.6B 财资投资仍占 43.2%），使集团兼具科技平台与大型控股公司属性，市场波动、税负与流动性折价不可忽视。",
+        "en": "Nearly half of assets are investment-related, requiring a conglomerate and impairment discount in valuation. Official investment carrying value rose from RMB 701.7B in FY2023 to RMB 957.2B in FY2025 (46.9% of total assets, or 43.2% even excluding RMB 75.6B of FVPL/FVOCI treasury assets), exposing shareholders to market swings, tax friction and holding-company discounts."
+      },
+      "source": {
+        "zh": "腾讯 FY2024 年报 pp.125–127、215–223（总资产及投资组合附注）；FY2025 年报 pp.131–133、223–231。",
+        "en": "Tencent FY2024 Annual Report pp.125–127 and 215–223 for total assets and investment notes; FY2025 Annual Report pp.131–133 and 223–231."
+      }
+    }
+  ],
+  "behavioralMoat": [
+    {
+      "id": "weixin_monetisation",
+      "title": {
+        "zh": "微信关系链与高毛利内生变现",
+        "en": "Weixin Graph and High-margin Monetisation"
+      },
+      "psychologyLogic": {
+        "zh": "社交关系链降低获客摩擦，让广告与交易服务在既有场景中自然变现。视频号、小游戏、搜一搜及微信小店共享用户入口，商业负载增加不必等比依赖外部买量。",
+        "en": "The social graph reduces acquisition friction, allowing advertising and transaction services to monetise within existing user journeys. Video Accounts, Mini Games, Search and Mini Shops share one user gateway without proportional reliance on paid acquisition."
+      },
+      "financialImpact": {
+        "zh": "整体毛利率由 48.1% 升至 56.2%，营销服务毛利率由 51% 升至 58%。收入结构向高毛利广告与技术服务倾斜，但 AI 折旧和内容投入仍可能改变边际利润。",
+        "en": "Group gross margin rose from 48.1% to 56.2% and Marketing Services margin from 51% to 58%. Mix shifted toward high-margin advertising and technology services, although AI depreciation and content investment can still alter incremental margins."
+      },
+      "source": {
+        "zh": "腾讯 FY2024 年报 pp.4–18、187；FY2025 年报 pp.4–18、195。",
+        "en": "Tencent FY2024 Annual Report pp.4–18 and 187; FY2025 Annual Report pp.4–18 and 195."
+      }
+    },
+    {
+      "id": "evergreen_games",
+      "title": {
+        "zh": "常青游戏管线与递延收入引擎",
+        "en": "Evergreen Games Pipeline and Deferred Revenue Engine"
+      },
+      "psychologyLogic": {
+        "zh": "常青游戏组合以持续内容运营替代单款爆品赌博，延长玩家生命周期。本土与海外双轮驱动分散单一产品风险，预付充值则先形成现金再随服务期确认收入。",
+        "en": "An evergreen portfolio substitutes sustained live operations for single-hit gambling and extends player lifetimes. Domestic and international engines diversify title risk, while prepaid receipts create cash before revenue recognition over the service period."
+      },
+      "financialImpact": {
+        "zh": "游戏合计收入由 RMB 179.9B 增至 RMB 241.5B，FY2025 递延收入覆盖 VAS 收入 30.5%。递延余额是安全垫而非无条件增长承诺，仍须结合流水、递延周期与产品寿命核验。",
+        "en": "Total games revenue rose from RMB179.9B to RMB241.5B, with FY2025 deferred revenue covering 30.5% of VAS revenue. The balance is a buffer rather than an unconditional growth promise and must be read with billings, deferral periods and title longevity."
+      },
+      "source": {
+        "zh": "腾讯 FY2024 年报 pp.4–18、125–127、187；FY2025 年报 pp.4–18、131–133、195。",
+        "en": "Tencent FY2024 Annual Report pp.4–18, 125–127 and 187; FY2025 Annual Report pp.4–18, 131–133 and 195."
+      }
+    },
+    {
+      "id": "ai_capital_allocation",
+      "title": {
+        "zh": "AI 投入、回购缩股与投资 SOTP",
+        "en": "AI Investment, Buybacks and Investment SOTP"
+      },
+      "psychologyLogic": {
+        "zh": "核心业务现金流同时承载 AI 算力投入与股东回报，资本配置比单看利润更重要。投资组合提供额外资产价值，也带来公允价值、减值和控股折价，不能与净现金混为一谈。",
+        "en": "Core cash flow must fund both AI infrastructure and shareholder returns, making capital allocation more informative than profit alone. The investment portfolio adds asset value but also valuation, impairment and conglomerate-discount risk, and is not net cash."
+      },
+      "financialImpact": {
+        "zh": "资本开支密度由 3.9% 升至 10.5%，三年期末净股数累计缩约 3.6%；FY2025 上市及非上市组合披露值合计 RMB 1,035.8B，SOTP 仅按 70% 计入。Prosus 减持可能带来额外股份供给压力，因此净股数与自由现金流比回购标题更值得跟踪。",
+        "en": "CapEx intensity rose from 3.9% to 10.5% while period-end net shares shrank about 3.6% over three years. FY2025 listed and unlisted portfolio disclosures totalled RMB1,035.8B, of which SOTP recognises only 70%. Prosus selling may add share-supply pressure, making net shares and free cash flow more informative than buyback headlines."
+      },
+      "source": {
+        "zh": "腾讯 FY2024 年报 pp.17、22–24、132–133、235–237；FY2025 年报 pp.17、23、138–139、243–245。",
+        "en": "Tencent FY2024 Annual Report pp.17, 22–24, 132–133 and 235–237; FY2025 Annual Report pp.17, 23, 138–139 and 243–245."
+      }
+    }
+  ],
+  "dcfAssumptionsBase": {
+    "valuationModel": "fcff",
+    "projectionYears": 5,
+    "revenueCagr5YrBasePct": 9.0,
+    "ebitMarginTargetPct": 33.5,
+    "effectiveTaxRatePct": 19.0,
+    "capexPctOfRevenue": 11.0,
+    "daPctOfRevenue": 8.8,
+    "nwcChangePctOfRevenueDelta": -0.5,
+    "waccBasePct": 9.5,
+    "terminalGrowthPct": 3.0,
+    "grossMarginTargetPct": 56.5,
+    "comparableMultiples": {
+      "peers": [
+        "Alibaba Group (9988.HK)",
+        "Meta Platforms (META.US)",
+        "Alphabet Inc. (GOOGL.US)",
+        "NetEase (9999.HK)"
+      ],
+      "targetPERange": [
+        15.0,
+        20.0
+      ],
+      "targetEvEbitdaRange": [
+        11.0,
+        15.0
+      ]
+    },
+    "baseCaseValuation": {
+      "enterpriseValueRmbMillion": 3823185.1,
+      "netCashRmbMillion": 88479,
+      "equityValueRmbMillion": 3911664.1,
+      "perShareHkd": 506.28,
+      "referenceSharePriceHkd": 342.4,
+      "upsideDownsidePct": 47.9
+    },
+    "sotpInvestmentMemo": {
+      "listedFairValueRmbMillion": 672700,
+      "unlistedCarryingValueRmbMillion": 363100,
+      "grossInvestmentPortfolioRmbMillion": 1035800,
+      "conglomerateDiscountPct": 30.0,
+      "netInvestmentAddonRmbMillion": 725060,
+      "investmentAddonPerShareHkd": 93.84,
+      "coreDcfPerShareHkd": 506.28,
+      "sotpImpliedPerShareHkd": 600.12
+    },
+    "rationale": {
+      "zh": "基准情景以 9.0% 收入复合增长、56.5% 展示用毛利率目标、33.5% 第五年 Core EBIT margin、19.0% 税率、11.0% 资本开支密度、8.8% 折旧摊销密度、-0.5% 增量收入营运资金系数、9.5% WACC 与 3.0% 永续增长测算；估值引擎直接采用 Core EBIT，毛利率目标仅作业务组合参照。Core EBIT 诚实扣除研发和股份薪酬并剔除投资损益，利息收入不计入经营桥，避免与净现金重复计算。年末折现得到主业企业价值 RMB 3,823,185.1mn，加扣租赁后净现金 RMB 88,479.0mn，股权价值 RMB 3,911,664.1mn，按 9,032.821385 百万股及 1.1691 汇率折合每股 HK$506.28。SOTP 将上市公允价值 672,700 与非上市账面值 363,100 合计后打 30% 折价，附加每股 HK$93.84，含投资全价为每股 HK$600.12；相对 2026-12-16 参考价 HK$342.40，主业及 SOTP 情景分别高 47.9% 和 75.3%。估值对增长、AI 折旧、资本强度、投资折价及汇率高度敏感，仅作研究情景测算，不构成投资建议。",
+      "en": "The base case uses 9.0% revenue CAGR, a 56.5% reference gross-margin target, a 33.5% year-five Core EBIT margin, 19.0% tax, 11.0% CapEx intensity, 8.8% D&A intensity, a -0.5% working-capital coefficient on incremental revenue, 9.5% WACC and 3.0% terminal growth. The engine directly uses Core EBIT, while the gross-margin target is only a business-mix reference. Core EBIT retains R&D and SBC and excludes investment gains; interest income is excluded from the operating bridge to avoid double counting with net cash. Year-end discounting gives core enterprise value of RMB 3,823,185.1mn, plus post-lease net cash of RMB 88,479.0mn and equity value of RMB 3,911,664.1mn, or HK$506.28 per share using 9,032.821385mn shares and 1.1691 RMB-to-HKD. SOTP applies a 30% discount to listed fair value of 672,700 plus unlisted carrying value of 363,100, adding HK$93.84 per share for a full value of HK$600.12. Against the HK$342.40 reference close on 2026-12-16, the core and SOTP scenarios are 47.9% and 75.3% higher. Outputs are highly sensitive to growth, AI depreciation, capital intensity, investment discounts and FX; this is a research scenario only and not investment advice."
+    }
+  },
+  "managementCredibility": {
+    "overallScorePct": 100.0,
+    "verdict": {
+      "zh": "所选十项到期承诺全部达标，其中一项超额；四项未到期承诺不计分。100.0 分仅代表本样本的可验证兑现记录，不是无风险背书。",
+      "en": "All ten matured commitments in the selected sample were met, including one exceeded; four immature commitments are unscored. The 100.0 score covers only this verifiable sample and is not a risk-free endorsement."
+    },
+    "promises": [
+      {
+        "id": "P01",
+        "dateOrReportMade": {
+          "zh": "2023-03",
+          "en": "2023-03"
+        },
+        "executive": {
+          "zh": "马化腾、刘炽平及董事会",
+          "en": "Pony Ma, Martin Lau and the Board"
+        },
+        "category": {
+          "zh": "高质量增长与成本纪律",
+          "en": "High-quality growth and cost discipline"
+        },
+        "promiseStatement": {
+          "zh": "推进高质量增长、视频号变现并维持成本纪律。",
+          "en": "Drive high-quality growth, Video Accounts monetisation and cost discipline."
+        },
+        "targetPeriod": {
+          "zh": "FY2023",
+          "en": "FY2023"
+        },
+        "targetMetric": {
+          "zh": "推进高质量增长、视频号变现并维持成本纪律。",
+          "en": "Drive high-quality growth, Video Accounts monetisation and cost discipline."
+        },
+        "actualResult": {
+          "zh": "视频号总用户时长超过翻倍，高质量收入流增长；收入 609,015、毛利 293,109，毛利增速高于收入且 Core EBIT 达 155,373。",
+          "en": "Video Accounts total user time more than doubled and high-quality revenue streams grew; revenue was 609,015 and gross profit 293,109, with gross profit outgrowing revenue and Core EBIT reaching 155,373."
+        },
+        "achievementRatioPct": null,
+        "status": "met",
+        "sourcePromise": {
+          "zh": "腾讯 FY2023 年报 pp.4–5（高质量收入、视频号与成本纪律）。",
+          "en": "Tencent FY2023 Annual Report pp.4–5 (high-quality revenue, Video Accounts and cost discipline)."
+        },
+        "sourceActual": {
+          "zh": "腾讯 FY2023 年报 pp.4–5、9（视频号总用户时长超过翻倍、高质量收入增长）及 FY2024 年报 p.123（FY2023 比较数）。",
+          "en": "Tencent FY2023 Annual Report pp.4–5 and 9 (Video Accounts user time more than doubled and high-quality revenue growth) and FY2024 Annual Report p.123 (FY2023 comparatives)."
+        },
+        "evidenceTier": "T1",
+        "verificationNote": {
+          "zh": "仅核验可观察的承诺样本；ongoing 未到期项目不计分。",
+          "en": "Only observable commitment samples are assessed; ongoing immature targets are unscored."
+        },
+        "scoringMethod": {
+          "zh": "exceeded/met=100，partial=50，missed/delayed=0；ongoing/pending 剔除分母。",
+          "en": "exceeded/met=100, partial=50, missed/delayed=0; ongoing/pending are excluded from the denominator."
+        }
+      },
+      {
+        "id": "P02",
+        "dateOrReportMade": {
+          "zh": "2023-03",
+          "en": "2023-03"
+        },
+        "executive": {
+          "zh": "马化腾、刘炽平及董事会",
+          "en": "Pony Ma, Martin Lau and the Board"
+        },
+        "category": {
+          "zh": "退出非核心业务",
+          "en": "Exit non-core businesses"
+        },
+        "promiseStatement": {
+          "zh": "退出或精简非核心业务并提高资源效率。",
+          "en": "Exit or streamline non-core businesses and improve resource efficiency."
+        },
+        "targetPeriod": {
+          "zh": "FY2023–FY2024",
+          "en": "FY2023–FY2024"
+        },
+        "targetMetric": {
+          "zh": "退出或精简非核心业务并提高资源效率。",
+          "en": "Exit or streamline non-core businesses and improve resource efficiency."
+        },
+        "actualResult": {
+          "zh": "低毛利音乐及游戏直播收入占比下降，云业务重组后毛利改善，成本纪律延续；FY2024 Core EBIT margin 升至 30.3%。",
+          "en": "The mix of low-margin music and games live-streaming revenue declined, cloud gross profit improved after restructuring and cost discipline continued; FY2024 Core EBIT margin reached 30.3%."
+        },
+        "achievementRatioPct": null,
+        "status": "met",
+        "sourcePromise": {
+          "zh": "腾讯 FY2023 年报 pp.4–10（业务组合与高质量增长）。",
+          "en": "Tencent FY2023 Annual Report pp.4–10 (business mix and high-quality growth)."
+        },
+        "sourceActual": {
+          "zh": "腾讯 FY2023 年报 pp.9–10 及 FY2024 年报 pp.7–10（低毛利直播占比下降、云重组后毛利改善及成本纪律）；FY2024 年报 p.123（Core EBIT 复算）。",
+          "en": "Tencent FY2023 Annual Report pp.9–10 and FY2024 Annual Report pp.7–10 (lower mix of low-margin live-streaming, cloud gross-profit improvement after restructuring and cost discipline); FY2024 Annual Report p.123 (Core EBIT recomputation)."
+        },
+        "evidenceTier": "T1",
+        "verificationNote": {
+          "zh": "仅核验可观察的承诺样本；ongoing 未到期项目不计分。",
+          "en": "Only observable commitment samples are assessed; ongoing immature targets are unscored."
+        },
+        "scoringMethod": {
+          "zh": "exceeded/met=100，partial=50，missed/delayed=0；ongoing/pending 剔除分母。",
+          "en": "exceeded/met=100, partial=50, missed/delayed=0; ongoing/pending are excluded from the denominator."
+        }
+      },
+      {
+        "id": "P03",
+        "dateOrReportMade": {
+          "zh": "2024-03",
+          "en": "2024-03"
+        },
+        "executive": {
+          "zh": "马化腾、刘炽平及董事会",
+          "en": "Pony Ma, Martin Lau and the Board"
+        },
+        "category": {
+          "zh": "FY2023 年度派息",
+          "en": "FY2023 dividend"
+        },
+        "promiseStatement": {
+          "zh": "FY2023 每股股息提高 42% 至 HK$3.40。",
+          "en": "Raise the FY2023 dividend by 42% to HK$3.40 per share."
+        },
+        "targetPeriod": {
+          "zh": "FY2023",
+          "en": "FY2023"
+        },
+        "targetMetric": {
+          "zh": "FY2023 每股股息提高 42% 至 HK$3.40。",
+          "en": "Raise the FY2023 dividend by 42% to HK$3.40 per share."
+        },
+        "actualResult": {
+          "zh": "宣派每股 HK$3.40，与承诺一致。",
+          "en": "Declared HK$3.40 per share, matching the commitment."
+        },
+        "achievementRatioPct": null,
+        "status": "met",
+        "sourcePromise": {
+          "zh": "腾讯 FY2023 年报 p.5（股息提高 42% 至 HK$3.40）。",
+          "en": "Tencent FY2023 Annual Report p.5 (42% dividend increase to HK$3.40)."
+        },
+        "sourceActual": {
+          "zh": "腾讯 FY2024 年报 p.6（FY2023 每股 HK$3.40）。",
+          "en": "Tencent FY2024 Annual Report p.6 (FY2023 dividend of HK$3.40 per share)."
+        },
+        "evidenceTier": "T1",
+        "verificationNote": {
+          "zh": "仅核验可观察的承诺样本；ongoing 未到期项目不计分。",
+          "en": "Only observable commitment samples are assessed; ongoing immature targets are unscored."
+        },
+        "scoringMethod": {
+          "zh": "exceeded/met=100，partial=50，missed/delayed=0；ongoing/pending 剔除分母。",
+          "en": "exceeded/met=100, partial=50, missed/delayed=0; ongoing/pending are excluded from the denominator."
+        }
+      },
+      {
+        "id": "P04",
+        "dateOrReportMade": {
+          "zh": "2024-03",
+          "en": "2024-03"
+        },
+        "executive": {
+          "zh": "马化腾、刘炽平及董事会",
+          "en": "Pony Ma, Martin Lau and the Board"
+        },
+        "category": {
+          "zh": "FY2024 回购",
+          "en": "FY2024 buybacks"
+        },
+        "promiseStatement": {
+          "zh": "FY2024 回购至少翻倍至超过 HK$100bn。",
+          "en": "At least double FY2024 buybacks to more than HK$100bn."
+        },
+        "targetPeriod": {
+          "zh": "FY2024",
+          "en": "FY2024"
+        },
+        "targetMetric": {
+          "zh": "FY2024 回购至少翻倍至超过 HK$100bn。",
+          "en": "At least double FY2024 buybacks to more than HK$100bn."
+        },
+        "actualResult": {
+          "zh": "实际回购 307,238,500 股、总额 HK$112.0bn，超过门槛。",
+          "en": "Repurchased 307,238,500 shares for HK$112.0bn, exceeding the threshold."
+        },
+        "achievementRatioPct": null,
+        "status": "exceeded",
+        "sourcePromise": {
+          "zh": "腾讯 FY2023 年报 p.5（2024 回购超过 HK$100bn）。",
+          "en": "Tencent FY2023 Annual Report p.5 (2024 buybacks above HK$100bn)."
+        },
+        "sourceActual": {
+          "zh": "腾讯 FY2024 年报 p.28（307,238,500 股、HK$112.0bn）。",
+          "en": "Tencent FY2024 Annual Report p.28 (307,238,500 shares for HK$112.0bn)."
+        },
+        "evidenceTier": "T1",
+        "verificationNote": {
+          "zh": "仅核验可观察的承诺样本；ongoing 未到期项目不计分。",
+          "en": "Only observable commitment samples are assessed; ongoing immature targets are unscored."
+        },
+        "scoringMethod": {
+          "zh": "exceeded/met=100，partial=50，missed/delayed=0；ongoing/pending 剔除分母。",
+          "en": "exceeded/met=100, partial=50, missed/delayed=0; ongoing/pending are excluded from the denominator."
+        }
+      },
+      {
+        "id": "P05",
+        "dateOrReportMade": {
+          "zh": "2024-05",
+          "en": "2024-05"
+        },
+        "executive": {
+          "zh": "马化腾、刘炽平及董事会",
+          "en": "Pony Ma, Martin Lau and the Board"
+        },
+        "category": {
+          "zh": "游戏团队重组",
+          "en": "Games team reorganisation"
+        },
+        "promiseStatement": {
+          "zh": "重组游戏团队并恢复本土及国际游戏增长。",
+          "en": "Reorganise games teams and restore Domestic and International Games growth."
+        },
+        "targetPeriod": {
+          "zh": "FY2024",
+          "en": "FY2024"
+        },
+        "targetMetric": {
+          "zh": "重组游戏团队并恢复本土及国际游戏增长。",
+          "en": "Reorganise games teams and restore Domestic and International Games growth."
+        },
+        "actualResult": {
+          "zh": "本土游戏由约 126.7bn 升至 139.7bn，国际游戏官方约数由 53.2bn 升至 58.0bn。",
+          "en": "Domestic Games rose from about RMB126.7bn to RMB139.7bn and official International Games rounded revenue from RMB53.2bn to RMB58.0bn."
+        },
+        "achievementRatioPct": null,
+        "status": "met",
+        "sourcePromise": {
+          "zh": "腾讯 1Q2024 业绩公告 p.1（游戏团队重组开始见效，奠定未来季度收入恢复增长基础）。",
+          "en": "Tencent 1Q2024 Results Announcement p.1 (game team reorganisations benefiting titles and laying the foundation for revenue growth in future quarters)."
+        },
+        "sourceActual": {
+          "zh": "腾讯 FY2024 年报 pp.7–9、187（本土及国际游戏收入）。",
+          "en": "Tencent FY2024 Annual Report pp.7–9 and 187 (Domestic and International Games revenue)."
+        },
+        "evidenceTier": "T1",
+        "verificationNote": {
+          "zh": "仅核验可观察的承诺样本；ongoing 未到期项目不计分。",
+          "en": "Only observable commitment samples are assessed; ongoing immature targets are unscored."
+        },
+        "scoringMethod": {
+          "zh": "exceeded/met=100，partial=50，missed/delayed=0；ongoing/pending 剔除分母。",
+          "en": "exceeded/met=100, partial=50, missed/delayed=0; ongoing/pending are excluded from the denominator."
+        }
+      },
+      {
+        "id": "P06",
+        "dateOrReportMade": {
+          "zh": "2024-05",
+          "en": "2024-05"
+        },
+        "executive": {
+          "zh": "马化腾、刘炽平及董事会",
+          "en": "Pony Ma, Martin Lau and the Board"
+        },
+        "category": {
+          "zh": "经营杠杆",
+          "en": "Operating leverage"
+        },
+        "promiseStatement": {
+          "zh": "延续高质量增长，使毛利和经营盈利增速高于收入。",
+          "en": "Sustain high-quality growth with gross and operating profit growing faster than revenue."
+        },
+        "targetPeriod": {
+          "zh": "FY2024",
+          "en": "FY2024"
+        },
+        "targetMetric": {
+          "zh": "延续高质量增长，使毛利和经营盈利增速高于收入。",
+          "en": "Sustain high-quality growth with gross and operating profit growing faster than revenue."
+        },
+        "actualResult": {
+          "zh": "收入 +8%，毛利 +19%，IFRS 经营盈利 +30%。",
+          "en": "Revenue +8%, gross profit +19% and IFRS operating profit +30%."
+        },
+        "achievementRatioPct": null,
+        "status": "met",
+        "sourcePromise": {
+          "zh": "腾讯 1Q2024 业绩公告 p.1（毛利及经营盈利增速继续高于收入）。",
+          "en": "Tencent 1Q2024 Results Announcement p.1 (gross and operating profit growth continuing to outpace revenue growth)."
+        },
+        "sourceActual": {
+          "zh": "腾讯 FY2024 年报 pp.7–18、123（收入、毛利与 IFRS 经营盈利）。",
+          "en": "Tencent FY2024 Annual Report pp.7–18 and 123 (revenue, gross profit and IFRS operating profit)."
+        },
+        "evidenceTier": "T1",
+        "verificationNote": {
+          "zh": "仅核验可观察的承诺样本；ongoing 未到期项目不计分。",
+          "en": "Only observable commitment samples are assessed; ongoing immature targets are unscored."
+        },
+        "scoringMethod": {
+          "zh": "exceeded/met=100，partial=50，missed/delayed=0；ongoing/pending 剔除分母。",
+          "en": "exceeded/met=100, partial=50, missed/delayed=0; ongoing/pending are excluded from the denominator."
+        }
+      },
+      {
+        "id": "P07",
+        "dateOrReportMade": {
+          "zh": "2025-03",
+          "en": "2025-03"
+        },
+        "executive": {
+          "zh": "马化腾、刘炽平及董事会",
+          "en": "Pony Ma, Martin Lau and the Board"
+        },
+        "category": {
+          "zh": "FY2025 回购",
+          "en": "FY2025 buybacks"
+        },
+        "promiseStatement": {
+          "zh": "FY2025 回购至少 HK$80bn。",
+          "en": "Repurchase at least HK$80bn of shares in FY2025."
+        },
+        "targetPeriod": {
+          "zh": "FY2025",
+          "en": "FY2025"
+        },
+        "targetMetric": {
+          "zh": "FY2025 回购至少 HK$80bn。",
+          "en": "Repurchase at least HK$80bn of shares in FY2025."
+        },
+        "actualResult": {
+          "zh": "实际 HK$80.036bn，达到但仅略超下限，因此评为 met。",
+          "en": "Actual HK$80.036bn met but only narrowly exceeded the floor, so it is scored met."
+        },
+        "achievementRatioPct": null,
+        "status": "met",
+        "sourcePromise": {
+          "zh": "腾讯 FY2024 年报 p.5（2025 回购至少 HK$80bn）。",
+          "en": "Tencent FY2024 Annual Report p.5 (at least HK$80bn buybacks in 2025)."
+        },
+        "sourceActual": {
+          "zh": "腾讯 FY2025 年报 p.28（153,415,000 股、HK$80.036bn）。",
+          "en": "Tencent FY2025 Annual Report p.28 (153,415,000 shares for HK$80.036bn)."
+        },
+        "evidenceTier": "T1",
+        "verificationNote": {
+          "zh": "仅核验可观察的承诺样本；ongoing 未到期项目不计分。",
+          "en": "Only observable commitment samples are assessed; ongoing immature targets are unscored."
+        },
+        "scoringMethod": {
+          "zh": "exceeded/met=100，partial=50，missed/delayed=0；ongoing/pending 剔除分母。",
+          "en": "exceeded/met=100, partial=50, missed/delayed=0; ongoing/pending are excluded from the denominator."
+        }
+      },
+      {
+        "id": "P08",
+        "dateOrReportMade": {
+          "zh": "2025-03",
+          "en": "2025-03"
+        },
+        "executive": {
+          "zh": "马化腾、刘炽平及董事会",
+          "en": "Pony Ma, Martin Lau and the Board"
+        },
+        "category": {
+          "zh": "FY2024 年度派息",
+          "en": "FY2024 dividend"
+        },
+        "promiseStatement": {
+          "zh": "FY2024 每股股息提高 32% 至 HK$4.50。",
+          "en": "Raise the FY2024 dividend by 32% to HK$4.50 per share."
+        },
+        "targetPeriod": {
+          "zh": "FY2024",
+          "en": "FY2024"
+        },
+        "targetMetric": {
+          "zh": "FY2024 每股股息提高 32% 至 HK$4.50。",
+          "en": "Raise the FY2024 dividend by 32% to HK$4.50 per share."
+        },
+        "actualResult": {
+          "zh": "宣派每股 HK$4.50，与承诺一致。",
+          "en": "Declared HK$4.50 per share, matching the commitment."
+        },
+        "achievementRatioPct": null,
+        "status": "met",
+        "sourcePromise": {
+          "zh": "腾讯 FY2024 年报 p.5（股息提高 32% 至 HK$4.50）。",
+          "en": "Tencent FY2024 Annual Report p.5 (32% dividend increase to HK$4.50)."
+        },
+        "sourceActual": {
+          "zh": "腾讯 FY2025 年报 p.6（FY2024 每股 HK$4.50）。",
+          "en": "Tencent FY2025 Annual Report p.6 (FY2024 dividend of HK$4.50 per share)."
+        },
+        "evidenceTier": "T1",
+        "verificationNote": {
+          "zh": "仅核验可观察的承诺样本；ongoing 未到期项目不计分。",
+          "en": "Only observable commitment samples are assessed; ongoing immature targets are unscored."
+        },
+        "scoringMethod": {
+          "zh": "exceeded/met=100，partial=50，missed/delayed=0；ongoing/pending 剔除分母。",
+          "en": "exceeded/met=100, partial=50, missed/delayed=0; ongoing/pending are excluded from the denominator."
+        }
+      },
+      {
+        "id": "P09",
+        "dateOrReportMade": {
+          "zh": "2025-03",
+          "en": "2025-03"
+        },
+        "executive": {
+          "zh": "马化腾、刘炽平及董事会",
+          "en": "Pony Ma, Martin Lau and the Board"
+        },
+        "category": {
+          "zh": "AI 资本投入",
+          "en": "AI capital investment"
+        },
+        "promiseStatement": {
+          "zh": "FY2025 进一步增加资本开支以支持 AI。",
+          "en": "Further increase capital expenditures in FY2025 to support AI."
+        },
+        "targetPeriod": {
+          "zh": "FY2025",
+          "en": "FY2025"
+        },
+        "targetMetric": {
+          "zh": "FY2025 进一步增加资本开支以支持 AI。",
+          "en": "Further increase capital expenditures in FY2025 to support AI."
+        },
+        "actualResult": {
+          "zh": "总资本开支由 76,760 增至 79,198。",
+          "en": "Total capital expenditures rose from 76,760 to 79,198."
+        },
+        "achievementRatioPct": null,
+        "status": "met",
+        "sourcePromise": {
+          "zh": "腾讯 FY2024 年报 pp.4、17（增加 AI 相关资本开支）。",
+          "en": "Tencent FY2024 Annual Report pp.4 and 17 (increased AI-related capital expenditures)."
+        },
+        "sourceActual": {
+          "zh": "腾讯 FY2025 年报 p.17（总资本开支 79,198，FY2024 为 76,760）。",
+          "en": "Tencent FY2025 Annual Report p.17 (total CapEx of 79,198 versus 76,760 in FY2024)."
+        },
+        "evidenceTier": "T1",
+        "verificationNote": {
+          "zh": "仅核验可观察的承诺样本；ongoing 未到期项目不计分。",
+          "en": "Only observable commitment samples are assessed; ongoing immature targets are unscored."
+        },
+        "scoringMethod": {
+          "zh": "exceeded/met=100，partial=50，missed/delayed=0；ongoing/pending 剔除分母。",
+          "en": "exceeded/met=100, partial=50, missed/delayed=0; ongoing/pending are excluded from the denominator."
+        }
+      },
+      {
+        "id": "P10",
+        "dateOrReportMade": {
+          "zh": "2025-03",
+          "en": "2025-03"
+        },
+        "executive": {
+          "zh": "马化腾、刘炽平及董事会",
+          "en": "Pony Ma, Martin Lau and the Board"
+        },
+        "category": {
+          "zh": "高质量增长战略",
+          "en": "High-quality growth strategy"
+        },
+        "promiseStatement": {
+          "zh": "以高质量增长战略改善业务组合和盈利质量。",
+          "en": "Use the high-quality growth strategy to improve mix and earnings quality."
+        },
+        "targetPeriod": {
+          "zh": "FY2025",
+          "en": "FY2025"
+        },
+        "targetMetric": {
+          "zh": "以高质量增长战略改善业务组合和盈利质量。",
+          "en": "Use the high-quality growth strategy to improve mix and earnings quality."
+        },
+        "actualResult": {
+          "zh": "毛利率由 52.9% 升至 56.2%，Core EBIT margin 由 30.3% 升至 32.6%。",
+          "en": "Gross margin rose from 52.9% to 56.2% and Core EBIT margin from 30.3% to 32.6%."
+        },
+        "achievementRatioPct": null,
+        "status": "met",
+        "sourcePromise": {
+          "zh": "腾讯 FY2024 年报 pp.4–10（高质量增长战略）。",
+          "en": "Tencent FY2024 Annual Report pp.4–10 (high-quality growth strategy)."
+        },
+        "sourceActual": {
+          "zh": "腾讯 FY2025 年报 p.9、p.129（毛利率及 Core EBIT 复算）。",
+          "en": "Tencent FY2025 Annual Report pp.9 and 129 (gross margin and Core EBIT recomputation)."
+        },
+        "evidenceTier": "T1",
+        "verificationNote": {
+          "zh": "仅核验可观察的承诺样本；ongoing 未到期项目不计分。",
+          "en": "Only observable commitment samples are assessed; ongoing immature targets are unscored."
+        },
+        "scoringMethod": {
+          "zh": "exceeded/met=100，partial=50，missed/delayed=0；ongoing/pending 剔除分母。",
+          "en": "exceeded/met=100, partial=50, missed/delayed=0; ongoing/pending are excluded from the denominator."
+        }
+      },
+      {
+        "id": "P11",
+        "dateOrReportMade": {
+          "zh": "2025-03",
+          "en": "2025-03"
+        },
+        "executive": {
+          "zh": "马化腾、刘炽平及董事会",
+          "en": "Pony Ma, Martin Lau and the Board"
+        },
+        "category": {
+          "zh": "AI 投资回报",
+          "en": "AI investment returns"
+        },
+        "promiseStatement": {
+          "zh": "AI 投入应通过广告、游戏及企业采用产生持续回报。",
+          "en": "AI investment should generate ongoing returns through advertising, games and enterprise adoption."
+        },
+        "targetPeriod": {
+          "zh": "FY2026 onwards",
+          "en": "FY2026 onwards"
+        },
+        "targetMetric": {
+          "zh": "AI 投入应通过广告、游戏及企业采用产生持续回报。",
+          "en": "AI investment should generate ongoing returns through advertising, games and enterprise adoption."
+        },
+        "actualResult": {
+          "zh": "管理层披露广告与游戏效率改善，但长期增量回报仍需跨周期核验。",
+          "en": "Management reports advertising and games efficiency gains, but durable incremental returns still require multi-cycle verification."
+        },
+        "achievementRatioPct": null,
+        "status": "ongoing",
+        "sourcePromise": {
+          "zh": "腾讯 FY2024 年报 p.4（AI 投入产生持续回报）。",
+          "en": "Tencent FY2024 Annual Report p.4 (AI investments generating ongoing returns)."
+        },
+        "sourceActual": {
+          "zh": "腾讯 1Q2026 业绩公告 pp.1–3（AI 产品进展、广告及云需求）；2Q2026 pp.1–3；3Q2026 pp.1–3。持续回报仍未到期。",
+          "en": "Tencent 1Q2026 Results Announcement pp.1–3 (AI product progress, advertising and cloud demand); 2Q2026 pp.1–3; 3Q2026 pp.1–3. Durable returns remain unexpired."
+        },
+        "evidenceTier": "T1",
+        "verificationNote": {
+          "zh": "仅核验可观察的承诺样本；ongoing 未到期项目不计分。",
+          "en": "Only observable commitment samples are assessed; ongoing immature targets are unscored."
+        },
+        "scoringMethod": {
+          "zh": "exceeded/met=100，partial=50，missed/delayed=0；ongoing/pending 剔除分母。",
+          "en": "exceeded/met=100, partial=50, missed/delayed=0; ongoing/pending are excluded from the denominator."
+        }
+      },
+      {
+        "id": "P12",
+        "dateOrReportMade": {
+          "zh": "2026-03",
+          "en": "2026-03"
+        },
+        "executive": {
+          "zh": "马化腾、刘炽平及董事会",
+          "en": "Pony Ma, Martin Lau and the Board"
+        },
+        "category": {
+          "zh": "新 AI 产品投入",
+          "en": "New AI product investment"
+        },
+        "promiseStatement": {
+          "zh": "2026 新 AI 产品投入较 2025 的 RMB18bn 超翻倍。",
+          "en": "More than double new AI product investment in 2026 from RMB18bn in 2025."
+        },
+        "targetPeriod": {
+          "zh": "FY2026",
+          "en": "FY2026"
+        },
+        "targetMetric": {
+          "zh": "2026 新 AI 产品投入较 2025 的 RMB18bn 超翻倍。",
+          "en": "More than double new AI product investment in 2026 from RMB18bn in 2025."
+        },
+        "actualResult": {
+          "zh": "2026 首三季相关投入约 RMB34.5bn，年度目标尚未届满。",
+          "en": "Related investment was about RMB34.5bn in the first three quarters of 2026; the annual target remains open."
+        },
+        "achievementRatioPct": null,
+        "status": "ongoing",
+        "sourcePromise": {
+          "zh": "腾讯 FY2025 年度业绩演示 p.12（2025 新 AI 产品成本费用 RMB18bn，2026 投入预计超翻倍）。",
+          "en": "Tencent FY2025 Annual Results Presentation p.12 (RMB18bn of new AI product costs and expenses in 2025 and expected to more than double in 2026)."
+        },
+        "sourceActual": {
+          "zh": "腾讯 1Q2026、2Q2026、3Q2026 业绩公告均见印刷 p.1：Non-IFRS 经营盈利（剔除新 AI 产品）分别为 84.4、86.1、83.3，报告 Non-IFRS 经营盈利为 75.6、75.6、68.1，差额合计约 RMB34.5bn；该差额是新 AI 产品经营投入口径，不是资本开支。",
+          "en": "Tencent 1Q2026, 2Q2026 and 3Q2026 Results Announcements, each printed p.1: Non-IFRS operating profit excluding new AI products was 84.4, 86.1 and 83.3 versus reported 75.6, 75.6 and 68.1; the differences total about RMB34.5bn. This is an operating investment measure for new AI products, not capital expenditure."
+        },
+        "evidenceTier": "T1",
+        "verificationNote": {
+          "zh": "仅核验可观察的承诺样本；ongoing 未到期项目不计分。",
+          "en": "Only observable commitment samples are assessed; ongoing immature targets are unscored."
+        },
+        "scoringMethod": {
+          "zh": "exceeded/met=100，partial=50，missed/delayed=0；ongoing/pending 剔除分母。",
+          "en": "exceeded/met=100, partial=50, missed/delayed=0; ongoing/pending are excluded from the denominator."
+        }
+      },
+      {
+        "id": "P13",
+        "dateOrReportMade": {
+          "zh": "2026-03",
+          "en": "2026-03"
+        },
+        "executive": {
+          "zh": "马化腾、刘炽平及董事会",
+          "en": "Pony Ma, Martin Lau and the Board"
+        },
+        "category": {
+          "zh": "2026 股东回报",
+          "en": "2026 shareholder returns"
+        },
+        "promiseStatement": {
+          "zh": "2026 减少回购并增加股息，将资金转向 AI 投入。",
+          "en": "Reduce buybacks and increase dividends in 2026 while redirecting funds toward AI."
+        },
+        "targetPeriod": {
+          "zh": "FY2026",
+          "en": "FY2026"
+        },
+        "targetMetric": {
+          "zh": "2026 减少回购并增加股息，将资金转向 AI 投入。",
+          "en": "Reduce buybacks and increase dividends in 2026 while redirecting funds toward AI."
+        },
+        "actualResult": {
+          "zh": "首三季回购约 HK$7.6bn、16.9bn、7.0bn，已体现减少回购方向；年度股息尚未宣派，完整目标仍未到期。",
+          "en": "Buybacks of about HK$7.6bn, HK$16.9bn and HK$7.0bn in the first three quarters show the intended reduction; the annual dividend has not yet been declared and the full target remains open."
+        },
+        "achievementRatioPct": null,
+        "status": "ongoing",
+        "sourcePromise": {
+          "zh": "腾讯 FY2025 年度业绩演示 p.30（2026 回购金额可能低于 2025，同时增加股息）。",
+          "en": "Tencent FY2025 Annual Results Presentation p.30 (likely lower 2026 buybacks than 2025 while increasing dividends)."
+        },
+        "sourceActual": {
+          "zh": "腾讯 1Q2026 业绩公告 p.1；2Q2026 p.2；3Q2026 p.2（季度回购金额）；截至 2026-12-17 尚未宣派 2026 年度股息。",
+          "en": "Tencent 1Q2026 Results Announcement p.1; 2Q2026 p.2; 3Q2026 p.2 for quarterly buybacks; no FY2026 annual dividend had been declared as of 2026-12-17."
+        },
+        "evidenceTier": "T1",
+        "verificationNote": {
+          "zh": "仅核验可观察的承诺样本；ongoing 未到期项目不计分。",
+          "en": "Only observable commitment samples are assessed; ongoing immature targets are unscored."
+        },
+        "scoringMethod": {
+          "zh": "exceeded/met=100，partial=50，missed/delayed=0；ongoing/pending 剔除分母。",
+          "en": "exceeded/met=100, partial=50, missed/delayed=0; ongoing/pending are excluded from the denominator."
+        }
+      },
+      {
+        "id": "P14",
+        "dateOrReportMade": {
+          "zh": "2026-03",
+          "en": "2026-03"
+        },
+        "executive": {
+          "zh": "马化腾、刘炽平及董事会",
+          "en": "Pony Ma, Martin Lau and the Board"
+        },
+        "category": {
+          "zh": "外部云增长",
+          "en": "External cloud growth"
+        },
+        "promiseStatement": {
+          "zh": "2026 外部云稳健增长并保持盈利性回报。",
+          "en": "Deliver robust external cloud growth with profitable returns in 2026."
+        },
+        "targetPeriod": {
+          "zh": "FY2026",
+          "en": "FY2026"
+        },
+        "targetMetric": {
+          "zh": "2026 外部云稳健增长并保持盈利性回报。",
+          "en": "Deliver robust external cloud growth with profitable returns in 2026."
+        },
+        "actualResult": {
+          "zh": "季度披露显示云业务增长与盈利改善，全年目标仍在观察期。",
+          "en": "Quarterly disclosures indicate cloud growth and improving profitability; the full-year target remains under observation."
+        },
+        "achievementRatioPct": null,
+        "status": "ongoing",
+        "sourcePromise": {
+          "zh": "腾讯 FY2025 年度业绩演示 p.13（2026 外部云收入稳健增长并保持良好盈利及回报）。",
+          "en": "Tencent FY2025 Annual Results Presentation p.13 (robust external cloud revenue growth with solid profitability and returns in 2026)."
+        },
+        "sourceActual": {
+          "zh": "腾讯 1Q2026 业绩公告 p.2（企业服务收入 +20%）；2Q2026 p.2（云需求增长）；3Q2026 p.1–2（云服务收入增速提升、季度同比 +35%）；全年盈利回报尚未到期。",
+          "en": "Tencent 1Q2026 Results Announcement p.2 (Business Services revenue +20%); 2Q2026 p.2 (cloud demand growth); 3Q2026 pp.1–2 (faster cloud growth and +35% year-on-year); full-year profitable returns remain unexpired."
+        },
+        "evidenceTier": "T1",
+        "verificationNote": {
+          "zh": "仅核验可观察的承诺样本；ongoing 未到期项目不计分。",
+          "en": "Only observable commitment samples are assessed; ongoing immature targets are unscored."
+        },
+        "scoringMethod": {
+          "zh": "exceeded/met=100，partial=50，missed/delayed=0；ongoing/pending 剔除分母。",
+          "en": "exceeded/met=100, partial=50, missed/delayed=0; ongoing/pending are excluded from the denominator."
+        }
+      }
+    ]
+  },
+  "fieldSources": {
+    "incomeStatement": {
+      "revenueTotal": [
+        {
+          "zh": "FY2023 比较数：腾讯 FY2024 年报，印刷 p.187；官方综合财务报表或管理层讨论披露金额。",
+          "en": "FY2023 comparative: Tencent FY2024 Annual Report, printed p.187. Official consolidated statement or MD&A figure."
+        },
+        {
+          "zh": "FY2024：腾讯 FY2024 年报，印刷 p.187；官方综合财务报表或管理层讨论披露金额。",
+          "en": "FY2024: Tencent FY2024 Annual Report, printed p.187. Official consolidated statement or MD&A figure."
+        },
+        {
+          "zh": "FY2025：腾讯 FY2025 年报，印刷 p.195；官方综合财务报表或管理层讨论披露金额。",
+          "en": "FY2025: Tencent FY2025 Annual Report, printed p.195. Official consolidated statement or MD&A figure."
+        }
+      ],
+      "revenueVAS": [
+        {
+          "zh": "FY2023 比较数：腾讯 FY2024 年报，印刷 p.187；官方综合财务报表或管理层讨论披露金额。",
+          "en": "FY2023 comparative: Tencent FY2024 Annual Report, printed p.187. Official consolidated statement or MD&A figure."
+        },
+        {
+          "zh": "FY2024：腾讯 FY2024 年报，印刷 p.187；官方综合财务报表或管理层讨论披露金额。",
+          "en": "FY2024: Tencent FY2024 Annual Report, printed p.187. Official consolidated statement or MD&A figure."
+        },
+        {
+          "zh": "FY2025：腾讯 FY2025 年报，印刷 p.195；官方综合财务报表或管理层讨论披露金额。",
+          "en": "FY2025: Tencent FY2025 Annual Report, printed p.195. Official consolidated statement or MD&A figure."
+        }
+      ],
+      "revenueDomesticGames": [
+        {
+          "zh": "FY2023：腾讯 FY2023 年报印刷 p.9；官方约数 RMB126.7bn。",
+          "en": "FY2023: Tencent FY2023 Annual Report printed p.9; official rounded figure of RMB126.7bn."
+        },
+        {
+          "zh": "FY2024：腾讯 FY2024 年报印刷 p.8；官方约数 RMB139.7bn。",
+          "en": "FY2024: Tencent FY2024 Annual Report printed p.8; official rounded figure of RMB139.7bn."
+        },
+        {
+          "zh": "FY2025：腾讯 FY2025 年报印刷 p.8；官方约数 RMB164.2bn。",
+          "en": "FY2025: Tencent FY2025 Annual Report printed p.8; official rounded figure of RMB164.2bn."
+        }
+      ],
+      "revenueInternationalGames": [
+        {
+          "zh": "FY2023：腾讯 FY2023 年报印刷 p.9 的国际游戏官方约数，及 FY2024 年报印刷 p.187 的精确游戏合计；以游戏合计减本土约数计算，非官方精确披露。",
+          "en": "FY2023: Tencent FY2023 Annual Report printed p.9 for the official international-games rounded figure and FY2024 Annual Report printed p.187 for precise total games; calculated as total games less domestic rounded revenue, not an official precise figure."
+        },
+        {
+          "zh": "FY2024：腾讯 FY2024 年报印刷 pp.8、187；以精确游戏合计减本土官方约数计算，非官方精确披露。",
+          "en": "FY2024: Tencent FY2024 Annual Report printed pp.8 and 187; calculated as precise total games less domestic rounded revenue, not an official precise figure."
+        },
+        {
+          "zh": "FY2025：腾讯 FY2025 年报印刷 pp.8、195；以精确游戏合计减本土官方约数计算，非官方精确披露。",
+          "en": "FY2025: Tencent FY2025 Annual Report printed pp.8 and 195; calculated as precise total games less domestic rounded revenue, not an official precise figure."
+        }
+      ],
+      "revenueSocialNetworks": [
+        {
+          "zh": "FY2023 比较数：腾讯 FY2024 年报，印刷 p.187；官方综合财务报表或管理层讨论披露金额。",
+          "en": "FY2023 comparative: Tencent FY2024 Annual Report, printed p.187. Official consolidated statement or MD&A figure."
+        },
+        {
+          "zh": "FY2024：腾讯 FY2024 年报，印刷 p.187；官方综合财务报表或管理层讨论披露金额。",
+          "en": "FY2024: Tencent FY2024 Annual Report, printed p.187. Official consolidated statement or MD&A figure."
+        },
+        {
+          "zh": "FY2025：腾讯 FY2025 年报，印刷 p.195；官方综合财务报表或管理层讨论披露金额。",
+          "en": "FY2025: Tencent FY2025 Annual Report, printed p.195. Official consolidated statement or MD&A figure."
+        }
+      ],
+      "revenueMarketingServices": [
+        {
+          "zh": "FY2023 比较数：腾讯 FY2024 年报，印刷 p.187；官方综合财务报表或管理层讨论披露金额。",
+          "en": "FY2023 comparative: Tencent FY2024 Annual Report, printed p.187. Official consolidated statement or MD&A figure."
+        },
+        {
+          "zh": "FY2024：腾讯 FY2024 年报，印刷 p.187；官方综合财务报表或管理层讨论披露金额。",
+          "en": "FY2024: Tencent FY2024 Annual Report, printed p.187. Official consolidated statement or MD&A figure."
+        },
+        {
+          "zh": "FY2025：腾讯 FY2025 年报，印刷 p.195；官方综合财务报表或管理层讨论披露金额。",
+          "en": "FY2025: Tencent FY2025 Annual Report, printed p.195. Official consolidated statement or MD&A figure."
+        }
+      ],
+      "revenueFinTechAndBusinessServices": [
+        {
+          "zh": "FY2023 比较数：腾讯 FY2024 年报，印刷 p.187；官方综合财务报表或管理层讨论披露金额。",
+          "en": "FY2023 comparative: Tencent FY2024 Annual Report, printed p.187. Official consolidated statement or MD&A figure."
+        },
+        {
+          "zh": "FY2024：腾讯 FY2024 年报，印刷 p.187；官方综合财务报表或管理层讨论披露金额。",
+          "en": "FY2024: Tencent FY2024 Annual Report, printed p.187. Official consolidated statement or MD&A figure."
+        },
+        {
+          "zh": "FY2025：腾讯 FY2025 年报，印刷 p.195；官方综合财务报表或管理层讨论披露金额。",
+          "en": "FY2025: Tencent FY2025 Annual Report, printed p.195. Official consolidated statement or MD&A figure."
+        }
+      ],
+      "revenueOthers": [
+        {
+          "zh": "FY2023 比较数：腾讯 FY2024 年报，印刷 p.187；官方综合财务报表或管理层讨论披露金额。",
+          "en": "FY2023 comparative: Tencent FY2024 Annual Report, printed p.187. Official consolidated statement or MD&A figure."
+        },
+        {
+          "zh": "FY2024：腾讯 FY2024 年报，印刷 p.187；官方综合财务报表或管理层讨论披露金额。",
+          "en": "FY2024: Tencent FY2024 Annual Report, printed p.187. Official consolidated statement or MD&A figure."
+        },
+        {
+          "zh": "FY2025：腾讯 FY2025 年报，印刷 p.195；官方综合财务报表或管理层讨论披露金额。",
+          "en": "FY2025: Tencent FY2025 Annual Report, printed p.195. Official consolidated statement or MD&A figure."
+        }
+      ],
+      "costOfSales": [
+        {
+          "zh": "FY2023 比较数：腾讯 FY2024 年报，印刷 p.123；官方综合财务报表或管理层讨论披露金额。",
+          "en": "FY2023 comparative: Tencent FY2024 Annual Report, printed p.123. Official consolidated statement or MD&A figure."
+        },
+        {
+          "zh": "FY2024：腾讯 FY2024 年报，印刷 p.123；官方综合财务报表或管理层讨论披露金额。",
+          "en": "FY2024: Tencent FY2024 Annual Report, printed p.123. Official consolidated statement or MD&A figure."
+        },
+        {
+          "zh": "FY2025：腾讯 FY2025 年报，印刷 p.129；官方综合财务报表或管理层讨论披露金额。",
+          "en": "FY2025: Tencent FY2025 Annual Report, printed p.129. Official consolidated statement or MD&A figure."
+        }
+      ],
+      "grossProfit": [
+        {
+          "zh": "FY2023 比较数：腾讯 FY2024 年报，印刷 p.123；官方综合财务报表或管理层讨论披露金额。",
+          "en": "FY2023 comparative: Tencent FY2024 Annual Report, printed p.123. Official consolidated statement or MD&A figure."
+        },
+        {
+          "zh": "FY2024：腾讯 FY2024 年报，印刷 p.123；官方综合财务报表或管理层讨论披露金额。",
+          "en": "FY2024: Tencent FY2024 Annual Report, printed p.123. Official consolidated statement or MD&A figure."
+        },
+        {
+          "zh": "FY2025：腾讯 FY2025 年报，印刷 p.129；官方综合财务报表或管理层讨论披露金额。",
+          "en": "FY2025: Tencent FY2025 Annual Report, printed p.129. Official consolidated statement or MD&A figure."
+        }
+      ],
+      "grossMarginPct": [
+        {
+          "zh": "FY2023 比较数：腾讯 FY2024 年报，印刷 p.123；由精确财务报表金额计算的比率，展示至一位小数。",
+          "en": "FY2023 comparative: Tencent FY2024 Annual Report, printed p.123. Calculated ratio from the exact statement amounts; displayed to one decimal place."
+        },
+        {
+          "zh": "FY2024：腾讯 FY2024 年报，印刷 p.123；由精确财务报表金额计算的比率，展示至一位小数。",
+          "en": "FY2024: Tencent FY2024 Annual Report, printed p.123. Calculated ratio from the exact statement amounts; displayed to one decimal place."
+        },
+        {
+          "zh": "FY2025：腾讯 FY2025 年报，印刷 p.129；由精确财务报表金额计算的比率，展示至一位小数。",
+          "en": "FY2025: Tencent FY2025 Annual Report, printed p.129. Calculated ratio from the exact statement amounts; displayed to one decimal place."
+        }
+      ],
+      "grossMarginVASPct": [
+        {
+          "zh": "FY2023 比较数：腾讯 FY2024 年报，印刷 p.9；官方综合财务报表或管理层讨论披露金额。",
+          "en": "FY2023 comparative: Tencent FY2024 Annual Report, printed p.9. Official consolidated statement or MD&A figure."
+        },
+        {
+          "zh": "FY2024：腾讯 FY2024 年报，印刷 p.9；官方综合财务报表或管理层讨论披露金额。",
+          "en": "FY2024: Tencent FY2024 Annual Report, printed p.9. Official consolidated statement or MD&A figure."
+        },
+        {
+          "zh": "FY2025：腾讯 FY2025 年报，印刷 p.9；官方综合财务报表或管理层讨论披露金额。",
+          "en": "FY2025: Tencent FY2025 Annual Report, printed p.9. Official consolidated statement or MD&A figure."
+        }
+      ],
+      "grossMarginMarketingPct": [
+        {
+          "zh": "FY2023 比较数：腾讯 FY2024 年报，印刷 p.9；官方综合财务报表或管理层讨论披露金额。",
+          "en": "FY2023 comparative: Tencent FY2024 Annual Report, printed p.9. Official consolidated statement or MD&A figure."
+        },
+        {
+          "zh": "FY2024：腾讯 FY2024 年报，印刷 p.9；官方综合财务报表或管理层讨论披露金额。",
+          "en": "FY2024: Tencent FY2024 Annual Report, printed p.9. Official consolidated statement or MD&A figure."
+        },
+        {
+          "zh": "FY2025：腾讯 FY2025 年报，印刷 p.9；官方综合财务报表或管理层讨论披露金额。",
+          "en": "FY2025: Tencent FY2025 Annual Report, printed p.9. Official consolidated statement or MD&A figure."
+        }
+      ],
+      "grossMarginFinTechPct": [
+        {
+          "zh": "FY2023 比较数：腾讯 FY2024 年报，印刷 p.9；官方综合财务报表或管理层讨论披露金额。",
+          "en": "FY2023 comparative: Tencent FY2024 Annual Report, printed p.9. Official consolidated statement or MD&A figure."
+        },
+        {
+          "zh": "FY2024：腾讯 FY2024 年报，印刷 p.9；官方综合财务报表或管理层讨论披露金额。",
+          "en": "FY2024: Tencent FY2024 Annual Report, printed p.9. Official consolidated statement or MD&A figure."
+        },
+        {
+          "zh": "FY2025：腾讯 FY2025 年报，印刷 p.9；官方综合财务报表或管理层讨论披露金额。",
+          "en": "FY2025: Tencent FY2025 Annual Report, printed p.9. Official consolidated statement or MD&A figure."
+        }
+      ],
+      "sellingAndMarketingExp": [
+        {
+          "zh": "FY2023 比较数：腾讯 FY2024 年报，印刷 p.123；官方综合财务报表或管理层讨论披露金额。",
+          "en": "FY2023 comparative: Tencent FY2024 Annual Report, printed p.123. Official consolidated statement or MD&A figure."
+        },
+        {
+          "zh": "FY2024：腾讯 FY2024 年报，印刷 p.123；官方综合财务报表或管理层讨论披露金额。",
+          "en": "FY2024: Tencent FY2024 Annual Report, printed p.123. Official consolidated statement or MD&A figure."
+        },
+        {
+          "zh": "FY2025：腾讯 FY2025 年报，印刷 p.129；官方综合财务报表或管理层讨论披露金额。",
+          "en": "FY2025: Tencent FY2025 Annual Report, printed p.129. Official consolidated statement or MD&A figure."
+        }
+      ],
+      "generalAndAdminExp": [
+        {
+          "zh": "FY2023 比较数：腾讯 FY2024 年报，印刷 p.123；官方综合财务报表或管理层讨论披露金额。",
+          "en": "FY2023 comparative: Tencent FY2024 Annual Report, printed p.123. Official consolidated statement or MD&A figure."
+        },
+        {
+          "zh": "FY2024：腾讯 FY2024 年报，印刷 p.123；官方综合财务报表或管理层讨论披露金额。",
+          "en": "FY2024: Tencent FY2024 Annual Report, printed p.123. Official consolidated statement or MD&A figure."
+        },
+        {
+          "zh": "FY2025：腾讯 FY2025 年报，印刷 p.129；官方综合财务报表或管理层讨论披露金额。",
+          "en": "FY2025: Tencent FY2025 Annual Report, printed p.129. Official consolidated statement or MD&A figure."
+        }
+      ],
+      "rdExpDisclosed": [
+        {
+          "zh": "FY2023 比较数：腾讯 FY2024 年报，印刷 pp.190–191；研发开支官方附注约数，已含于一般及行政开支，不重复扣除。",
+          "en": "FY2023 comparative: Tencent FY2024 Annual Report, printed pp.190–191. Official approximate R&D expense included in G&A; do not deduct again."
+        },
+        {
+          "zh": "FY2024：腾讯 FY2024 年报，印刷 pp.190–191；研发开支官方附注约数，已含于一般及行政开支，不重复扣除。",
+          "en": "FY2024: Tencent FY2024 Annual Report, printed pp.190–191. Official approximate R&D expense included in G&A; do not deduct again."
+        },
+        {
+          "zh": "FY2025：腾讯 FY2025 年报，印刷 pp.198–199；研发开支官方附注约数，已含于一般及行政开支，不重复扣除。",
+          "en": "FY2025: Tencent FY2025 Annual Report, printed pp.198–199. Official approximate R&D expense included in G&A; do not deduct again."
+        }
+      ],
+      "operatingProfitEBIT": [
+        {
+          "zh": "FY2023 比较数：腾讯 FY2024 年报，印刷 p.123；按毛利减销售及市场推广开支、一般及行政开支计算；研发及股份酬金已经扣除，不得重复扣减。",
+          "en": "FY2023 comparative: Tencent FY2024 Annual Report, printed p.123. Calculated as gross profit less selling and marketing expenses and general and administrative expenses; SBC and R&D remain deducted."
+        },
+        {
+          "zh": "FY2024：腾讯 FY2024 年报，印刷 p.123；按毛利减销售及市场推广开支、一般及行政开支计算；研发及股份酬金已经扣除，不得重复扣减。",
+          "en": "FY2024: Tencent FY2024 Annual Report, printed p.123. Calculated as gross profit less selling and marketing expenses and general and administrative expenses; SBC and R&D remain deducted."
+        },
+        {
+          "zh": "FY2025：腾讯 FY2025 年报，印刷 p.129；按毛利减销售及市场推广开支、一般及行政开支计算；研发及股份酬金已经扣除，不得重复扣减。",
+          "en": "FY2025: Tencent FY2025 Annual Report, printed p.129. Calculated as gross profit less selling and marketing expenses and general and administrative expenses; SBC and R&D remain deducted."
+        }
+      ],
+      "operatingMarginPct": [
+        {
+          "zh": "FY2023 比较数：腾讯 FY2024 年报，印刷 p.123；由精确财务报表金额计算的比率，展示至一位小数。",
+          "en": "FY2023 comparative: Tencent FY2024 Annual Report, printed p.123. Calculated ratio from the exact statement amounts; displayed to one decimal place."
+        },
+        {
+          "zh": "FY2024：腾讯 FY2024 年报，印刷 p.123；由精确财务报表金额计算的比率，展示至一位小数。",
+          "en": "FY2024: Tencent FY2024 Annual Report, printed p.123. Calculated ratio from the exact statement amounts; displayed to one decimal place."
+        },
+        {
+          "zh": "FY2025：腾讯 FY2025 年报，印刷 p.129；由精确财务报表金额计算的比率，展示至一位小数。",
+          "en": "FY2025: Tencent FY2025 Annual Report, printed p.129. Calculated ratio from the exact statement amounts; displayed to one decimal place."
+        }
+      ],
+      "interestIncome": [
+        {
+          "zh": "FY2023 比较数：腾讯 FY2024 年报，印刷 p.123；官方综合财务报表或管理层讨论披露金额。",
+          "en": "FY2023 comparative: Tencent FY2024 Annual Report, printed p.123. Official consolidated statement or MD&A figure."
+        },
+        {
+          "zh": "FY2024：腾讯 FY2024 年报，印刷 p.123；官方综合财务报表或管理层讨论披露金额。",
+          "en": "FY2024: Tencent FY2024 Annual Report, printed p.123. Official consolidated statement or MD&A figure."
+        },
+        {
+          "zh": "FY2025：腾讯 FY2025 年报，印刷 p.129；官方综合财务报表或管理层讨论披露金额。",
+          "en": "FY2025: Tencent FY2025 Annual Report, printed p.129. Official consolidated statement or MD&A figure."
+        }
+      ],
+      "otherGainsLossesNet": [
+        {
+          "zh": "FY2023 比较数：腾讯 FY2024 年报，印刷 p.123；官方综合财务报表或管理层讨论披露金额。",
+          "en": "FY2023 comparative: Tencent FY2024 Annual Report, printed p.123. Official consolidated statement or MD&A figure."
+        },
+        {
+          "zh": "FY2024：腾讯 FY2024 年报，印刷 p.123；官方综合财务报表或管理层讨论披露金额。",
+          "en": "FY2024: Tencent FY2024 Annual Report, printed p.123. Official consolidated statement or MD&A figure."
+        },
+        {
+          "zh": "FY2025：腾讯 FY2025 年报，印刷 p.129；官方综合财务报表或管理层讨论披露金额。",
+          "en": "FY2025: Tencent FY2025 Annual Report, printed p.129. Official consolidated statement or MD&A figure."
+        }
+      ],
+      "netGainsLossesInvestmentsAndOthers": [
+        {
+          "zh": "FY2023 比较数：腾讯 FY2024 年报，印刷 p.7, p.123 and Note 9 p.192；IFRS 营业利润之下的投资及其他净收益／（亏损）官方金额，用于完整勾稽除税前盈利，不纳入 Core EBIT。",
+          "en": "FY2023 comparative: Tencent FY2024 Annual Report, printed p.7, p.123 and Note 9 p.192. Official net gains/(losses) from investments and others below IFRS operating profit; completes the profit-before-tax bridge."
+        },
+        {
+          "zh": "FY2024：腾讯 FY2024 年报，印刷 p.7, p.123 and Note 9 p.192；IFRS 营业利润之下的投资及其他净收益／（亏损）官方金额，用于完整勾稽除税前盈利，不纳入 Core EBIT。",
+          "en": "FY2024: Tencent FY2024 Annual Report, printed p.7, p.123 and Note 9 p.192. Official net gains/(losses) from investments and others below IFRS operating profit; completes the profit-before-tax bridge."
+        },
+        {
+          "zh": "FY2025：腾讯 FY2025 年报，印刷 p.7, p.129 and Note 9 p.200；IFRS 营业利润之下的投资及其他净收益／（亏损）官方金额，用于完整勾稽除税前盈利，不纳入 Core EBIT。",
+          "en": "FY2025: Tencent FY2025 Annual Report, printed p.7, p.129 and Note 9 p.200. Official net gains/(losses) from investments and others below IFRS operating profit; completes the profit-before-tax bridge."
+        }
+      ],
+      "operatingProfitIFRS": [
+        {
+          "zh": "FY2023 比较数：腾讯 FY2024 年报，印刷 p.123；官方综合财务报表或管理层讨论披露金额。",
+          "en": "FY2023 comparative: Tencent FY2024 Annual Report, printed p.123. Official consolidated statement or MD&A figure."
+        },
+        {
+          "zh": "FY2024：腾讯 FY2024 年报，印刷 p.123；官方综合财务报表或管理层讨论披露金额。",
+          "en": "FY2024: Tencent FY2024 Annual Report, printed p.123. Official consolidated statement or MD&A figure."
+        },
+        {
+          "zh": "FY2025：腾讯 FY2025 年报，印刷 p.129；官方综合财务报表或管理层讨论披露金额。",
+          "en": "FY2025: Tencent FY2025 Annual Report, printed p.129. Official consolidated statement or MD&A figure."
+        }
+      ],
+      "operatingProfitNonIFRS": [
+        {
+          "zh": "FY2023 比较数：腾讯 FY2024 年报，印刷 pp.21–22；官方综合财务报表或管理层讨论披露金额。",
+          "en": "FY2023 comparative: Tencent FY2024 Annual Report, printed pp.21–22. Official consolidated statement or MD&A figure."
+        },
+        {
+          "zh": "FY2024：腾讯 FY2024 年报，印刷 pp.21–22；官方综合财务报表或管理层讨论披露金额。",
+          "en": "FY2024: Tencent FY2024 Annual Report, printed pp.21–22. Official consolidated statement or MD&A figure."
+        },
+        {
+          "zh": "FY2025：腾讯 FY2025 年报，印刷 pp.21–22；官方综合财务报表或管理层讨论披露金额。",
+          "en": "FY2025: Tencent FY2025 Annual Report, printed pp.21–22. Official consolidated statement or MD&A figure."
+        }
+      ],
+      "shareOfProfitLossAssociatesJVs": [
+        {
+          "zh": "FY2023 比较数：腾讯 FY2024 年报，印刷 p.123；官方综合财务报表或管理层讨论披露金额。",
+          "en": "FY2023 comparative: Tencent FY2024 Annual Report, printed p.123. Official consolidated statement or MD&A figure."
+        },
+        {
+          "zh": "FY2024：腾讯 FY2024 年报，印刷 p.123；官方综合财务报表或管理层讨论披露金额。",
+          "en": "FY2024: Tencent FY2024 Annual Report, printed p.123. Official consolidated statement or MD&A figure."
+        },
+        {
+          "zh": "FY2025：腾讯 FY2025 年报，印刷 p.129；官方综合财务报表或管理层讨论披露金额。",
+          "en": "FY2025: Tencent FY2025 Annual Report, printed p.129. Official consolidated statement or MD&A figure."
+        }
+      ],
+      "financeCosts": [
+        {
+          "zh": "FY2023 比较数：腾讯 FY2024 年报，印刷 p.123；官方综合财务报表或管理层讨论披露金额。",
+          "en": "FY2023 comparative: Tencent FY2024 Annual Report, printed p.123. Official consolidated statement or MD&A figure."
+        },
+        {
+          "zh": "FY2024：腾讯 FY2024 年报，印刷 p.123；官方综合财务报表或管理层讨论披露金额。",
+          "en": "FY2024: Tencent FY2024 Annual Report, printed p.123. Official consolidated statement or MD&A figure."
+        },
+        {
+          "zh": "FY2025：腾讯 FY2025 年报，印刷 p.129；官方综合财务报表或管理层讨论披露金额。",
+          "en": "FY2025: Tencent FY2025 Annual Report, printed p.129. Official consolidated statement or MD&A figure."
+        }
+      ],
+      "profitBeforeTax": [
+        {
+          "zh": "FY2023 比较数：腾讯 FY2024 年报，印刷 p.123；官方综合财务报表或管理层讨论披露金额。",
+          "en": "FY2023 comparative: Tencent FY2024 Annual Report, printed p.123. Official consolidated statement or MD&A figure."
+        },
+        {
+          "zh": "FY2024：腾讯 FY2024 年报，印刷 p.123；官方综合财务报表或管理层讨论披露金额。",
+          "en": "FY2024: Tencent FY2024 Annual Report, printed p.123. Official consolidated statement or MD&A figure."
+        },
+        {
+          "zh": "FY2025：腾讯 FY2025 年报，印刷 p.129；官方综合财务报表或管理层讨论披露金额。",
+          "en": "FY2025: Tencent FY2025 Annual Report, printed p.129. Official consolidated statement or MD&A figure."
+        }
+      ],
+      "incomeTaxExpense": [
+        {
+          "zh": "FY2023 比较数：腾讯 FY2024 年报，印刷 p.123；官方综合财务报表或管理层讨论披露金额。",
+          "en": "FY2023 comparative: Tencent FY2024 Annual Report, printed p.123. Official consolidated statement or MD&A figure."
+        },
+        {
+          "zh": "FY2024：腾讯 FY2024 年报，印刷 p.123；官方综合财务报表或管理层讨论披露金额。",
+          "en": "FY2024: Tencent FY2024 Annual Report, printed p.123. Official consolidated statement or MD&A figure."
+        },
+        {
+          "zh": "FY2025：腾讯 FY2025 年报，印刷 p.129；官方综合财务报表或管理层讨论披露金额。",
+          "en": "FY2025: Tencent FY2025 Annual Report, printed p.129. Official consolidated statement or MD&A figure."
+        }
+      ],
+      "netProfitIFRS": [
+        {
+          "zh": "FY2023 比较数：腾讯 FY2024 年报，印刷 p.123；官方综合财务报表或管理层讨论披露金额。",
+          "en": "FY2023 comparative: Tencent FY2024 Annual Report, printed p.123. Official consolidated statement or MD&A figure."
+        },
+        {
+          "zh": "FY2024：腾讯 FY2024 年报，印刷 p.123；官方综合财务报表或管理层讨论披露金额。",
+          "en": "FY2024: Tencent FY2024 Annual Report, printed p.123. Official consolidated statement or MD&A figure."
+        },
+        {
+          "zh": "FY2025：腾讯 FY2025 年报，印刷 p.129；官方综合财务报表或管理层讨论披露金额。",
+          "en": "FY2025: Tencent FY2025 Annual Report, printed p.129. Official consolidated statement or MD&A figure."
+        }
+      ],
+      "attributableProfit": [
+        {
+          "zh": "FY2023 比较数：腾讯 FY2024 年报，印刷 p.123；官方综合财务报表或管理层讨论披露金额。",
+          "en": "FY2023 comparative: Tencent FY2024 Annual Report, printed p.123. Official consolidated statement or MD&A figure."
+        },
+        {
+          "zh": "FY2024：腾讯 FY2024 年报，印刷 p.123；官方综合财务报表或管理层讨论披露金额。",
+          "en": "FY2024: Tencent FY2024 Annual Report, printed p.123. Official consolidated statement or MD&A figure."
+        },
+        {
+          "zh": "FY2025：腾讯 FY2025 年报，印刷 p.129；官方综合财务报表或管理层讨论披露金额。",
+          "en": "FY2025: Tencent FY2025 Annual Report, printed p.129. Official consolidated statement or MD&A figure."
+        }
+      ],
+      "netProfitNonIFRS": [
+        {
+          "zh": "FY2023 比较数：腾讯 FY2024 年报，印刷 pp.21–22；官方综合财务报表或管理层讨论披露金额。",
+          "en": "FY2023 comparative: Tencent FY2024 Annual Report, printed pp.21–22. Official consolidated statement or MD&A figure."
+        },
+        {
+          "zh": "FY2024：腾讯 FY2024 年报，印刷 pp.21–22；官方综合财务报表或管理层讨论披露金额。",
+          "en": "FY2024: Tencent FY2024 Annual Report, printed pp.21–22. Official consolidated statement or MD&A figure."
+        },
+        {
+          "zh": "FY2025：腾讯 FY2025 年报，印刷 pp.21–22；官方综合财务报表或管理层讨论披露金额。",
+          "en": "FY2025: Tencent FY2025 Annual Report, printed pp.21–22. Official consolidated statement or MD&A figure."
+        }
+      ],
+      "shareBasedCompensation": [
+        {
+          "zh": "FY2023 比较数：腾讯 FY2024 年报，印刷 p.200；费用性质附注披露的集团股份酬金开支官方约数，与 Non-IFRS 归母盈利调整金额分列，不混用。",
+          "en": "FY2023 comparative: Tencent FY2024 Annual Report, printed p.200. Official approximate share-based compensation expense in the expense-by-nature note; not the separate Non-IFRS attributable-profit adjustment."
+        },
+        {
+          "zh": "FY2024：腾讯 FY2024 年报，印刷 p.200；费用性质附注披露的集团股份酬金开支官方约数，与 Non-IFRS 归母盈利调整金额分列，不混用。",
+          "en": "FY2024: Tencent FY2024 Annual Report, printed p.200. Official approximate share-based compensation expense in the expense-by-nature note; not the separate Non-IFRS attributable-profit adjustment."
+        },
+        {
+          "zh": "FY2025：腾讯 FY2025 年报，印刷 p.208；费用性质附注披露的集团股份酬金开支官方约数，与 Non-IFRS 归母盈利调整金额分列，不混用。",
+          "en": "FY2025: Tencent FY2025 Annual Report, printed p.208. Official approximate share-based compensation expense in the expense-by-nature note; not the separate Non-IFRS attributable-profit adjustment."
+        }
+      ],
+      "depreciationAndAmortization": [
+        {
+          "zh": "FY2023 比较数：腾讯 FY2024 年报，印刷 p.18；EBITDA 调节表口径的折旧及摊销。",
+          "en": "FY2023 comparative: Tencent FY2024 Annual Report, printed p.18. D&A on the EBITDA reconciliation basis."
+        },
+        {
+          "zh": "FY2024：腾讯 FY2024 年报，印刷 p.18；EBITDA 调节表口径的折旧及摊销。",
+          "en": "FY2024: Tencent FY2024 Annual Report, printed p.18. D&A on the EBITDA reconciliation basis."
+        },
+        {
+          "zh": "FY2025：腾讯 FY2025 年报，印刷 p.18；EBITDA 调节表口径的折旧及摊销。",
+          "en": "FY2025: Tencent FY2025 Annual Report, printed p.18. D&A on the EBITDA reconciliation basis."
+        }
+      ]
+    },
+    "balanceSheet": {
+      "cashAndEquivalents": [
+        {
+          "zh": "FY2023 比较数：腾讯 FY2024 年报，印刷 pp.125–127；官方综合资产负债表金额，或流动及非流动组成部分之和。",
+          "en": "FY2023 comparative: Tencent FY2024 Annual Report, printed pp.125–127. Official consolidated balance-sheet amount or sum of current and non-current components."
+        },
+        {
+          "zh": "FY2024：腾讯 FY2024 年报，印刷 pp.125–127；官方综合资产负债表金额，或流动及非流动组成部分之和。",
+          "en": "FY2024: Tencent FY2024 Annual Report, printed pp.125–127. Official consolidated balance-sheet amount or sum of current and non-current components."
+        },
+        {
+          "zh": "FY2025：腾讯 FY2025 年报，印刷 pp.131–133；官方综合资产负债表金额，或流动及非流动组成部分之和。",
+          "en": "FY2025: Tencent FY2025 Annual Report, printed pp.131–133. Official consolidated balance-sheet amount or sum of current and non-current components."
+        }
+      ],
+      "termDepositsTotal": [
+        {
+          "zh": "FY2023 比较数：腾讯 FY2024 年报，印刷 pp.125–127；官方综合资产负债表金额，或流动及非流动组成部分之和。",
+          "en": "FY2023 comparative: Tencent FY2024 Annual Report, printed pp.125–127. Official consolidated balance-sheet amount or sum of current and non-current components."
+        },
+        {
+          "zh": "FY2024：腾讯 FY2024 年报，印刷 pp.125–127；官方综合资产负债表金额，或流动及非流动组成部分之和。",
+          "en": "FY2024: Tencent FY2024 Annual Report, printed pp.125–127. Official consolidated balance-sheet amount or sum of current and non-current components."
+        },
+        {
+          "zh": "FY2025：腾讯 FY2025 年报，印刷 pp.131–133；官方综合资产负债表金额，或流动及非流动组成部分之和。",
+          "en": "FY2025: Tencent FY2025 Annual Report, printed pp.131–133. Official consolidated balance-sheet amount or sum of current and non-current components."
+        }
+      ],
+      "otherLiquidTreasuryAssets": [
+        {
+          "zh": "FY2023 比较数：腾讯 FY2024 年报，印刷 p.255；按官方‘定期存款及其他’减资产负债表定期存款计算的残差；官方未提供逐项调节，不包含长期股权投资。",
+          "en": "FY2023 comparative: Tencent FY2024 Annual Report, printed p.255. Calculated residual of official 'term deposits and others' less balance-sheet term deposits; no itemised official bridge is provided and no long-term equity investment is included."
+        },
+        {
+          "zh": "FY2024：腾讯 FY2024 年报，印刷 p.255；按官方‘定期存款及其他’减资产负债表定期存款计算的残差；官方未提供逐项调节，不包含长期股权投资。",
+          "en": "FY2024: Tencent FY2024 Annual Report, printed p.255. Calculated residual of official 'term deposits and others' less balance-sheet term deposits; no itemised official bridge is provided and no long-term equity investment is included."
+        },
+        {
+          "zh": "FY2025：腾讯 FY2025 年报，印刷 p.263；按官方‘定期存款及其他’减资产负债表定期存款计算的残差；官方未提供逐项调节，不包含长期股权投资。",
+          "en": "FY2025: Tencent FY2025 Annual Report, printed p.263. Calculated residual of official 'term deposits and others' less balance-sheet term deposits; no itemised official bridge is provided and no long-term equity investment is included."
+        }
+      ],
+      "termDepositsAndShortTermInvestments": [
+        {
+          "zh": "FY2023 比较数：腾讯 FY2024 年报，印刷 pp.125–127；按资产负债表定期存款加官方净现金所用其他财资资产残差计算，不含长期股权投资。",
+          "en": "FY2023 comparative: Tencent FY2024 Annual Report, printed pp.125–127. Calculated as balance-sheet term deposits plus the residual other liquid treasury assets used in official net cash; excludes equity investments."
+        },
+        {
+          "zh": "FY2024：腾讯 FY2024 年报，印刷 pp.125–127；按资产负债表定期存款加官方净现金所用其他财资资产残差计算，不含长期股权投资。",
+          "en": "FY2024: Tencent FY2024 Annual Report, printed pp.125–127. Calculated as balance-sheet term deposits plus the residual other liquid treasury assets used in official net cash; excludes equity investments."
+        },
+        {
+          "zh": "FY2025：腾讯 FY2025 年报，印刷 pp.131–133；按资产负债表定期存款加官方净现金所用其他财资资产残差计算，不含长期股权投资。",
+          "en": "FY2025: Tencent FY2025 Annual Report, printed pp.131–133. Calculated as balance-sheet term deposits plus the residual other liquid treasury assets used in official net cash; excludes equity investments."
+        }
+      ],
+      "tradeReceivables": [
+        {
+          "zh": "FY2023 比较数：腾讯 FY2024 年报，印刷 pp.125–127；官方综合资产负债表金额，或流动及非流动组成部分之和。",
+          "en": "FY2023 comparative: Tencent FY2024 Annual Report, printed pp.125–127. Official consolidated balance-sheet amount or sum of current and non-current components."
+        },
+        {
+          "zh": "FY2024：腾讯 FY2024 年报，印刷 pp.125–127；官方综合资产负债表金额，或流动及非流动组成部分之和。",
+          "en": "FY2024: Tencent FY2024 Annual Report, printed pp.125–127. Official consolidated balance-sheet amount or sum of current and non-current components."
+        },
+        {
+          "zh": "FY2025：腾讯 FY2025 年报，印刷 pp.131–133；官方综合资产负债表金额，或流动及非流动组成部分之和。",
+          "en": "FY2025: Tencent FY2025 Annual Report, printed pp.131–133. Official consolidated balance-sheet amount or sum of current and non-current components."
+        }
+      ],
+      "deferredRevenue": [
+        {
+          "zh": "FY2023 比较数：腾讯 FY2024 年报，印刷 pp.125–127；官方综合资产负债表金额，或流动及非流动组成部分之和。",
+          "en": "FY2023 comparative: Tencent FY2024 Annual Report, printed pp.125–127. Official consolidated balance-sheet amount or sum of current and non-current components."
+        },
+        {
+          "zh": "FY2024：腾讯 FY2024 年报，印刷 pp.125–127；官方综合资产负债表金额，或流动及非流动组成部分之和。",
+          "en": "FY2024: Tencent FY2024 Annual Report, printed pp.125–127. Official consolidated balance-sheet amount or sum of current and non-current components."
+        },
+        {
+          "zh": "FY2025：腾讯 FY2025 年报，印刷 pp.131–133；官方综合资产负债表金额，或流动及非流动组成部分之和。",
+          "en": "FY2025: Tencent FY2025 Annual Report, printed pp.131–133. Official consolidated balance-sheet amount or sum of current and non-current components."
+        }
+      ],
+      "investmentsInAssociates": [
+        {
+          "zh": "FY2023 比较数：腾讯 FY2024 年报，印刷 pp.215–223；官方综合资产负债表金额，或流动及非流动组成部分之和。",
+          "en": "FY2023 comparative: Tencent FY2024 Annual Report, printed pp.215–223. Official consolidated balance-sheet amount or sum of current and non-current components."
+        },
+        {
+          "zh": "FY2024：腾讯 FY2024 年报，印刷 pp.215–223；官方综合资产负债表金额，或流动及非流动组成部分之和。",
+          "en": "FY2024: Tencent FY2024 Annual Report, printed pp.215–223. Official consolidated balance-sheet amount or sum of current and non-current components."
+        },
+        {
+          "zh": "FY2025：腾讯 FY2025 年报，印刷 pp.223–231；官方综合资产负债表金额，或流动及非流动组成部分之和。",
+          "en": "FY2025: Tencent FY2025 Annual Report, printed pp.223–231. Official consolidated balance-sheet amount or sum of current and non-current components."
+        }
+      ],
+      "investmentsInJointVentures": [
+        {
+          "zh": "FY2023 比较数：腾讯 FY2024 年报，印刷 pp.215–223；官方综合资产负债表金额，或流动及非流动组成部分之和。",
+          "en": "FY2023 comparative: Tencent FY2024 Annual Report, printed pp.215–223. Official consolidated balance-sheet amount or sum of current and non-current components."
+        },
+        {
+          "zh": "FY2024：腾讯 FY2024 年报，印刷 pp.215–223；官方综合资产负债表金额，或流动及非流动组成部分之和。",
+          "en": "FY2024: Tencent FY2024 Annual Report, printed pp.215–223. Official consolidated balance-sheet amount or sum of current and non-current components."
+        },
+        {
+          "zh": "FY2025：腾讯 FY2025 年报，印刷 pp.223–231；官方综合资产负债表金额，或流动及非流动组成部分之和。",
+          "en": "FY2025: Tencent FY2025 Annual Report, printed pp.223–231. Official consolidated balance-sheet amount or sum of current and non-current components."
+        }
+      ],
+      "fvtplFinancialAssets": [
+        {
+          "zh": "FY2023 比较数：腾讯 FY2024 年报，印刷 pp.215–223；官方综合资产负债表金额，或流动及非流动组成部分之和。",
+          "en": "FY2023 comparative: Tencent FY2024 Annual Report, printed pp.215–223. Official consolidated balance-sheet amount or sum of current and non-current components."
+        },
+        {
+          "zh": "FY2024：腾讯 FY2024 年报，印刷 pp.215–223；官方综合资产负债表金额，或流动及非流动组成部分之和。",
+          "en": "FY2024: Tencent FY2024 Annual Report, printed pp.215–223. Official consolidated balance-sheet amount or sum of current and non-current components."
+        },
+        {
+          "zh": "FY2025：腾讯 FY2025 年报，印刷 pp.223–231；官方综合资产负债表金额，或流动及非流动组成部分之和。",
+          "en": "FY2025: Tencent FY2025 Annual Report, printed pp.223–231. Official consolidated balance-sheet amount or sum of current and non-current components."
+        }
+      ],
+      "fvtociFinancialAssets": [
+        {
+          "zh": "FY2023 比较数：腾讯 FY2024 年报，印刷 pp.215–223；官方综合资产负债表金额，或流动及非流动组成部分之和。",
+          "en": "FY2023 comparative: Tencent FY2024 Annual Report, printed pp.215–223. Official consolidated balance-sheet amount or sum of current and non-current components."
+        },
+        {
+          "zh": "FY2024：腾讯 FY2024 年报，印刷 pp.215–223；官方综合资产负债表金额，或流动及非流动组成部分之和。",
+          "en": "FY2024: Tencent FY2024 Annual Report, printed pp.215–223. Official consolidated balance-sheet amount or sum of current and non-current components."
+        },
+        {
+          "zh": "FY2025：腾讯 FY2025 年报，印刷 pp.223–231；官方综合资产负债表金额，或流动及非流动组成部分之和。",
+          "en": "FY2025: Tencent FY2025 Annual Report, printed pp.223–231. Official consolidated balance-sheet amount or sum of current and non-current components."
+        }
+      ],
+      "equityInvestmentPortfolioCarryingTotal": [
+        {
+          "zh": "FY2023 比较数：腾讯 FY2024 年报，印刷 pp.215–223；按联营、合营、FVPL 及 FVOCI 之和计算，包含财资投资；该官方账面总额不是管理层 SOTP 组合口径。",
+          "en": "FY2023 comparative: Tencent FY2024 Annual Report, printed pp.215–223. Calculated as associates plus joint ventures plus FVPL plus FVOCI, including treasury investments; this official carrying-value total is not the management SOTP portfolio basis."
+        },
+        {
+          "zh": "FY2024：腾讯 FY2024 年报，印刷 pp.215–223；按联营、合营、FVPL 及 FVOCI 之和计算，包含财资投资；该官方账面总额不是管理层 SOTP 组合口径。",
+          "en": "FY2024: Tencent FY2024 Annual Report, printed pp.215–223. Calculated as associates plus joint ventures plus FVPL plus FVOCI, including treasury investments; this official carrying-value total is not the management SOTP portfolio basis."
+        },
+        {
+          "zh": "FY2025：腾讯 FY2025 年报，印刷 pp.223–231；按联营、合营、FVPL 及 FVOCI 之和计算，包含财资投资；该官方账面总额不是管理层 SOTP 组合口径。",
+          "en": "FY2025: Tencent FY2025 Annual Report, printed pp.223–231. Calculated as associates plus joint ventures plus FVPL plus FVOCI, including treasury investments; this official carrying-value total is not the management SOTP portfolio basis."
+        }
+      ],
+      "listedInvestmentsFairValue": [
+        {
+          "zh": "FY2023 比较数：腾讯 FY2024 年报，印刷 pp.22–24；管理层披露的上市组合公允价值约数，按人民币十亿元一位小数列示，不是资产负债表精确账面值。",
+          "en": "FY2023 comparative: Tencent FY2024 Annual Report, printed pp.22–24. Management-disclosed listed portfolio fair value rounded to RMB0.1bn, not an exact balance-sheet carrying amount."
+        },
+        {
+          "zh": "FY2024：腾讯 FY2024 年报，印刷 pp.22–24；管理层披露的上市组合公允价值约数，按人民币十亿元一位小数列示，不是资产负债表精确账面值。",
+          "en": "FY2024: Tencent FY2024 Annual Report, printed pp.22–24. Management-disclosed listed portfolio fair value rounded to RMB0.1bn, not an exact balance-sheet carrying amount."
+        },
+        {
+          "zh": "FY2025：腾讯 FY2025 年报，印刷 p.23；管理层披露的上市组合公允价值约数，按人民币十亿元一位小数列示，不是资产负债表精确账面值。",
+          "en": "FY2025: Tencent FY2025 Annual Report, printed p.23. Management-disclosed listed portfolio fair value rounded to RMB0.1bn, not an exact balance-sheet carrying amount."
+        }
+      ],
+      "totalAssets": [
+        {
+          "zh": "FY2023 比较数：腾讯 FY2024 年报，印刷 pp.125–127；官方综合资产负债表金额，或流动及非流动组成部分之和。",
+          "en": "FY2023 comparative: Tencent FY2024 Annual Report, printed pp.125–127. Official consolidated balance-sheet amount or sum of current and non-current components."
+        },
+        {
+          "zh": "FY2024：腾讯 FY2024 年报，印刷 pp.125–127；官方综合资产负债表金额，或流动及非流动组成部分之和。",
+          "en": "FY2024: Tencent FY2024 Annual Report, printed pp.125–127. Official consolidated balance-sheet amount or sum of current and non-current components."
+        },
+        {
+          "zh": "FY2025：腾讯 FY2025 年报，印刷 pp.131–133；官方综合资产负债表金额，或流动及非流动组成部分之和。",
+          "en": "FY2025: Tencent FY2025 Annual Report, printed pp.131–133. Official consolidated balance-sheet amount or sum of current and non-current components."
+        }
+      ],
+      "borrowingsTotal": [
+        {
+          "zh": "FY2023 比较数：腾讯 FY2024 年报，印刷 p.255；官方综合资产负债表金额，或流动及非流动组成部分之和。",
+          "en": "FY2023 comparative: Tencent FY2024 Annual Report, printed p.255. Official consolidated balance-sheet amount or sum of current and non-current components."
+        },
+        {
+          "zh": "FY2024：腾讯 FY2024 年报，印刷 p.255；官方综合资产负债表金额，或流动及非流动组成部分之和。",
+          "en": "FY2024: Tencent FY2024 Annual Report, printed p.255. Official consolidated balance-sheet amount or sum of current and non-current components."
+        },
+        {
+          "zh": "FY2025：腾讯 FY2025 年报，印刷 p.263；官方综合资产负债表金额，或流动及非流动组成部分之和。",
+          "en": "FY2025: Tencent FY2025 Annual Report, printed p.263. Official consolidated balance-sheet amount or sum of current and non-current components."
+        }
+      ],
+      "notesPayableTotal": [
+        {
+          "zh": "FY2023 比较数：腾讯 FY2024 年报，印刷 p.255；官方综合资产负债表金额，或流动及非流动组成部分之和。",
+          "en": "FY2023 comparative: Tencent FY2024 Annual Report, printed p.255. Official consolidated balance-sheet amount or sum of current and non-current components."
+        },
+        {
+          "zh": "FY2024：腾讯 FY2024 年报，印刷 p.255；官方综合资产负债表金额，或流动及非流动组成部分之和。",
+          "en": "FY2024: Tencent FY2024 Annual Report, printed p.255. Official consolidated balance-sheet amount or sum of current and non-current components."
+        },
+        {
+          "zh": "FY2025：腾讯 FY2025 年报，印刷 p.263；官方综合资产负债表金额，或流动及非流动组成部分之和。",
+          "en": "FY2025: Tencent FY2025 Annual Report, printed p.263. Official consolidated balance-sheet amount or sum of current and non-current components."
+        }
+      ],
+      "bankBorrowingsTotal": [
+        {
+          "zh": "FY2023 比较数：腾讯 FY2024 年报，印刷 p.255；按借款总额加应付票据总额计算。",
+          "en": "FY2023 comparative: Tencent FY2024 Annual Report, printed p.255. Calculated as total borrowings plus total notes payable."
+        },
+        {
+          "zh": "FY2024：腾讯 FY2024 年报，印刷 p.255；按借款总额加应付票据总额计算。",
+          "en": "FY2024: Tencent FY2024 Annual Report, printed p.255. Calculated as total borrowings plus total notes payable."
+        },
+        {
+          "zh": "FY2025：腾讯 FY2025 年报，印刷 p.263；按借款总额加应付票据总额计算。",
+          "en": "FY2025: Tencent FY2025 Annual Report, printed p.263. Calculated as total borrowings plus total notes payable."
+        }
+      ],
+      "leaseLiabilitiesTotal_IFRS16": [
+        {
+          "zh": "FY2023 比较数：腾讯 FY2024 年报，印刷 pp.125–127；官方综合资产负债表金额，或流动及非流动组成部分之和。",
+          "en": "FY2023 comparative: Tencent FY2024 Annual Report, printed pp.125–127. Official consolidated balance-sheet amount or sum of current and non-current components."
+        },
+        {
+          "zh": "FY2024：腾讯 FY2024 年报，印刷 pp.125–127；官方综合资产负债表金额，或流动及非流动组成部分之和。",
+          "en": "FY2024: Tencent FY2024 Annual Report, printed pp.125–127. Official consolidated balance-sheet amount or sum of current and non-current components."
+        },
+        {
+          "zh": "FY2025：腾讯 FY2025 年报，印刷 pp.131–133；官方综合资产负债表金额，或流动及非流动组成部分之和。",
+          "en": "FY2025: Tencent FY2025 Annual Report, printed pp.131–133. Official consolidated balance-sheet amount or sum of current and non-current components."
+        }
+      ],
+      "totalLiabilities": [
+        {
+          "zh": "FY2023 比较数：腾讯 FY2024 年报，印刷 pp.125–127；官方综合资产负债表金额，或流动及非流动组成部分之和。",
+          "en": "FY2023 comparative: Tencent FY2024 Annual Report, printed pp.125–127. Official consolidated balance-sheet amount or sum of current and non-current components."
+        },
+        {
+          "zh": "FY2024：腾讯 FY2024 年报，印刷 pp.125–127；官方综合资产负债表金额，或流动及非流动组成部分之和。",
+          "en": "FY2024: Tencent FY2024 Annual Report, printed pp.125–127. Official consolidated balance-sheet amount or sum of current and non-current components."
+        },
+        {
+          "zh": "FY2025：腾讯 FY2025 年报，印刷 pp.131–133；官方综合资产负债表金额，或流动及非流动组成部分之和。",
+          "en": "FY2025: Tencent FY2025 Annual Report, printed pp.131–133. Official consolidated balance-sheet amount or sum of current and non-current components."
+        }
+      ],
+      "attributableEquity": [
+        {
+          "zh": "FY2023 比较数：腾讯 FY2024 年报，印刷 pp.125–127；官方综合资产负债表金额，或流动及非流动组成部分之和。",
+          "en": "FY2023 comparative: Tencent FY2024 Annual Report, printed pp.125–127. Official consolidated balance-sheet amount or sum of current and non-current components."
+        },
+        {
+          "zh": "FY2024：腾讯 FY2024 年报，印刷 pp.125–127；官方综合资产负债表金额，或流动及非流动组成部分之和。",
+          "en": "FY2024: Tencent FY2024 Annual Report, printed pp.125–127. Official consolidated balance-sheet amount or sum of current and non-current components."
+        },
+        {
+          "zh": "FY2025：腾讯 FY2025 年报，印刷 pp.131–133；官方综合资产负债表金额，或流动及非流动组成部分之和。",
+          "en": "FY2025: Tencent FY2025 Annual Report, printed pp.131–133. Official consolidated balance-sheet amount or sum of current and non-current components."
+        }
+      ],
+      "totalEquity": [
+        {
+          "zh": "FY2023 比较数：腾讯 FY2024 年报，印刷 pp.125–127；官方综合资产负债表金额，或流动及非流动组成部分之和。",
+          "en": "FY2023 comparative: Tencent FY2024 Annual Report, printed pp.125–127. Official consolidated balance-sheet amount or sum of current and non-current components."
+        },
+        {
+          "zh": "FY2024：腾讯 FY2024 年报，印刷 pp.125–127；官方综合资产负债表金额，或流动及非流动组成部分之和。",
+          "en": "FY2024: Tencent FY2024 Annual Report, printed pp.125–127. Official consolidated balance-sheet amount or sum of current and non-current components."
+        },
+        {
+          "zh": "FY2025：腾讯 FY2025 年报，印刷 pp.131–133；官方综合资产负债表金额，或流动及非流动组成部分之和。",
+          "en": "FY2025: Tencent FY2025 Annual Report, printed pp.131–133. Official consolidated balance-sheet amount or sum of current and non-current components."
+        }
+      ]
+    },
+    "cashFlow": {
+      "operatingCashFlow_IFRS": [
+        {
+          "zh": "FY2023 比较数：腾讯 FY2024 年报，印刷 pp.132–133；官方经审计现金流量表金额。",
+          "en": "FY2023 comparative: Tencent FY2024 Annual Report, printed pp.132–133. Official audited cash-flow statement amount."
+        },
+        {
+          "zh": "FY2024：腾讯 FY2024 年报，印刷 pp.132–133；官方经审计现金流量表金额。",
+          "en": "FY2024: Tencent FY2024 Annual Report, printed pp.132–133. Official audited cash-flow statement amount."
+        },
+        {
+          "zh": "FY2025：腾讯 FY2025 年报，印刷 pp.138–139；官方经审计现金流量表金额。",
+          "en": "FY2025: Tencent FY2025 Annual Report, printed pp.138–139. Official audited cash-flow statement amount."
+        }
+      ],
+      "operatingCapex": [
+        {
+          "zh": "FY2023 比较数：腾讯 FY2024 年报，印刷 p.17；官方权责发生制总资本开支，含非经营资本开支，与现金已付资本开支不同。FY2025 年度演示另列经营资本开支 RMB73.1bn、非经营 RMB6.1bn；本三年序列不是纯 AI 资本开支。",
+          "en": "FY2023 comparative: Tencent FY2024 Annual Report, printed p.17. Official total capital expenditures on an accrual basis, including non-operating CapEx and distinct from cash CapEx paid. FY2025 separately disclosed operating CapEx of RMB73.1bn and non-operating CapEx of RMB6.1bn in the annual results presentation; this three-year series is not AI-only CapEx."
+        },
+        {
+          "zh": "FY2024：腾讯 FY2024 年报，印刷 p.17；官方权责发生制总资本开支，含非经营资本开支，与现金已付资本开支不同。FY2025 年度演示另列经营资本开支 RMB73.1bn、非经营 RMB6.1bn；本三年序列不是纯 AI 资本开支。",
+          "en": "FY2024: Tencent FY2024 Annual Report, printed p.17. Official total capital expenditures on an accrual basis, including non-operating CapEx and distinct from cash CapEx paid. FY2025 separately disclosed operating CapEx of RMB73.1bn and non-operating CapEx of RMB6.1bn in the annual results presentation; this three-year series is not AI-only CapEx."
+        },
+        {
+          "zh": "FY2025：腾讯 FY2025 年报，印刷 p.17；官方权责发生制总资本开支，含非经营资本开支，与现金已付资本开支不同。FY2025 年度演示另列经营资本开支 RMB73.1bn、非经营 RMB6.1bn；本三年序列不是纯 AI 资本开支。",
+          "en": "FY2025: Tencent FY2025 Annual Report, printed p.17. Official total capital expenditures on an accrual basis, including non-operating CapEx and distinct from cash CapEx paid. FY2025 separately disclosed operating CapEx of RMB73.1bn and non-operating CapEx of RMB6.1bn in the annual results presentation; this three-year series is not AI-only CapEx."
+        }
+      ],
+      "capexPaidCash": [
+        {
+          "zh": "FY2023：腾讯 FY2023 Annual Results Presentation p.27；FY2023／FY2024 组件为季度官方约数加总，FY2025 除精确年度 OCF 及租赁现金流出外采用年度官方约数。FCF 以精确经审计年度 OCF 代入公式：166,962／155,321 与官方约数 167,000／155,300 的差额仅为季度 OCF 加总相对经审计年度 OCF 的 +38／-21 舍入差；FY2025 复算 182,597，与官方 RMB182.6bn 一致。",
+          "en": "FY2023: Tencent FY2023 Annual Results Presentation p.27; components disclosed to RMB0.1bn and annual OCF cross-checked to the audited cash-flow statement. FY2023 and FY2024 use sums of quarterly official rounded components; FY2025 uses annual official rounded components except exact annual OCF and annual lease cash outflow. FCF is the formula result using exact audited annual OCF: RMB166,962mn and RMB155,321mn differ from official rounded totals of RMB167.0bn and RMB155.3bn only by the RMB38mn and RMB-21mn quarterly-versus-annual OCF rounding differences; FY2025 recomputes to RMB182,597mn, consistent with official RMB182.6bn."
+        },
+        {
+          "zh": "FY2024：腾讯 FY2024 Annual Results Presentation p.28；FY2023／FY2024 组件为季度官方约数加总，FY2025 除精确年度 OCF 及租赁现金流出外采用年度官方约数。FCF 以精确经审计年度 OCF 代入公式：166,962／155,321 与官方约数 167,000／155,300 的差额仅为季度 OCF 加总相对经审计年度 OCF 的 +38／-21 舍入差；FY2025 复算 182,597，与官方 RMB182.6bn 一致。",
+          "en": "FY2024: Tencent FY2024 Annual Results Presentation p.28; components disclosed to RMB0.1bn and annual OCF cross-checked to the audited cash-flow statement. FY2023 and FY2024 use sums of quarterly official rounded components; FY2025 uses annual official rounded components except exact annual OCF and annual lease cash outflow. FCF is the formula result using exact audited annual OCF: RMB166,962mn and RMB155,321mn differ from official rounded totals of RMB167.0bn and RMB155.3bn only by the RMB38mn and RMB-21mn quarterly-versus-annual OCF rounding differences; FY2025 recomputes to RMB182,597mn, consistent with official RMB182.6bn."
+        },
+        {
+          "zh": "FY2025：腾讯 FY2025 Annual Results Presentation p.29；FY2023／FY2024 组件为季度官方约数加总，FY2025 除精确年度 OCF 及租赁现金流出外采用年度官方约数。FCF 以精确经审计年度 OCF 代入公式：166,962／155,321 与官方约数 167,000／155,300 的差额仅为季度 OCF 加总相对经审计年度 OCF 的 +38／-21 舍入差；FY2025 复算 182,597，与官方 RMB182.6bn 一致。",
+          "en": "FY2025: Tencent FY2025 Annual Results Presentation p.29; components disclosed to RMB0.1bn and annual OCF cross-checked to the audited cash-flow statement. FY2023 and FY2024 use sums of quarterly official rounded components; FY2025 uses annual official rounded components except exact annual OCF and annual lease cash outflow. FCF is the formula result using exact audited annual OCF: RMB166,962mn and RMB155,321mn differ from official rounded totals of RMB167.0bn and RMB155.3bn only by the RMB38mn and RMB-21mn quarterly-versus-annual OCF rounding differences; FY2025 recomputes to RMB182,597mn, consistent with official RMB182.6bn."
+        }
+      ],
+      "mediaContentPayments": [
+        {
+          "zh": "FY2023：腾讯 FY2023 Annual Results Presentation p.27；FY2023／FY2024 组件为季度官方约数加总，FY2025 除精确年度 OCF 及租赁现金流出外采用年度官方约数。FCF 以精确经审计年度 OCF 代入公式：166,962／155,321 与官方约数 167,000／155,300 的差额仅为季度 OCF 加总相对经审计年度 OCF 的 +38／-21 舍入差；FY2025 复算 182,597，与官方 RMB182.6bn 一致。",
+          "en": "FY2023: Tencent FY2023 Annual Results Presentation p.27; components disclosed to RMB0.1bn and annual OCF cross-checked to the audited cash-flow statement. FY2023 and FY2024 use sums of quarterly official rounded components; FY2025 uses annual official rounded components except exact annual OCF and annual lease cash outflow. FCF is the formula result using exact audited annual OCF: RMB166,962mn and RMB155,321mn differ from official rounded totals of RMB167.0bn and RMB155.3bn only by the RMB38mn and RMB-21mn quarterly-versus-annual OCF rounding differences; FY2025 recomputes to RMB182,597mn, consistent with official RMB182.6bn."
+        },
+        {
+          "zh": "FY2024：腾讯 FY2024 Annual Results Presentation p.28；FY2023／FY2024 组件为季度官方约数加总，FY2025 除精确年度 OCF 及租赁现金流出外采用年度官方约数。FCF 以精确经审计年度 OCF 代入公式：166,962／155,321 与官方约数 167,000／155,300 的差额仅为季度 OCF 加总相对经审计年度 OCF 的 +38／-21 舍入差；FY2025 复算 182,597，与官方 RMB182.6bn 一致。",
+          "en": "FY2024: Tencent FY2024 Annual Results Presentation p.28; components disclosed to RMB0.1bn and annual OCF cross-checked to the audited cash-flow statement. FY2023 and FY2024 use sums of quarterly official rounded components; FY2025 uses annual official rounded components except exact annual OCF and annual lease cash outflow. FCF is the formula result using exact audited annual OCF: RMB166,962mn and RMB155,321mn differ from official rounded totals of RMB167.0bn and RMB155.3bn only by the RMB38mn and RMB-21mn quarterly-versus-annual OCF rounding differences; FY2025 recomputes to RMB182,597mn, consistent with official RMB182.6bn."
+        },
+        {
+          "zh": "FY2025：腾讯 FY2025 Annual Results Presentation p.29；FY2023／FY2024 组件为季度官方约数加总，FY2025 除精确年度 OCF 及租赁现金流出外采用年度官方约数。FCF 以精确经审计年度 OCF 代入公式：166,962／155,321 与官方约数 167,000／155,300 的差额仅为季度 OCF 加总相对经审计年度 OCF 的 +38／-21 舍入差；FY2025 复算 182,597，与官方 RMB182.6bn 一致。",
+          "en": "FY2025: Tencent FY2025 Annual Results Presentation p.29; components disclosed to RMB0.1bn and annual OCF cross-checked to the audited cash-flow statement. FY2023 and FY2024 use sums of quarterly official rounded components; FY2025 uses annual official rounded components except exact annual OCF and annual lease cash outflow. FCF is the formula result using exact audited annual OCF: RMB166,962mn and RMB155,321mn differ from official rounded totals of RMB167.0bn and RMB155.3bn only by the RMB38mn and RMB-21mn quarterly-versus-annual OCF rounding differences; FY2025 recomputes to RMB182,597mn, consistent with official RMB182.6bn."
+        }
+      ],
+      "leasePaymentsPaid_IFRS16": [
+        {
+          "zh": "FY2023：腾讯 FY2023 Annual Results Presentation p.27；FY2023／FY2024 组件为季度官方约数加总，FY2025 除精确年度 OCF 及租赁现金流出外采用年度官方约数。FCF 以精确经审计年度 OCF 代入公式：166,962／155,321 与官方约数 167,000／155,300 的差额仅为季度 OCF 加总相对经审计年度 OCF 的 +38／-21 舍入差；FY2025 复算 182,597，与官方 RMB182.6bn 一致。年度租赁现金流出包括本金及相关利息；季度加总与精确年度金额仅有舍入差。",
+          "en": "FY2023: Tencent FY2023 Annual Results Presentation p.27; components disclosed to RMB0.1bn and annual OCF cross-checked to the audited cash-flow statement. FY2023 and FY2024 use sums of quarterly official rounded components; FY2025 uses annual official rounded components except exact annual OCF and annual lease cash outflow. FCF is the formula result using exact audited annual OCF: RMB166,962mn and RMB155,321mn differ from official rounded totals of RMB167.0bn and RMB155.3bn only by the RMB38mn and RMB-21mn quarterly-versus-annual OCF rounding differences; FY2025 recomputes to RMB182,597mn, consistent with official RMB182.6bn. Annual lease cash outflow includes principal and related interest; quarterly sums differ from exact annual amounts only by rounding."
+        },
+        {
+          "zh": "FY2024：腾讯 FY2024 Annual Results Presentation p.28；FY2023／FY2024 组件为季度官方约数加总，FY2025 除精确年度 OCF 及租赁现金流出外采用年度官方约数。FCF 以精确经审计年度 OCF 代入公式：166,962／155,321 与官方约数 167,000／155,300 的差额仅为季度 OCF 加总相对经审计年度 OCF 的 +38／-21 舍入差；FY2025 复算 182,597，与官方 RMB182.6bn 一致。年度租赁现金流出包括本金及相关利息；季度加总与精确年度金额仅有舍入差。",
+          "en": "FY2024: Tencent FY2024 Annual Results Presentation p.28; components disclosed to RMB0.1bn and annual OCF cross-checked to the audited cash-flow statement. FY2023 and FY2024 use sums of quarterly official rounded components; FY2025 uses annual official rounded components except exact annual OCF and annual lease cash outflow. FCF is the formula result using exact audited annual OCF: RMB166,962mn and RMB155,321mn differ from official rounded totals of RMB167.0bn and RMB155.3bn only by the RMB38mn and RMB-21mn quarterly-versus-annual OCF rounding differences; FY2025 recomputes to RMB182,597mn, consistent with official RMB182.6bn. Annual lease cash outflow includes principal and related interest; quarterly sums differ from exact annual amounts only by rounding."
+        },
+        {
+          "zh": "FY2025：腾讯 FY2025 Annual Results Presentation p.29；FY2023／FY2024 组件为季度官方约数加总，FY2025 除精确年度 OCF 及租赁现金流出外采用年度官方约数。FCF 以精确经审计年度 OCF 代入公式：166,962／155,321 与官方约数 167,000／155,300 的差额仅为季度 OCF 加总相对经审计年度 OCF 的 +38／-21 舍入差；FY2025 复算 182,597，与官方 RMB182.6bn 一致。年度租赁现金流出包括本金及相关利息；季度加总与精确年度金额仅有舍入差。",
+          "en": "FY2025: Tencent FY2025 Annual Results Presentation p.29; components disclosed to RMB0.1bn and annual OCF cross-checked to the audited cash-flow statement. FY2023 and FY2024 use sums of quarterly official rounded components; FY2025 uses annual official rounded components except exact annual OCF and annual lease cash outflow. FCF is the formula result using exact audited annual OCF: RMB166,962mn and RMB155,321mn differ from official rounded totals of RMB167.0bn and RMB155.3bn only by the RMB38mn and RMB-21mn quarterly-versus-annual OCF rounding differences; FY2025 recomputes to RMB182,597mn, consistent with official RMB182.6bn. Annual lease cash outflow includes principal and related interest; quarterly sums differ from exact annual amounts only by rounding."
+        }
+      ],
+      "freeCashFlow": [
+        {
+          "zh": "FY2023：腾讯 FY2023 Annual Results Presentation p.27；FY2023／FY2024 组件为季度官方约数加总，FY2025 除精确年度 OCF 及租赁现金流出外采用年度官方约数。FCF 以精确经审计年度 OCF 代入公式：166,962／155,321 与官方约数 167,000／155,300 的差额仅为季度 OCF 加总相对经审计年度 OCF 的 +38／-21 舍入差；FY2025 复算 182,597，与官方 RMB182.6bn 一致。",
+          "en": "FY2023: Tencent FY2023 Annual Results Presentation p.27; components disclosed to RMB0.1bn and annual OCF cross-checked to the audited cash-flow statement. FY2023 and FY2024 use sums of quarterly official rounded components; FY2025 uses annual official rounded components except exact annual OCF and annual lease cash outflow. FCF is the formula result using exact audited annual OCF: RMB166,962mn and RMB155,321mn differ from official rounded totals of RMB167.0bn and RMB155.3bn only by the RMB38mn and RMB-21mn quarterly-versus-annual OCF rounding differences; FY2025 recomputes to RMB182,597mn, consistent with official RMB182.6bn."
+        },
+        {
+          "zh": "FY2024：腾讯 FY2024 Annual Results Presentation p.28；FY2023／FY2024 组件为季度官方约数加总，FY2025 除精确年度 OCF 及租赁现金流出外采用年度官方约数。FCF 以精确经审计年度 OCF 代入公式：166,962／155,321 与官方约数 167,000／155,300 的差额仅为季度 OCF 加总相对经审计年度 OCF 的 +38／-21 舍入差；FY2025 复算 182,597，与官方 RMB182.6bn 一致。",
+          "en": "FY2024: Tencent FY2024 Annual Results Presentation p.28; components disclosed to RMB0.1bn and annual OCF cross-checked to the audited cash-flow statement. FY2023 and FY2024 use sums of quarterly official rounded components; FY2025 uses annual official rounded components except exact annual OCF and annual lease cash outflow. FCF is the formula result using exact audited annual OCF: RMB166,962mn and RMB155,321mn differ from official rounded totals of RMB167.0bn and RMB155.3bn only by the RMB38mn and RMB-21mn quarterly-versus-annual OCF rounding differences; FY2025 recomputes to RMB182,597mn, consistent with official RMB182.6bn."
+        },
+        {
+          "zh": "FY2025：腾讯 FY2025 Annual Results Presentation p.29；FY2023／FY2024 组件为季度官方约数加总，FY2025 除精确年度 OCF 及租赁现金流出外采用年度官方约数。FCF 以精确经审计年度 OCF 代入公式：166,962／155,321 与官方约数 167,000／155,300 的差额仅为季度 OCF 加总相对经审计年度 OCF 的 +38／-21 舍入差；FY2025 复算 182,597，与官方 RMB182.6bn 一致。",
+          "en": "FY2025: Tencent FY2025 Annual Results Presentation p.29; components disclosed to RMB0.1bn and annual OCF cross-checked to the audited cash-flow statement. FY2023 and FY2024 use sums of quarterly official rounded components; FY2025 uses annual official rounded components except exact annual OCF and annual lease cash outflow. FCF is the formula result using exact audited annual OCF: RMB166,962mn and RMB155,321mn differ from official rounded totals of RMB167.0bn and RMB155.3bn only by the RMB38mn and RMB-21mn quarterly-versus-annual OCF rounding differences; FY2025 recomputes to RMB182,597mn, consistent with official RMB182.6bn."
+        }
+      ],
+      "dividendsPaid": [
+        {
+          "zh": "FY2023 比较数：腾讯 FY2024 年报，印刷 pp.132–133；官方经审计现金流量表金额。",
+          "en": "FY2023 comparative: Tencent FY2024 Annual Report, printed pp.132–133. Official audited cash-flow statement amount."
+        },
+        {
+          "zh": "FY2024：腾讯 FY2024 年报，印刷 pp.132–133；官方经审计现金流量表金额。",
+          "en": "FY2024: Tencent FY2024 Annual Report, printed pp.132–133. Official audited cash-flow statement amount."
+        },
+        {
+          "zh": "FY2025：腾讯 FY2025 年报，印刷 pp.138–139；官方经审计现金流量表金额。",
+          "en": "FY2025: Tencent FY2025 Annual Report, printed pp.138–139. Official audited cash-flow statement amount."
+        }
+      ],
+      "shareBuybacks": [
+        {
+          "zh": "FY2023 比较数：腾讯 FY2024 年报，印刷 pp.132–133；官方经审计现金流量表金额。",
+          "en": "FY2023 comparative: Tencent FY2024 Annual Report, printed pp.132–133. Official audited cash-flow statement amount."
+        },
+        {
+          "zh": "FY2024：腾讯 FY2024 年报，印刷 pp.132–133；官方经审计现金流量表金额。",
+          "en": "FY2024: Tencent FY2024 Annual Report, printed pp.132–133. Official audited cash-flow statement amount."
+        },
+        {
+          "zh": "FY2025：腾讯 FY2025 年报，印刷 pp.138–139；官方经审计现金流量表金额。",
+          "en": "FY2025: Tencent FY2025 Annual Report, printed pp.138–139. Official audited cash-flow statement amount."
+        }
+      ]
+    },
+    "operationalKPIs": {
+      "weixinMauMillion": [
+        {
+          "zh": "FY2023 比较数：腾讯 FY2024 年报，印刷 p.4；官方经营数据，或按所引财务报表计算的比率。",
+          "en": "FY2023 comparative: Tencent FY2024 Annual Report, printed p.4. Official operating information or a calculated ratio using the cited financial statements."
+        },
+        {
+          "zh": "FY2024：腾讯 FY2024 年报，印刷 p.4；官方经营数据，或按所引财务报表计算的比率。",
+          "en": "FY2024: Tencent FY2024 Annual Report, printed p.4. Official operating information or a calculated ratio using the cited financial statements."
+        },
+        {
+          "zh": "FY2025：腾讯 FY2025 年报，印刷 p.4；官方经营数据，或按所引财务报表计算的比率。",
+          "en": "FY2025: Tencent FY2025 Annual Report, printed p.4. Official operating information or a calculated ratio using the cited financial statements."
+        }
+      ],
+      "qqMobileMauMillion": [
+        {
+          "zh": "FY2023 比较数：腾讯 FY2024 年报，印刷 p.4；官方经营数据，或按所引财务报表计算的比率。",
+          "en": "FY2023 comparative: Tencent FY2024 Annual Report, printed p.4. Official operating information or a calculated ratio using the cited financial statements."
+        },
+        {
+          "zh": "FY2024：腾讯 FY2024 年报，印刷 p.4；官方经营数据，或按所引财务报表计算的比率。",
+          "en": "FY2024: Tencent FY2024 Annual Report, printed p.4. Official operating information or a calculated ratio using the cited financial statements."
+        },
+        {
+          "zh": "FY2025：腾讯 FY2025 年报，印刷 p.4；官方经营数据，或按所引财务报表计算的比率。",
+          "en": "FY2025: Tencent FY2025 Annual Report, printed p.4. Official operating information or a calculated ratio using the cited financial statements."
+        }
+      ],
+      "feeBasedVasSubscriptionsMillion": [
+        {
+          "zh": "FY2023 比较数：腾讯 FY2024 年报，印刷 p.4；第四季度日均收费增值服务订阅的可比口径；FY2023 在 FY2024 年报由旧披露 248 百万重列为 244 百万。",
+          "en": "FY2023 comparative: Tencent FY2024 Annual Report, printed p.4. Comparable Q4 average daily subscriptions. FY2023 was restated to 244 million in the FY2024 report from the former 248 million disclosure."
+        },
+        {
+          "zh": "FY2024：腾讯 FY2024 年报，印刷 p.4；第四季度日均收费增值服务订阅的可比口径；FY2023 在 FY2024 年报由旧披露 248 百万重列为 244 百万。",
+          "en": "FY2024: Tencent FY2024 Annual Report, printed p.4. Comparable Q4 average daily subscriptions. FY2023 was restated to 244 million in the FY2024 report from the former 248 million disclosure."
+        },
+        {
+          "zh": "FY2025：腾讯 FY2025 年报，印刷 p.4；第四季度日均收费增值服务订阅的可比口径；FY2023 在 FY2024 年报由旧披露 248 百万重列为 244 百万。",
+          "en": "FY2025: Tencent FY2025 Annual Report, printed p.4. Comparable Q4 average daily subscriptions. FY2023 was restated to 244 million in the FY2024 report from the former 248 million disclosure."
+        }
+      ],
+      "capexToRevenuePct": [
+        {
+          "zh": "FY2023 比较数：腾讯 FY2024 年报，印刷 p.17；官方经营数据，或按所引财务报表计算的比率。",
+          "en": "FY2023 comparative: Tencent FY2024 Annual Report, printed p.17. Official operating information or a calculated ratio using the cited financial statements."
+        },
+        {
+          "zh": "FY2024：腾讯 FY2024 年报，印刷 p.17；官方经营数据，或按所引财务报表计算的比率。",
+          "en": "FY2024: Tencent FY2024 Annual Report, printed p.17. Official operating information or a calculated ratio using the cited financial statements."
+        },
+        {
+          "zh": "FY2025：腾讯 FY2025 年报，印刷 p.17；官方经营数据，或按所引财务报表计算的比率。",
+          "en": "FY2025: Tencent FY2025 Annual Report, printed p.17. Official operating information or a calculated ratio using the cited financial statements."
+        }
+      ],
+      "sbcToAttributableProfitPct": [
+        {
+          "zh": "FY2023 比较数：腾讯 FY2024 年报，印刷 p.200；官方经营数据，或按所引财务报表计算的比率。",
+          "en": "FY2023 comparative: Tencent FY2024 Annual Report, printed p.200. Official operating information or a calculated ratio using the cited financial statements."
+        },
+        {
+          "zh": "FY2024：腾讯 FY2024 年报，印刷 p.200；官方经营数据，或按所引财务报表计算的比率。",
+          "en": "FY2024: Tencent FY2024 Annual Report, printed p.200. Official operating information or a calculated ratio using the cited financial statements."
+        },
+        {
+          "zh": "FY2025：腾讯 FY2025 年报，印刷 p.208；官方经营数据，或按所引财务报表计算的比率。",
+          "en": "FY2025: Tencent FY2025 Annual Report, printed p.208. Official operating information or a calculated ratio using the cited financial statements."
+        }
+      ],
+      "netCashOfficialRmbMillion": [
+        {
+          "zh": "FY2023 比较数：腾讯 FY2024 年报，印刷 p.255；官方经营数据，或按所引财务报表计算的比率。",
+          "en": "FY2023 comparative: Tencent FY2024 Annual Report, printed p.255. Official net cash before lease liabilities; the workbench equity bridge separately deducts IFRS 16 lease liabilities."
+        },
+        {
+          "zh": "FY2024：腾讯 FY2024 年报，印刷 p.255；官方经营数据，或按所引财务报表计算的比率。",
+          "en": "FY2024: Tencent FY2024 Annual Report, printed p.255. Official net cash before lease liabilities; the workbench equity bridge separately deducts IFRS 16 lease liabilities."
+        },
+        {
+          "zh": "FY2025：腾讯 FY2025 年报，印刷 p.263；官方经营数据，或按所引财务报表计算的比率。",
+          "en": "FY2025: Tencent FY2025 Annual Report, printed p.263. Official net cash before lease liabilities; the workbench equity bridge separately deducts IFRS 16 lease liabilities."
+        }
+      ],
+      "periodEndNetSharesMillion": [
+        {
+          "zh": "FY2023 比较数：腾讯 FY2024 年报，印刷 pp.235–237；按已发行股份减股份奖励计划持股及待注销库存股计算的期末净股数，不是加权平均摊薄股数。",
+          "en": "FY2023 comparative: Tencent FY2024 Annual Report, printed pp.235–237. Calculated as issued shares less shares held for share award schemes and treasury shares pending cancellation; this is not weighted average diluted shares."
+        },
+        {
+          "zh": "FY2024：腾讯 FY2024 年报，印刷 pp.235–237；按已发行股份减股份奖励计划持股及待注销库存股计算的期末净股数，不是加权平均摊薄股数。",
+          "en": "FY2024: Tencent FY2024 Annual Report, printed pp.235–237. Calculated as issued shares less shares held for share award schemes and treasury shares pending cancellation; this is not weighted average diluted shares."
+        },
+        {
+          "zh": "FY2025：腾讯 FY2025 年报，印刷 pp.243–245；按已发行股份减股份奖励计划持股及待注销库存股计算的期末净股数，不是加权平均摊薄股数。",
+          "en": "FY2025: Tencent FY2025 Annual Report, printed pp.243–245. Calculated as issued shares less shares held for share award schemes and treasury shares pending cancellation; this is not weighted average diluted shares."
+        }
+      ],
+      "dilutedSharesMillion": [
+        {
+          "zh": "FY2023 比较数：腾讯 FY2024 年报，印刷 pp.198–199；官方经营数据，或按所引财务报表计算的比率。",
+          "en": "FY2023 comparative: Tencent FY2024 Annual Report, printed pp.198–199. Official operating information or a calculated ratio using the cited financial statements."
+        },
+        {
+          "zh": "FY2024：腾讯 FY2024 年报，印刷 pp.198–199；官方经营数据，或按所引财务报表计算的比率。",
+          "en": "FY2024: Tencent FY2024 Annual Report, printed pp.198–199. Official operating information or a calculated ratio using the cited financial statements."
+        },
+        {
+          "zh": "FY2025：腾讯 FY2025 年报，印刷 pp.206–207；官方经营数据，或按所引财务报表计算的比率。",
+          "en": "FY2025: Tencent FY2025 Annual Report, printed pp.206–207. Official operating information or a calculated ratio using the cited financial statements."
+        }
+      ],
+      "epsDilutedIfrsRmb": [
+        {
+          "zh": "FY2023 比较数：腾讯 FY2024 年报，印刷 pp.198–199；官方经营数据，或按所引财务报表计算的比率。",
+          "en": "FY2023 comparative: Tencent FY2024 Annual Report, printed pp.198–199. Official operating information or a calculated ratio using the cited financial statements."
+        },
+        {
+          "zh": "FY2024：腾讯 FY2024 年报，印刷 pp.198–199；官方经营数据，或按所引财务报表计算的比率。",
+          "en": "FY2024: Tencent FY2024 Annual Report, printed pp.198–199. Official operating information or a calculated ratio using the cited financial statements."
+        },
+        {
+          "zh": "FY2025：腾讯 FY2025 年报，印刷 pp.206–207；官方经营数据，或按所引财务报表计算的比率。",
+          "en": "FY2025: Tencent FY2025 Annual Report, printed pp.206–207. Official operating information or a calculated ratio using the cited financial statements."
+        }
+      ],
+      "epsDilutedNonIfrsRmb": [
+        {
+          "zh": "FY2023 比较数：腾讯 FY2024 年报，印刷 pp.21–22；官方经营数据，或按所引财务报表计算的比率。",
+          "en": "FY2023 comparative: Tencent FY2024 Annual Report, printed pp.21–22. Official operating information or a calculated ratio using the cited financial statements."
+        },
+        {
+          "zh": "FY2024：腾讯 FY2024 年报，印刷 pp.21–22；官方经营数据，或按所引财务报表计算的比率。",
+          "en": "FY2024: Tencent FY2024 Annual Report, printed pp.21–22. Official operating information or a calculated ratio using the cited financial statements."
+        },
+        {
+          "zh": "FY2025：腾讯 FY2025 年报，印刷 pp.21–22；官方经营数据，或按所引财务报表计算的比率。",
+          "en": "FY2025: Tencent FY2025 Annual Report, printed pp.21–22. Official operating information or a calculated ratio using the cited financial statements."
+        }
+      ],
+      "dpsHkd": [
+        {
+          "zh": "FY2023 比较数：腾讯 FY2024 年报，印刷 p.6；每股 HK$3.40。",
+          "en": "FY2023 comparative: Tencent FY2024 Annual Report, printed p.6; HK$3.40 per share."
+        },
+        {
+          "zh": "FY2024：腾讯 FY2024 年报，印刷 p.6；每股 HK$4.50。",
+          "en": "FY2024: Tencent FY2024 Annual Report, printed p.6; HK$4.50 per share."
+        },
+        {
+          "zh": "FY2025：腾讯 FY2025 年报，印刷 p.6；每股 HK$5.30。",
+          "en": "FY2025: Tencent FY2025 Annual Report, printed p.6; HK$5.30 per share."
+        }
+      ],
+      "roePct": [
+        {
+          "zh": "FY2023 比较数：腾讯 FY2024 年报，印刷 pp.125–127；按归母盈利除以期初及期末归母权益平均值计算；FY2023 期初权益 RMB721,391mn 来自 FY2023 年报印刷 p.131。",
+          "en": "FY2023 comparative: Tencent FY2024 Annual Report, printed pp.125–127. Calculated using attributable profit divided by average opening and closing attributable equity; FY2023 opening equity is RMB721,391mn from FY2023 Annual Report printed p.131."
+        },
+        {
+          "zh": "FY2024：腾讯 FY2024 年报，印刷 pp.125–127；按归母盈利除以期初及期末归母权益平均值计算；FY2023 期初权益 RMB721,391mn 来自 FY2023 年报印刷 p.131。",
+          "en": "FY2024: Tencent FY2024 Annual Report, printed pp.125–127. Calculated using attributable profit divided by average opening and closing attributable equity; FY2023 opening equity is RMB721,391mn from FY2023 Annual Report printed p.131."
+        },
+        {
+          "zh": "FY2025：腾讯 FY2025 年报，印刷 pp.131–133；按归母盈利除以期初及期末归母权益平均值计算；FY2023 期初权益 RMB721,391mn 来自 FY2023 年报印刷 p.131。",
+          "en": "FY2025: Tencent FY2025 Annual Report, printed pp.131–133. Calculated using attributable profit divided by average opening and closing attributable equity; FY2023 opening equity is RMB721,391mn from FY2023 Annual Report printed p.131."
+        }
+      ]
+    },
+    "investmentPortfolioDetails": {
+      "associatesListedCarrying": [
+        {
+          "zh": "FY2023 比较数：腾讯 FY2024 年报，印刷 pp.215–223；官方投资组合披露，或直接与相应资产负债表金额交叉核对。",
+          "en": "FY2023 comparative: Tencent FY2024 Annual Report, printed pp.215–223. Official portfolio disclosure or direct cross-reference to the corresponding balance-sheet amount."
+        },
+        {
+          "zh": "FY2024：腾讯 FY2024 年报，印刷 pp.215–223；官方投资组合披露，或直接与相应资产负债表金额交叉核对。",
+          "en": "FY2024: Tencent FY2024 Annual Report, printed pp.215–223. Official portfolio disclosure or direct cross-reference to the corresponding balance-sheet amount."
+        },
+        {
+          "zh": "FY2025：腾讯 FY2025 年报，印刷 pp.223–231；官方投资组合披露，或直接与相应资产负债表金额交叉核对。",
+          "en": "FY2025: Tencent FY2025 Annual Report, printed pp.223–231. Official portfolio disclosure or direct cross-reference to the corresponding balance-sheet amount."
+        }
+      ],
+      "associatesUnlistedCarrying": [
+        {
+          "zh": "FY2023 比较数：腾讯 FY2024 年报，印刷 pp.215–223；官方投资组合披露，或直接与相应资产负债表金额交叉核对。",
+          "en": "FY2023 comparative: Tencent FY2024 Annual Report, printed pp.215–223. Official portfolio disclosure or direct cross-reference to the corresponding balance-sheet amount."
+        },
+        {
+          "zh": "FY2024：腾讯 FY2024 年报，印刷 pp.215–223；官方投资组合披露，或直接与相应资产负债表金额交叉核对。",
+          "en": "FY2024: Tencent FY2024 Annual Report, printed pp.215–223. Official portfolio disclosure or direct cross-reference to the corresponding balance-sheet amount."
+        },
+        {
+          "zh": "FY2025：腾讯 FY2025 年报，印刷 pp.223–231；官方投资组合披露，或直接与相应资产负债表金额交叉核对。",
+          "en": "FY2025: Tencent FY2025 Annual Report, printed pp.223–231. Official portfolio disclosure or direct cross-reference to the corresponding balance-sheet amount."
+        }
+      ],
+      "jointVenturesCarrying": [
+        {
+          "zh": "FY2023 比较数：腾讯 FY2024 年报，印刷 pp.215–223；官方投资组合披露，或直接与相应资产负债表金额交叉核对。",
+          "en": "FY2023 comparative: Tencent FY2024 Annual Report, printed pp.215–223. Official portfolio disclosure or direct cross-reference to the corresponding balance-sheet amount."
+        },
+        {
+          "zh": "FY2024：腾讯 FY2024 年报，印刷 pp.215–223；官方投资组合披露，或直接与相应资产负债表金额交叉核对。",
+          "en": "FY2024: Tencent FY2024 Annual Report, printed pp.215–223. Official portfolio disclosure or direct cross-reference to the corresponding balance-sheet amount."
+        },
+        {
+          "zh": "FY2025：腾讯 FY2025 年报，印刷 pp.223–231；官方投资组合披露，或直接与相应资产负债表金额交叉核对。",
+          "en": "FY2025: Tencent FY2025 Annual Report, printed pp.223–231. Official portfolio disclosure or direct cross-reference to the corresponding balance-sheet amount."
+        }
+      ],
+      "fvtplCurrentAndNoncurrent": [
+        {
+          "zh": "FY2023 比较数：腾讯 FY2024 年报，印刷 pp.215–223；官方投资组合披露，或直接与相应资产负债表金额交叉核对。",
+          "en": "FY2023 comparative: Tencent FY2024 Annual Report, printed pp.215–223. Official portfolio disclosure or direct cross-reference to the corresponding balance-sheet amount."
+        },
+        {
+          "zh": "FY2024：腾讯 FY2024 年报，印刷 pp.215–223；官方投资组合披露，或直接与相应资产负债表金额交叉核对。",
+          "en": "FY2024: Tencent FY2024 Annual Report, printed pp.215–223. Official portfolio disclosure or direct cross-reference to the corresponding balance-sheet amount."
+        },
+        {
+          "zh": "FY2025：腾讯 FY2025 年报，印刷 pp.223–231；官方投资组合披露，或直接与相应资产负债表金额交叉核对。",
+          "en": "FY2025: Tencent FY2025 Annual Report, printed pp.223–231. Official portfolio disclosure or direct cross-reference to the corresponding balance-sheet amount."
+        }
+      ],
+      "fvtociCarrying": [
+        {
+          "zh": "FY2023 比较数：腾讯 FY2024 年报，印刷 pp.215–223；官方投资组合披露，或直接与相应资产负债表金额交叉核对。",
+          "en": "FY2023 comparative: Tencent FY2024 Annual Report, printed pp.215–223. Official portfolio disclosure or direct cross-reference to the corresponding balance-sheet amount."
+        },
+        {
+          "zh": "FY2024：腾讯 FY2024 年报，印刷 pp.215–223；官方投资组合披露，或直接与相应资产负债表金额交叉核对。",
+          "en": "FY2024: Tencent FY2024 Annual Report, printed pp.215–223. Official portfolio disclosure or direct cross-reference to the corresponding balance-sheet amount."
+        },
+        {
+          "zh": "FY2025：腾讯 FY2025 年报，印刷 pp.223–231；官方投资组合披露，或直接与相应资产负债表金额交叉核对。",
+          "en": "FY2025: Tencent FY2025 Annual Report, printed pp.223–231. Official portfolio disclosure or direct cross-reference to the corresponding balance-sheet amount."
+        }
+      ],
+      "listedInvestmentsFairValue": [
+        {
+          "zh": "FY2023 比较数：腾讯 FY2024 年报，印刷 pp.22–24；管理层披露的上市公允价值或非上市账面值，按人民币十亿元一位小数列示，属于约数而非资产负债表精确金额。",
+          "en": "FY2023 comparative: Tencent FY2024 Annual Report, printed pp.22–24. Management-disclosed listed fair value or unlisted carrying value rounded to RMB0.1bn; not an exact balance-sheet amount."
+        },
+        {
+          "zh": "FY2024：腾讯 FY2024 年报，印刷 pp.22–24；管理层披露的上市公允价值或非上市账面值，按人民币十亿元一位小数列示，属于约数而非资产负债表精确金额。",
+          "en": "FY2024: Tencent FY2024 Annual Report, printed pp.22–24. Management-disclosed listed fair value or unlisted carrying value rounded to RMB0.1bn; not an exact balance-sheet amount."
+        },
+        {
+          "zh": "FY2025：腾讯 FY2025 年报，印刷 p.23；管理层披露的上市公允价值或非上市账面值，按人民币十亿元一位小数列示，属于约数而非资产负债表精确金额。",
+          "en": "FY2025: Tencent FY2025 Annual Report, printed p.23. Management-disclosed listed fair value or unlisted carrying value rounded to RMB0.1bn; not an exact balance-sheet amount."
+        }
+      ],
+      "unlistedInvestmentsCarryingValue": [
+        {
+          "zh": "FY2023 比较数：腾讯 FY2024 年报，印刷 pp.22–24；管理层披露的上市公允价值或非上市账面值，按人民币十亿元一位小数列示，属于约数而非资产负债表精确金额。",
+          "en": "FY2023 comparative: Tencent FY2024 Annual Report, printed pp.22–24. Management-disclosed listed fair value or unlisted carrying value rounded to RMB0.1bn; not an exact balance-sheet amount."
+        },
+        {
+          "zh": "FY2024：腾讯 FY2024 年报，印刷 pp.22–24；管理层披露的上市公允价值或非上市账面值，按人民币十亿元一位小数列示，属于约数而非资产负债表精确金额。",
+          "en": "FY2024: Tencent FY2024 Annual Report, printed pp.22–24. Management-disclosed listed fair value or unlisted carrying value rounded to RMB0.1bn; not an exact balance-sheet amount."
+        },
+        {
+          "zh": "FY2025：腾讯 FY2025 年报，印刷 p.23；管理层披露的上市公允价值或非上市账面值，按人民币十亿元一位小数列示，属于约数而非资产负债表精确金额。",
+          "en": "FY2025: Tencent FY2025 Annual Report, printed p.23. Management-disclosed listed fair value or unlisted carrying value rounded to RMB0.1bn; not an exact balance-sheet amount."
+        }
+      ],
+      "treasuryInvestmentsWithinFvtplFvoci": [
+        {
+          "zh": "FY2023 比较数：腾讯 FY2024 年报，印刷 pp.215–223；按 FVPL 及 FVOCI 附注列示的财资投资计算；已包含在官方投资组合账面总额内，并可能与官方净现金内高流动性财资产品重叠。",
+          "en": "FY2023 comparative: Tencent FY2024 Annual Report, printed pp.215–223. Calculated from treasury investments itemised within FVPL and FVOCI notes; these are included in the official portfolio carrying total and may overlap liquid treasury products in official net cash."
+        },
+        {
+          "zh": "FY2024：腾讯 FY2024 年报，印刷 pp.215–223；按 FVPL 及 FVOCI 附注列示的财资投资计算；已包含在官方投资组合账面总额内，并可能与官方净现金内高流动性财资产品重叠。",
+          "en": "FY2024: Tencent FY2024 Annual Report, printed pp.215–223. Calculated from treasury investments itemised within FVPL and FVOCI notes; these are included in the official portfolio carrying total and may overlap liquid treasury products in official net cash."
+        },
+        {
+          "zh": "FY2025：腾讯 FY2025 年报，印刷 pp.223–231；按 FVPL 及 FVOCI 附注列示的财资投资计算；已包含在官方投资组合账面总额内，并可能与官方净现金内高流动性财资产品重叠。",
+          "en": "FY2025: Tencent FY2025 Annual Report, printed pp.223–231. Calculated from treasury investments itemised within FVPL and FVOCI notes; these are included in the official portfolio carrying total and may overlap liquid treasury products in official net cash."
+        }
+      ]
+    },
+    "nonIfrsReconciliation": {
+      "opIfrsOperatingProfit": [
+        {
+          "zh": "FY2023 比较数：腾讯 FY2024 年报，印刷 p.21；官方 IFRS 至 Non-IFRS 经营盈利调节表；本桥与归母盈利调节桥分列，调整金额不可混用。",
+          "en": "FY2023 comparative: Tencent FY2024 Annual Report, printed p.21. Official IFRS to Non-IFRS operating-profit reconciliation; this bridge is separate from the attributable-profit bridge."
+        },
+        {
+          "zh": "FY2024：腾讯 FY2024 年报，印刷 p.21；官方 IFRS 至 Non-IFRS 经营盈利调节表；本桥与归母盈利调节桥分列，调整金额不可混用。",
+          "en": "FY2024: Tencent FY2024 Annual Report, printed p.21. Official IFRS to Non-IFRS operating-profit reconciliation; this bridge is separate from the attributable-profit bridge."
+        },
+        {
+          "zh": "FY2025：腾讯 FY2025 年报，印刷 p.21；官方 IFRS 至 Non-IFRS 经营盈利调节表；本桥与归母盈利调节桥分列，调整金额不可混用。",
+          "en": "FY2025: Tencent FY2025 Annual Report, printed p.21. Official IFRS to Non-IFRS operating-profit reconciliation; this bridge is separate from the attributable-profit bridge."
+        }
+      ],
+      "opAdjShareBasedCompensation": [
+        {
+          "zh": "FY2023 比较数：腾讯 FY2024 年报，印刷 p.21；官方 IFRS 至 Non-IFRS 经营盈利调节表；本桥与归母盈利调节桥分列，调整金额不可混用。",
+          "en": "FY2023 comparative: Tencent FY2024 Annual Report, printed p.21. Official IFRS to Non-IFRS operating-profit reconciliation; this bridge is separate from the attributable-profit bridge."
+        },
+        {
+          "zh": "FY2024：腾讯 FY2024 年报，印刷 p.21；官方 IFRS 至 Non-IFRS 经营盈利调节表；本桥与归母盈利调节桥分列，调整金额不可混用。",
+          "en": "FY2024: Tencent FY2024 Annual Report, printed p.21. Official IFRS to Non-IFRS operating-profit reconciliation; this bridge is separate from the attributable-profit bridge."
+        },
+        {
+          "zh": "FY2025：腾讯 FY2025 年报，印刷 p.21；官方 IFRS 至 Non-IFRS 经营盈利调节表；本桥与归母盈利调节桥分列，调整金额不可混用。",
+          "en": "FY2025: Tencent FY2025 Annual Report, printed p.21. Official IFRS to Non-IFRS operating-profit reconciliation; this bridge is separate from the attributable-profit bridge."
+        }
+      ],
+      "opAdjAmortizationOfIntangibleAssets": [
+        {
+          "zh": "FY2023 比较数：腾讯 FY2024 年报，印刷 p.21；官方 IFRS 至 Non-IFRS 经营盈利调节表；本桥与归母盈利调节桥分列，调整金额不可混用。",
+          "en": "FY2023 comparative: Tencent FY2024 Annual Report, printed p.21. Official IFRS to Non-IFRS operating-profit reconciliation; this bridge is separate from the attributable-profit bridge."
+        },
+        {
+          "zh": "FY2024：腾讯 FY2024 年报，印刷 p.21；官方 IFRS 至 Non-IFRS 经营盈利调节表；本桥与归母盈利调节桥分列，调整金额不可混用。",
+          "en": "FY2024: Tencent FY2024 Annual Report, printed p.21. Official IFRS to Non-IFRS operating-profit reconciliation; this bridge is separate from the attributable-profit bridge."
+        },
+        {
+          "zh": "FY2025：腾讯 FY2025 年报，印刷 p.21；官方 IFRS 至 Non-IFRS 经营盈利调节表；本桥与归母盈利调节桥分列，调整金额不可混用。",
+          "en": "FY2025: Tencent FY2025 Annual Report, printed p.21. Official IFRS to Non-IFRS operating-profit reconciliation; this bridge is separate from the attributable-profit bridge."
+        }
+      ],
+      "opAdjSsvAndCpp": [
+        {
+          "zh": "FY2023 比较数：腾讯 FY2024 年报，印刷 p.21；官方 IFRS 至 Non-IFRS 经营盈利调节表；本桥与归母盈利调节桥分列，调整金额不可混用。",
+          "en": "FY2023 comparative: Tencent FY2024 Annual Report, printed p.21. Official IFRS to Non-IFRS operating-profit reconciliation; this bridge is separate from the attributable-profit bridge."
+        },
+        {
+          "zh": "FY2024：腾讯 FY2024 年报，印刷 p.21；官方 IFRS 至 Non-IFRS 经营盈利调节表；本桥与归母盈利调节桥分列，调整金额不可混用。",
+          "en": "FY2024: Tencent FY2024 Annual Report, printed p.21. Official IFRS to Non-IFRS operating-profit reconciliation; this bridge is separate from the attributable-profit bridge."
+        },
+        {
+          "zh": "FY2025：腾讯 FY2025 年报，印刷 p.21；官方 IFRS 至 Non-IFRS 经营盈利调节表；本桥与归母盈利调节桥分列，调整金额不可混用。",
+          "en": "FY2025: Tencent FY2025 Annual Report, printed p.21. Official IFRS to Non-IFRS operating-profit reconciliation; this bridge is separate from the attributable-profit bridge."
+        }
+      ],
+      "opAdjOthers": [
+        {
+          "zh": "FY2023 比较数：腾讯 FY2024 年报，印刷 p.21；官方 IFRS 至 Non-IFRS 经营盈利调节表；本桥与归母盈利调节桥分列，调整金额不可混用。",
+          "en": "FY2023 comparative: Tencent FY2024 Annual Report, printed p.21. Official IFRS to Non-IFRS operating-profit reconciliation; this bridge is separate from the attributable-profit bridge."
+        },
+        {
+          "zh": "FY2024：腾讯 FY2024 年报，印刷 p.21；官方 IFRS 至 Non-IFRS 经营盈利调节表；本桥与归母盈利调节桥分列，调整金额不可混用。",
+          "en": "FY2024: Tencent FY2024 Annual Report, printed p.21. Official IFRS to Non-IFRS operating-profit reconciliation; this bridge is separate from the attributable-profit bridge."
+        },
+        {
+          "zh": "FY2025：腾讯 FY2025 年报，印刷 p.21；官方 IFRS 至 Non-IFRS 经营盈利调节表；本桥与归母盈利调节桥分列，调整金额不可混用。",
+          "en": "FY2025: Tencent FY2025 Annual Report, printed p.21. Official IFRS to Non-IFRS operating-profit reconciliation; this bridge is separate from the attributable-profit bridge."
+        }
+      ],
+      "opNonIfrsOperatingProfit": [
+        {
+          "zh": "FY2023 比较数：腾讯 FY2024 年报，印刷 p.21；官方 IFRS 至 Non-IFRS 经营盈利调节表；本桥与归母盈利调节桥分列，调整金额不可混用。",
+          "en": "FY2023 comparative: Tencent FY2024 Annual Report, printed p.21. Official IFRS to Non-IFRS operating-profit reconciliation; this bridge is separate from the attributable-profit bridge."
+        },
+        {
+          "zh": "FY2024：腾讯 FY2024 年报，印刷 p.21；官方 IFRS 至 Non-IFRS 经营盈利调节表；本桥与归母盈利调节桥分列，调整金额不可混用。",
+          "en": "FY2024: Tencent FY2024 Annual Report, printed p.21. Official IFRS to Non-IFRS operating-profit reconciliation; this bridge is separate from the attributable-profit bridge."
+        },
+        {
+          "zh": "FY2025：腾讯 FY2025 年报，印刷 p.21；官方 IFRS 至 Non-IFRS 经营盈利调节表；本桥与归母盈利调节桥分列，调整金额不可混用。",
+          "en": "FY2025: Tencent FY2025 Annual Report, printed p.21. Official IFRS to Non-IFRS operating-profit reconciliation; this bridge is separate from the attributable-profit bridge."
+        }
+      ],
+      "ifrsAttributableProfit": [
+        {
+          "zh": "FY2023 比较数：腾讯 FY2024 年报，印刷 pp.21–22；官方 IFRS 至 Non-IFRS 归母盈利调节表；减值拨备及其他合并所列减值、SSV 及 CPP、其他调整行，不改变合计金额。",
+          "en": "FY2023 comparative: Tencent FY2024 Annual Report, printed pp.21–22. Official IFRS to Non-IFRS attributable-profit reconciliation. Impairment provisions and others combine the disclosed impairment, SSV and CPP, and other adjustment lines without changing their sum."
+        },
+        {
+          "zh": "FY2024：腾讯 FY2024 年报，印刷 pp.21–22；官方 IFRS 至 Non-IFRS 归母盈利调节表；减值拨备及其他合并所列减值、SSV 及 CPP、其他调整行，不改变合计金额。",
+          "en": "FY2024: Tencent FY2024 Annual Report, printed pp.21–22. Official IFRS to Non-IFRS attributable-profit reconciliation. Impairment provisions and others combine the disclosed impairment, SSV and CPP, and other adjustment lines without changing their sum."
+        },
+        {
+          "zh": "FY2025：腾讯 FY2025 年报，印刷 pp.21–22；官方 IFRS 至 Non-IFRS 归母盈利调节表；减值拨备及其他合并所列减值、SSV 及 CPP、其他调整行，不改变合计金额。",
+          "en": "FY2025: Tencent FY2025 Annual Report, printed pp.21–22. Official IFRS to Non-IFRS attributable-profit reconciliation. Impairment provisions and others combine the disclosed impairment, SSV and CPP, and other adjustment lines without changing their sum."
+        }
+      ],
+      "adjShareBasedCompensation": [
+        {
+          "zh": "FY2023 比较数：腾讯 FY2024 年报，印刷 pp.21–22；官方 IFRS 至 Non-IFRS 归母盈利调节表；减值拨备及其他合并所列减值、SSV 及 CPP、其他调整行，不改变合计金额。",
+          "en": "FY2023 comparative: Tencent FY2024 Annual Report, printed pp.21–22. Official IFRS to Non-IFRS attributable-profit reconciliation. Impairment provisions and others combine the disclosed impairment, SSV and CPP, and other adjustment lines without changing their sum."
+        },
+        {
+          "zh": "FY2024：腾讯 FY2024 年报，印刷 pp.21–22；官方 IFRS 至 Non-IFRS 归母盈利调节表；减值拨备及其他合并所列减值、SSV 及 CPP、其他调整行，不改变合计金额。",
+          "en": "FY2024: Tencent FY2024 Annual Report, printed pp.21–22. Official IFRS to Non-IFRS attributable-profit reconciliation. Impairment provisions and others combine the disclosed impairment, SSV and CPP, and other adjustment lines without changing their sum."
+        },
+        {
+          "zh": "FY2025：腾讯 FY2025 年报，印刷 pp.21–22；官方 IFRS 至 Non-IFRS 归母盈利调节表；减值拨备及其他合并所列减值、SSV 及 CPP、其他调整行，不改变合计金额。",
+          "en": "FY2025: Tencent FY2025 Annual Report, printed pp.21–22. Official IFRS to Non-IFRS attributable-profit reconciliation. Impairment provisions and others combine the disclosed impairment, SSV and CPP, and other adjustment lines without changing their sum."
+        }
+      ],
+      "adjNetGainsLossesFromInvesteeCompanies": [
+        {
+          "zh": "FY2023 比较数：腾讯 FY2024 年报，印刷 pp.21–22；官方 IFRS 至 Non-IFRS 归母盈利调节表；减值拨备及其他合并所列减值、SSV 及 CPP、其他调整行，不改变合计金额。",
+          "en": "FY2023 comparative: Tencent FY2024 Annual Report, printed pp.21–22. Official IFRS to Non-IFRS attributable-profit reconciliation. Impairment provisions and others combine the disclosed impairment, SSV and CPP, and other adjustment lines without changing their sum."
+        },
+        {
+          "zh": "FY2024：腾讯 FY2024 年报，印刷 pp.21–22；官方 IFRS 至 Non-IFRS 归母盈利调节表；减值拨备及其他合并所列减值、SSV 及 CPP、其他调整行，不改变合计金额。",
+          "en": "FY2024: Tencent FY2024 Annual Report, printed pp.21–22. Official IFRS to Non-IFRS attributable-profit reconciliation. Impairment provisions and others combine the disclosed impairment, SSV and CPP, and other adjustment lines without changing their sum."
+        },
+        {
+          "zh": "FY2025：腾讯 FY2025 年报，印刷 pp.21–22；官方 IFRS 至 Non-IFRS 归母盈利调节表；减值拨备及其他合并所列减值、SSV 及 CPP、其他调整行，不改变合计金额。",
+          "en": "FY2025: Tencent FY2025 Annual Report, printed pp.21–22. Official IFRS to Non-IFRS attributable-profit reconciliation. Impairment provisions and others combine the disclosed impairment, SSV and CPP, and other adjustment lines without changing their sum."
+        }
+      ],
+      "adjAmortizationOfIntangibleAssets": [
+        {
+          "zh": "FY2023 比较数：腾讯 FY2024 年报，印刷 pp.21–22；官方 IFRS 至 Non-IFRS 归母盈利调节表；减值拨备及其他合并所列减值、SSV 及 CPP、其他调整行，不改变合计金额。",
+          "en": "FY2023 comparative: Tencent FY2024 Annual Report, printed pp.21–22. Official IFRS to Non-IFRS attributable-profit reconciliation. Impairment provisions and others combine the disclosed impairment, SSV and CPP, and other adjustment lines without changing their sum."
+        },
+        {
+          "zh": "FY2024：腾讯 FY2024 年报，印刷 pp.21–22；官方 IFRS 至 Non-IFRS 归母盈利调节表；减值拨备及其他合并所列减值、SSV 及 CPP、其他调整行，不改变合计金额。",
+          "en": "FY2024: Tencent FY2024 Annual Report, printed pp.21–22. Official IFRS to Non-IFRS attributable-profit reconciliation. Impairment provisions and others combine the disclosed impairment, SSV and CPP, and other adjustment lines without changing their sum."
+        },
+        {
+          "zh": "FY2025：腾讯 FY2025 年报，印刷 pp.21–22；官方 IFRS 至 Non-IFRS 归母盈利调节表；减值拨备及其他合并所列减值、SSV 及 CPP、其他调整行，不改变合计金额。",
+          "en": "FY2025: Tencent FY2025 Annual Report, printed pp.21–22. Official IFRS to Non-IFRS attributable-profit reconciliation. Impairment provisions and others combine the disclosed impairment, SSV and CPP, and other adjustment lines without changing their sum."
+        }
+      ],
+      "adjImpairmentProvisionsAndOthers": [
+        {
+          "zh": "FY2023 比较数：腾讯 FY2024 年报，印刷 pp.21–22；官方 IFRS 至 Non-IFRS 归母盈利调节表；减值拨备及其他合并所列减值、SSV 及 CPP、其他调整行，不改变合计金额。",
+          "en": "FY2023 comparative: Tencent FY2024 Annual Report, printed pp.21–22. Official IFRS to Non-IFRS attributable-profit reconciliation. Impairment provisions and others combine the disclosed impairment, SSV and CPP, and other adjustment lines without changing their sum."
+        },
+        {
+          "zh": "FY2024：腾讯 FY2024 年报，印刷 pp.21–22；官方 IFRS 至 Non-IFRS 归母盈利调节表；减值拨备及其他合并所列减值、SSV 及 CPP、其他调整行，不改变合计金额。",
+          "en": "FY2024: Tencent FY2024 Annual Report, printed pp.21–22. Official IFRS to Non-IFRS attributable-profit reconciliation. Impairment provisions and others combine the disclosed impairment, SSV and CPP, and other adjustment lines without changing their sum."
+        },
+        {
+          "zh": "FY2025：腾讯 FY2025 年报，印刷 pp.21–22；官方 IFRS 至 Non-IFRS 归母盈利调节表；减值拨备及其他合并所列减值、SSV 及 CPP、其他调整行，不改变合计金额。",
+          "en": "FY2025: Tencent FY2025 Annual Report, printed pp.21–22. Official IFRS to Non-IFRS attributable-profit reconciliation. Impairment provisions and others combine the disclosed impairment, SSV and CPP, and other adjustment lines without changing their sum."
+        }
+      ],
+      "adjIncomeTaxEffects": [
+        {
+          "zh": "FY2023 比较数：腾讯 FY2024 年报，印刷 pp.21–22；官方 IFRS 至 Non-IFRS 归母盈利调节表；减值拨备及其他合并所列减值、SSV 及 CPP、其他调整行，不改变合计金额。",
+          "en": "FY2023 comparative: Tencent FY2024 Annual Report, printed pp.21–22. Official IFRS to Non-IFRS attributable-profit reconciliation. Impairment provisions and others combine the disclosed impairment, SSV and CPP, and other adjustment lines without changing their sum."
+        },
+        {
+          "zh": "FY2024：腾讯 FY2024 年报，印刷 pp.21–22；官方 IFRS 至 Non-IFRS 归母盈利调节表；减值拨备及其他合并所列减值、SSV 及 CPP、其他调整行，不改变合计金额。",
+          "en": "FY2024: Tencent FY2024 Annual Report, printed pp.21–22. Official IFRS to Non-IFRS attributable-profit reconciliation. Impairment provisions and others combine the disclosed impairment, SSV and CPP, and other adjustment lines without changing their sum."
+        },
+        {
+          "zh": "FY2025：腾讯 FY2025 年报，印刷 pp.21–22；官方 IFRS 至 Non-IFRS 归母盈利调节表；减值拨备及其他合并所列减值、SSV 及 CPP、其他调整行，不改变合计金额。",
+          "en": "FY2025: Tencent FY2025 Annual Report, printed pp.21–22. Official IFRS to Non-IFRS attributable-profit reconciliation. Impairment provisions and others combine the disclosed impairment, SSV and CPP, and other adjustment lines without changing their sum."
+        }
+      ],
+      "nonIfrsAttributableProfit": [
+        {
+          "zh": "FY2023 比较数：腾讯 FY2024 年报，印刷 pp.21–22；官方 IFRS 至 Non-IFRS 归母盈利调节表；减值拨备及其他合并所列减值、SSV 及 CPP、其他调整行，不改变合计金额。",
+          "en": "FY2023 comparative: Tencent FY2024 Annual Report, printed pp.21–22. Official IFRS to Non-IFRS attributable-profit reconciliation. Impairment provisions and others combine the disclosed impairment, SSV and CPP, and other adjustment lines without changing their sum."
+        },
+        {
+          "zh": "FY2024：腾讯 FY2024 年报，印刷 pp.21–22；官方 IFRS 至 Non-IFRS 归母盈利调节表；减值拨备及其他合并所列减值、SSV 及 CPP、其他调整行，不改变合计金额。",
+          "en": "FY2024: Tencent FY2024 Annual Report, printed pp.21–22. Official IFRS to Non-IFRS attributable-profit reconciliation. Impairment provisions and others combine the disclosed impairment, SSV and CPP, and other adjustment lines without changing their sum."
+        },
+        {
+          "zh": "FY2025：腾讯 FY2025 年报，印刷 pp.21–22；官方 IFRS 至 Non-IFRS 归母盈利调节表；减值拨备及其他合并所列减值、SSV 及 CPP、其他调整行，不改变合计金额。",
+          "en": "FY2025: Tencent FY2025 Annual Report, printed pp.21–22. Official IFRS to Non-IFRS attributable-profit reconciliation. Impairment provisions and others combine the disclosed impairment, SSV and CPP, and other adjustment lines without changing their sum."
+        }
+      ]
+    }
+  },
+  "calculationBaselines": {
+    "FY2022": {
+      "attributableEquity": 721391,
+      "source": {
+        "zh": "FY2022 归母权益 RMB721,391mn：腾讯 FY2023 年报印刷 p.131，用作 FY2023 平均权益 ROE 的期初基数。",
+        "en": "FY2022 attributable equity of RMB721,391mn: Tencent FY2023 Annual Report printed p.131, used as opening equity for FY2023 ROE."
+      }
+    },
+    "coreEbitConvention": {
+      "zh": "Core EBIT = 毛利 - 销售及市场推广开支 - 一般及行政开支。研发与股份薪酬已含在相关费用内，不重复扣除。FY2023 重述后利息收入位于 IFRS 营业利润之下，因此 Core EBIT + 其他收益／（亏损）净额 = IFRS 经营盈利；利息收入不得加入该桥。",
+      "en": "Core EBIT = gross profit - selling and marketing expenses - general and administrative expenses. R&D and SBC are already included and are not deducted twice. Following the FY2023 presentation, interest income sits below IFRS operating profit, so Core EBIT + other gains/(losses), net = IFRS operating profit; interest income must not be added to this bridge."
+    },
+    "officialNetCashConvention": {
+      "zh": "官方净现金 = 现金及现金等价物 + 定期存款及其他高流动性财资资产 - 借款 - 应付票据；工作台股权桥另扣 IFRS 16 租赁负债。投资组合另行列示，不得混入现金桥。",
+      "en": "Official net cash = cash and equivalents + term deposits and other liquid treasury assets - borrowings - notes payable; the workbench equity bridge additionally deducts IFRS 16 lease liabilities. The investment portfolio is separate and never enters the cash bridge."
+    }
+  },
+  "citations": {
+    "statementConvention": {
+      "zh": "除明确标记的百分比、用户数、每股指标与汇率外，财务报表金额均为 RMB mn，数组依次对应 FY2023、FY2024、FY2025；官方以 RMB0.1bn 披露的组件在字段出处中明确标记，不以单位换算冒充精确披露。",
+      "en": "Except for explicitly labelled percentages, user counts, per-share metrics and FX, financial statement amounts are RMB mn in FY2023, FY2024 and FY2025 order. Components officially disclosed to RMB0.1bn are explicitly marked; unit conversion never implies greater source precision."
+    },
+    "coreEbitConvention": {
+      "zh": "三口径分列：Core EBIT 155,373／200,097／244,739；IFRS 经营盈利 160,074／208,099／241,562；Non-IFRS 经营盈利 191,886／237,811／280,656。",
+      "en": "Three bases are separated: Core EBIT 155,373/200,097/244,739; IFRS operating profit 160,074/208,099/241,562; Non-IFRS operating profit 191,886/237,811/280,656."
+    },
+    "netCashAndInvestmentConvention": {
+      "zh": "净现金和投资组合采用不同口径：官方投资组合账面总额包含联营、合营、FVPL 与 FVOCI，也包含其中财资投资；SOTP 使用管理层披露的上市持股公允价值加非上市持股账面值，二者不可混用。投资组合内财资投资与官方净现金‘定期存款及其他’可能重叠，不能默认完全互斥；Core DCF＋SOTP 采用上市／非上市持股披露值，未发现明确重复计价，不应据此断言估值必然失真。",
+      "en": "Net cash and investments use distinct bases: the official portfolio carrying total includes associates, joint ventures, FVPL and FVOCI, including treasury investments; SOTP uses management-disclosed listed equity fair value plus unlisted equity carrying value. They are not interchangeable. Treasury investments in the portfolio may overlap 'term deposits and others' in official net cash, so mutual exclusivity cannot be assumed. Core DCF plus SOTP uses disclosed listed/unlisted equity holding values; no definite double count was identified and valuation distortion should not be asserted."
+    },
+    "cashFlowConvention": {
+      "zh": "官方 FCF = OCF - 现金资本开支 - 媒体内容付款 - 租赁负债付款。FY2023/FY2024 组件来自季度约数加总，FY2025 来自年度约数；OCF 保留经审计精确值，FCF 存公式结果并核对官方约数。FY2023/FY2024 复算值 166,962／155,321 与官方约数 167,000／155,300 的差额仅为季度 OCF 加总对经审计年度 OCF 的 +38／-21 四舍五入差。",
+      "en": "Official FCF = OCF - cash CapEx paid - media content payments - lease liability payments. FY2023/FY2024 components are sums of quarterly rounded figures and FY2025 uses annual rounded figures; OCF retains audited exact values and FCF stores the formula result reconciled to official rounded totals. The FY2023/FY2024 formula results of 166,962/155,321 differ from official rounded 167,000/155,300 solely by the +38/-21 rounding differences between quarterly OCF sums and audited annual OCF."
+    },
+    "nonIfrsConvention": {
+      "zh": "Non-IFRS 分为经营利润级及归母盈利级两套调节，各自起终点与调整金额不同，不可混用。归母桥的股份酬金使用归母调节表金额，与经营利润桥及费用性质附注的集团股份薪酬开支分别保留。",
+      "en": "Non-IFRS has separate operating-profit and attributable-profit reconciliations with different opening/closing amounts and adjustments, which must not be mixed. Attributable-bridge SBC is kept separate from operating-bridge SBC and group SBC expense in the expense-by-nature note."
+    },
+    "marketPulseCompatibility": {
+      "zh": "资产负债表现金、定期存款及高流动性财资资产、有息债务与租赁负债，以及收入和 Core EBIT margin 均为三年有限数字数组，完整兼容首页实时行情与估值复算契约。",
+      "en": "Cash, term deposits and liquid treasury assets, total debt, lease liabilities, revenue and Core EBIT margin are finite three-year numeric arrays, fully compatible with the homepage live-quote and valuation contract."
+    }
+  },
+  "evidenceSources": [
+    {
+      "title": {
+        "zh": "腾讯 FY2022 年报",
+        "en": "Tencent FY2022 Annual Report"
+      },
+      "scope": {
+        "zh": "历史比较基数与前期管理层背景。",
+        "en": "Historical comparatives and prior management context."
+      },
+      "url": "https://static.www.tencent.com/uploads/2023/04/06/214dce4c5312264800b20cfab64861ba.pdf"
+    },
+    {
+      "title": {
+        "zh": "腾讯 FY2023 年报",
+        "en": "Tencent FY2023 Annual Report"
+      },
+      "scope": {
+        "zh": "FY2022 期初权益、FY2023 审计报表与管理层承诺。",
+        "en": "FY2022 opening equity, FY2023 audited statements and management commitments."
+      },
+      "url": "https://static.www.tencent.com/uploads/2024/04/08/e95c902973fc282be3b3e285c6245281.pdf"
+    },
+    {
+      "title": {
+        "zh": "腾讯 FY2023 年度业绩公告",
+        "en": "Tencent FY2023 Annual Results Announcement"
+      },
+      "scope": {
+        "zh": "FY2023 业绩、管理层讨论及后续承诺。",
+        "en": "FY2023 results, management discussion and subsequent commitments."
+      },
+      "url": "https://static.www.tencent.com/uploads/2024/03/20/24a000d9b92e5f16ce75c7df13a3aee4.pdf"
+    },
+    {
+      "title": {
+        "zh": "腾讯 FY2024 年度业绩公告",
+        "en": "Tencent FY2024 Annual Results Announcement"
+      },
+      "scope": {
+        "zh": "FY2024 业绩、管理层讨论及后续承诺。",
+        "en": "FY2024 results, management discussion and subsequent commitments."
+      },
+      "url": "https://static.www.tencent.com/uploads/2025/03/19/81cb1f36bec218d27d6e0b24eec012b6.pdf"
+    },
+    {
+      "title": {
+        "zh": "腾讯 FY2024 年报",
+        "en": "Tencent FY2024 Annual Report"
+      },
+      "scope": {
+        "zh": "FY2023 比较数与 FY2024 审计报表、投资组合、Non-IFRS、回购及净现金。",
+        "en": "FY2023 comparatives and FY2024 audited statements, portfolio, Non-IFRS, buybacks and net cash."
+      },
+      "url": "https://static.www.tencent.com/uploads/2025/04/08/1132b72b565389d1b913aea60a648d73.pdf"
+    },
+    {
+      "title": {
+        "zh": "腾讯 FY2025 年报",
+        "en": "Tencent FY2025 Annual Report"
+      },
+      "scope": {
+        "zh": "FY2024 比较数与 FY2025 审计报表、投资组合、Non-IFRS、回购及净现金。",
+        "en": "FY2024 comparatives and FY2025 audited statements, portfolio, Non-IFRS, buybacks and net cash."
+      },
+      "url": "https://static.www.tencent.com/uploads/2026/04/09/62d786fcf3d3c8cb7e54791ee95439ac.pdf"
+    },
+    {
+      "title": {
+        "zh": "腾讯 FY2023 年度业绩演示",
+        "en": "Tencent FY2023 Annual Results Presentation"
+      },
+      "scope": {
+        "zh": "FY2023 官方 FCF 组件，印刷 p.27。",
+        "en": "FY2023 official FCF components, printed p.27."
+      },
+      "url": "https://static.www.tencent.com/uploads/2024/03/20/77e0ebaf83f2fe36dac418e9fed68f5b.pdf"
+    },
+    {
+      "title": {
+        "zh": "腾讯 FY2024 年度业绩演示",
+        "en": "Tencent FY2024 Annual Results Presentation"
+      },
+      "scope": {
+        "zh": "FY2024 官方 FCF 组件，印刷 p.28。",
+        "en": "FY2024 official FCF components, printed p.28."
+      },
+      "url": "https://static.www.tencent.com/uploads/2025/03/19/f55938d61be94cf9700a971a4db08809.pdf"
+    },
+    {
+      "title": {
+        "zh": "腾讯 2024 年第一季度业绩公告",
+        "en": "Tencent 1Q2024 Results Announcement"
+      },
+      "scope": {
+        "zh": "游戏团队重组与经营杠杆承诺，印刷 p.1。",
+        "en": "Games team reorganisation and operating-leverage commitments, printed p.1."
+      },
+      "url": "https://static.www.tencent.com/uploads/2024/05/14/207c400f3d6e2d9894c0b9b778507cf1.pdf"
+    },
+    {
+      "title": {
+        "zh": "腾讯 FY2025 年度业绩演示",
+        "en": "Tencent FY2025 Annual Results Presentation"
+      },
+      "scope": {
+        "zh": "FY2025 新 AI 产品及云指引 pp.12–13，官方 FCF 与资本开支 p.29，股东回报 p.30。",
+        "en": "FY2025 new AI product and cloud guidance on pp.12–13, official FCF and CapEx on p.29, and shareholder returns on p.30."
+      },
+      "url": "https://static.www.tencent.com/uploads/2026/03/18/2804dbdae364ca25b82d21bc8304f1d3.pdf"
+    },
+    {
+      "title": {
+        "zh": "腾讯 FY2025 年度业绩公告",
+        "en": "Tencent FY2025 Annual Results Announcement"
+      },
+      "scope": {
+        "zh": "FY2025 业绩、管理层讨论及 2026 指引。",
+        "en": "FY2025 results, management discussion and 2026 guidance."
+      },
+      "url": "https://static.www.tencent.com/uploads/2026/03/18/f78591955e05a6db4e31e128bdaefefa.pdf"
+    },
+    {
+      "title": {
+        "zh": "腾讯 2026 年第一季度业绩公告",
+        "en": "Tencent 1Q2026 Results Announcement"
+      },
+      "scope": {
+        "zh": "仅用于核验 ongoing 承诺进度。",
+        "en": "Only used to verify progress on ongoing commitments."
+      },
+      "url": "https://static.www.tencent.com/uploads/2026/05/13/47382ae415a209fd161bc19a1f9b3704.pdf"
+    },
+    {
+      "title": {
+        "zh": "腾讯 2026 年第二季度业绩公告",
+        "en": "Tencent 2Q2026 Results Announcement"
+      },
+      "scope": {
+        "zh": "仅用于核验 ongoing 承诺进度。",
+        "en": "Only used to verify progress on ongoing commitments."
+      },
+      "url": "https://www.tencent.com/wp-content/uploads/2026/08/Tencent-Announces-2026-Second-Quarter-Results.pdf"
+    },
+    {
+      "title": {
+        "zh": "腾讯 2026 年第三季度业绩公告",
+        "en": "Tencent 3Q2026 Results Announcement"
+      },
+      "scope": {
+        "zh": "仅用于核验 ongoing 承诺进度。",
+        "en": "Only used to verify progress on ongoing commitments."
+      },
+      "url": "https://static.www.tencent.com/website-2026-upload/Tencent-Announces-2026-Third-Quarter-Results-1800-6d9a2a.pdf"
+    },
+    {
+      "title": {
+        "zh": "Yahoo Finance 腾讯历史行情",
+        "en": "Yahoo Finance Tencent Historical Prices"
+      },
+      "scope": {
+        "zh": "0700.HK 于 2026-12-16 收盘 HK$342.40。",
+        "en": "0700.HK closed at HK$342.40 on 2026-12-16."
+      },
+      "url": "https://finance.yahoo.com/quote/0700.HK/history/"
+    },
+    {
+      "title": {
+        "zh": "Yahoo Finance 人民币兑港元历史汇率",
+        "en": "Yahoo Finance CNY/HKD Historical Rates"
+      },
+      "scope": {
+        "zh": "CNYHKD=X 于 2026-12-16 收盘 1.1691。",
+        "en": "CNYHKD=X closed at 1.1691 on 2026-12-16."
+      },
+      "url": "https://finance.yahoo.com/quote/CNYHKD%3DX/history/"
+    }
+  ]
+}

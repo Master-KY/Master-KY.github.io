@@ -3,7 +3,7 @@
 <head>
   <meta charset="utf-8">
   <meta name="viewport" content="width=device-width, initial-scale=1">
-  <meta name="description" content="HKYHUGH 数字作品收藏夹：《看懂一家公司》交互拆解工作台、《城市之王》香港 18 区商业模拟游戏、商业冷知识数据库与大白话短片。">
+  <meta name="description" content="HKYHUGH 数字作品收藏夹：《看懂一家公司》交互拆解工作台、百企财报清洗与健康度数据库、大白话商业短片与《城市之王》香港 18 区模拟游戏。">
   <title>HKYHUGH — Cool Stuff 数字作品收藏夹</title>
   <link rel="stylesheet" href="./assets/css/main.css">
   <link rel="stylesheet" href="./assets/css/desk-widgets.css">
@@ -66,9 +66,27 @@
   </aside>
 
   <main>
-    <!-- HALL 00: LOBBY — J.P. Morgan Asymmetric Live Stage + Global Macro Strip -->
+    <!-- HALL 00: LOBBY — Financial Broadsheet Masthead + J.P. Morgan Live Stage -->
     <section id="top" class="hall-section hall-lobby" data-hall="00" data-hall-theme="lobby" data-hall-pill="hallPill00">
+      <!-- Newspaper Broadsheet Print Backdrop (Column Hairlines, Halftone Dots & Press Seal) -->
+      <div class="broadsheet-backdrop" aria-hidden="true">
+        <div class="broadsheet-columns"></div>
+        <div class="broadsheet-halftone"></div>
+        <div class="broadsheet-press-stamp broadsheet-press-stamp--right">
+          <span>AUDITED EDITION</span>
+          <strong>10-K · HKEX</strong>
+          <small>PRIMARY FILINGS</small>
+        </div>
+      </div>
+
       <div class="hall-container">
+        <!-- Newspaper Masthead Dateline Strip -->
+        <div class="broadsheet-masthead" aria-hidden="true">
+          <span data-i18n="paperEditionLeft">VOL. II · NO. 007 · HONG KONG &amp; NEW YORK</span>
+          <strong data-i18n="paperEditionCenter">◆ THE HKYHUGH FINANCIAL BROADSHEET ◆</strong>
+          <span data-i18n="paperEditionRight">一手年报核验 · 7 大跨行业标的</span>
+        </div>
+
         <div class="jpm-hero-stage">
           <div class="jpm-hero-copy" data-gsap-reveal>
             <p class="hall-eyebrow" data-i18n="heroOverline">HKYHUGH'S DIGITAL SHELF · 01 公司拆解 · 02 数据库 · 03 短片 · 04 游戏</p>
@@ -83,9 +101,9 @@
                 <small data-i18n="quick01Sub">真年报拆解与估值滑块</small>
               </a>
               <a class="hero-series-tile hero-series-tile--s2" href="#hall-vault">
-                <span class="tile-kicker"><i class="tile-dot tile-dot--s2"></i><b data-i18n="quick02Tag">系列 02 · 标本直连</b><em>↓</em></span>
-                <strong data-i18n="quick02Title">冷知识数据库</strong>
-                <small data-i18n="quick02Sub">反直觉财报排雷标本</small>
+                <span class="tile-kicker"><i class="tile-dot tile-dot--s2"></i><b data-i18n="quick02Tag">系列 02 · PYTHON + SQL</b><em>↓</em></span>
+                <strong data-i18n="quick02Title">百企财报数据库</strong>
+                <small data-i18n="quick02Sub">跨行业利润与多年健康度排行</small>
               </a>
               <a class="hero-series-tile hero-series-tile--s3" href="#hall-screening">
                 <span class="tile-kicker"><i class="tile-dot tile-dot--s3"></i><b data-i18n="quick03Tag">系列 03 · 分镜预览</b><em>↓</em></span>
@@ -99,14 +117,14 @@
               </a>
             </nav>
 
-            <!-- Paired Toolkit & Reserved Cool 02 / 03 Quant Labs Bar -->
+            <!-- Paired Toolkit & Upcoming Standalone Value Compounder Radar Bar -->
             <div class="hero-labs-bar">
               <a class="hero-lab-pill" href="./tools/" data-i18n="heroSecondaryCta">口袋算账工具箱 ↗</a>
-              <a id="cool-labs-entry" class="hero-lab-pill hero-lab-pill--reserved" href="#cool-labs" data-open-modal="labs" data-i18n="coolLabsBtn">Cool 02 / 03 量化实验室 · 路线图 →</a>
+              <a id="cool-labs-entry" class="hero-lab-pill hero-lab-pill--reserved" href="#value-radar" data-open-modal="labs" data-i18n="coolLabsBtn">长期复利观察站 · 筹备路线图 →</a>
             </div>
           </div>
 
-          <!-- Asymmetric Interactive Geometric Valuation Stage -->
+          <!-- Asymmetric Interactive Brand & Audited Data Valuation Stage -->
           <div class="jpm-spotlight-card" id="hero-spotlight-card" data-gsap-reveal>
             <div class="spotlight-topline">
               <span class="spotlight-kicker" data-i18n="spotlightTag">LIVE SANDBOX · 实时估值焦点</span>
@@ -114,13 +132,14 @@
             </div>
             <div id="spotlight-stage-body" class="spotlight-stage-body">
               <div class="spotlight-head">
-                <div>
-                  <span id="spotlight-ticker" class="spotlight-ticker">9992.HK · HKEX</span>
+                <div class="spotlight-title-group">
+                  <span id="spotlight-ticker" class="spotlight-ticker">9992.HK · HKEX · IFRS</span>
                   <h2 id="spotlight-name" class="spotlight-name">泡泡玛特</h2>
                 </div>
                 <div id="spotlight-art" class="spotlight-art" aria-hidden="true"></div>
               </div>
-              <p id="spotlight-hook" class="spotlight-hook">66.8% 高毛利密码 × 门店租金还原现金流</p>
+              <p id="spotlight-hook" class="spotlight-hook">盲盒随机奖励飞轮 × 66.8% 高毛利与租金还原现金流</p>
+              <div id="spotlight-proof" class="spotlight-proof" aria-label="Three-year audited key metric comparison"></div>
               <div class="spotlight-metrics">
                 <div>
                   <span data-i18n="spotlightMktLabel">实时市价</span>
@@ -160,6 +179,21 @@
               <strong class="jpm-tab-name">海底捞</strong>
               <i class="jpm-tab-bar" aria-hidden="true"></i>
             </button>
+            <button type="button" role="tab" aria-selected="false" class="jpm-tab" data-spotlight-idx="4">
+              <span class="jpm-tab-ticker">1299.HK</span>
+              <strong class="jpm-tab-name">友邦保险</strong>
+              <i class="jpm-tab-bar" aria-hidden="true"></i>
+            </button>
+            <button type="button" role="tab" aria-selected="false" class="jpm-tab" data-spotlight-idx="5">
+              <span class="jpm-tab-ticker">0700.HK</span>
+              <strong class="jpm-tab-name">腾讯控股</strong>
+              <i class="jpm-tab-bar" aria-hidden="true"></i>
+            </button>
+            <button type="button" role="tab" aria-selected="false" class="jpm-tab" data-spotlight-idx="6">
+              <span class="jpm-tab-ticker">NVDA.US</span>
+              <strong class="jpm-tab-name">英伟达 NVIDIA</strong>
+              <i class="jpm-tab-bar" aria-hidden="true"></i>
+            </button>
           </div>
         </div>
 
@@ -170,13 +204,29 @@
 
     <!-- HALL 01: FT EDITORIAL — Inside a Company -->
     <section id="hall-research" class="hall-section hall-editorial" data-hall="01" data-hall-theme="editorial" data-hall-pill="hallPill01">
+      <!-- Broadsheet Newspaper Backdrop (Column Rules, Newsprint Grain & Section Folio Watermark) -->
+      <div class="broadsheet-backdrop broadsheet-backdrop--editorial" aria-hidden="true">
+        <div class="broadsheet-columns"></div>
+        <div class="broadsheet-halftone"></div>
+        <div class="broadsheet-watermark">SECTION A // EQUITY RESEARCH &amp; VALUATION</div>
+        <div class="broadsheet-press-stamp broadsheet-press-stamp--left">
+          <span>SERIES 01</span>
+          <strong>7 COMPANIES</strong>
+          <small>3 VALUATION ENGINES</small>
+        </div>
+      </div>
+
       <div class="hall-container">
-        <div class="ft-double-rule" aria-hidden="true"></div>
+        <div class="broadsheet-folio-bar" aria-hidden="true">
+          <span>SECTION A · DEEP-DIVE EQUITY COVERAGE</span>
+          <span>◆ INSIDE A COMPANY · SPECIAL REPORT ◆</span>
+          <span>FCFF · RESIDUAL INCOME · APPRAISAL VALUE</span>
+        </div>
         <header class="hall-header" data-gsap-reveal>
           <div class="hall-header-main">
             <div class="hall-meta-row">
               <span class="hall-code" data-i18n="h1Code">01 / FT EDITORIAL · 上市公司拆解合集</span>
-              <span class="hall-badge hall-badge--live"><i class="live-dot"></i><b data-i18n="h1Status">4 家已上线 · 持续收录</b></span>
+              <span class="hall-badge hall-badge--live"><i class="live-dot"></i><b data-i18n="h1Status">7 家收官上线 · 跨行业全打通</b></span>
             </div>
             <h2 class="hall-title" data-i18n="h1Title">看懂一家公司</h2>
             <p class="hall-lead" data-i18n="h1Lead">翻开一手年报看底牌，拖动滑块自己重算合理身价。</p>
@@ -184,7 +234,15 @@
           <a class="hall-header-link" href="./workbench/" data-i18n="h1OpenAll">进入完整工作台 ↗</a>
         </header>
 
-        <!-- Dynamic Live Flagship Grid (SSR fallback + hydrated from companies.json) -->
+        <!-- Sector Filter Toolbar (keeps Hall 01 compact & navigable even at 30+ companies) -->
+        <div class="hall01-toolbar" id="hall01-filter-bar" role="tablist" aria-label="Filter companies by sector">
+          <button type="button" class="h1-filter-pill is-active" data-h1-sector="all"><span data-i18n="h1FilterAll">全部精选</span> <b>7</b></button>
+          <button type="button" class="h1-filter-pill" data-h1-sector="consumer"><span data-i18n="h1FilterConsumer">消费与餐饮</span> <b>2</b></button>
+          <button type="button" class="h1-filter-pill" data-h1-sector="tech"><span data-i18n="h1FilterTech">科技与 AI</span> <b>3</b></button>
+          <button type="button" class="h1-filter-pill" data-h1-sector="finance"><span data-i18n="h1FilterFinance">银行与保险</span> <b>2</b></button>
+        </div>
+
+        <!-- Dynamic Live Flagship Grid (Capped at 2x2 Featured Cards by default so page height stays balanced!) -->
         <div id="research-live-grid" class="editorial-card-grid">
           <a class="editorial-card" href="./workbench/?ticker=9992.HK">
             <div class="editorial-card-top">
@@ -197,6 +255,28 @@
           </a>
         </div>
 
+        <!-- Scalable Compact Coverage Directory Drawer (folds remaining companies cleanly!) -->
+        <div class="hall01-roster-drawer" id="hall01-roster-wrap">
+          <div class="hall01-roster-bar">
+            <div class="hall01-folded-chips" id="hall01-folded-chips"></div>
+            <button type="button" class="hall01-roster-toggle" id="hall01-roster-toggle" aria-expanded="false">展开全部 7 家紧凑名录 ▾</button>
+          </div>
+          <div class="hall01-roster-table-wrap" id="hall01-roster-panel" hidden>
+            <table class="hall01-roster-table">
+              <thead>
+                <tr>
+                  <th data-i18n="h1RosterColCompany">公司 / 代码</th>
+                  <th data-i18n="h1RosterColSector">行业与准则</th>
+                  <th data-i18n="h1RosterColMetric">核心审计指标</th>
+                  <th data-i18n="h1RosterColModel">估值模型 &amp; 排雷</th>
+                  <th data-i18n="h1RosterColAction">工作台</th>
+                </tr>
+              </thead>
+              <tbody id="hall01-roster-tbody"></tbody>
+            </table>
+          </div>
+        </div>
+
         <!-- Queued Pipeline Blueprint Strip -->
         <div class="pipeline-strip" id="research-pipeline-wrap" data-gsap-reveal>
           <span class="pipeline-strip-label" data-i18n="h1PipelineLabel">NEXT IN PIPELINE · 正在啃年报排队中</span>
@@ -205,95 +285,153 @@
       </div>
     </section>
 
-    <!-- HALL 02: CLEANROOM — Business & Filing Trivia Data Vault -->
+    <!-- HALL 02: PYTHON + SQL DATABASE — Corporate Profit & Multi-Year Financial Health Rankings -->
     <section id="hall-vault" class="hall-section hall-cleanroom" data-hall="02" data-hall-theme="cleanroom" data-hall-pill="hallPill02">
+      <!-- Forensic Data Lab & Archival Blueprint Scenery -->
+      <div class="cleanroom-backdrop" aria-hidden="true">
+        <div class="cleanroom-blueprint-grid"></div>
+        <div class="cleanroom-ruler-top">
+          <span>000</span><span>120</span><span>240</span><span>360</span><span>480</span><span>600</span><span>720</span><span>840</span><span>960 // PYTHON + SQL FINANCIAL PIPELINE</span>
+        </div>
+        <svg class="cleanroom-schematic-svg" viewBox="0 0 520 520">
+          <circle cx="260" cy="260" r="220" fill="none" stroke="currentColor" stroke-width="1" stroke-dasharray="6 6"/>
+          <circle cx="260" cy="260" r="156" fill="none" stroke="currentColor" stroke-width="1"/>
+          <circle cx="260" cy="260" r="88" fill="none" stroke="currentColor" stroke-width="1" stroke-dasharray="3 4"/>
+          <line x1="16" y1="260" x2="504" y2="260" stroke="currentColor" stroke-width="0.9"/>
+          <line x1="260" y1="16" x2="260" y2="504" stroke="currentColor" stroke-width="0.9"/>
+          <rect x="242" y="242" width="36" height="36" fill="none" stroke="currentColor" stroke-width="1.2"/>
+        </svg>
+        <div class="cleanroom-cartouche">
+          <span>SQL PIPELINE // SERIES 02</span>
+          <strong>100–200 CO. TARGET</strong>
+        </div>
+      </div>
+
       <div class="hall-container">
         <header class="hall-header" data-gsap-reveal>
           <div class="hall-header-main">
             <div class="hall-meta-row">
-              <span class="hall-code" data-i18n="h2Code">02 / DATA CLEANROOM · 商业冷知识库</span>
-              <span class="hall-badge" data-i18n="h2Status">标本直连排雷台</span>
+              <span class="hall-code" data-i18n="h2Code">系列 02 / PYTHON + SQL PIPELINE · 百企财报数据库</span>
+              <span class="hall-badge" data-i18n="h2Status">龙头样本交互预览 · 百企全表筹备中</span>
             </div>
-            <h2 class="hall-title" data-i18n="h2Title">商业与财报冷知识数据库</h2>
-            <p class="hall-lead" data-i18n="h2Lead">把读年报攒下的反直觉数据，做成一眼看懂的排雷标本。</p>
+            <h2 class="hall-title" data-i18n="h2Title">百企财报清洗与健康度数据库</h2>
+            <p class="hall-lead" data-i18n="h2Lead">用 Python + SQL 批量清洗跨行业年报，一键排比纯利润实力与连续多年财务健康度。</p>
           </div>
-          <button type="button" class="hall-btn hall-btn--ghost" data-open-modal="s3" data-i18n="h2ModalBtn">点开数据库完整蓝图预览 →</button>
+          <button type="button" class="hall-btn hall-btn--ghost" data-open-modal="s3" data-i18n="h2ModalBtn">查看百企清洗架构与路线图 →</button>
         </header>
 
-        <div class="cleanroom-grid">
-          <a class="specimen-plaque" href="./workbench/?ticker=9992.HK#forensics" data-gsap-reveal>
-            <span class="mono-kicker" data-i18n="v1Meta">ARCHIVE // 02-A · 9992.HK 泡泡玛特</span>
-            <div class="specimen-hero-row">
-              <strong class="specimen-metric" data-i18n="v1Metric">66.8% 毛利率</strong>
-              <svg class="specimen-spark" viewBox="0 0 88 32" aria-hidden="true">
-                <rect x="6" y="16" width="16" height="14" rx="2" fill="currentColor" opacity="0.28"/>
-                <rect x="34" y="11" width="16" height="19" rx="2" fill="currentColor" opacity="0.52"/>
-                <rect x="62" y="3" width="16" height="27" rx="2" fill="var(--hall-accent)"/>
-              </svg>
+        <!-- Compact Single-Screen Interactive Top-5 SQL Leaderboard Console (Replaces 7 long cards!) -->
+        <div class="vault-console-card" id="vault-console" data-gsap-reveal>
+          <div class="vault-console-toolbar">
+            <div class="vault-view-tabs" role="tablist" aria-label="Database ranking view">
+              <button type="button" class="vault-view-btn is-active" data-vault-view="profit" data-i18n="vTabProfit">💰 同业赚钱实力榜</button>
+              <button type="button" class="vault-view-btn" data-vault-view="health" data-i18n="vTabHealth">🛡️ 连续 3 年财务健康度榜</button>
             </div>
-            <p class="specimen-sub" data-i18n="v1Sub">5 绿 1 黄 · 门店租金还原与单 IP 集中度</p>
-            <div class="specimen-foot">
-              <span class="traffic-pills" aria-hidden="true"><i class="dot-g"></i><i class="dot-g"></i><i class="dot-g"></i><i class="dot-g"></i><i class="dot-g"></i><i class="dot-y"></i></span>
-              <b><span data-i18n="vInspectCta">直达 CPA 排雷台</span> ›</b>
-            </div>
-          </a>
 
-          <a class="specimen-plaque" href="./workbench/?ticker=AAPL.US#forensics" data-gsap-reveal>
-            <span class="mono-kicker" data-i18n="v2Meta">ARCHIVE // 02-B · AAPL.US 苹果</span>
-            <div class="specimen-hero-row">
-              <strong class="specimen-metric" data-i18n="v2Metric">−86.2 天现金周期</strong>
-              <svg class="specimen-spark" viewBox="0 0 88 32" aria-hidden="true">
-                <line x1="6" y1="16" x2="82" y2="16" stroke="currentColor" stroke-opacity="0.25" stroke-dasharray="3 3"/>
-                <rect x="14" y="16" width="58" height="10" rx="5" fill="var(--hall-accent)"/>
-                <circle cx="14" cy="21" r="4" fill="var(--hall-accent)"/>
-              </svg>
+            <div class="vault-sector-pills" role="group" aria-label="Filter ranking by sector">
+              <button type="button" class="vault-sector-btn is-active" data-vault-sector="all" data-i18n="vFilterAll">全行业样本</button>
+              <button type="button" class="vault-sector-btn" data-vault-sector="tech" data-i18n="vFilterTech">科技与 AI</button>
+              <button type="button" class="vault-sector-btn" data-vault-sector="consumer" data-i18n="vFilterConsumer">消费与餐饮</button>
+              <button type="button" class="vault-sector-btn" data-vault-sector="finance" data-i18n="vFilterFinance">银行与保险</button>
             </div>
-            <p class="specimen-sub" data-i18n="v2Sub">ROE 171.4% · 严剔非贸易应收与巨额回购</p>
-            <div class="specimen-foot">
-              <span class="traffic-pills" aria-hidden="true"><i class="dot-g"></i><i class="dot-g"></i><i class="dot-g"></i><i class="dot-g"></i><i class="dot-g"></i><i class="dot-y"></i></span>
-              <b><span data-i18n="vInspectCta">直达 CPA 排雷台</span> ›</b>
-            </div>
-          </a>
 
-          <a class="specimen-plaque" href="./workbench/?ticker=0005.HK#forensics" data-gsap-reveal>
-            <span class="mono-kicker" data-i18n="v3Meta">ARCHIVE // 02-C · 0005.HK 汇丰控股</span>
-            <div class="specimen-hero-row">
-              <strong class="specimen-metric" data-i18n="v3Metric">17.2% 核心 RoTE</strong>
-              <svg class="specimen-spark" viewBox="0 0 88 32" aria-hidden="true">
-                <rect x="12" y="11" width="22" height="19" rx="2" fill="currentColor" opacity="0.32"/>
-                <path d="M38 16h12m-4-4l4 4-4 4" fill="none" stroke="var(--hall-accent)" stroke-width="1.8" stroke-linecap="round"/>
-                <rect x="54" y="4" width="22" height="26" rx="2" fill="var(--hall-accent)"/>
-              </svg>
-            </div>
-            <p class="specimen-sub" data-i18n="v3Sub">3 绿 3 黄 · 重大项目还原与香港商业地产观察</p>
-            <div class="specimen-foot">
-              <span class="traffic-pills" aria-hidden="true"><i class="dot-g"></i><i class="dot-g"></i><i class="dot-g"></i><i class="dot-y"></i><i class="dot-y"></i><i class="dot-y"></i></span>
-              <b><span data-i18n="vInspectCta">直达 CPA 排雷台</span> ›</b>
-            </div>
-          </a>
+            <button type="button" class="vault-sql-btn" id="vault-sql-toggle" aria-expanded="false" data-i18n="vSqlToggleShow">&lt;/&gt; 查看底层 SQL 排行逻辑</button>
+          </div>
 
-          <a class="specimen-plaque" href="./workbench/?ticker=6862.HK#forensics" data-gsap-reveal>
-            <span class="mono-kicker" data-i18n="v4Meta">ARCHIVE // 02-D · 6862.HK 海底捞</span>
-            <div class="specimen-hero-row">
-              <strong class="specimen-metric" data-i18n="v4Metric">3.9x 翻台生死线</strong>
-              <svg class="specimen-spark" viewBox="0 0 88 32" aria-hidden="true">
-                <path d="M12 27 A28 24 0 0 1 76 27" fill="none" stroke="currentColor" stroke-opacity="0.22" stroke-width="5" stroke-linecap="round"/>
-                <path d="M12 27 A28 24 0 0 1 68 12" fill="none" stroke="var(--hall-accent)" stroke-width="5" stroke-linecap="round"/>
-              </svg>
+          <!-- Collapsible Python + SQL Window-Function Drawer -->
+          <div class="vault-sql-drawer" id="vault-sql-drawer" hidden>
+            <p class="vault-sql-caption" data-i18n="vSqlCaption">Python 自动将不同市场财报统一清洗为标准美元百万口径入库，再由 SQL 窗口函数按行业计算利润排名与跨年度健康分变化：</p>
+            <pre class="vault-sql-code"><code id="vault-sql-code-text"></code></pre>
+          </div>
+
+          <!-- Single-Screen Top-5 Interactive Ranking Table -->
+          <div class="vault-table-wrap">
+            <table class="vault-rank-table">
+              <thead id="vault-rank-thead"></thead>
+              <tbody id="vault-rank-tbody"></tbody>
+            </table>
+          </div>
+
+          <!-- Built-in Plain-English Principle Tooltip & Roadmap Footer -->
+          <div class="vault-console-footer">
+            <p class="vault-plain-hint" id="vault-plain-hint" data-i18n="vPlainHintProfit">💡 人话小贴士：【纯利润统一折算】把人民币/港元财报按统一汇率换算成美元方便跨市场同台比拼；【现金含金量 = 经营真实现金流 ÷ 净利润】，大于 1.0x 说明赚到的利润实打实变成了兜里现金。</p>
+            <div class="vault-footer-meta">
+              <span data-i18n="vPreviewFootNote">当前展示已核验跨行业龙头样本（Top 5 单屏收纳）· 覆盖 100–200 家港/美股的完整清洗库正在构建中</span>
+              <button type="button" class="vault-blueprint-link" data-open-modal="s3" data-i18n="s3Btn">查看百企数据库架构预览 →</button>
             </div>
-            <p class="specimen-sub" data-i18n="v4Sub">86.0% 派息率 · 租赁还原现金流与分红黄灯</p>
-            <div class="specimen-foot">
-              <span class="traffic-pills" aria-hidden="true"><i class="dot-g"></i><i class="dot-g"></i><i class="dot-g"></i><i class="dot-g"></i><i class="dot-g"></i><i class="dot-y"></i></span>
-              <b><span data-i18n="vInspectCta">直达 CPA 排雷台</span> ›</b>
-            </div>
-          </a>
+          </div>
         </div>
       </div>
     </section>
 
-    <!-- HALL 03: SCREENING ROOM — Plain-Talk Business & Ledgers -->
+    <!-- HALL 03: SCREENING ROOM — Vintage Reel-to-Reel & VCR Player Deck -->
     <section id="hall-screening" class="hall-section hall-screening" data-hall="03" data-hall-theme="screening" data-hall-pill="hallPill03">
+      <!-- Retro Analog Projector, 35mm Film Sprockets & Spinning Tape Reels Backdrop -->
+      <div class="screening-backdrop" aria-hidden="true">
+        <div class="projector-beam"></div>
+        <div class="crt-scanlines"></div>
+        <div class="film-sprocket-rail film-sprocket-rail--left"></div>
+        <div class="film-sprocket-rail film-sprocket-rail--right"></div>
+
+        <!-- Illustrated Retro Reel-to-Reel / VCR Tape Deck Mechanism -->
+        <svg class="vcr-deck-svg" viewBox="0 0 920 360" preserveAspectRatio="xMidYMid meet">
+          <!-- Outer Vintage Player Chassis -->
+          <rect x="40" y="24" width="840" height="312" rx="18" fill="none" stroke="rgba(229,169,60,0.16)" stroke-width="1.6"/>
+          <rect x="64" y="46" width="792" height="268" rx="10" fill="rgba(20,18,16,0.35)" stroke="rgba(245,239,230,0.08)" stroke-width="1"/>
+          <!-- Cassette / Reel Window -->
+          <rect x="150" y="64" width="620" height="214" rx="12" fill="none" stroke="rgba(229,169,60,0.22)" stroke-width="1.4" stroke-dasharray="8 6"/>
+
+          <!-- Left Spinning Film/Tape Reel -->
+          <g transform="translate(310, 170)">
+            <g class="vcr-reel-spin">
+              <circle r="84" fill="rgba(229,169,60,0.04)" stroke="rgba(229,169,60,0.32)" stroke-width="2"/>
+              <circle r="62" fill="none" stroke="rgba(245,239,230,0.14)" stroke-width="14" stroke-dasharray="28 18"/>
+              <circle r="26" fill="rgba(24,23,21,0.9)" stroke="rgba(229,169,60,0.45)" stroke-width="2"/>
+              <line x1="0" y1="-84" x2="0" y2="-26" stroke="rgba(229,169,60,0.36)" stroke-width="3"/>
+              <line x1="-72" y1="42" x2="-22" y2="13" stroke="rgba(229,169,60,0.36)" stroke-width="3"/>
+              <line x1="72" y1="42" x2="22" y2="13" stroke="rgba(229,169,60,0.36)" stroke-width="3"/>
+              <circle r="7" fill="rgba(229,169,60,0.65)"/>
+            </g>
+          </g>
+
+          <!-- Right Spinning Film/Tape Reel -->
+          <g transform="translate(610, 170)">
+            <g class="vcr-reel-spin vcr-reel-spin--slow">
+              <circle r="84" fill="rgba(229,169,60,0.04)" stroke="rgba(229,169,60,0.32)" stroke-width="2"/>
+              <circle r="54" fill="none" stroke="rgba(245,239,230,0.14)" stroke-width="12" stroke-dasharray="24 16"/>
+              <circle r="26" fill="rgba(24,23,21,0.9)" stroke="rgba(229,169,60,0.45)" stroke-width="2"/>
+              <line x1="0" y1="-84" x2="0" y2="-26" stroke="rgba(229,169,60,0.36)" stroke-width="3"/>
+              <line x1="-72" y1="42" x2="-22" y2="13" stroke="rgba(229,169,60,0.36)" stroke-width="3"/>
+              <line x1="72" y1="42" x2="22" y2="13" stroke="rgba(229,169,60,0.36)" stroke-width="3"/>
+              <circle r="7" fill="rgba(229,169,60,0.65)"/>
+            </g>
+          </g>
+
+          <!-- Magnetic Tape Threading Path & Playhead -->
+          <path d="M250,232 L355,264 L460,270 L565,264 L670,232" fill="none" stroke="rgba(229,169,60,0.42)" stroke-width="1.8"/>
+          <circle cx="355" cy="264" r="6" fill="#181715" stroke="rgba(229,169,60,0.55)" stroke-width="1.8"/>
+          <circle cx="565" cy="264" r="6" fill="#181715" stroke="rgba(229,169,60,0.55)" stroke-width="1.8"/>
+          <rect x="442" y="258" width="36" height="20" rx="3" fill="rgba(229,169,60,0.2)" stroke="rgba(229,169,60,0.55)" stroke-width="1.4"/>
+
+          <!-- Retro Mechanical Transport Buttons Silhouette -->
+          <g transform="translate(88, 292)" fill="rgba(245,239,230,0.14)" stroke="rgba(229,169,60,0.28)" stroke-width="1">
+            <rect x="0" y="0" width="34" height="14" rx="2"/>
+            <rect x="40" y="0" width="34" height="14" rx="2" fill="rgba(229,169,60,0.28)"/>
+            <rect x="80" y="0" width="34" height="14" rx="2"/>
+            <rect x="120" y="0" width="34" height="14" rx="2"/>
+          </g>
+          <text x="720" y="303" fill="rgba(229,169,60,0.45)" font-family="monospace" font-size="11" letter-spacing="2">HI-FI STEREO // AUTO TRACKING</text>
+        </svg>
+      </div>
+
       <div class="hall-container">
+        <!-- Retro VCR On-Screen Display (OSD) Status Strip -->
+        <div class="vcr-osd-bar" aria-hidden="true">
+          <span class="vcr-osd-play"><i class="vcr-rec-dot"></i> PLAY ▶ · SP</span>
+          <span data-i18n="vcrDeckBadge">VHS // CH-03 · 复古放映机</span>
+          <span class="vcr-osd-tc">TC 00:03:40:18 · 16:9</span>
+        </div>
+
         <header class="hall-header" data-gsap-reveal>
           <div class="hall-header-main">
             <div class="hall-meta-row">
@@ -310,10 +448,21 @@
           <button type="button" class="cinema-card" data-open-modal="s4" data-episode="ep1" data-gsap-reveal>
             <div class="cinema-screen">
               <svg class="cinema-art" viewBox="0 0 320 180" aria-hidden="true">
-                <rect x="28" y="26" width="264" height="128" rx="6" fill="none" stroke="currentColor" stroke-opacity="0.16"/>
-                <path d="M48 134 C96 130, 130 112, 168 78 S232 42, 272 38" fill="none" stroke="var(--hall-accent)" stroke-width="3" stroke-linecap="round"/>
-                <circle cx="272" cy="38" r="6" fill="var(--hall-accent)"/>
-                <text x="48" y="58" fill="currentColor" opacity="0.72" font-size="13" font-family="monospace">1/144 SECRET ODDS · 66.8% GM</text>
+                <!-- Viewfinder Corner Brackets -->
+                <path d="M22 34 V20 H36 M284 20 H298 V34 M22 122 V136 H36 M284 136 H298 V122" fill="none" stroke="rgba(229,169,60,0.45)" stroke-width="1.6"/>
+                <text x="36" y="36" fill="#E5A93C" font-size="10.5" font-family="monospace" font-weight="700">9992.HK · GROSS MARGIN JUMP</text>
+                <!-- Labeled 3-Year Margin Bars (positioned cleanly above bottom timecode strip) -->
+                <rect x="46" y="88" width="52" height="28" rx="3" fill="rgba(245,239,230,0.22)"/>
+                <text x="72" y="82" text-anchor="middle" fill="#F5EFE6" font-size="11" font-family="monospace">57.5%</text>
+                <text x="72" y="129" text-anchor="middle" fill="#B8B0A4" font-size="10" font-family="monospace">FY22</text>
+
+                <rect x="132" y="74" width="52" height="42" rx="3" fill="rgba(229,169,60,0.5)"/>
+                <text x="158" y="68" text-anchor="middle" fill="#F5EFE6" font-size="11" font-family="monospace">61.3%</text>
+                <text x="158" y="129" text-anchor="middle" fill="#B8B0A4" font-size="10" font-family="monospace">FY23</text>
+
+                <rect x="218" y="54" width="56" height="62" rx="3" fill="#E5A93C"/>
+                <text x="246" y="48" text-anchor="middle" fill="#FDE68A" font-size="12" font-weight="700" font-family="monospace">66.8%</text>
+                <text x="246" y="129" text-anchor="middle" fill="#E5A93C" font-size="10" font-weight="700" font-family="monospace">FY24</text>
               </svg>
               <span class="cinema-timecode" data-i18n="ep1Dur">EP.01 · 03:40</span>
               <span class="cinema-play-badge" aria-hidden="true">▶</span>
@@ -328,10 +477,13 @@
           <button type="button" class="cinema-card" data-open-modal="s4" data-episode="ep2" data-gsap-reveal>
             <div class="cinema-screen">
               <svg class="cinema-art" viewBox="0 0 320 180" aria-hidden="true">
-                <rect x="28" y="26" width="264" height="128" rx="6" fill="none" stroke="currentColor" stroke-opacity="0.16"/>
-                <path d="M48 118 Q120 70, 180 64 T272 44" fill="none" stroke="currentColor" stroke-opacity="0.5" stroke-width="2.5" stroke-dasharray="5 5"/>
-                <path d="M48 96 Q128 98, 184 122 T272 138" fill="none" stroke="var(--hall-accent)" stroke-width="3" stroke-linecap="round"/>
-                <text x="48" y="58" fill="currentColor" opacity="0.72" font-size="13" font-family="monospace">BOOK PROFIT ↑  vs  REAL CASH ↓</text>
+                <path d="M22 34 V20 H36 M284 20 H298 V34 M22 122 V136 H36 M284 136 H298 V122" fill="none" stroke="rgba(229,169,60,0.45)" stroke-width="1.6"/>
+                <text x="36" y="36" fill="#E5A93C" font-size="10.5" font-family="monospace" font-weight="700">PROFIT vs REAL CASH FLOW</text>
+                <path d="M42 104 Q124 68, 266 52" fill="none" stroke="rgba(245,239,230,0.55)" stroke-width="2.4" stroke-dasharray="5 4"/>
+                <text x="266" y="46" text-anchor="end" fill="#F5EFE6" font-size="10.5" font-family="monospace">BOOK PROFIT ↑</text>
+                <path d="M42 86 Q132 94, 262 118" fill="none" stroke="#E5A93C" stroke-width="3" stroke-linecap="round"/>
+                <circle cx="262" cy="118" r="4.5" fill="#E5A93C"/>
+                <text x="254" y="131" text-anchor="end" fill="#E5A93C" font-size="10.5" font-weight="700" font-family="monospace">FREE CASH ↓</text>
               </svg>
               <span class="cinema-timecode" data-i18n="ep2Dur">EP.02 · 04:15</span>
               <span class="cinema-play-badge" aria-hidden="true">▶</span>
@@ -346,12 +498,17 @@
           <button type="button" class="cinema-card" data-open-modal="s4" data-episode="ep3" data-gsap-reveal>
             <div class="cinema-screen">
               <svg class="cinema-art" viewBox="0 0 320 180" aria-hidden="true">
-                <rect x="28" y="26" width="264" height="128" rx="6" fill="none" stroke="currentColor" stroke-opacity="0.16"/>
-                <line x1="48" y1="98" x2="272" y2="98" stroke="var(--hall-accent)" stroke-width="2" stroke-dasharray="6 4"/>
-                <rect x="64" y="106" width="36" height="32" rx="3" fill="currentColor" opacity="0.28"/>
-                <rect x="142" y="76" width="36" height="62" rx="3" fill="var(--hall-accent)" opacity="0.7"/>
-                <rect x="220" y="54" width="36" height="84" rx="3" fill="var(--hall-accent)"/>
-                <text x="48" y="52" fill="currentColor" opacity="0.72" font-size="13" font-family="monospace">3.9x TABLE TURN SURVIVAL LINE</text>
+                <path d="M22 34 V20 H36 M284 20 H298 V34 M22 122 V136 H36 M284 136 H298 V122" fill="none" stroke="rgba(229,169,60,0.45)" stroke-width="1.6"/>
+                <text x="36" y="36" fill="#E5A93C" font-size="10.5" font-family="monospace" font-weight="700">6862.HK · TABLE-TURN BREAKEVEN</text>
+                <rect x="46" y="92" width="52" height="24" rx="3" fill="rgba(245,239,230,0.2)"/>
+                <text x="72" y="129" text-anchor="middle" fill="#B8B0A4" font-size="10" font-family="monospace">2.2x LOSS</text>
+                <rect x="134" y="62" width="52" height="54" rx="3" fill="rgba(229,169,60,0.58)"/>
+                <text x="160" y="129" text-anchor="middle" fill="#F5EFE6" font-size="10" font-family="monospace">3.8x FY23</text>
+                <rect x="220" y="56" width="52" height="60" rx="3" fill="#E5A93C"/>
+                <text x="246" y="50" text-anchor="middle" fill="#FDE68A" font-size="11.5" font-weight="700" font-family="monospace">3.9x</text>
+                <text x="246" y="129" text-anchor="middle" fill="#E5A93C" font-size="10" font-weight="700" font-family="monospace">FY25 LIVE</text>
+                <line x1="36" y1="78" x2="282" y2="78" stroke="#F87171" stroke-width="1.8" stroke-dasharray="6 4"/>
+                <text x="38" y="72" fill="#FCA5A5" font-size="9.5" font-weight="700" font-family="monospace">~3.0x BREAKEVEN</text>
               </svg>
               <span class="cinema-timecode" data-i18n="ep3Dur">EP.03 · 03:50</span>
               <span class="cinema-play-badge" aria-hidden="true">▶</span>
@@ -520,8 +677,12 @@
       </div>
     </section>
 
-    <!-- HALL 05: PROFILE BOOKEND — Return to Warm Editorial Paper -->
+    <!-- HALL 05: PROFILE COLOPHON — Warm Evening Study (Zero Harsh Flash) -->
     <section id="profile" class="hall-section hall-profile" data-hall="05" data-hall-theme="profile" data-hall-pill="hallPill05">
+      <div class="profile-colophon-backdrop" aria-hidden="true">
+        <div class="colophon-glow"></div>
+        <div class="colophon-watermark">COLOPHON // HKYHUGH · HKUST SBM</div>
+      </div>
       <div class="hall-container">
         <header class="hall-header" data-gsap-reveal>
           <div class="hall-header-main">
@@ -543,7 +704,7 @@
             <div><dt data-i18n="factSchool">当前就读</dt><dd data-i18n="factSchoolVal">HKUST Business School</dd></div>
             <div><dt data-i18n="factUstGpa">HKUST CGPA</dt><dd data-i18n="factUstGpaVal">进行中 (In Progress)</dd></div>
             <div><dt data-i18n="factIveGpa">过往学业 (IVE HD)</dt><dd data-i18n="factIveGpaVal">CGPA 3.95+</dd></div>
-            <div><dt data-i18n="factIntern">实务经历</dt><dd data-i18n="factInternVal">3 段财务顾问 / CPA 审计 / 券商实习</dd></div>
+            <div><dt data-i18n="factIntern">实务经历</dt><dd data-i18n="factInternVal">3 段会计师事务所 / 财务顾问 / 券商实习</dd></div>
             <div><dt data-i18n="factAwards">荣誉与奖学金</dt><dd data-i18n="factAwardsVal">HK$110K+ 政府与专项奖学金 · 全国演讲特等奖</dd></div>
             <div><dt data-i18n="factTools">常用工具</dt><dd data-i18n="factToolsVal">Excel · Python · SQL</dd></div>
             <div><dt data-i18n="factEmail">联络电邮</dt><dd><a href="mailto:hkyhugh@gmail.com">hkyhugh@gmail.com</a></dd></div>

@@ -18,11 +18,8 @@ concurrency:
   cancel-in-progress: false
 
 jobs:
-  deploy:
+  build:
     runs-on: ubuntu-latest
-    environment:
-      name: github-pages
-      url: ${{ steps.deployment.outputs.page_url }}
     steps:
       - name: Check out repository
         uses: actions/checkout@v4
@@ -72,10 +69,29 @@ jobs:
           rsync -a --exclude='.git' --exclude='.github' ./ "$STAGING_DIR/"
 
       - name: Upload GitHub Pages artifact
-        uses: actions/upload-pages-artifact@v3
+        uses: actions/upload-pages-artifact@v4
         with:
           path: ${{ runner.temp }}/pages-artifact
 
-      - name: Deploy GitHub Pages
+  deploy:
+    needs: build
+    runs-on: ubuntu-latest
+    environment:
+      name: github-pages
+      url: ${{ steps.deployment.outputs.page_url || steps.deployment_retry.outputs.page_url }}
+    steps:
+      - name: Deploy GitHub Pages (primary attempt)
         id: deployment
+        continue-on-error: true
+        uses: actions/deploy-pages@v4
+
+      - name: Wait briefly before fallback retry if GitHub API lagged
+        if: steps.deployment.outcome == 'failure'
+        run: |
+          echo "Primary deploy hit transient GitHub artifact metadata delay; retrying once in 10s..."
+          sleep 10
+
+      - name: Deploy GitHub Pages (fallback retry)
+        id: deployment_retry
+        if: steps.deployment.outcome == 'failure'
         uses: actions/deploy-pages@v4

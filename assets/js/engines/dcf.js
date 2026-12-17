@@ -1,8 +1,10 @@
 /**
- * 零依赖跨行业双模估值引擎：
+ * 零依赖跨行业三模估值引擎：
  * 1) 实体企业默认模式（FCFF DCF）：自由现金流折现 + 净现金桥（消费、零售、科技、制造等）。
- * 2) 金融机构专有模式（Residual Income / Excess Return）：剩余收益（超额收益）折现模型（商业银行、保险等），
+ * 2) 商业银行专有模式（Residual Income / Excess Return）：剩余收益（超额收益）折现模型，
  *    满足 V0 = BV0 + Σ PV((ROE_t - Ke) × BV_{t-1}) + PV(TV_N)，稳态下严格收敛至 Gordon P/B = (ROE - g)/(Ke - g)。
+ * 3) 人寿保险专有模式（Appraisal Value / EV + NBV）：精算评估价值模型，
+ *    满足 Equity Value = EV_0 × evMultiplier + Σ_{t=1..H} VONB_t / (1 + Ke)^t（有限护城河期限年末折现，无永续项泡沫）。
  *
  * 折现约定：显性期与终值均采用年末折现（year-end discounting）。
  * Both explicit-period flows and terminal value use year-end discounting.
@@ -26,6 +28,17 @@ const RESIDUAL_INCOME_FIELDS = [
   "roeTargetPct",
   "costOfEquityPct",
   "payoutRatioPct",
+  "terminalGrowthPct",
+];
+
+const APPRAISAL_VALUE_FIELDS = [
+  "projectionYears",
+  "nbvHorizonYears",
+  "baseEmbeddedValue",
+  "baseVonb",
+  "evMultiplierPct",
+  "vonbGrowth5YrPct",
+  "riskDiscountRatePct",
   "terminalGrowthPct",
 ];
 
@@ -194,8 +207,130 @@ export function runResidualIncome(input) {
 }
 
 /**
+ * 寿险精算评估价值模型（Appraisal Value = Adjusted EV + PV of Finite-Horizon New Business Value）。
+ * 公式：Equity Value = EV_0 × (evMultiplierPct / 100) + Σ_{t=1..H} [ VONB_t / (1 + Ke)^t ]
+ * 前 projectionYears 年按 vonbGrowth5YrPct 增长，之后至 nbvHorizonYears 年按 terminalGrowthPct 衰减，全部年末折现。
+ */
+export function runAppraisalValue(input) {
+  if (!input || typeof input !== "object" || Array.isArray(input)) {
+    throw new Error("Appraisal Value 输入必须是对象。/ Appraisal Value input must be an object.");
+  }
+
+  const {
+    assumptions,
+    dilutedSharesMillion,
+    fxRateRmbToHkd,
+  } = input;
+
+  if (!assumptions || typeof assumptions !== "object" || Array.isArray(assumptions)) {
+    throw new Error("assumptions 必须是对象。/ assumptions must be an object.");
+  }
+
+  for (const field of APPRAISAL_VALUE_FIELDS) {
+    assertFiniteNumber(assumptions[field], `assumptions.${field}`);
+  }
+
+  const baseEmbeddedValue = Number.isFinite(input.baseEmbeddedValue)
+    ? input.baseEmbeddedValue
+    : assumptions.baseEmbeddedValue;
+  const baseVonb = Number.isFinite(input.baseVonb)
+    ? input.baseVonb
+    : assumptions.baseVonb;
+
+  assertRange(baseEmbeddedValue, "baseEmbeddedValue / 期末内含价值 EV", 0, undefined, true);
+  assertRange(baseVonb, "baseVonb / 基期新业务价值 VONB", 0, undefined, true);
+  assertRange(dilutedSharesMillion, "dilutedSharesMillion / 期末净流通股数", 0, undefined, true);
+  assertRange(fxRateRmbToHkd, "fxRateRmbToHkd / 报表币种兑交易币种汇率", 0, undefined, true);
+
+  const projectionYears = assumptions.projectionYears;
+  const nbvHorizonYears = assumptions.nbvHorizonYears;
+  if (!Number.isInteger(projectionYears) || projectionYears < 1) {
+    throw new Error(
+      "projectionYears 必须是至少为 1 的整数。/ projectionYears must be an integer of at least 1.",
+    );
+  }
+  if (!Number.isInteger(nbvHorizonYears) || nbvHorizonYears < projectionYears) {
+    throw new Error(
+      "nbvHorizonYears 必须是不小于 projectionYears 的整数。/ nbvHorizonYears must be an integer >= projectionYears.",
+    );
+  }
+
+  assertRange(assumptions.evMultiplierPct, "evMultiplierPct / EV 调整倍数", 0, 250);
+  assertRange(assumptions.vonbGrowth5YrPct, "vonbGrowth5YrPct / 5 年 VONB 增速", -50, 100);
+  assertRange(assumptions.riskDiscountRatePct, "riskDiscountRatePct / 风险折现率 Ke", 0, undefined, true);
+  assertRange(assumptions.terminalGrowthPct, "terminalGrowthPct / 衰减期 VONB 增速", -50, 50);
+
+  const ke = assumptions.riskDiscountRatePct / 100;
+  const yearlyProjection = [];
+  let currentVonb = baseVonb;
+  let pvNewBusiness = 0;
+
+  for (let year = 1; year <= nbvHorizonYears; year += 1) {
+    const growthPct = year <= projectionYears
+      ? assumptions.vonbGrowth5YrPct
+      : assumptions.terminalGrowthPct;
+    currentVonb *= 1 + growthPct / 100;
+    const discountFactor = 1 / (1 + ke) ** year;
+    const pvVonb = currentVonb * discountFactor;
+
+    if (![currentVonb, discountFactor, pvVonb].every(Number.isFinite)) {
+      throw new Error(
+        `第 ${year} 年出现非有限评估价值计算结果。/ Year ${year} produced a non-finite appraisal value result.`,
+      );
+    }
+
+    yearlyProjection.push({
+      year,
+      growthPct,
+      vonb: currentVonb,
+      fcff: currentVonb,
+      discountFactor,
+      pvVonb,
+      pvFcff: pvVonb,
+    });
+    pvNewBusiness += pvVonb;
+  }
+
+  const adjustedEmbeddedValue = baseEmbeddedValue * (assumptions.evMultiplierPct / 100);
+  const rawEquityValue = adjustedEmbeddedValue + pvNewBusiness;
+  const equityValue = Math.max(0, rawEquityValue);
+  const perShareHkd = (equityValue / dilutedSharesMillion) * fxRateRmbToHkd;
+  const impliedPev = equityValue / baseEmbeddedValue;
+  const impliedNbvMultiple = pvNewBusiness / baseVonb;
+  const newBusinessSharePct = equityValue === 0 ? null : (pvNewBusiness / equityValue) * 100;
+
+  if (![adjustedEmbeddedValue, pvNewBusiness, equityValue, perShareHkd, impliedPev, impliedNbvMultiple].every(Number.isFinite)) {
+    throw new Error(
+      "Appraisal Value 出现非有限估值结果，请检查输入。/ Appraisal Value produced a non-finite valuation result.",
+    );
+  }
+
+  return {
+    modelType: "appraisal_value",
+    discountConvention: "year_end",
+    baseEmbeddedValue,
+    baseAdjustedNetWorth: Number.isFinite(assumptions.baseAdjustedNetWorth) ? assumptions.baseAdjustedNetWorth : null,
+    baseValueOfInForce: Number.isFinite(assumptions.baseValueOfInForce) ? assumptions.baseValueOfInForce : null,
+    baseVonb,
+    adjustedEmbeddedValue,
+    pvNewBusiness,
+    yearlyProjection,
+    explicitPeriodPv: pvNewBusiness,
+    terminalValue: 0,
+    pvTerminalValue: 0,
+    enterpriseValue: equityValue,
+    equityValue,
+    perShareHkd,
+    impliedPev,
+    impliedNbvMultiple,
+    newBusinessSharePct,
+    terminalValuePct: newBusinessSharePct,
+  };
+}
+
+/**
  * @param {object} input
- * @returns {object} DCF 或 Residual Income 结果；与首页 market-pulse.js 零改动兼容。
+ * @returns {object} DCF、Residual Income 或 Appraisal Value 结果；与首页 market-pulse.js 零改动兼容。
  */
 export function runDCF(input) {
   if (!input || typeof input !== "object" || Array.isArray(input)) {
@@ -204,6 +339,9 @@ export function runDCF(input) {
 
   if (input.assumptions && input.assumptions.valuationModel === "residual_income") {
     return runResidualIncome(input);
+  }
+  if (input.assumptions && input.assumptions.valuationModel === "appraisal_value") {
+    return runAppraisalValue(input);
   }
 
   const {
@@ -361,23 +499,31 @@ export function buildSensitivityMatrix(baseInput, waccValues, terminalGrowthValu
   waccValues.forEach((value) => assertFiniteNumber(value, "waccValues 元素 / entry"));
   terminalGrowthValues.forEach((value) => assertFiniteNumber(value, "terminalGrowthValues 元素 / entry"));
 
-  const isResidualIncome = baseInput.assumptions.valuationModel === "residual_income";
+  const model = baseInput.assumptions.valuationModel;
+  const isResidualIncome = model === "residual_income";
+  const isAppraisalValue = model === "appraisal_value";
 
   return waccValues.map((waccPct) =>
     terminalGrowthValues.map((terminalGrowthPct) => {
       const cellBase = { waccPct, terminalGrowthPct };
       try {
-        const nextAssumptions = isResidualIncome
+        const nextAssumptions = isAppraisalValue
           ? {
               ...baseInput.assumptions,
-              costOfEquityPct: waccPct,
-              terminalGrowthPct,
+              riskDiscountRatePct: waccPct,
+              vonbGrowth5YrPct: terminalGrowthPct,
             }
-          : {
-              ...baseInput.assumptions,
-              waccBasePct: waccPct,
-              terminalGrowthPct,
-            };
+          : isResidualIncome
+            ? {
+                ...baseInput.assumptions,
+                costOfEquityPct: waccPct,
+                terminalGrowthPct,
+              }
+            : {
+                ...baseInput.assumptions,
+                waccBasePct: waccPct,
+                terminalGrowthPct,
+              };
         const result = runDCF({
           ...baseInput,
           assumptions: nextAssumptions,

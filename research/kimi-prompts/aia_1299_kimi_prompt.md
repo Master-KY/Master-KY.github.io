@@ -70,9 +70,14 @@
 
 ---
 
-## 四、`1299.HK.json` 精确 Schema 规范（v2.0）
+## 四、`1299.HK.json` 精确 Schema 规范（v2.0 · 适配新版 v3.0 展馆与麦肯锡速览工作台）
 
-请严格按以下顶层结构输出 `cool01/data/companies/1299.HK.json`，**所有展示给用户的文本均必须采用 `{ "zh": "...", "en": "..." }` 双语对象**，且**严禁出现任何中文漏翻、英文漏翻、AI 提示词痕迹或 URL 追踪参数（如 `utm_`）**：
+请严格按以下顶层结构输出 `cool01/data/companies/1299.HK.json`：
+- **双语键规范（适配全站 `简 | 繁 | ENG` 三语切换）**：JSON 中所有面向用户的文本**只写 `{ "zh": "...", "en": "..." }` 两键对称结构（严禁自行新增 `"tc"` 键！）**——全站前端会通过港式财经术语转换引擎 `zh-hk-converter.js` 自动把 `"zh"` 转为地道港繁。请确保 `"zh"` 全程使用规范简体中文财经术语，不混夹零散繁体字，无任何漏翻、AI 提示词痕迹或 URL 追踪参数（如 `utm_`）。
+- **⚠️ 麦肯锡「高管速览」首句与数字胶囊写作规范（极其重要！）**：
+  新版工作台的 `02 商业驱动`（`behavioralMoat[].psychologyLogic`、`financialImpact`）与 `04 CPA 排雷`（`forensicChecks[].cpaCommentary`）会自动做两件事：
+  1. **提取第一句作大字号结论标题**：中文按第一个句号 `。` 切分，英文按第 32 字符后的第一个 `. ` 切分，其余内容收进可展开抽屉。因此每一条的**第一句必须是一句凝练、自洽的高管核心结论**（中文建议 `22–45` 字，英文 `15–28` 词，**首句内勿夹杂易误切分的缩写**），第二句起再写深度会计推导、风险边界与数据明细。
+  2. **自动抓取数字胶囊（Metric Pills）**：前端正则会自动抓取如 `50.2% 升至 54.5%`、`from 50.2% to 54.5%`、`US$4,712M`、`1.45x`、`235%`、`39.7bps` 等关键变动与数字展示为高亮胶囊，请在 `financialImpact` 与 `cpaCommentary` 中优先使用这类清晰紧凑的变动表达！
 
 ### 1. `meta`
 - `schemaVersion`: `"2.0"`
@@ -80,6 +85,16 @@
 - `name`: `{ "zh": "友邦保险", "en": "AIA Group" }`
 - `sector`: `{ "zh": "人寿保险 · 泛亚保障与精算复利", "en": "Life Insurance · Pan-Asian Protection & Actuarial Compounding" }`
 - `tagline`: 简明一句话点出泛亚 Premier Agency 护城河 + FY2025 核心 VONB / OPAT / EV / 回购返还特征（中英双语）
+- `gallerySummary`（供新版首页 v3.0 六幕展馆 `00 巨幕` / `01 FT 卡片` / `02 排雷标本` 直接复用，不破坏既有 Schema）：
+  ```json
+  "gallerySummary": {
+    "heroMetric": "<如 54.5% 或 US$4.7B，<= 8 字符>",
+    "heroMetricLabel": { "zh": "<= 10字核心指标名", "en": "<= 24 chars label" },
+    "shortHook": { "zh": "<= 28字的一句话钩子，如：最优秀代理护城河 × IFRS 17 利润蓄水池与精算估值", "en": "<= 68 chars hook" },
+    "specimenMetric": { "zh": "<= 12字反直觉标本大字，如：XX% 新业务价值率>", "en": "<= 24 chars specimen headline" },
+    "specimenSub": { "zh": "<= 22字标本副标题，含红绿灯数与核心看点>", "en": "<= 52 chars specimen subtitle" }
+  }
+  ```
 - `moatSection`: `{ "nav", "title", "note" }`（说明为什么寿险不能用普通企业利润表或银行利差看，而要看 IFRS 17 CSM、EV/VONB、UFSG 与 LCSM）
 - `accountingStandard`: `"IFRS 17"`
 - `reportingCurrency`: `"USD"`
@@ -88,7 +103,7 @@
 - `unit`: `"USD_Million"`
 - `unitLabel`: `{ "zh": "百万美元", "en": "USD Million" }`
 - `fiscalYears`: `["FY2023", "FY2024", "FY2025"]`
-- `overviewKpis`: 严格 4 张核心卡片（例如：`FY2025 新业务价值 (VONB)`、`VONB Margin 新业务价值率`、`FY2025 税后营运溢利 (OPAT) / 营运 ROEV`、`集团 LCSM 偿付能力 (PCR)` 或 `每股内含价值 (EV)`）
+- `overviewKpis`: 严格 4 张核心卡片（例如：`FY2025 新业务价值 (VONB)`、`VONB Margin 新业务价值率`、`FY2025 营运 ROEV / OPAT`、`集团 LCSM 偿付能力 (PCR)` 或 `每股内含价值 (EV)`）；**每张卡的 `displayValue` 尽量控制在 `<= 12` 字符**（如 `"US$4,712M"`、`"54.5%"`、`"US$6.16"`、`"235%"`），确保大号粗体不触发压缩字号！
 - `latestMarketSnapshot`: `{ "dilutedSharesMillion": <期末净股数>, "referenceSharePriceHkd": <最新港元收盘价>, "source": { "zh": "...", "en": "..." } }`
 - `auditTrail`:
   ```json
@@ -109,7 +124,7 @@
   `operatingCashFlow_IFRS`, `underlyingFreeSurplusGeneration_UFSG`, `netFreeSurplusGeneration_NFSG`, `freeSurplus`, `dividendsPaid`, `shareBuybacks`
 - `operationalKPIs`（建议科目）：
   `vonb`, `anp`, `vonbMarginPct`, `newBusinessCsm`, `operatingRoevPct`, `operatingRoePct`, `evPerShare`, `comprehensiveEquityPerShare`, `opatPerShare`, `dps`, `lcsmCoverageRatioPct`, `shareholderCapitalRatioPct`, `dilutedSharesMillion`
-- `revenueMix` & `revenueMixTitle`: **采用 FY2025 分市场 VONB 结构**（Hong Kong 香港、Mainland China 中国内地、Thailand 泰国、Singapore 新加坡、Malaysia 马来西亚、Other Markets 其他市场，确保各项之和等于或清晰对账至集团总 VONB / 抵销前分部合计，注明口径！）。
+- `revenueMix`、`revenueMixTitle` 与 `revenueMixDenominator`：**采用 FY2025 分市场 VONB 结构**（Hong Kong 香港、Mainland China 中国内地、Thailand 泰国、Singapore 新加坡、Malaysia 马来西亚、Other Markets 其他市场，确保各项之和严格等于分部抵销前 VONB 合计，并**必须额外提供 `"revenueMixDenominator": <各项之和的精确数字>`**——因为工作台默认以 `revenueTotal` 为分母，Antigravity 将据此兼容分市场 VONB 占比 100% 展示，避免把 VONB 错误除以保险服务收入 `insuranceRevenue`！）。
 - `tabLabels`: 定制 4 个寿险专属财报 Tab 标题（如：`IFRS 17 利润与营运溢利`、`资产负债、CSM 与内含价值`、`自由盈余与资本返还`、`寿险精算与偿付指标`）。
 - `customFieldLabels`: **⚠️ 极其重要！** 为上述所有字段以及 `forensicChecks[].metrics` 中的每一个键提供完整 `{ "zh": "...", "en": "..." }` 双语标签，确保前端绝不裸露英文变量名！
 - `statementOrder`: 明确指定 4 个 Tab 的展示顺序。

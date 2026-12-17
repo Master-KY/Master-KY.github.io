@@ -110,7 +110,16 @@ const EXTRA_UI = {
     dailyProfitShort: "日净 {amt}",
     repStatusGreat: "✨ 街坊好评如潮",
     repStatusNormal: "🙂 口碑稳健经营",
-    repStatusWarn: "🔥 全城吃瓜热议中"
+    repStatusWarn: "🔥 全城吃瓜热议中",
+    hudExpandBtn: "📊 详情 ▾",
+    hudCollapseBtn: "▴ 收起",
+    touchPanOff: "🖐️ 拖图",
+    touchPanOn: "🔒 滑页",
+    mobJumpMap: "🗺️ 看地图",
+    mobJumpShop: "🏪 开店管店",
+    mobJumpMgr: "🧢 抽店长",
+    mobJumpRank: "🏆 首富榜",
+    mobPlotSelectedHint: "📍 已选中【{name}】· 点下方【🏪 开店管店】即可开铺！"
   },
   tc: {
     dayCardHeader: "營業日程",
@@ -211,7 +220,16 @@ const EXTRA_UI = {
     dailyProfitShort: "日淨 {amt}",
     repStatusGreat: "✨ 街坊好評如潮",
     repStatusNormal: "🙂 口碑穩打穩紮",
-    repStatusWarn: "🔥 全城食花生熱議緊"
+    repStatusWarn: "🔥 全城食花生熱議緊",
+    hudExpandBtn: "📊 詳情 ▾",
+    hudCollapseBtn: "▴ 收起",
+    touchPanOff: "🖐️ 拖圖",
+    touchPanOn: "🔒 滑頁",
+    mobJumpMap: "🗺️ 睇地圖",
+    mobJumpShop: "🏪 開舖管舖",
+    mobJumpMgr: "🧢 抽店長",
+    mobJumpRank: "🏆 首富榜",
+    mobPlotSelectedHint: "📍 已揀中【{name}】· 撳下面【🏪 開舖管舖】即刻開檔！"
   },
   en: {
     dayCardHeader: "Calendar",
@@ -312,7 +330,16 @@ const EXTRA_UI = {
     dailyProfitShort: "Net {amt}/d",
     repStatusGreat: "✨ Beloved Across Town",
     repStatusNormal: "🙂 Solid Street Cred",
-    repStatusWarn: "🔥 Trending on Forums"
+    repStatusWarn: "🔥 Trending on Forums",
+    hudExpandBtn: "📊 Stats ▾",
+    hudCollapseBtn: "▴ Hide",
+    touchPanOff: "🖐️ Pan",
+    touchPanOn: "🔒 Scroll",
+    mobJumpMap: "🗺️ Map",
+    mobJumpShop: "🏪 Shops",
+    mobJumpMgr: "🧢 Hire",
+    mobJumpRank: "🏆 Rivals",
+    mobPlotSelectedHint: "📍 Selected [{name}] · Tap [🏪 Shops] below to build!"
   }
 };
 

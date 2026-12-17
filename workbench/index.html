@@ -3,7 +3,7 @@
 <head>
   <meta charset="utf-8">
   <meta name="viewport" content="width=device-width, initial-scale=1">
-  <meta name="description" content="HKYHUGH 系列 01《看懂一家公司》：跨四大行业（消费零售、科技生态、商业银行、连锁餐饮）的真财报拆解、CPA 排雷与交互估值工作台。">
+  <meta name="description" content="HKYHUGH 系列 01《看懂一家公司》：跨行业真财报拆解、财报排雷与三模交互估值工作台。">
   <title>看懂一家公司 — HKYHUGH Collection</title>
   <link rel="stylesheet" href="../assets/css/main.css">
 </head>
@@ -36,17 +36,37 @@
     </div>
   </header>
 
+  <!-- Mobile Sticky Company & Reading-Mode Switcher (< 960px) -->
+  <div class="mobile-workbench-bar" aria-label="Mobile company and view switcher">
+    <div class="mobile-company-picker">
+      <label for="mobile-company-select" data-i18n="mobileSwitchCompany">切换公司</label>
+      <select id="mobile-company-select" aria-label="Select company on mobile">
+        <option value="9992.HK">9992.HK · 泡泡玛特</option>
+      </select>
+    </div>
+    <div class="mobile-reading-switch" role="group" aria-label="Mobile reading density">
+      <button type="button" data-reading-mode="brief" class="is-active" data-i18n="modeBrief">高管速览</button>
+      <button type="button" data-reading-mode="full" data-i18n="modeFull">完整底稿</button>
+    </div>
+  </div>
+
   <div class="workbench-layout">
     <aside id="research-nav" class="research-nav" aria-label="Research sections">
       <div class="nav-company">
         <span id="nav-company-market">HKEX / IFRS</span>
         <strong id="nav-company-ticker">9992.HK</strong>
+        <div class="drawer-company-wrap">
+          <label for="drawer-company-select" data-i18n="mobileSwitchCompany">切换公司</label>
+          <select id="drawer-company-select" class="drawer-company-select" aria-label="Switch company in navigation drawer">
+            <option value="9992.HK">9992.HK · 泡泡玛特</option>
+          </select>
+        </div>
       </div>
       <nav>
         <a href="#overview" class="is-active"><span>01</span><b data-i18n="navOverview">投资概览</b></a>
         <a href="#behavior"><span>02</span><b id="nav-behavior-label" data-i18n="navBehavior">商业驱动与护城河</b></a>
         <a href="#financials"><span>03</span><b data-i18n="navFinancials">财报与勾稽</b></a>
-        <a href="#forensics"><span>04</span><b data-i18n="navForensics">CPA 排雷</b></a>
+        <a href="#forensics"><span>04</span><b data-i18n="navForensics">财报排雷</b></a>
         <a href="#valuation"><span>05</span><b data-i18n="navValuation">估值沙盘</b></a>
         <a href="#credibility"><span>06</span><b data-i18n="navCredibility">管理层兑现度</b></a>
         <a href="#sources"><span>07</span><b data-i18n="navSources">底稿与出处</b></a>
@@ -139,8 +159,8 @@
         <section id="forensics" class="research-section">
           <div class="section-heading section-heading--compact">
             <div>
-              <span class="section-code">04 / CPA FORENSICS</span>
-              <h2 data-i18n="forensicTitle">CPA 会计排雷红绿灯</h2>
+              <span class="section-code">04 / FINANCIAL FORENSICS</span>
+              <h2 data-i18n="forensicTitle">财报体检与会计排雷红绿灯</h2>
             </div>
             <p data-i18n="forensicNote">灯号代表财务尽调关注优先级（绿灯稳健 / 黄灯重点跟踪 / 红灯高危预警）。</p>
           </div>
@@ -166,7 +186,7 @@
                 </div>
                 <div class="control-group">
                   <label for="ebit-slider"><span data-i18n="ebitMargin">目标 EBIT 经营利润率</span><output id="ebit-output"></output></label>
-                  <input id="ebit-slider" data-dcf-key="ebitMarginTargetPct" type="range" min="5" max="50" step="0.5">
+                  <input id="ebit-slider" data-dcf-key="ebitMarginTargetPct" type="range" min="5" max="75" step="0.5">
                 </div>
                 <div class="control-group">
                   <label for="wacc-slider"><span>WACC</span><output id="wacc-output"></output></label>
@@ -200,6 +220,25 @@
                 <div class="control-group">
                   <label for="bank-terminal-slider"><span data-i18n="terminalGrowth">永续增长率 g</span><output id="bank-terminal-output"></output></label>
                   <input id="bank-terminal-slider" data-dcf-key="terminalGrowthPct" type="range" min="0" max="5" step="0.1">
+                </div>
+              </div>
+
+              <div id="insurance-av-control-set" hidden>
+                <div class="control-group">
+                  <label for="ev-mult-slider"><span data-i18n="evMultiplierLabel">存量 EV 估值系数 (%)</span><output id="ev-mult-output"></output></label>
+                  <input id="ev-mult-slider" data-dcf-key="evMultiplierPct" type="range" min="60" max="140" step="1">
+                </div>
+                <div class="control-group">
+                  <label for="vonb-growth-slider"><span data-i18n="vonbGrowth5YrLabel">前 5 年 VONB 复合增速</span><output id="vonb-growth-output"></output></label>
+                  <input id="vonb-growth-slider" data-dcf-key="vonbGrowth5YrPct" type="range" min="-5" max="25" step="0.5">
+                </div>
+                <div class="control-group">
+                  <label for="rdr-slider"><span data-i18n="riskDiscountRateLabel">风险折现率 (Ke / RDR)</span><output id="rdr-output"></output></label>
+                  <input id="rdr-slider" data-dcf-key="riskDiscountRatePct" type="range" min="6" max="16" step="0.1">
+                </div>
+                <div class="control-group">
+                  <label for="av-terminal-slider"><span data-i18n="avFadeGrowthLabel">第 6–10 年新业务衰减增速</span><output id="av-terminal-output"></output></label>
+                  <input id="av-terminal-slider" data-dcf-key="terminalGrowthPct" type="range" min="0" max="8" step="0.5">
                 </div>
               </div>
             </form>
@@ -300,6 +339,6 @@
       </div>
     </main>
   </div>
-  <script type="module" src="../assets/js/ui/workbench.js?v=20261216v3"></script>
+  <script type="module" src="../assets/js/ui/workbench.js?v=20261217v4"></script>
 </body>
 </html>

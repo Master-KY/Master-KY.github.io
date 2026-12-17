@@ -235,6 +235,20 @@ button {
   gap: 8px;
 }
 
+.vault-top-pills {
+  display: inline-flex;
+  align-items: center;
+  gap: 5px;
+  flex-wrap: wrap;
+}
+
+.mobile-hud-day-pill,
+.hud-collapse-btn,
+.touch-pan-toggle,
+.mobile-quick-nav {
+  display: none;
+}
+
 .vault-label {
   font-size: 11px;
   font-weight: 800;
@@ -2122,9 +2136,48 @@ button {
   }
 }
 
+@media (max-width: 900px) {
+  /* Allow smooth 1-finger vertical page scrolling over the map on touch devices unless Pan mode is armed */
+  .map-canvas-wrap {
+    touch-action: pan-y;
+  }
+  .map-canvas-wrap.is-touch-pan {
+    touch-action: none;
+    box-shadow: inset 0 0 0 2px #38BDF8;
+  }
+  .touch-pan-toggle {
+    display: inline-flex;
+    align-items: center;
+    gap: 3px;
+  }
+  .touch-pan-toggle.is-armed {
+    background: #38BDF8;
+    border-color: #38BDF8;
+    color: #040B14;
+  }
+}
+
 @media (max-width: 768px) {
+  body {
+    padding-bottom: 72px;
+  }
+
   .top-masthead {
-    padding: 8px 12px;
+    padding: 6px 10px;
+    gap: 6px;
+  }
+
+  .brand-cluster {
+    gap: 8px;
+  }
+
+  .back-hub-link {
+    padding: 4px 8px;
+    font-size: 11px;
+  }
+
+  .game-title {
+    font-size: 16px;
   }
 
   .game-subtitle,
@@ -2132,31 +2185,110 @@ button {
     display: none;
   }
 
+  .masthead-controls {
+    gap: 4px;
+  }
+
+  .lang-btn {
+    padding: 4px 7px;
+    font-size: 11px;
+  }
+
+  .icon-pill-btn {
+    padding: 4px 8px;
+    font-size: 11px;
+  }
+
   .hud-deck {
     position: sticky;
     top: 0;
     z-index: 40;
-    padding: 8px 10px;
-    gap: 6px;
-    box-shadow: 0 4px 12px rgba(15, 23, 42, 0.08);
+    padding: 6px 10px;
+    gap: 5px;
+    background: rgba(239, 236, 227, 0.96);
+    backdrop-filter: blur(8px);
+    box-shadow: 0 4px 12px rgba(15, 23, 42, 0.1);
   }
 
   .hud-top-row {
     grid-template-columns: 1fr;
-    gap: 6px;
+    gap: 5px;
   }
 
   .vault-hero-card {
-    padding: 7px 12px;
+    padding: 6px 10px;
+    gap: 2px;
   }
 
   .vault-amount {
-    font-size: 20px;
+    font-size: 18px;
+  }
+
+  .mobile-hud-day-pill {
+    display: inline-flex;
+    align-items: center;
+    font-family: var(--font-mono);
+    font-size: 10.5px;
+    font-weight: 700;
+    padding: 2px 7px;
+    border-radius: 999px;
+    background: rgba(56, 189, 248, 0.16);
+    color: #7DD3FC;
+  }
+
+  .hud-collapse-btn {
+    display: inline-flex;
+    align-items: center;
+    border: 1px solid rgba(250, 204, 21, 0.45);
+    background: rgba(250, 204, 21, 0.14);
+    color: #FEF08A;
+    font-size: 10.5px;
+    font-weight: 800;
+    padding: 2px 8px;
+    border-radius: 999px;
+  }
+
+  /* Compact Sticky Mobile Mode: Shrinks HUD from ~300px to ~86px single-line vault + slim speed bar! */
+  .hud-deck.is-mobile-compact .vault-label,
+  .hud-deck.is-mobile-compact .vault-profit-pill {
+    display: none;
+  }
+
+  .hud-deck.is-mobile-compact .vault-top-pills {
+    flex-wrap: nowrap;
+  }
+
+  .hud-deck.is-mobile-compact .vault-hero-card {
+    flex-direction: row-reverse;
+    align-items: center;
+    justify-content: space-between;
+    padding: 5px 10px;
+  }
+
+  .hud-deck.is-mobile-compact .vault-amount {
+    font-size: 16.5px;
+  }
+
+  .hud-deck.is-mobile-compact .hud-mini-grid {
+    display: none;
+  }
+
+  .hud-deck.is-mobile-compact .rival-chase-bar {
+    padding: 3px 6px;
+    border-radius: 6px;
+  }
+
+  .hud-deck.is-mobile-compact .chase-header {
+    display: none;
+  }
+
+  .hud-deck.is-mobile-compact .chase-progress-track {
+    height: 4px;
   }
 
   .hud-mini-grid {
     grid-template-columns: repeat(2, 1fr);
-    gap: 6px;
+    gap: 5px;
   }
 
   .hud-metric {
@@ -2164,7 +2296,7 @@ button {
   }
 
   .hud-value {
-    font-size: 14px;
+    font-size: 13.5px;
   }
 
   .clock-cluster {
@@ -2174,11 +2306,12 @@ button {
   .speed-buttons {
     justify-content: space-between;
     width: 100%;
+    padding: 2px 3px;
   }
 
   .speed-btn,
   .step-day-btn {
-    padding: 6px 6px;
+    padding: 4px 6px;
     font-size: 11px;
   }
 
@@ -2200,12 +2333,31 @@ button {
     gap: 10px;
   }
 
+  .map-toolbar {
+    flex-wrap: wrap;
+    gap: 6px;
+    padding: 7px 8px;
+  }
+
+  .district-chips-scroll {
+    flex: 1 1 100%;
+    order: 1;
+  }
+
+  .zoom-controls {
+    order: 2;
+    width: 100%;
+    justify-content: flex-end;
+  }
+
   .map-canvas-wrap {
-    min-height: 330px;
+    aspect-ratio: 4 / 3;
+    min-height: 270px;
+    max-height: 50vh;
   }
 
   .bubble-queue-rail {
-    width: 146px;
+    width: 142px;
     top: 8px;
     right: 8px;
   }
@@ -2221,5 +2373,49 @@ button {
 
   .savecode-actions {
     grid-template-columns: 1fr;
+  }
+
+  /* Sleek Floating Bottom Quick-Jump Dock on Mobile */
+  .mobile-quick-nav {
+    position: fixed;
+    left: 10px;
+    right: 10px;
+    bottom: 8px;
+    z-index: 45;
+    display: grid;
+    grid-template-columns: repeat(4, minmax(0, 1fr));
+    gap: 4px;
+    padding: 5px;
+    background: rgba(9, 15, 29, 0.94);
+    backdrop-filter: blur(10px);
+    border: 1.5px solid #D97706;
+    border-radius: 14px;
+    box-shadow: 0 10px 28px rgba(2, 6, 23, 0.45);
+  }
+
+  .mnav-btn {
+    border: 0;
+    background: transparent;
+    color: #CBD5E1;
+    padding: 7px 4px;
+    border-radius: 9px;
+    font-size: 11px;
+    font-weight: 800;
+    white-space: nowrap;
+    transition: background-color 0.16s ease, color 0.16s ease, transform 0.16s ease;
+  }
+
+  .mnav-btn.is-active {
+    background: #FACC15;
+    color: #090F1D;
+  }
+
+  @keyframes mnavAttentionPulse {
+    0%, 100% { box-shadow: 0 0 0 0 rgba(250, 204, 21, 0); transform: scale(1); }
+    40% { box-shadow: 0 0 0 5px rgba(250, 204, 21, 0.48); transform: scale(1.04); background: rgba(250, 204, 21, 0.24); color: #FEF08A; }
+  }
+
+  .mnav-btn.mnav-attn {
+    animation: mnavAttentionPulse 0.95s ease-in-out 2;
   }
 }

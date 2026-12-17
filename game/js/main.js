@@ -70,7 +70,9 @@ import {
   focusDistrictCamera,
   focusPlotCamera,
   zoomMapByFactor,
-  resetMapCamera
+  resetMapCamera,
+  setTouchPanMode,
+  isTouchPanMode
 } from "./ui-map.js";
 
 // Calibrated 2-hour pacing clock intervals (1x relaxed, 2x brisk, 4x turbo without modal spam)
@@ -118,6 +120,15 @@ async function bootGame() {
         STATE.activeTab = "map";
         saveState();
         renderAll();
+        if (window.innerWidth <= 768 && plot) {
+          showCelebrationToast(T("mobPlotSelectedHint", { name: L(plot.name) }), 3200);
+          const shopJump = document.getElementById("btn-mnav-shop");
+          if (shopJump) {
+            shopJump.classList.remove("mnav-attn");
+            void shopJump.offsetWidth;
+            shopJump.classList.add("mnav-attn");
+          }
+        }
       },
       onSelectDistrict: (districtId) => {
         playClick();
@@ -252,6 +263,11 @@ function bindGlobalEvents() {
   });
 
   // Zoom controls
+  document.getElementById("btn-touch-pan")?.addEventListener("click", () => {
+    playClick();
+    setTouchPanMode(!isTouchPanMode());
+    renderMasthead();
+  });
   document.getElementById("btn-zoom-in")?.addEventListener("click", () => {
     playClick();
     zoomMapByFactor(0.76);
@@ -263,8 +279,87 @@ function bindGlobalEvents() {
   document.getElementById("btn-zoom-reset")?.addEventListener("click", () => {
     playClick();
     resetMapCamera();
+    renderMasthead();
     renderDistrictFilterBar();
     renderMapState();
+  });
+
+  // Mobile HUD collapse / expand toggle + auto-collapse on downward scroll
+  const hudDeck = document.getElementById("hud-deck");
+  document.getElementById("btn-hud-toggle")?.addEventListener("click", () => {
+    if (!hudDeck) return;
+    playClick();
+    const compact = hudDeck.classList.toggle("is-mobile-compact");
+    const btn = document.getElementById("btn-hud-toggle");
+    if (btn) {
+      btn.setAttribute("aria-expanded", String(!compact));
+      btn.textContent = compact ? T("hudExpandBtn") : T("hudCollapseBtn");
+    }
+  });
+
+  let lastMobileScrollY = window.scrollY;
+  window.addEventListener(
+    "scroll",
+    () => {
+      if (window.innerWidth > 768 || !hudDeck) return;
+      const y = window.scrollY;
+      if (y > 96 && y - lastMobileScrollY > 18 && !hudDeck.classList.contains("is-mobile-compact")) {
+        hudDeck.classList.add("is-mobile-compact");
+        const btn = document.getElementById("btn-hud-toggle");
+        if (btn) {
+          btn.setAttribute("aria-expanded", "false");
+          btn.textContent = T("hudExpandBtn");
+        }
+      }
+      lastMobileScrollY = y;
+    },
+    { passive: true }
+  );
+
+  // Mobile bottom quick-jump navigation
+  const setActiveMobileNav = (activeId) => {
+    document.querySelectorAll("#mobile-quick-nav .mnav-btn").forEach((b) => {
+      b.classList.toggle("is-active", b.id === activeId);
+      b.classList.remove("mnav-attn");
+    });
+  };
+  const jumpToSection = (el) => {
+    if (!el) return;
+    const hudH = hudDeck ? hudDeck.getBoundingClientRect().height : 72;
+    const top = el.getBoundingClientRect().top + window.scrollY - hudH - 8;
+    window.scrollTo({ top: Math.max(0, top), behavior: "smooth" });
+  };
+  document.getElementById("btn-mnav-map")?.addEventListener("click", () => {
+    playClick();
+    setActiveMobileNav("btn-mnav-map");
+    jumpToSection(document.getElementById("map-stage-card"));
+  });
+  document.getElementById("btn-mnav-shop")?.addEventListener("click", () => {
+    playClick();
+    STATE.activeTab = "map";
+    saveState();
+    renderDockTabs();
+    renderDockBody();
+    setActiveMobileNav("btn-mnav-shop");
+    jumpToSection(document.getElementById("control-dock"));
+  });
+  document.getElementById("btn-mnav-mgr")?.addEventListener("click", () => {
+    playClick();
+    STATE.activeTab = "managers";
+    saveState();
+    renderDockTabs();
+    renderDockBody();
+    setActiveMobileNav("btn-mnav-mgr");
+    jumpToSection(document.getElementById("control-dock"));
+  });
+  document.getElementById("btn-mnav-rank")?.addEventListener("click", () => {
+    playClick();
+    STATE.activeTab = "leaderboard";
+    saveState();
+    renderDockTabs();
+    renderDockBody();
+    setActiveMobileNav("btn-mnav-rank");
+    jumpToSection(document.getElementById("control-dock"));
   });
 
   // Restock all shortcut in map footer
@@ -461,6 +556,23 @@ function renderMasthead() {
   setTxt("btn-reset-save", `🗑️ ${T("saveResetBtn")}`);
   setTxt("btn-zoom-reset", T("zoomReset"));
   setTxt("news-badge-label", T("newsHeader"));
+  const panBtn = document.getElementById("btn-touch-pan");
+  if (panBtn) {
+    const armed = isTouchPanMode();
+    panBtn.textContent = armed ? T("touchPanOn") : T("touchPanOff");
+    panBtn.classList.toggle("is-armed", armed);
+    panBtn.setAttribute("aria-pressed", String(armed));
+  }
+  const hudDeck = document.getElementById("hud-deck");
+  const hudToggle = document.getElementById("btn-hud-toggle");
+  if (hudToggle && hudDeck) {
+    const compact = hudDeck.classList.contains("is-mobile-compact");
+    hudToggle.textContent = compact ? T("hudExpandBtn") : T("hudCollapseBtn");
+  }
+  setTxt("btn-mnav-map", T("mobJumpMap"));
+  setTxt("btn-mnav-shop", T("mobJumpShop"));
+  setTxt("btn-mnav-mgr", T("mobJumpMgr"));
+  setTxt("btn-mnav-rank", T("mobJumpRank"));
 }
 
 function renderHud() {
@@ -489,6 +601,10 @@ function renderHud() {
   document.getElementById("lbl-day").textContent = T("dayCardHeader");
   document.getElementById("val-day").textContent = T("dayLabel", { day: STATE.day });
   document.getElementById("sub-env-short").textContent = L(env?.name);
+  const mobDayPill = document.getElementById("mobile-hud-day-pill");
+  if (mobDayPill) {
+    mobDayPill.textContent = `${T("dayLabel", { day: STATE.day })} · #${rankInfo.rank} · ${storeCount}/${DB.plots.length}`;
+  }
 
   document.getElementById("lbl-networth").textContent = T("netWorthLabel");
   document.getElementById("val-networth").textContent = formatHKD(rankInfo.netWorth, true);

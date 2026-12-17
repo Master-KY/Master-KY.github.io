@@ -806,3 +806,128 @@ input[type="range"] { accent-color: var(--accent); height: 22px; width: 100%; }
     font-size: 12px;
   }
 }
+
+/* ==========================================================================
+   Mobile Workbench Company Switcher & Drawer Picker (< 960px)
+   ========================================================================== */
+.mobile-workbench-bar {
+  position: sticky;
+  top: var(--header-height);
+  z-index: 26;
+  display: flex;
+  align-items: center;
+  justify-content: space-between;
+  gap: 8px;
+  padding: 8px 14px;
+  background: oklch(0.952 0.005 95 / 96%);
+  backdrop-filter: blur(8px);
+  border-bottom: 1px solid var(--line);
+}
+
+.mobile-company-picker {
+  display: flex;
+  align-items: center;
+  gap: 7px;
+  flex: 1 1 auto;
+  min-width: 0;
+}
+
+.mobile-company-picker label {
+  font-size: 11.5px;
+  font-weight: 700;
+  color: var(--accent);
+  white-space: nowrap;
+  flex-shrink: 0;
+}
+
+.mobile-company-picker select {
+  flex: 1 1 auto;
+  min-width: 0;
+  width: 100%;
+  min-height: 36px;
+  padding: 0 26px 0 10px;
+  background: var(--surface-raised);
+  border: 1.5px solid var(--p-ink);
+  border-radius: 4px;
+  color: var(--text);
+  font-size: 13.5px;
+  font-weight: 650;
+  overflow: hidden;
+  text-overflow: ellipsis;
+}
+
+.mobile-reading-switch {
+  display: inline-flex;
+  align-items: center;
+  flex-shrink: 0;
+  border: 1px solid var(--line);
+  background: var(--surface-raised);
+  border-radius: 4px;
+  overflow: hidden;
+}
+
+.mobile-reading-switch button {
+  background: transparent;
+  border: 0;
+  min-height: 36px;
+  padding: 0 8px;
+  font-size: 11.5px;
+  font-weight: 650;
+  color: var(--text-muted);
+  white-space: nowrap;
+}
+
+.mobile-reading-switch button + button {
+  border-left: 1px solid var(--line);
+}
+
+.mobile-reading-switch button.is-active {
+  background: var(--accent);
+  color: #FFFFFF;
+}
+
+.drawer-company-wrap {
+  margin-top: 14px;
+  display: flex;
+  flex-direction: column;
+  gap: 6px;
+}
+
+.drawer-company-wrap label {
+  font-size: 11px;
+  font-weight: 700;
+  letter-spacing: 0.08em;
+  color: var(--p-amber-bright);
+  text-transform: uppercase;
+}
+
+.drawer-company-select {
+  width: 100%;
+  min-height: 40px;
+  padding: 0 10px;
+  background: var(--p-ink-card);
+  color: var(--text-on-dark);
+  border: 1px solid oklch(1 0 0 / 28%);
+  border-radius: 4px;
+  font-size: 13.5px;
+  font-weight: 600;
+}
+
+@media (max-width: 420px) {
+  .mobile-company-picker label {
+    display: none;
+  }
+}
+
+@media (min-width: 780px) {
+  .mobile-reading-switch {
+    display: none;
+  }
+}
+
+@media (min-width: 960px) {
+  .mobile-workbench-bar,
+  .drawer-company-wrap {
+    display: none;
+  }
+}

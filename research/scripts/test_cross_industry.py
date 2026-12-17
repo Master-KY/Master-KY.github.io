@@ -1,5 +1,5 @@
 #!/usr/bin/env python3
-"""跨行业工作台集成体检：验证多公司契约、科目双语标签覆盖度、market-pulse 兼容性与银行业超额收益公式。"""
+"""跨行业工作台集成体检：验证多公司契约、科目双语标签覆盖度、market-pulse 兼容性与银行/寿险专有估值公式。"""
 
 from __future__ import annotations
 
@@ -53,6 +53,38 @@ def run_residual_income_reference(
     }
 
 
+def run_appraisal_value_reference(
+    *,
+    base_embedded_value: float,
+    base_vonb: float,
+    ev_multiplier_pct: float,
+    vonb_growth_5yr_pct: float,
+    risk_discount_rate_pct: float,
+    terminal_growth_pct: float,
+    projection_years: int,
+    nbv_horizon_years: int,
+    diluted_shares_million: float,
+    fx_rate: float = 1.0,
+) -> dict:
+    ke = risk_discount_rate_pct / 100
+    current_vonb = base_vonb
+    pv_nbv = 0.0
+    for year in range(1, nbv_horizon_years + 1):
+        g_pct = vonb_growth_5yr_pct if year <= projection_years else terminal_growth_pct
+        current_vonb *= 1 + g_pct / 100
+        pv_nbv += current_vonb / ((1 + ke) ** year)
+    adjusted_ev = base_embedded_value * (ev_multiplier_pct / 100)
+    equity_value = max(0.0, adjusted_ev + pv_nbv)
+    return {
+        "adjustedEmbeddedValue": adjusted_ev,
+        "pvNewBusiness": pv_nbv,
+        "equityValue": equity_value,
+        "perShare": (equity_value / diluted_shares_million) * fx_rate,
+        "impliedPev": equity_value / base_embedded_value,
+        "impliedNbvMultiple": pv_nbv / base_vonb,
+    }
+
+
 class CrossIndustryWorkbenchTests(unittest.TestCase):
     @classmethod
     def setUpClass(cls) -> None:
@@ -99,6 +131,13 @@ class CrossIndustryWorkbenchTests(unittest.TestCase):
                         f"{ticker} forensicChecks[{check['id']}].metrics.{key} missing bilingual label",
                     )
 
+            for cite_key in (data.get("citations") or {}).keys():
+                self.assertIn(
+                    cite_key,
+                    known,
+                    f"{ticker} citations.{cite_key} missing bilingual label in workbench.js or customFieldLabels",
+                )
+
             # 验证首页 market-pulse.js 只读算账契约（无论企业 DCF 还是银行 Residual Income 均须满足！）
             last_idx = len(meta["fiscalYears"]) - 1
             bs = hist["balanceSheet"]
@@ -129,6 +168,23 @@ class CrossIndustryWorkbenchTests(unittest.TestCase):
                 )
                 self.assertGreater(res["perShare"], 0)
                 self.assertGreater(res["impliedPb"], 0)
+            elif data["dcfAssumptionsBase"].get("valuationModel") == "appraisal_value":
+                av = data["dcfAssumptionsBase"]
+                res = run_appraisal_value_reference(
+                    base_embedded_value=av["baseEmbeddedValue"],
+                    base_vonb=av["baseVonb"],
+                    ev_multiplier_pct=av["evMultiplierPct"],
+                    vonb_growth_5yr_pct=av["vonbGrowth5YrPct"],
+                    risk_discount_rate_pct=av["riskDiscountRatePct"],
+                    terminal_growth_pct=av["terminalGrowthPct"],
+                    projection_years=av["projectionYears"],
+                    nbv_horizon_years=av["nbvHorizonYears"],
+                    diluted_shares_million=meta["latestMarketSnapshot"]["dilutedSharesMillion"],
+                    fx_rate=meta["fxRateRmbToHkd"],
+                )
+                self.assertGreater(res["perShare"], 0)
+                self.assertGreater(res["impliedPev"], 0)
+                self.assertGreater(res["impliedNbvMultiple"], 0)
 
     def test_bank_residual_income_gordon_pb_identity(self) -> None:
         # 稳态检验 1：ROE = 15%, Ke = 10%, payout = 80% => g = 15% * 20% = 3%
@@ -161,6 +217,39 @@ class CrossIndustryWorkbenchTests(unittest.TestCase):
         )
         self.assertAlmostEqual(res_discount["impliedPb"], 2.0 / 3.0, places=9)
         self.assertLess(res_discount["impliedPb"], 1.0)
+
+    def test_insurance_appraisal_value_identities(self) -> None:
+        # 恒等式 1：当 5 年及衰减期增速全部等于折现率 Ke（g = Ke = 10%），每期 VONB_t / (1+Ke)^t 恒等于 VONB_0，
+        # 因此 H = 10 年的新业务价值现值严格等于 10.0 * VONB_0（隐含 NBV 倍数恒为 10.0x）。
+        res_exact = run_appraisal_value_reference(
+            base_embedded_value=50000.0,
+            base_vonb=5000.0,
+            ev_multiplier_pct=100.0,
+            vonb_growth_5yr_pct=10.0,
+            risk_discount_rate_pct=10.0,
+            terminal_growth_pct=10.0,
+            projection_years=5,
+            nbv_horizon_years=10,
+            diluted_shares_million=1000.0,
+        )
+        self.assertAlmostEqual(res_exact["impliedNbvMultiple"], 10.0, places=9)
+        self.assertAlmostEqual(res_exact["impliedPev"], 2.0, places=9)
+        self.assertAlmostEqual(res_exact["perShare"], 100.0, places=9)
+
+        # 恒等式 2：下调存量 EV 系数至 80% 时，reported P/EV 必须单调下降（不可反向升高）
+        res_haircut = run_appraisal_value_reference(
+            base_embedded_value=50000.0,
+            base_vonb=5000.0,
+            ev_multiplier_pct=80.0,
+            vonb_growth_5yr_pct=10.0,
+            risk_discount_rate_pct=10.0,
+            terminal_growth_pct=10.0,
+            projection_years=5,
+            nbv_horizon_years=10,
+            diluted_shares_million=1000.0,
+        )
+        self.assertAlmostEqual(res_haircut["impliedPev"], 1.8, places=9)
+        self.assertLess(res_haircut["impliedPev"], res_exact["impliedPev"])
 
 
 if __name__ == "__main__":
