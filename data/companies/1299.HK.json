@@ -1,0 +1,3784 @@
+{
+  "meta": {
+    "schemaVersion": "2.0",
+    "ticker": "1299.HK",
+    "name": {
+      "zh": "友邦保险",
+      "en": "AIA Group"
+    },
+    "sector": {
+      "zh": "人寿保险 · 泛亚保障与精算复利",
+      "en": "Life Insurance · Pan-Asian Protection & Actuarial Compounding"
+    },
+    "tagline": {
+      "zh": "泛亚最优秀代理驱动保障与储蓄需求；FY2025 VONB 5,516 百万美元、OPAT 7,136 百万美元、EV 76,811 百万美元，并以 75% Net FSG 政策叠加回购返还资本。",
+      "en": "A pan-Asian Premier Agency monetising protection and savings demand; FY2025 VONB was USD 5,516 million, OPAT USD 7,136 million and EV USD 76,811 million, with capital returned through the 75% Net FSG policy and buy-backs."
+    },
+    "gallerySummary": {
+      "heroMetric": "58.5%",
+      "heroMetricLabel": {
+        "zh": "新业务价值率",
+        "en": "VONB Margin"
+      },
+      "shortHook": {
+        "zh": "最优秀代理 × CSM 利润池与精算复利",
+        "en": "Premier Agency × CSM profit pool and actuarial compounding"
+      },
+      "specimenMetric": {
+        "zh": "58.5% 新业务价值率",
+        "en": "58.5% VONB Margin"
+      },
+      "specimenSub": {
+        "zh": "6 项全绿；资本安全垫降至 233%",
+        "en": "6 green; LCSM buffer eased to 233%"
+      }
+    },
+    "moatSection": {
+      "nav": {
+        "zh": "寿险护城河与精算",
+        "en": "Life Moat & Actuarial Economics"
+      },
+      "title": {
+        "zh": "代理产能、CSM 利润池与自由盈余如何映射至寿险账本",
+        "en": "How Agency Productivity, the CSM Profit Pool and Free Surplus Map Into the Life Ledger"
+      },
+      "note": {
+        "zh": "寿险不能用普通企业收入利润率或银行净息差解读。新单利润先进入 CSM 与 VONB，再通过释放、OPAT 和 UFSG 逐步兑现；EV 衡量存量业务价值，LCSM 则约束资本返还。以下驱动与排雷均严格区分 AER、CER、税前净 CSM 及税后净 CSM。",
+        "en": "Life insurance cannot be read through corporate revenue margins or bank NIM. New-business profit enters CSM and VONB before emerging through release, OPAT and UFSG; EV measures in-force value while LCSM constrains distributions. The analysis separates AER, CER, pre-tax net CSM and after-tax net CSM."
+      }
+    },
+    "accountingStandard": "IFRS 17",
+    "reportingCurrency": "USD",
+    "tradingCurrency": "HKD",
+    "fxRateRmbToHkd": 7.78375,
+    "unit": "USD_Million",
+    "unitLabel": {
+      "zh": "百万美元",
+      "en": "USD Million"
+    },
+    "fiscalYears": [
+      "FY2023",
+      "FY2024",
+      "FY2025"
+    ],
+    "overviewKpis": [
+      {
+        "label": {
+          "zh": "FY2025 新业务价值",
+          "en": "FY2025 VONB"
+        },
+        "displayValue": {
+          "zh": "US$5,516M",
+          "en": "US$5,516M"
+        },
+        "note": {
+          "zh": "固定汇率增长 15%，实际汇率金额同比增长 17%。",
+          "en": "Up 15% at CER and 17% on AER amounts."
+        }
+      },
+      {
+        "label": {
+          "zh": "新业务价值率",
+          "en": "VONB Margin"
+        },
+        "displayValue": {
+          "zh": "58.5%",
+          "en": "58.5%"
+        },
+        "note": {
+          "zh": "由 FY2024 的 54.5% 提升 4.0 个百分点。",
+          "en": "Up 4.0 percentage points from 54.5% in FY2024."
+        }
+      },
+      {
+        "label": {
+          "zh": "每股内含价值",
+          "en": "EV per Share"
+        },
+        "displayValue": {
+          "zh": "US$7.31",
+          "en": "US$7.31"
+        },
+        "note": {
+          "zh": "期末 EV 76,811 百万美元除以 10,507 百万股。",
+          "en": "Closing EV of USD 76,811 million divided by 10,507 million shares."
+        }
+      },
+      {
+        "label": {
+          "zh": "LCSM 偿付能力（PCR）",
+          "en": "LCSM Coverage (PCR)"
+        },
+        "displayValue": {
+          "zh": "233%",
+          "en": "233%"
+        },
+        "note": {
+          "zh": "高于 220% 绿灯线，但由 FY2023 的 275% 回落。",
+          "en": "Above the 220% green threshold but down from 275% in FY2023."
+        }
+      }
+    ],
+    "latestMarketSnapshot": {
+      "dilutedSharesMillion": 10507,
+      "referenceSharePriceHkd": 69.95,
+      "source": {
+        "zh": "兼容字段 dilutedSharesMillion 实际采用 FY2025 期末流通股数 10,507 百万股（附注 31 p.275），与官方 EV/share 分母一致；不是加权平均摊薄股数 10,564 百万股（附注 12 p.211），也不再机械扣减雇员信托持股。参考股价为 Yahoo Finance 1299.HK 于 2026-12-15 的港元收盘价 69.95。fxRateRmbToHkd 为兼容键，实际采用 HKMA 2025-12-31 USD/HKD 7.78375。",
+        "en": "The compatibility field dilutedSharesMillion uses FY2025 period-end shares outstanding of 10,507 million (Note 31, p.275), matching official EV/share; it is not the weighted-average diluted count of 10,564 million (Note 12, p.211), and employee-trust shares are not deducted again. The reference price is Yahoo Finance's 1299.HK HKD close of 69.95 on 2026-12-15. The legacy fxRateRmbToHkd key uses HKMA's USD/HKD rate of 7.78375 at 2025-12-31."
+      }
+    },
+    "auditTrail": {
+      "reportPath": "../research/raw-notes/aia_insurance_and_audit_report.md",
+      "jsonPath": "../data/companies/1299.HK.json",
+      "validatorPath": "../research/scripts/validate_aia.py"
+    }
+  },
+  "historicalFinancials": {
+    "incomeStatement": {
+      "revenueTotal": [
+        17514,
+        19314,
+        21618
+      ],
+      "insuranceRevenue": [
+        17514,
+        19314,
+        21618
+      ],
+      "insuranceServiceExpenses": [
+        12078,
+        13136,
+        14243
+      ],
+      "netReinsuranceExpenses": [
+        345,
+        409,
+        465
+      ],
+      "insuranceServiceResult": [
+        5091,
+        5769,
+        6910
+      ],
+      "netInvestmentResult": [
+        1547,
+        3610,
+        1936
+      ],
+      "profitBeforeTax": [
+        4564,
+        7831,
+        7471
+      ],
+      "netProfitIFRS": [
+        3764,
+        6836,
+        6234
+      ],
+      "operatingProfitAfterTax_OPAT": [
+        6213,
+        6605,
+        7136
+      ],
+      "csmReleaseToProfit": [
+        5314,
+        5625,
+        6224
+      ],
+      "operatingMarginPct": [
+        35.5,
+        34.2,
+        33.0
+      ]
+    },
+    "balanceSheet": {
+      "cashAndEquivalents": [
+        11525,
+        8101,
+        9609
+      ],
+      "financialInvestmentsTotal": [
+        248958,
+        272151,
+        307259
+      ],
+      "termDepositsAndShortTermInvestments": [
+        248958,
+        272151,
+        307259
+      ],
+      "totalAssets": [
+        286319,
+        305454,
+        345423
+      ],
+      "insuranceContractLiabilities": [
+        203271,
+        221412,
+        256480
+      ],
+      "contractualServiceMargin_CSM": [
+        53115,
+        56231,
+        64945
+      ],
+      "netCsmAfterTaxAndNci": [
+        44313,
+        47110,
+        54685
+      ],
+      "bankBorrowingsTotal": [
+        11800,
+        13329,
+        14245
+      ],
+      "leaseLiabilitiesTotal_IFRS16": [
+        365,
+        341,
+        426
+      ],
+      "totalLiabilities": [
+        244725,
+        264641,
+        301815
+      ],
+      "shareholdersAllocatedEquity": [
+        44754,
+        44404,
+        47493
+      ],
+      "shareholdersEquity": [
+        41111,
+        40490,
+        43245
+      ],
+      "totalEquity": [
+        41594,
+        40813,
+        43608
+      ],
+      "comprehensiveEquity": [
+        85424,
+        87600,
+        97930
+      ],
+      "adjustedNetWorth_ANW": [
+        32009,
+        30527,
+        30680
+      ],
+      "valueOfInForce_VIF": [
+        35438,
+        38508,
+        46131
+      ],
+      "embeddedValue_EV": [
+        67447,
+        69035,
+        76811
+      ]
+    },
+    "cashFlow": {
+      "operatingCashFlow_IFRS": [
+        10919,
+        3263,
+        6970
+      ],
+      "underlyingFreeSurplusGeneration_UFSG": [
+        6041,
+        6327,
+        6765
+      ],
+      "netFreeSurplusGeneration_NFSG": [
+        3932,
+        4020,
+        4451
+      ],
+      "freeSurplus": [
+        16329,
+        12554,
+        10972
+      ],
+      "dividendsPaid": [
+        2293,
+        2328,
+        2427
+      ],
+      "shareBuybacks": [
+        3637,
+        4150,
+        2279
+      ]
+    },
+    "operationalKPIs": {
+      "vonb": [
+        4034,
+        4712,
+        5516
+      ],
+      "vonbForMargin": [
+        4021,
+        4692,
+        5545
+      ],
+      "anp": [
+        7650,
+        8606,
+        9484
+      ],
+      "vonbMarginPct": [
+        52.6,
+        54.5,
+        58.5
+      ],
+      "newBusinessCsm": [
+        6974,
+        7675,
+        9110
+      ],
+      "operatingRoevPct": [
+        12.9,
+        14.9,
+        15.8
+      ],
+      "operatingRoePct": [
+        13.5,
+        14.8,
+        15.5
+      ],
+      "evPerShare": [
+        5.94,
+        6.4,
+        7.31
+      ],
+      "comprehensiveEquityPerShare": [
+        7.52,
+        8.12,
+        9.32
+      ],
+      "opatPerShare": [
+        0.5389,
+        0.5965,
+        0.6755
+      ],
+      "dps": [
+        1.6136,
+        1.7548,
+        1.9308
+      ],
+      "lcsmCoverageRatioPct": [
+        275,
+        257,
+        233
+      ],
+      "lcsmShareholderBasisCoverageRatioPct": [
+        335,
+        316,
+        282
+      ],
+      "shareholderCapitalRatioPct": [
+        269,
+        236,
+        221
+      ],
+      "dilutedSharesMillion": [
+        11528,
+        11073,
+        10564
+      ],
+      "periodEndSharesMillion": [
+        11362,
+        10793,
+        10507
+      ]
+    },
+    "revenueMix": [
+      {
+        "label": {
+          "zh": "香港",
+          "en": "Hong Kong"
+        },
+        "value": 2256
+      },
+      {
+        "label": {
+          "zh": "中国内地",
+          "en": "Mainland China"
+        },
+        "value": 1240
+      },
+      {
+        "label": {
+          "zh": "泰国",
+          "en": "Thailand"
+        },
+        "value": 993
+      },
+      {
+        "label": {
+          "zh": "新加坡",
+          "en": "Singapore"
+        },
+        "value": 530
+      },
+      {
+        "label": {
+          "zh": "马来西亚",
+          "en": "Malaysia"
+        },
+        "value": 373
+      },
+      {
+        "label": {
+          "zh": "其他市场",
+          "en": "Other Markets"
+        },
+        "value": 485
+      }
+    ],
+    "revenueMixTitle": {
+      "zh": "FY2025 分市场 VONB 结构（抵销前）",
+      "en": "FY2025 VONB Mix by Market before Adjustments"
+    },
+    "revenueMixDenominator": 5877,
+    "tabLabels": {
+      "incomeStatement": {
+        "zh": "IFRS 17 利润与营运溢利",
+        "en": "IFRS 17 Earnings & OPAT"
+      },
+      "balanceSheet": {
+        "zh": "资产负债、CSM 与内含价值",
+        "en": "Balance Sheet, CSM & EV"
+      },
+      "cashFlow": {
+        "zh": "自由盈余与资本返还",
+        "en": "Free Surplus & Capital Returns"
+      },
+      "operationalKPIs": {
+        "zh": "寿险精算与偿付指标",
+        "en": "Actuarial & Solvency KPIs"
+      }
+    },
+    "customFieldLabels": {
+      "revenueTotal": {
+        "zh": "保险服务收入（兼容键）",
+        "en": "Insurance revenue (compatibility key)"
+      },
+      "insuranceRevenue": {
+        "zh": "保险服务收入",
+        "en": "Insurance revenue"
+      },
+      "insuranceServiceExpenses": {
+        "zh": "保险服务费用（正数绝对值）",
+        "en": "Insurance service expenses (positive absolute amounts)"
+      },
+      "netReinsuranceExpenses": {
+        "zh": "再保险合同净费用（正数绝对值）",
+        "en": "Net reinsurance expenses (positive absolute amounts)"
+      },
+      "insuranceServiceResult": {
+        "zh": "保险服务结果（IFRS 主表）",
+        "en": "Insurance service result (IFRS statement)"
+      },
+      "netInvestmentResult": {
+        "zh": "净投资结果（IFRS 主表）",
+        "en": "Net investment result (IFRS statement)"
+      },
+      "profitBeforeTax": {
+        "zh": "税前利润",
+        "en": "Profit before tax"
+      },
+      "netProfitIFRS": {
+        "zh": "股东应占 IFRS 净利润",
+        "en": "IFRS net profit attributable to shareholders"
+      },
+      "operatingProfitAfterTax_OPAT": {
+        "zh": "税后营运溢利（OPAT）",
+        "en": "Operating profit after tax (OPAT)"
+      },
+      "csmReleaseToProfit": {
+        "zh": "释放至利润的 CSM",
+        "en": "CSM released to profit"
+      },
+      "operatingMarginPct": {
+        "zh": "OPAT／保险服务收入",
+        "en": "OPAT / insurance revenue"
+      },
+      "cashAndEquivalents": {
+        "zh": "现金及现金等价物",
+        "en": "Cash and cash equivalents"
+      },
+      "financialInvestmentsTotal": {
+        "zh": "金融投资总额",
+        "en": "Total financial investments"
+      },
+      "termDepositsAndShortTermInvestments": {
+        "zh": "金融投资兼容映射（非净现金）",
+        "en": "Financial investments compatibility mapping (not net cash)"
+      },
+      "totalAssets": {
+        "zh": "总资产",
+        "en": "Total assets"
+      },
+      "insuranceContractLiabilities": {
+        "zh": "保险合同负债（不含再保险）",
+        "en": "Insurance contract liabilities (excluding reinsurance)"
+      },
+      "contractualServiceMargin_CSM": {
+        "zh": "期末净 CSM（税前、扣再保险）",
+        "en": "Closing net CSM (pre-tax, net of reinsurance)"
+      },
+      "netCsmAfterTaxAndNci": {
+        "zh": "净 CSM（税后、扣再保险及少数股东）",
+        "en": "Net CSM after tax, reinsurance and NCI"
+      },
+      "bankBorrowingsTotal": {
+        "zh": "借款总额",
+        "en": "Total borrowings"
+      },
+      "leaseLiabilitiesTotal_IFRS16": {
+        "zh": "租赁负债",
+        "en": "Lease liabilities"
+      },
+      "totalLiabilities": {
+        "zh": "总负债",
+        "en": "Total liabilities"
+      },
+      "shareholdersAllocatedEquity": {
+        "zh": "股东分配权益",
+        "en": "Shareholders' allocated equity"
+      },
+      "shareholdersEquity": {
+        "zh": "股东应占权益",
+        "en": "Equity attributable to shareholders"
+      },
+      "totalEquity": {
+        "zh": "总权益（含少数股东）",
+        "en": "Total equity including NCI"
+      },
+      "comprehensiveEquity": {
+        "zh": "全面权益",
+        "en": "Comprehensive equity"
+      },
+      "adjustedNetWorth_ANW": {
+        "zh": "调整后净资产（ANW）",
+        "en": "Adjusted net worth (ANW)"
+      },
+      "valueOfInForce_VIF": {
+        "zh": "有效业务价值（VIF）",
+        "en": "Value of in-force business (VIF)"
+      },
+      "embeddedValue_EV": {
+        "zh": "内含价值（EV）",
+        "en": "Embedded value (EV)"
+      },
+      "operatingCashFlow_IFRS": {
+        "zh": "IFRS 经营现金流",
+        "en": "IFRS operating cash flow"
+      },
+      "underlyingFreeSurplusGeneration_UFSG": {
+        "zh": "基本自由盈余产生（UFSG）",
+        "en": "Underlying free surplus generation (UFSG)"
+      },
+      "netFreeSurplusGeneration_NFSG": {
+        "zh": "净自由盈余产生（Net FSG）",
+        "en": "Net free surplus generation (Net FSG)"
+      },
+      "freeSurplus": {
+        "zh": "期末自由盈余",
+        "en": "Closing free surplus"
+      },
+      "dividendsPaid": {
+        "zh": "年内已付股息",
+        "en": "Dividends paid during the year"
+      },
+      "shareBuybacks": {
+        "zh": "年内回购现金支出",
+        "en": "Share buy-back cash outflows"
+      },
+      "vonb": {
+        "zh": "新业务价值（headline）",
+        "en": "Value of new business (headline)"
+      },
+      "vonbForMargin": {
+        "zh": "利润率口径 VONB",
+        "en": "Margin-basis VONB"
+      },
+      "anp": {
+        "zh": "年化新保费（ANP）",
+        "en": "Annualised new premiums (ANP)"
+      },
+      "vonbMarginPct": {
+        "zh": "新业务价值率",
+        "en": "VONB margin"
+      },
+      "newBusinessCsm": {
+        "zh": "新业务 CSM",
+        "en": "New business CSM"
+      },
+      "operatingRoevPct": {
+        "zh": "营运内含价值回报率",
+        "en": "Operating ROEV"
+      },
+      "operatingRoePct": {
+        "zh": "营运股本回报率",
+        "en": "Operating ROE"
+      },
+      "evPerShare": {
+        "zh": "每股内含价值（美元）",
+        "en": "EV per share (USD)"
+      },
+      "comprehensiveEquityPerShare": {
+        "zh": "每股全面权益（美元）",
+        "en": "Comprehensive equity per share (USD)"
+      },
+      "opatPerShare": {
+        "zh": "每股摊薄 OPAT（美元）",
+        "en": "Diluted OPAT per share (USD)"
+      },
+      "dps": {
+        "zh": "每股股息（港元）",
+        "en": "Dividend per share (HKD)"
+      },
+      "lcsmCoverageRatioPct": {
+        "zh": "LCSM 覆盖率（GWS／PCR）",
+        "en": "LCSM coverage ratio (GWS / PCR)"
+      },
+      "lcsmShareholderBasisCoverageRatioPct": {
+        "zh": "LCSM 覆盖率（股东口径）",
+        "en": "LCSM coverage ratio (shareholder basis)"
+      },
+      "shareholderCapitalRatioPct": {
+        "zh": "股东资本比率",
+        "en": "Shareholder capital ratio"
+      },
+      "dilutedSharesMillion": {
+        "zh": "加权平均摊薄股数（百万股）",
+        "en": "Weighted-average diluted shares (million)"
+      },
+      "periodEndSharesMillion": {
+        "zh": "期末流通股数（百万股）",
+        "en": "Period-end shares outstanding (million)"
+      },
+      "csmOpening": {
+        "zh": "期初净 CSM",
+        "en": "Opening net CSM"
+      },
+      "csmNewBusiness": {
+        "zh": "新业务净 CSM",
+        "en": "New business net CSM"
+      },
+      "csmInterestAccretion": {
+        "zh": "存量业务预期回报",
+        "en": "Expected return on in-force business"
+      },
+      "csmVariancesAndAssumptions": {
+        "zh": "CSM 偏差、假设及其他",
+        "en": "CSM variances, assumptions and other items"
+      },
+      "csmRelease": {
+        "zh": "CSM 释放（正数）",
+        "en": "CSM release (positive)"
+      },
+      "csmFxAndOther": {
+        "zh": "CSM 汇率影响",
+        "en": "CSM exchange-rate effects"
+      },
+      "csmClosing": {
+        "zh": "期末净 CSM",
+        "en": "Closing net CSM"
+      },
+      "evOpening": {
+        "zh": "期初内含价值",
+        "en": "Opening EV"
+      },
+      "evVonb": {
+        "zh": "EV 新业务价值",
+        "en": "EV value of new business"
+      },
+      "evExpectedReturn": {
+        "zh": "EV 预期回报",
+        "en": "EV expected return"
+      },
+      "evOperatingVariance": {
+        "zh": "EV 营运偏差及融资成本",
+        "en": "EV operating variances and finance costs"
+      },
+      "evEconomicAndOtherVariance": {
+        "zh": "EV 经济、非营运、收购及汇率变动",
+        "en": "EV economic, non-operating, acquisition and FX variances"
+      },
+      "evCapitalFlows": {
+        "zh": "EV 股息、回购及其他资本流动",
+        "en": "EV dividends, buy-backs and other capital flows"
+      },
+      "evClosing": {
+        "zh": "期末内含价值",
+        "en": "Closing EV"
+      },
+      "evOperatingProfit": {
+        "zh": "EV 营运利润",
+        "en": "EV operating profit"
+      },
+      "operatingExperienceVariances": {
+        "zh": "EV 营运经验偏差",
+        "en": "EV operating experience variances"
+      },
+      "operatingAssumptionChanges": {
+        "zh": "EV 营运假设变动",
+        "en": "EV operating assumption changes"
+      },
+      "financeCosts": {
+        "zh": "EV 融资成本",
+        "en": "EV finance costs"
+      },
+      "lcsmAvailableCapital": {
+        "zh": "GWS 合资格资本资源",
+        "en": "GWS eligible capital resources"
+      },
+      "lcsmRequiredCapitalPCR": {
+        "zh": "集团订明资本要求（GPCR）",
+        "en": "Group prescribed capital requirement (GPCR)"
+      },
+      "shareholderCapitalResources": {
+        "zh": "股东资本资源",
+        "en": "Shareholder capital resources"
+      },
+      "evRequiredCapital": {
+        "zh": "EV 所需资本",
+        "en": "EV required capital"
+      },
+      "shortTermInvestmentFluctuations": {
+        "zh": "短期投资及贴现率偏差（税后）",
+        "en": "Short-term investment and discount-rate variances after tax"
+      },
+      "otherNonOperatingItems": {
+        "zh": "其他非营运项目（税后）",
+        "en": "Other non-operating items after tax"
+      },
+      "evInterestRateDown50BpsImpact": {
+        "zh": "利率下降 50bps 对 EV 影响",
+        "en": "EV impact of a 50bps rate decrease"
+      },
+      "evEquityMarketDown10PctImpact": {
+        "zh": "股价下跌 10% 对 EV 影响",
+        "en": "EV impact of a 10% equity-market fall"
+      },
+      "lcsmInterestRateDown50BpsImpactPp": {
+        "zh": "利率下降 50bps 对 LCSM 影响（百分点）",
+        "en": "LCSM impact of a 50bps rate decrease (pps)"
+      },
+      "headlineVonb": {
+        "zh": "Headline VONB（净少数股东、含养老金）",
+        "en": "Headline VONB net of NCI including pension"
+      },
+      "nciAdjustment": {
+        "zh": "VONB 少数股东调整",
+        "en": "VONB non-controlling-interest adjustment"
+      },
+      "pensionAdjustment": {
+        "zh": "VONB 养老金口径调整",
+        "en": "VONB pension-basis adjustment"
+      },
+      "absoluteEarningsDeviation": {
+        "zh": "OPAT 与 IFRS 净利润绝对偏差",
+        "en": "Absolute OPAT-to-IFRS-profit deviation"
+      }
+    },
+    "statementOrder": {
+      "incomeStatement": [
+        "revenueTotal",
+        "insuranceRevenue",
+        "insuranceServiceExpenses",
+        "netReinsuranceExpenses",
+        "insuranceServiceResult",
+        "netInvestmentResult",
+        "profitBeforeTax",
+        "netProfitIFRS",
+        "operatingProfitAfterTax_OPAT",
+        "csmReleaseToProfit",
+        "operatingMarginPct"
+      ],
+      "balanceSheet": [
+        "cashAndEquivalents",
+        "financialInvestmentsTotal",
+        "termDepositsAndShortTermInvestments",
+        "totalAssets",
+        "insuranceContractLiabilities",
+        "contractualServiceMargin_CSM",
+        "netCsmAfterTaxAndNci",
+        "bankBorrowingsTotal",
+        "leaseLiabilitiesTotal_IFRS16",
+        "totalLiabilities",
+        "shareholdersAllocatedEquity",
+        "shareholdersEquity",
+        "totalEquity",
+        "comprehensiveEquity",
+        "adjustedNetWorth_ANW",
+        "valueOfInForce_VIF",
+        "embeddedValue_EV"
+      ],
+      "cashFlow": [
+        "operatingCashFlow_IFRS",
+        "underlyingFreeSurplusGeneration_UFSG",
+        "netFreeSurplusGeneration_NFSG",
+        "freeSurplus",
+        "dividendsPaid",
+        "shareBuybacks"
+      ],
+      "operationalKPIs": [
+        "vonb",
+        "vonbForMargin",
+        "anp",
+        "vonbMarginPct",
+        "newBusinessCsm",
+        "operatingRoevPct",
+        "operatingRoePct",
+        "evPerShare",
+        "comprehensiveEquityPerShare",
+        "opatPerShare",
+        "dps",
+        "lcsmCoverageRatioPct",
+        "lcsmShareholderBasisCoverageRatioPct",
+        "shareholderCapitalRatioPct",
+        "dilutedSharesMillion",
+        "periodEndSharesMillion"
+      ]
+    }
+  },
+  "insuranceActuarialDetails": {
+    "csmOpening": [
+      50225,
+      53115,
+      56231
+    ],
+    "csmNewBusiness": [
+      6974,
+      7675,
+      9110
+    ],
+    "csmInterestAccretion": [
+      2569,
+      2799,
+      3004
+    ],
+    "csmVariancesAndAssumptions": [
+      -992,
+      -956,
+      952
+    ],
+    "csmRelease": [
+      5314,
+      5625,
+      6224
+    ],
+    "csmFxAndOther": [
+      -347,
+      -777,
+      1872
+    ],
+    "csmClosing": [
+      53115,
+      56231,
+      64945
+    ],
+    "evOpening": [
+      68865,
+      67447,
+      69035
+    ],
+    "evVonb": [
+      4034,
+      4712,
+      5516
+    ],
+    "evExpectedReturn": [
+      5227,
+      5628,
+      5654
+    ],
+    "evOperatingVariance": [
+      -371,
+      -315,
+      -283
+    ],
+    "evEconomicAndOtherVariance": [
+      -4306,
+      -1979,
+      1569
+    ],
+    "evCapitalFlows": [
+      -6002,
+      -6458,
+      -4680
+    ],
+    "evClosing": [
+      67447,
+      69035,
+      76811
+    ],
+    "evOperatingProfit": [
+      8890,
+      10025,
+      10887
+    ],
+    "operatingExperienceVariances": [
+      75,
+      160,
+      165
+    ],
+    "operatingAssumptionChanges": [
+      -39,
+      28,
+      140
+    ],
+    "financeCosts": [
+      -407,
+      -503,
+      -588
+    ],
+    "lcsmAvailableCapital": [
+      73156,
+      77650,
+      81341
+    ],
+    "lcsmRequiredCapitalPCR": [
+      26646,
+      30159,
+      34949
+    ],
+    "shareholderCapitalResources": [
+      40847,
+      40439,
+      41066
+    ],
+    "evRequiredCapital": [
+      15177,
+      17154,
+      18578
+    ],
+    "shortTermInvestmentFluctuations": [
+      -2007,
+      -427,
+      -102
+    ],
+    "otherNonOperatingItems": [
+      -442,
+      658,
+      -800
+    ],
+    "evInterestRateDown50BpsImpact": [
+      945,
+      500,
+      270
+    ],
+    "evEquityMarketDown10PctImpact": [
+      -1823,
+      -2248,
+      -2748
+    ],
+    "lcsmInterestRateDown50BpsImpactPp": [
+      10,
+      10,
+      10
+    ],
+    "segmentVonbByMarket": {
+      "hongKong": {
+        "label": {
+          "zh": "香港",
+          "en": "Hong Kong"
+        },
+        "vonb": [
+          1430,
+          1764,
+          2256
+        ],
+        "vonbForMargin": [
+          1384,
+          1708,
+          2248
+        ],
+        "vonbMarginPct": [
+          57.5,
+          65.5,
+          68.5
+        ]
+      },
+      "mainlandChina": {
+        "label": {
+          "zh": "中国内地",
+          "en": "Mainland China"
+        },
+        "vonb": [
+          1037,
+          1217,
+          1240
+        ],
+        "vonbForMargin": [
+          1037,
+          1217,
+          1240
+        ],
+        "vonbMarginPct": [
+          51.3,
+          56.1,
+          57.6
+        ]
+      },
+      "thailand": {
+        "label": {
+          "zh": "泰国",
+          "en": "Thailand"
+        },
+        "vonb": [
+          713,
+          816,
+          993
+        ],
+        "vonbForMargin": [
+          713,
+          816,
+          993
+        ],
+        "vonbMarginPct": [
+          93.3,
+          99.5,
+          110.9
+        ]
+      },
+      "singapore": {
+        "label": {
+          "zh": "新加坡",
+          "en": "Singapore"
+        },
+        "vonb": [
+          394,
+          454,
+          530
+        ],
+        "vonbForMargin": [
+          394,
+          454,
+          530
+        ],
+        "vonbMarginPct": [
+          67.2,
+          50.5,
+          47.0
+        ]
+      },
+      "malaysia": {
+        "label": {
+          "zh": "马来西亚",
+          "en": "Malaysia"
+        },
+        "vonb": [
+          319,
+          349,
+          373
+        ],
+        "vonbForMargin": [
+          318,
+          348,
+          372
+        ],
+        "vonbMarginPct": [
+          67.3,
+          67.3,
+          72.2
+        ]
+      },
+      "otherMarkets": {
+        "label": {
+          "zh": "其他市场",
+          "en": "Other Markets"
+        },
+        "vonb": [
+          406,
+          467,
+          485
+        ],
+        "vonbForMargin": [
+          404,
+          465,
+          483
+        ],
+        "vonbMarginPct": [
+          28.9,
+          29.2,
+          32.0
+        ]
+      }
+    }
+  },
+  "forensicChecks": [
+    {
+      "id": "ins_vonb_margin_quality",
+      "name": {
+        "zh": "新业务价值率与渠道定价权",
+        "en": "VONB margin and distribution pricing power"
+      },
+      "formula": "Margin-basis VONB / ANP * 100",
+      "direction": "higher",
+      "unit": "pct",
+      "valuesByYear": [
+        52.6,
+        54.5,
+        58.5
+      ],
+      "latestValue": 58.5,
+      "thresholds": {
+        "green": 50.0,
+        "yellow": 40.0
+      },
+      "status": "green",
+      "metrics": {
+        "vonbForMargin": [
+          4021,
+          4692,
+          5545
+        ],
+        "anp": [
+          7650,
+          8606,
+          9484
+        ],
+        "headlineVonb": [
+          4034,
+          4712,
+          5516
+        ],
+        "nciAdjustment": [
+          35,
+          39,
+          41
+        ],
+        "pensionAdjustment": [
+          -48,
+          -59,
+          -12
+        ]
+      },
+      "calculation": {
+        "zh": "FY2025：利润率口径 VONB = 5,516 + 41 - 12 = 5,545；5,545 ÷ 9,484 × 100 = 58.47%，列示 58.5%。六市场 headline VONB 抵销前合计 5,877，不直接用作集团利润率分子。",
+        "en": "FY2025: margin-basis VONB = 5,516 + 41 - 12 = 5,545; 5,545 / 9,484 * 100 = 58.47%, presented as 58.5%. Segment headline VONB totals 5,877 before adjustments and is not the Group margin numerator."
+      },
+      "cpaCommentary": {
+        "zh": "VONB Margin 从 54.5% 升至 58.5%，产品组合与重新定价增强新业务定价权。香港升至 68.5%，中国内地为 57.6%；泰国 110.9% 受医疗共付规则实施前需求提前及产品结构影响，不能线性外推。集团利润率必须使用剔除养老金且未扣少数股东的 5,545，而非 headline 5,516。",
+        "en": "VONB Margin rose from 54.5% to 58.5%, supported by mix and repricing. Hong Kong reached 68.5% and Mainland China 57.6%; Thailand's 110.9% benefited from demand brought forward before medical co-payment rules and mix, so it should not be extrapolated. The Group calculation uses USD 5,545 million excluding pension and gross of NCI, not headline VONB of USD 5,516 million."
+      },
+      "source": {
+        "zh": "AIA FY2023 年报 pp.331、336–338；FY2024 年报 pp.327、332–334；FY2025 年报 pp.56、318、323–325。",
+        "en": "AIA FY2023 Annual Report, pp.331,336-338; FY2024, pp.327,332-334; FY2025, pp.56,318,323-325."
+      }
+    },
+    {
+      "id": "ins_csm_replenishment",
+      "name": {
+        "zh": "CSM 补充倍比与利润池扩张",
+        "en": "CSM replenishment and profit-pool expansion"
+      },
+      "formula": "New Business CSM / CSM Release",
+      "direction": "higher",
+      "unit": "x",
+      "valuesByYear": [
+        1.31,
+        1.36,
+        1.46
+      ],
+      "latestValue": 1.46,
+      "thresholds": {
+        "green": 1.25,
+        "yellow": 1.0
+      },
+      "status": "green",
+      "metrics": {
+        "newBusinessCsm": [
+          6974,
+          7675,
+          9110
+        ],
+        "csmRelease": [
+          5314,
+          5625,
+          6224
+        ]
+      },
+      "calculation": {
+        "zh": "FY2025：9,110 ÷ 6,224 = 1.4637x，列示 1.46x。期末净 CSM = 56,231 + 9,110 + 3,004 + 952 - 6,224 + 1,872 = 64,945。",
+        "en": "FY2025: 9,110 / 6,224 = 1.4637x, presented as 1.46x. Closing net CSM = 56,231 + 9,110 + 3,004 + 952 - 6,224 + 1,872 = 64,945."
+      },
+      "cpaCommentary": {
+        "zh": "新业务 CSM 达到释放额的 1.46x，未来利润池补充速度高于消耗速度。三年倍比由 1.31x 升至 1.46x，但 FY2025 有 96 百万美元由新业务 CSM 重分至偏差及其他，期末余额不受影响；仍需观察新单持续性、医疗赔付与假设变动。",
+        "en": "New business CSM reached 1.46x the amount released, so future profit replenishment exceeded consumption. The ratio rose from 1.31x over three years, although FY2025 reclassified USD 96 million from new business CSM to variances and others without changing closing CSM. Persistency, medical claims and assumption changes remain key monitoring points."
+      },
+      "source": {
+        "zh": "AIA FY2023 年报 p.33；FY2024 年报 p.35；FY2025 年报 p.34，CSM Movement, Net of Reinsurance。",
+        "en": "AIA FY2023 Annual Report, p.33; FY2024, p.35; FY2025, p.34, CSM Movement, Net of Reinsurance."
+      }
+    },
+    {
+      "id": "ins_opat_earnings_quality",
+      "name": {
+        "zh": "OPAT 与 IFRS 净利润偏离度",
+        "en": "OPAT-to-IFRS earnings deviation"
+      },
+      "formula": "Abs(OPAT - IFRS Net Profit) / OPAT * 100",
+      "direction": "lower",
+      "unit": "pct",
+      "valuesByYear": [
+        39.4,
+        3.5,
+        12.6
+      ],
+      "latestValue": 12.6,
+      "thresholds": {
+        "green": 15.0,
+        "yellow": 30.0
+      },
+      "status": "green",
+      "metrics": {
+        "operatingProfitAfterTax_OPAT": [
+          6213,
+          6605,
+          7136
+        ],
+        "netProfitIFRS": [
+          3764,
+          6836,
+          6234
+        ],
+        "shortTermInvestmentFluctuations": [
+          -2007,
+          -427,
+          -102
+        ],
+        "otherNonOperatingItems": [
+          -442,
+          658,
+          -800
+        ],
+        "absoluteEarningsDeviation": [
+          2449,
+          231,
+          902
+        ]
+      },
+      "calculation": {
+        "zh": "FY2025：|7,136 - 6,234| ÷ 7,136 × 100 = 12.64%，列示 12.6%；7,136 - 102 - 800 = 6,234。短期投资及贴现率偏差为 -102，其他非营运项目为 -800。",
+        "en": "FY2025: abs(7,136 - 6,234) / 7,136 * 100 = 12.64%, presented as 12.6%; 7,136 - 102 - 800 = 6,234. Short-term investment and discount-rate variances were negative USD 102 million and other non-operating items negative USD 800 million."
+      },
+      "cpaCommentary": {
+        "zh": "OPAT 与 IFRS 净利润偏离度降至 12.6%，但非营运项目仍令账面利润减少 902。FY2023 偏离度曾达 39.4% 红灯，说明 OPAT 不能替代 IFRS 净利润；FY2025 其他非营运项目 -800 是主要拖累，压力测试须同时看权益、利率及非营运投资损益是否反复单边为负。",
+        "en": "The OPAT-to-IFRS deviation fell to 12.6%, but non-operating items still reduced reported profit by USD 902 million. FY2023's 39.4% deviation was red, demonstrating that OPAT is not a substitute for IFRS profit. FY2025's negative USD 800 million of other non-operating items was the main drag; stress tests should examine equity, rates and recurring one-way non-operating investment losses together."
+      },
+      "source": {
+        "zh": "AIA FY2023 年报 p.36；FY2024 年报 p.38；FY2025 年报 p.38，均为税后、股东应占调节口径。",
+        "en": "AIA FY2023 Annual Report, p.36; FY2024, p.38; FY2025, p.38, all after tax and attributable to shareholders."
+      }
+    },
+    {
+      "id": "ins_ufsg_capital_return_coverage",
+      "name": {
+        "zh": "自由盈余现金含金量与返还覆盖",
+        "en": "Free-surplus conversion and capital-return coverage"
+      },
+      "formula": "UFSG / OPAT * 100",
+      "direction": "higher",
+      "unit": "pct",
+      "valuesByYear": [
+        97.2,
+        95.8,
+        94.8
+      ],
+      "latestValue": 94.8,
+      "thresholds": {
+        "green": 90.0,
+        "yellow": 75.0
+      },
+      "status": "green",
+      "metrics": {
+        "underlyingFreeSurplusGeneration_UFSG": [
+          6041,
+          6327,
+          6765
+        ],
+        "operatingProfitAfterTax_OPAT": [
+          6213,
+          6605,
+          7136
+        ],
+        "netFreeSurplusGeneration_NFSG": [
+          3932,
+          4020,
+          4451
+        ],
+        "dividendsPaid": [
+          2293,
+          2328,
+          2427
+        ],
+        "shareBuybacks": [
+          3637,
+          4150,
+          2279
+        ]
+      },
+      "calculation": {
+        "zh": "FY2025：6,765 ÷ 7,136 × 100 = 94.80%，列示 94.8%。资本政策另按归属当年 Net FSG 4,451 的 75% = 3,339，由约 2,596 股息及 743 回购构成，另有 1,000 额外回购；不与年内实际支付现金流混用。",
+        "en": "FY2025: 6,765 / 7,136 * 100 = 94.80%, presented as 94.8%. Separately, the capital policy targets 75% of attributed Net FSG of USD 4,451 million, or USD 3,339 million, comprising approximately USD 2,596 million of dividends and USD 743 million of buy-backs, plus USD 1.0 billion of additional repurchases; these are not actual cash paid during the year."
+      },
+      "cpaCommentary": {
+        "zh": "UFSG 覆盖 OPAT 达 94.8%，精算利润转化为自由盈余的效率保持在绿灯区。比率由 97.2% 小幅降至 94.8%，而期末自由盈余由 16,329 降至 10,972；FY2025 归属口径总返还 4,339 高于 75% 门槛，额外回购必须以 LCSM 和后续 Net FSG 为约束。",
+        "en": "UFSG covered 94.8% of OPAT, preserving green-tier conversion from actuarial earnings into free surplus. The ratio eased from 97.2%, while closing free surplus fell from USD 16,329 million to USD 10,972 million. FY2025 attributed capital returns of USD 4,339 million exceeded the 75% requirement, so additional buy-backs remain conditional on LCSM headroom and future Net FSG."
+      },
+      "source": {
+        "zh": "AIA FY2023 年报 pp.331、339、341；FY2024 年报 pp.46、327、335、338；FY2025 年报 pp.45、48、318、326、329。",
+        "en": "AIA FY2023 Annual Report, pp.331,339,341; FY2024, pp.46,327,335,338; FY2025, pp.45,48,318,326,329."
+      }
+    },
+    {
+      "id": "ins_ev_operating_variance",
+      "name": {
+        "zh": "EV 营运回报与精算假设可信度",
+        "en": "EV operating return and assumption credibility"
+      },
+      "formula": "EV Operating Profit / Opening EV * 100",
+      "direction": "higher",
+      "unit": "pct",
+      "valuesByYear": [
+        12.9,
+        14.9,
+        15.8
+      ],
+      "latestValue": 15.8,
+      "thresholds": {
+        "green": 13.0,
+        "yellow": 10.0
+      },
+      "status": "green",
+      "metrics": {
+        "evOperatingProfit": [
+          8890,
+          10025,
+          10887
+        ],
+        "evOpening": [
+          68865,
+          67447,
+          69035
+        ],
+        "operatingExperienceVariances": [
+          75,
+          160,
+          165
+        ],
+        "operatingAssumptionChanges": [
+          -39,
+          28,
+          140
+        ],
+        "financeCosts": [
+          -407,
+          -503,
+          -588
+        ]
+      },
+      "calculation": {
+        "zh": "FY2025：10,887 ÷ 69,035 × 100 = 15.77%，列示 15.8%。营运经验偏差 +165、营运假设变动 +140、融资成本 -588；FY2023 假设变动为 -39，FY2024–FY2025 转正。",
+        "en": "FY2025: 10,887 / 69,035 * 100 = 15.77%, presented as 15.8%. Operating experience variances were positive USD 165 million, operating assumption changes positive USD 140 million and finance costs negative USD 588 million; assumption changes moved from negative USD 39 million in FY2023 to positive in FY2024-FY2025."
+      },
+      "cpaCommentary": {
+        "zh": "营运 ROEV 升至 15.8%，且经验偏差与假设变动连续为正，精算兑现质量改善。FY2025 营运经验偏差 +165、假设变动 +140，但融资成本升至 -588；正偏差不能永久资本化，仍需复算医疗赔付、退保率及费用假设，并关注全球最低税仅部分纳入 EV 的边界。",
+        "en": "Operating ROEV reached 15.8%, with positive experience and assumption variances supporting better actuarial delivery. FY2025 experience variances were positive USD 165 million and assumption changes positive USD 140 million, while finance costs rose to negative USD 588 million. Positive variances should not be capitalised permanently; medical claims, lapses and expense assumptions require review, alongside the limited inclusion of global minimum tax in EV."
+      },
+      "source": {
+        "zh": "AIA FY2023 年报 pp.331、339；FY2024 年报 pp.327、335；FY2025 年报 pp.318、326、341。",
+        "en": "AIA FY2023 Annual Report, pp.331,339; FY2024, pp.327,335; FY2025, pp.318,326,341."
+      }
+    },
+    {
+      "id": "ins_lcsm_solvency_buffer",
+      "name": {
+        "zh": "LCSM 偿付能力安全垫与利率敏感度",
+        "en": "LCSM solvency buffer and rate sensitivity"
+      },
+      "formula": "GWS Eligible Capital Resources / GPCR * 100",
+      "direction": "higher",
+      "unit": "pct",
+      "valuesByYear": [
+        275,
+        257,
+        233
+      ],
+      "latestValue": 233,
+      "thresholds": {
+        "green": 220.0,
+        "yellow": 180.0
+      },
+      "status": "green",
+      "metrics": {
+        "lcsmAvailableCapital": [
+          73156,
+          77650,
+          81341
+        ],
+        "lcsmRequiredCapitalPCR": [
+          26646,
+          30159,
+          34949
+        ],
+        "shareholderCapitalResources": [
+          40847,
+          40439,
+          41066
+        ],
+        "evRequiredCapital": [
+          15177,
+          17154,
+          18578
+        ],
+        "evInterestRateDown50BpsImpact": [
+          945,
+          500,
+          270
+        ],
+        "evEquityMarketDown10PctImpact": [
+          -1823,
+          -2248,
+          -2748
+        ],
+        "lcsmInterestRateDown50BpsImpactPp": [
+          10,
+          10,
+          10
+        ]
+      },
+      "calculation": {
+        "zh": "FY2025：81,341 ÷ 34,949 × 100 = 232.74%，官方取整 233%。利率下降 50bps 对 EV 影响 +270、对 LCSM 覆盖率 +10 个百分点；股价下跌 10% 对 EV 影响 -2,748。FY2024–FY2025 股价下跌 10% 的 LCSM 表列“–”，不擅自解释为零。",
+        "en": "FY2025: 81,341 / 34,949 * 100 = 232.74%, officially rounded to 233%. A 50bps rate decrease increased EV by USD 270 million and LCSM coverage by 10 pps; a 10% equity-market fall reduced EV by USD 2,748 million. The FY2024-FY2025 LCSM table shows a dash for a 10% equity fall, which is not reinterpreted as zero."
+      },
+      "cpaCommentary": {
+        "zh": "LCSM PCR 覆盖率为 233%，保有绿灯安全垫但三年由 275% 连续回落。股东资本比率亦由 269% 降至 221%；利率下降 50bps 当年反而令覆盖率增加 10 个百分点，反映资产负债匹配与资本规则口径，不代表长期低利率无害。股市下跌 10% 令 EV 减少 2,748，资本返还须保留市场与利差压力缓冲。",
+        "en": "LCSM PCR coverage was 233%, retaining a green buffer despite declining from 275% over three years. The shareholder capital ratio also fell from 269% to 221%. A 50bps rate cut added 10 pps to coverage under the stated asset-liability and regulatory framework, but that does not make prolonged low rates harmless. A 10% equity fall reduced EV by USD 2,748 million, so distributions must preserve market and spread-stress headroom."
+      },
+      "source": {
+        "zh": "AIA FY2023 年报 pp.45–46、343；FY2024 年报 pp.48–50、340；FY2025 年报 pp.46–48、331。",
+        "en": "AIA FY2023 Annual Report, pp.45-46,343; FY2024, pp.48-50,340; FY2025, pp.46-48,331."
+      }
+    }
+  ],
+  "behavioralMoat": [
+    {
+      "title": {
+        "zh": "最优秀代理制度：专业建议与保障黏性形成定价权",
+        "en": "Premier Agency: advice and protection stickiness create pricing power"
+      },
+      "psychologyLogic": {
+        "zh": "高信任代理把复杂保障转化为长期决策，降低客户单纯比价与短期退保倾向。AIA 连续 11 年位居全球 MDRT 人数首位，FY2025 代理渠道贡献集团 VONB 的 73%；专业建议、理赔服务与持续关系提高保障需求黏性，但代理人增长和产能仍须逐年验证。",
+        "en": "Trusted agents convert complex protection into long-term commitments, reducing pure price comparison and short-term lapse behaviour. AIA ranked first globally by MDRT members for an eleventh consecutive year, and agency contributed 73% of FY2025 Group VONB. Advice, claims service and enduring relationships support stickiness, but agent growth and productivity still require annual verification."
+      },
+      "financialImpact": {
+        "zh": "代理渠道 VONB 达 US$4,273M，渠道利润率为 71.5%，推动集团 VONB Margin 从 54.5% 升至 58.5%。高利润保障与费用型产品贡献集团 VONB 的 91%，但银保及中介渠道亦增长 22%，多渠道扩张的产品组合不能默认与代理同质。",
+        "en": "Agency VONB reached US$4,273M at a 71.5% margin, helping Group VONB Margin rise from 54.5% to 58.5%. Protection and fee-based products contributed 91% of Group VONB, although partnership VONB also grew 22%; the mix from broader distribution should not be assumed identical to agency economics."
+      },
+      "source": {
+        "zh": "AIA FY2025 年报 pp.17–18、24–25；FY2024 年报 pp.27–29。",
+        "en": "AIA FY2025 Annual Report, pp.17-18,24-25; FY2024 Annual Report, pp.27-29."
+      }
+    },
+    {
+      "title": {
+        "zh": "香港跨境配置与泛亚多极增长分散单一市场风险",
+        "en": "Hong Kong cross-border demand and pan-Asian growth diversify market risk"
+      },
+      "psychologyLogic": {
+        "zh": "内地访客对美元配置、医疗保障与长期储蓄的需求，与香港本地保障需求形成双引擎；东盟及印度的人口与保障缺口则提供第二增长曲线。多市场布局能分散单一利率与监管冲击，但跨境政策、汇率及产品销售合规仍是边界，不能把 MCV 需求视为永久固定收益。",
+        "en": "Mainland visitor demand for USD assets, medical protection and long-term savings complements domestic Hong Kong needs, while ASEAN and India provide a second growth curve through demographics and protection gaps. Diversification reduces single-market rate and regulatory shocks, but cross-border policy, FX and sales compliance remain constraints; MCV demand is not a permanent annuity."
+      },
+      "financialImpact": {
+        "zh": "香港 VONB 由 US$1,764M 升至 US$2,256M，利润率由 65.5% 升至 68.5%；中国内地为 US$1,240M，泰国、新加坡、马来西亚及其他市场合计 US$2,381M。FY2025 六市场抵销前 VONB 合计 US$5,877M，多极增长降低对内地单一市场 2% 增长的依赖。",
+        "en": "Hong Kong VONB rose from US$1,764M to US$2,256M and margin from 65.5% to 68.5%; Mainland China contributed US$1,240M, while Thailand, Singapore, Malaysia and Other Markets together added US$2,381M. FY2025 segment VONB totalled US$5,877M before adjustments, reducing reliance on Mainland China's 2% growth."
+      },
+      "source": {
+        "zh": "AIA FY2025 年报 pp.17、52–58、323–325；1H2025 中报 pp.5、39（内地四地开业）。",
+        "en": "AIA FY2025 Annual Report, pp.17,52-58,323-325; 1H2025 Interim Report, pp.5,39 for four Mainland launches."
+      }
+    },
+    {
+      "title": {
+        "zh": "CSM 利润池与 75% Net FSG 返还构成资本复利飞轮",
+        "en": "The CSM profit pool and 75% Net FSG returns form a capital flywheel"
+      },
+      "psychologyLogic": {
+        "zh": "新单先锁定未来利润，再通过 CSM 释放、OPAT 与自由盈余转化为可分配资本，清晰的返还政策强化长期持有预期。这个飞轮只有在新业务补充高于释放、投资与赔付偏差不侵蚀价值、LCSM 安全垫充足时成立；回购减少股数并不自动等于创造价值。",
+        "en": "New business first locks in future profit, which emerges through CSM release, OPAT and free surplus as distributable capital; a clear payout policy reinforces long-term ownership expectations. The flywheel works only while replenishment exceeds release, investment and claims variances do not erode value, and LCSM headroom remains adequate. Buy-backs reduce share count but do not automatically create value."
+      },
+      "financialImpact": {
+        "zh": "新业务 CSM 为释放额的 1.46x，UFSG 达 US$6,765M、覆盖 OPAT 94.8%；FY2025 归属口径 Net FSG 为 US$4,451M，75% 返还 US$3,339M，另加 US$1.0B 回购。与此同时 LCSM 从 275% 降至 233%，自由盈余从 US$16,329M 降至 US$10,972M，资本复利必须服从偿付能力约束。",
+        "en": "New business CSM was 1.46x release and UFSG reached US$6,765M, covering 94.8% of OPAT. FY2025 attributed Net FSG was US$4,451M, with US$3,339M returned under the 75% policy plus US$1.0B of additional buy-backs. Meanwhile LCSM fell from 275% to 233% and free surplus from US$16,329M to US$10,972M, so compounding remains subject to solvency constraints."
+      },
+      "source": {
+        "zh": "AIA FY2023 年报 pp.33、45、331、341；FY2024 年报 pp.35、46、49、327、338；FY2025 年报 pp.34、45、47–48、318、329。",
+        "en": "AIA FY2023 Annual Report, pp.33,45,331,341; FY2024, pp.35,46,49,327,338; FY2025, pp.34,45,47-48,318,329."
+      }
+    }
+  ],
+  "dcfAssumptionsBase": {
+    "valuationModel": "appraisal_value",
+    "projectionYears": 5,
+    "nbvHorizonYears": 10,
+    "baseEmbeddedValue": 76811,
+    "baseAdjustedNetWorth": 30680,
+    "baseValueOfInForce": 46131,
+    "baseVonb": 5516,
+    "evMultiplierPct": 100.0,
+    "vonbGrowth5YrPct": 10.0,
+    "riskDiscountRatePct": 10.0,
+    "terminalGrowthPct": 3.0,
+    "comparableMultiples": {
+      "peers": [
+        "Prudential plc (2378.HK)",
+        "Ping An Insurance (2318.HK)",
+        "China Life (2628.HK)",
+        "Manulife Financial (0945.HK)"
+      ],
+      "targetPEVRange": [
+        1.0,
+        1.5
+      ],
+      "targetPOPATRange": [
+        10.0,
+        15.0
+      ]
+    },
+    "rationale": {
+      "zh": "寿险负债与长期保单利润无法由普通企业 FCFF 完整刻画，银行的剩余收益模型也不能直接反映 VONB 与有效业务价值，因此采用评估价值：期末 EV 加十年新业务价值现值。本情景以 FY2025 EV 76,811、ANW 30,680、VIF 46,131 和 headline VONB 5,516 百万美元为基数，EV 倍数取 1.00x；前五年 VONB 年增长 10.0%，第六至十年降至 3.0%，股权折现率 10.0%，全部年末折现且不设永续新业务项。复算十年新业务现值为 50,321 百万美元，总评估价值 127,132 百万美元，隐含 P/EV 1.66x、NBV 倍数 9.12x；除以 10,507 百万股并按 7.78375 换算，每股价值 94.18 港元，较 69.95 港元参考价高 34.6%。该结果对长期利率、VONB 持续性、EV 假设和折现率高度敏感，1.0–1.5x P/EV 与 10.0–15.0x P/OPAT 仅作研究情景，不是实时可比公司统计或投资建议。",
+      "en": "Life-insurance liabilities and long-duration policy profits are not fully captured by corporate FCFF, while a bank residual-income model does not directly reflect VONB and in-force value; an appraisal value therefore adds ten years of discounted new-business value to closing EV. This scenario starts with FY2025 EV of USD 76,811 million, ANW of USD 30,680 million, VIF of USD 46,131 million and headline VONB of USD 5,516 million, applying a 1.00x EV multiple. VONB grows 10.0% for five years and 3.0% in years six to ten, discounted at a 10.0% cost of equity with year-end timing and no perpetual new-business term. The ten-year new-business PV is USD 50,321 million, producing appraisal value of USD 127,132 million, implied P/EV of 1.66x and an NBV multiple of 9.12x. Dividing by 10,507 million shares and translating at 7.78375 gives HKD 94.18 per share, 34.6% above the HKD 69.95 reference price. The result is highly sensitive to long-term rates, VONB durability, EV assumptions and discount rate. The 1.0-1.5x P/EV and 10.0-15.0x P/OPAT ranges are research scenarios, not live peer statistics or investment advice."
+    }
+  },
+  "managementCredibility": {
+    "overallScorePct": 100.0,
+    "verdict": {
+      "zh": "11 条已到期承诺均为 met，状态法平均分 100.0；3 条 ongoing 不纳入分母。满分仅表示所选定量承诺按约定口径兑现，不构成对利率、赔付、假设变动或未来资本返还的无风险背书。",
+      "en": "All 11 due commitments were met, producing a status-based score of 100.0; three ongoing items are excluded. The score reflects delivery against selected quantitative commitments on stated bases, not a risk-free endorsement of rates, claims, assumptions or future capital returns."
+    },
+    "promises": [
+      {
+        "id": "OPAT_CAGR_2023_2026",
+        "dateOrReportMade": {
+          "zh": "2024-08-22",
+          "en": "2024-08-22"
+        },
+        "executive": {
+          "zh": "李源祥／友邦董事会及管理层",
+          "en": "Lee Yuan Siong / AIA Board and Management"
+        },
+        "category": {
+          "zh": "每股营运利润增长",
+          "en": "OPAT per-share growth"
+        },
+        "promiseStatement": {
+          "zh": "2023–2026 年每股 OPAT 复合年增长率达到 9%–11%（固定汇率）。",
+          "en": "OPAT per-share CAGR of 9%-11% from 2023 to 2026 at constant exchange rates."
+        },
+        "targetPeriod": {
+          "zh": "2023–2026",
+          "en": "2023-2026"
+        },
+        "targetMetric": {
+          "zh": "每股 OPAT CAGR 9%–11%（CER）",
+          "en": "OPAT per-share CAGR of 9%-11% at CER"
+        },
+        "actualResult": {
+          "zh": "FY2024、FY2025 每股 OPAT 均增长 12% CER；1H2026 增长 13% CER。3Q2026 管理层称预计超过目标，但 FY2026 尚未结束。",
+          "en": "OPAT per share grew 12% at CER in both FY2024 and FY2025 and 13% in 1H2026. Management expected to exceed the target at 3Q2026, but FY2026 was not complete."
+        },
+        "achievementRatioPct": null,
+        "status": "ongoing",
+        "sourcePromise": {
+          "zh": "T1 AIA 1H2024 业绩公告 pp.i–ii、2：https://www.aia.com/content/dam/group-wise/en/docs/investor-relations/2024/AIA%20Group%202024%20Interim%20Results%20Ann%20(Eng).pdf",
+          "en": "T1 AIA 1H2024 Results Announcement, pp.i-ii,2: https://www.aia.com/content/dam/group-wise/en/docs/investor-relations/2024/AIA%20Group%202024%20Interim%20Results%20Ann%20(Eng).pdf"
+        },
+        "sourceActual": {
+          "zh": "T1 AIA 3Q2026 新业务公告 pp.1、3：https://www.aia.com/content/dam/group-wise/en/docs/investor-relations/2026/AIA%20Group%202026%20Q3%20New%20Business%20Highlights%20(Eng).pdf",
+          "en": "T1 AIA 3Q2026 New Business Highlights, pp.1,3: https://www.aia.com/content/dam/group-wise/en/docs/investor-relations/2026/AIA%20Group%202026%20Q3%20New%20Business%20Highlights%20(Eng).pdf"
+        },
+        "evidenceTier": "T1_company_official_disclosure",
+        "verificationNote": {
+          "zh": "评分采用 CER；1H2026 另披露剔除全球最低税补足税影响，绝不把中期增长提前当作完整 CAGR 达标。",
+          "en": "Scoring uses CER; 1H2026 also excludes global minimum top-up tax effects. Interim growth is not treated as completion of the full CAGR target."
+        },
+        "scoringMethod": {
+          "zh": "目标期尚未结束，列 ongoing，不纳入已到期评分分母。",
+          "en": "The target period remains open; ongoing and excluded from due-promise scoring."
+        }
+      },
+      {
+        "id": "BUYBACK_INITIAL_10BN",
+        "dateOrReportMade": {
+          "zh": "2022-03-11",
+          "en": "2022-03-11"
+        },
+        "executive": {
+          "zh": "李源祥／友邦董事会及管理层",
+          "en": "Lee Yuan Siong / AIA Board and Management"
+        },
+        "category": {
+          "zh": "股份回购",
+          "en": "Share buy-back"
+        },
+        "promiseStatement": {
+          "zh": "三年内完成最高 100 亿美元股份回购。",
+          "en": "A share buy-back of up to USD 10.0 billion over three years."
+        },
+        "targetPeriod": {
+          "zh": "三年计划期",
+          "en": "Three-year programme"
+        },
+        "targetMetric": {
+          "zh": "最高 100 亿美元并按计划完成",
+          "en": "Up to USD 10.0 billion completed over the programme"
+        },
+        "actualResult": {
+          "zh": "其后计划扩至 120 亿美元，完整计划于 2025 年 2 月完成，累计约 14.09 亿股，股数减少 11.7%。",
+          "en": "The programme was expanded to USD 12.0 billion and completed in February 2025, with approximately 1.409 billion shares repurchased and an 11.7% share-count reduction."
+        },
+        "achievementRatioPct": null,
+        "status": "met",
+        "sourcePromise": {
+          "zh": "T1 AIA 2022-03-11 官方公告：https://www.aia.com/en/media-centre/press-releases/2022/aia-group-press-release-20220311",
+          "en": "T1 AIA official announcement dated 2022-03-11: https://www.aia.com/en/media-centre/press-releases/2022/aia-group-press-release-20220311"
+        },
+        "sourceActual": {
+          "zh": "T1 AIA FY2024 年报 pp.26、48：https://www.aia.com/content/dam/group-wise/en/docs/investor-relations/2025/2024%20Annual%20Report%20(Eng).pdf",
+          "en": "T1 AIA FY2024 Annual Report, pp.26,48: https://www.aia.com/content/dam/group-wise/en/docs/investor-relations/2025/2024%20Annual%20Report%20(Eng).pdf"
+        },
+        "evidenceTier": "T1_company_official_disclosure",
+        "verificationNote": {
+          "zh": "原 100 亿美元与后续扩额分条核验，计划金额不等于单年现金流出。",
+          "en": "The original USD 10.0 billion and subsequent upsizing are assessed separately; programme amounts are not annual cash outflows."
+        },
+        "scoringMethod": {
+          "zh": "已到期目标按官方同口径兑现，判 met，计 100 分。",
+          "en": "The due target was delivered on the stated official basis; met and 100 points."
+        }
+      },
+      {
+        "id": "BUYBACK_UPSIZE_12BN",
+        "dateOrReportMade": {
+          "zh": "2024-04-29",
+          "en": "2024-04-29"
+        },
+        "executive": {
+          "zh": "李源祥／友邦董事会及管理层",
+          "en": "Lee Yuan Siong / AIA Board and Management"
+        },
+        "category": {
+          "zh": "回购扩增",
+          "en": "Buy-back upsizing"
+        },
+        "promiseStatement": {
+          "zh": "新增 20 亿美元回购，将总计划扩至 120 亿美元，预计约十二个月完成。",
+          "en": "An additional USD 2.0 billion buy-back expanded the programme to USD 12.0 billion, expected to complete in around twelve months."
+        },
+        "targetPeriod": {
+          "zh": "约十二个月",
+          "en": "Around twelve months"
+        },
+        "targetMetric": {
+          "zh": "总计划 120 亿美元并完成",
+          "en": "USD 12.0 billion total programme completed"
+        },
+        "actualResult": {
+          "zh": "整个 120 亿美元计划于 2025 年 2 月完成，约十个月。",
+          "en": "The full USD 12.0 billion programme completed in February 2025, in approximately ten months."
+        },
+        "achievementRatioPct": null,
+        "status": "met",
+        "sourcePromise": {
+          "zh": "T1 AIA 1Q2024 公告 p.2：https://www.aia.com/content/dam/group-wise/en/docs/investor-relations/2024/AIA%20Group%20First%20Quarter%202024%20Update%20(Eng).pdf",
+          "en": "T1 AIA 1Q2024 Update, p.2: https://www.aia.com/content/dam/group-wise/en/docs/investor-relations/2024/AIA%20Group%20First%20Quarter%202024%20Update%20(Eng).pdf"
+        },
+        "sourceActual": {
+          "zh": "T1 AIA FY2024 年报 pp.26、48：https://www.aia.com/content/dam/group-wise/en/docs/investor-relations/2025/2024%20Annual%20Report%20(Eng).pdf",
+          "en": "T1 AIA FY2024 Annual Report, pp.26,48: https://www.aia.com/content/dam/group-wise/en/docs/investor-relations/2025/2024%20Annual%20Report%20(Eng).pdf"
+        },
+        "evidenceTier": "T1_company_official_disclosure",
+        "verificationNote": {
+          "zh": "提前完成不额外判 exceeded；不与最初 100 亿美元重复计算超额。",
+          "en": "Early completion is not separately scored as exceeded, and the original USD 10.0 billion is not double counted."
+        },
+        "scoringMethod": {
+          "zh": "已到期目标按官方同口径兑现，判 met，计 100 分。",
+          "en": "The due target was delivered on the stated official basis; met and 100 points."
+        }
+      },
+      {
+        "id": "NFSG_PAYOUT_FY2024",
+        "dateOrReportMade": {
+          "zh": "2024-04-29",
+          "en": "2024-04-29"
+        },
+        "executive": {
+          "zh": "李源祥／友邦董事会及管理层",
+          "en": "Lee Yuan Siong / AIA Board and Management"
+        },
+        "category": {
+          "zh": "资本返还",
+          "en": "Capital returns"
+        },
+        "promiseStatement": {
+          "zh": "自 FY2024 年度业绩起，每年通过股息及回购返还年度净自由盈余产生的 75%。",
+          "en": "From FY2024 annual results, return 75% of annual net free surplus generation through dividends and buy-backs."
+        },
+        "targetPeriod": {
+          "zh": "FY2024",
+          "en": "FY2024"
+        },
+        "targetMetric": {
+          "zh": "股息及政策回购合计为 Net FSG 的 75%",
+          "en": "Dividends and policy buy-backs equal 75% of Net FSG"
+        },
+        "actualResult": {
+          "zh": "FY2024 Net FSG 为 4,020 百万美元，75% 约 30 亿美元，由约 24 亿美元股息及 6 亿美元回购组成，另有 10 亿美元额外回购。",
+          "en": "FY2024 Net FSG was USD 4,020 million; the 75% payout of approximately USD 3.0 billion comprised about USD 2.4 billion of dividends and USD 0.6 billion of buy-backs, plus USD 1.0 billion of additional repurchases."
+        },
+        "achievementRatioPct": null,
+        "status": "met",
+        "sourcePromise": {
+          "zh": "T1 AIA 1Q2024 公告 p.2：https://www.aia.com/content/dam/group-wise/en/docs/investor-relations/2024/AIA%20Group%20First%20Quarter%202024%20Update%20(Eng).pdf",
+          "en": "T1 AIA 1Q2024 Update, p.2: https://www.aia.com/content/dam/group-wise/en/docs/investor-relations/2024/AIA%20Group%20First%20Quarter%202024%20Update%20(Eng).pdf"
+        },
+        "sourceActual": {
+          "zh": "T1 AIA FY2024 年报 pp.46、48：https://www.aia.com/content/dam/group-wise/en/docs/investor-relations/2025/2024%20Annual%20Report%20(Eng).pdf",
+          "en": "T1 AIA FY2024 Annual Report, pp.46,48: https://www.aia.com/content/dam/group-wise/en/docs/investor-relations/2025/2024%20Annual%20Report%20(Eng).pdf"
+        },
+        "evidenceTier": "T1_company_official_disclosure",
+        "verificationNote": {
+          "zh": "采用归属当年 Net FSG、宣派股息与政策回购口径，不拿年内实际支付现金流替代。",
+          "en": "Uses attributed Net FSG, declared dividends and policy buy-backs rather than actual cash paid during the year."
+        },
+        "scoringMethod": {
+          "zh": "已到期目标按官方同口径兑现，判 met，计 100 分。",
+          "en": "The due target was delivered on the stated official basis; met and 100 points."
+        }
+      },
+      {
+        "id": "NFSG_PAYOUT_FY2025",
+        "dateOrReportMade": {
+          "zh": "2024-04-29",
+          "en": "2024-04-29"
+        },
+        "executive": {
+          "zh": "李源祥／友邦董事会及管理层",
+          "en": "Lee Yuan Siong / AIA Board and Management"
+        },
+        "category": {
+          "zh": "资本返还",
+          "en": "Capital returns"
+        },
+        "promiseStatement": {
+          "zh": "每年通过股息及回购返还年度净自由盈余产生的 75%。",
+          "en": "Return 75% of annual net free surplus generation through dividends and buy-backs each year."
+        },
+        "targetPeriod": {
+          "zh": "FY2025",
+          "en": "FY2025"
+        },
+        "targetMetric": {
+          "zh": "股息及政策回购合计为 Net FSG 的 75%",
+          "en": "Dividends and policy buy-backs equal 75% of Net FSG"
+        },
+        "actualResult": {
+          "zh": "FY2025 Net FSG 为 4,451 百万美元，75% 为 3,339，由 2,596 股息及 743 回购组成；另有 1,000 额外回购，总返还 4,339。",
+          "en": "FY2025 Net FSG was USD 4,451 million; 75% was USD 3,339 million, comprising USD 2,596 million of dividends and USD 743 million of buy-backs. An additional USD 1,000 million brought total returns to USD 4,339 million."
+        },
+        "achievementRatioPct": null,
+        "status": "met",
+        "sourcePromise": {
+          "zh": "T1 AIA 1Q2024 公告 p.2：https://www.aia.com/content/dam/group-wise/en/docs/investor-relations/2024/AIA%20Group%20First%20Quarter%202024%20Update%20(Eng).pdf",
+          "en": "T1 AIA 1Q2024 Update, p.2: https://www.aia.com/content/dam/group-wise/en/docs/investor-relations/2024/AIA%20Group%20First%20Quarter%202024%20Update%20(Eng).pdf"
+        },
+        "sourceActual": {
+          "zh": "T1 AIA FY2025 年报 pp.23–24、45：https://www.aia.com/content/dam/group-wise/en/docs/investor-relations/2025/AIA%202025%20annual%20report_EN.pdf",
+          "en": "T1 AIA FY2025 Annual Report, pp.23-24,45: https://www.aia.com/content/dam/group-wise/en/docs/investor-relations/2025/AIA%202025%20annual%20report_EN.pdf"
+        },
+        "evidenceTier": "T1_company_official_disclosure",
+        "verificationNote": {
+          "zh": "2,596 + 743 = 3,339；额外 1,000 不计入 75% 最低要求，避免重复或超口径评分。",
+          "en": "USD 2,596 million plus USD 743 million equals USD 3,339 million; the additional USD 1,000 million is not used to satisfy the minimum twice."
+        },
+        "scoringMethod": {
+          "zh": "已到期目标按官方同口径兑现，判 met，计 100 分。",
+          "en": "The due target was delivered on the stated official basis; met and 100 points."
+        }
+      },
+      {
+        "id": "BUYBACK_2025_1_6BN",
+        "dateOrReportMade": {
+          "zh": "2025-03-14",
+          "en": "2025-03-14"
+        },
+        "executive": {
+          "zh": "李源祥／友邦董事会及管理层",
+          "en": "Lee Yuan Siong / AIA Board and Management"
+        },
+        "category": {
+          "zh": "股份回购",
+          "en": "Share buy-back"
+        },
+        "promiseStatement": {
+          "zh": "启动 16 亿美元新回购，预计于 2025 年内完成。",
+          "en": "Launch a USD 1.6 billion buy-back expected to complete within 2025."
+        },
+        "targetPeriod": {
+          "zh": "2025 年内",
+          "en": "Within 2025"
+        },
+        "targetMetric": {
+          "zh": "16 亿美元并于年内完成",
+          "en": "USD 1.6 billion completed within the year"
+        },
+        "actualResult": {
+          "zh": "该回购于 2025-07-14 完成。",
+          "en": "The buy-back completed on 14 July 2025."
+        },
+        "achievementRatioPct": null,
+        "status": "met",
+        "sourcePromise": {
+          "zh": "T1 AIA FY2024 年报 p.48：https://www.aia.com/content/dam/group-wise/en/docs/investor-relations/2025/2024%20Annual%20Report%20(Eng).pdf",
+          "en": "T1 AIA FY2024 Annual Report, p.48: https://www.aia.com/content/dam/group-wise/en/docs/investor-relations/2025/2024%20Annual%20Report%20(Eng).pdf"
+        },
+        "sourceActual": {
+          "zh": "T1 AIA 1H2025 中报 pp.8、30：https://www.aia.com/content/dam/group-wise/en/docs/investor-relations/2025/e_2025%20Interim%20Report%20(ESS).pdf",
+          "en": "T1 AIA 1H2025 Interim Report, pp.8,30: https://www.aia.com/content/dam/group-wise/en/docs/investor-relations/2025/e_2025%20Interim%20Report%20(ESS).pdf"
+        },
+        "evidenceTier": "T1_company_official_disclosure",
+        "verificationNote": {
+          "zh": "计划完成额与 FY2025 现金流量表回购支出 2,279 百万美元不是同一口径。",
+          "en": "Programme completion and FY2025 cash-flow buy-backs of USD 2,279 million are different bases."
+        },
+        "scoringMethod": {
+          "zh": "已到期目标按官方同口径兑现，判 met，计 100 分。",
+          "en": "The due target was delivered on the stated official basis; met and 100 points."
+        }
+      },
+      {
+        "id": "BUYBACK_2026_1_743BN",
+        "dateOrReportMade": {
+          "zh": "2026-03-19",
+          "en": "2026-03-19"
+        },
+        "executive": {
+          "zh": "李源祥／友邦董事会及管理层",
+          "en": "Lee Yuan Siong / AIA Board and Management"
+        },
+        "category": {
+          "zh": "股份回购",
+          "en": "Share buy-back"
+        },
+        "promiseStatement": {
+          "zh": "启动 1,743 百万美元新回购，预计于 2026 年内完成。",
+          "en": "Launch a USD 1,743 million buy-back expected to complete within 2026."
+        },
+        "targetPeriod": {
+          "zh": "2026 年内",
+          "en": "Within 2026"
+        },
+        "targetMetric": {
+          "zh": "1,743 百万美元并于年内完成",
+          "en": "USD 1,743 million completed within the year"
+        },
+        "actualResult": {
+          "zh": "该计划于 2026-06-08 完成，1H2026 已支付 1,743 百万美元。",
+          "en": "The programme completed on 8 June 2026, with USD 1,743 million paid in 1H2026."
+        },
+        "achievementRatioPct": null,
+        "status": "met",
+        "sourcePromise": {
+          "zh": "T1 AIA FY2025 年度业绩公告 pp.i–ii、002、012：https://www.aia.com/content/dam/group-wise/en/docs/investor-relations/2026/AIA%20Group%202025%20Annual%20Results%20Ann%20(Eng).pdf",
+          "en": "T1 AIA FY2025 Annual Results Announcement, pp.i-ii,002,012: https://www.aia.com/content/dam/group-wise/en/docs/investor-relations/2026/AIA%20Group%202025%20Annual%20Results%20Ann%20(Eng).pdf"
+        },
+        "sourceActual": {
+          "zh": "T1 AIA 1H2026 中期业绩公告 pp.3、29：https://www.aia.com/content/dam/group-wise/en/docs/investor-relations/2026/AIA%20Group%202026%20Interim%20Results%20Ann_Eng.pdf",
+          "en": "T1 AIA 1H2026 Interim Results Announcement, pp.3,29: https://www.aia.com/content/dam/group-wise/en/docs/investor-relations/2026/AIA%20Group%202026%20Interim%20Results%20Ann_Eng.pdf"
+        },
+        "evidenceTier": "T1_company_official_disclosure",
+        "verificationNote": {
+          "zh": "743 对应 75% Net FSG 政策，另 1,000 为额外回购，总计划 1,743。",
+          "en": "USD 743 million corresponds to the 75% Net FSG policy and USD 1,000 million is additional, totalling USD 1,743 million."
+        },
+        "scoringMethod": {
+          "zh": "已到期目标按官方同口径兑现，判 met，计 100 分。",
+          "en": "The due target was delivered on the stated official basis; met and 100 points."
+        }
+      },
+      {
+        "id": "DIVIDEND_FY2024",
+        "dateOrReportMade": {
+          "zh": "2024-04-29",
+          "en": "2024-04-29"
+        },
+        "executive": {
+          "zh": "李源祥／友邦董事会及管理层",
+          "en": "Lee Yuan Siong / AIA Board and Management"
+        },
+        "category": {
+          "zh": "渐进派息",
+          "en": "Progressive dividend"
+        },
+        "promiseStatement": {
+          "zh": "全年每股常规股息保持正增长。",
+          "en": "Positive annual growth in total regular dividend per share."
+        },
+        "targetPeriod": {
+          "zh": "FY2024",
+          "en": "FY2024"
+        },
+        "targetMetric": {
+          "zh": "每股常规股息同比正增长",
+          "en": "Positive annual DPS growth"
+        },
+        "actualResult": {
+          "zh": "FY2024 总股息 175.48 港仙，同比增长 9%；末期息 130.98 港仙，增长 10%。",
+          "en": "FY2024 total DPS was 175.48 HK cents, up 9%; the final dividend was 130.98 HK cents, up 10%."
+        },
+        "achievementRatioPct": null,
+        "status": "met",
+        "sourcePromise": {
+          "zh": "T1 AIA 1Q2024 公告 p.2：https://www.aia.com/content/dam/group-wise/en/docs/investor-relations/2024/AIA%20Group%20First%20Quarter%202024%20Update%20(Eng).pdf",
+          "en": "T1 AIA 1Q2024 Update, p.2: https://www.aia.com/content/dam/group-wise/en/docs/investor-relations/2024/AIA%20Group%20First%20Quarter%202024%20Update%20(Eng).pdf"
+        },
+        "sourceActual": {
+          "zh": "T1 AIA FY2024 年报 pp.17、27：https://www.aia.com/content/dam/group-wise/en/docs/investor-relations/2025/2024%20Annual%20Report%20(Eng).pdf",
+          "en": "T1 AIA FY2024 Annual Report, pp.17,27: https://www.aia.com/content/dam/group-wise/en/docs/investor-relations/2025/2024%20Annual%20Report%20(Eng).pdf"
+        },
+        "evidenceTier": "T1_company_official_disclosure",
+        "verificationNote": {
+          "zh": "股息为港元每股金额，AER/CER 增速口径不适用。",
+          "en": "Dividends are HKD per-share amounts; AER/CER growth conventions are not applicable."
+        },
+        "scoringMethod": {
+          "zh": "已到期目标按官方同口径兑现，判 met，计 100 分。",
+          "en": "The due target was delivered on the stated official basis; met and 100 points."
+        }
+      },
+      {
+        "id": "DIVIDEND_FY2025",
+        "dateOrReportMade": {
+          "zh": "2024-04-29",
+          "en": "2024-04-29"
+        },
+        "executive": {
+          "zh": "李源祥／友邦董事会及管理层",
+          "en": "Lee Yuan Siong / AIA Board and Management"
+        },
+        "category": {
+          "zh": "渐进派息",
+          "en": "Progressive dividend"
+        },
+        "promiseStatement": {
+          "zh": "全年每股常规股息保持正增长。",
+          "en": "Positive annual growth in total regular dividend per share."
+        },
+        "targetPeriod": {
+          "zh": "FY2025",
+          "en": "FY2025"
+        },
+        "targetMetric": {
+          "zh": "每股常规股息同比正增长",
+          "en": "Positive annual DPS growth"
+        },
+        "actualResult": {
+          "zh": "FY2025 总股息 193.08 港仙，同比增长 10%；末期息 144.08 港仙，增长 10%。",
+          "en": "FY2025 total DPS was 193.08 HK cents, up 10%; the final dividend was 144.08 HK cents, up 10%."
+        },
+        "achievementRatioPct": null,
+        "status": "met",
+        "sourcePromise": {
+          "zh": "T1 AIA 1Q2024 公告 p.2：https://www.aia.com/content/dam/group-wise/en/docs/investor-relations/2024/AIA%20Group%20First%20Quarter%202024%20Update%20(Eng).pdf",
+          "en": "T1 AIA 1Q2024 Update, p.2: https://www.aia.com/content/dam/group-wise/en/docs/investor-relations/2024/AIA%20Group%20First%20Quarter%202024%20Update%20(Eng).pdf"
+        },
+        "sourceActual": {
+          "zh": "T1 AIA FY2025 年报 pp.15、45：https://www.aia.com/content/dam/group-wise/en/docs/investor-relations/2025/AIA%202025%20annual%20report_EN.pdf",
+          "en": "T1 AIA FY2025 Annual Report, pp.15,45: https://www.aia.com/content/dam/group-wise/en/docs/investor-relations/2025/AIA%202025%20annual%20report_EN.pdf"
+        },
+        "evidenceTier": "T1_company_official_disclosure",
+        "verificationNote": {
+          "zh": "1H2026 中期息再增 10% 仅作后续验证，不混入 FY2025 评分。",
+          "en": "The further 10% interim-dividend increase in 1H2026 is subsequent evidence only and is not included in FY2025 scoring."
+        },
+        "scoringMethod": {
+          "zh": "已到期目标按官方同口径兑现，判 met，计 100 分。",
+          "en": "The due target was delivered on the stated official basis; met and 100 points."
+        }
+      },
+      {
+        "id": "SHAREHOLDER_CAPITAL_200",
+        "dateOrReportMade": {
+          "zh": "2024-04-29",
+          "en": "2024-04-29"
+        },
+        "executive": {
+          "zh": "李源祥／友邦董事会及管理层",
+          "en": "Lee Yuan Siong / AIA Board and Management"
+        },
+        "category": {
+          "zh": "资本管理",
+          "en": "Capital management"
+        },
+        "promiseStatement": {
+          "zh": "股东资本资源持续显著超过所需资本的 200%。",
+          "en": "Shareholder capital resources should comfortably exceed 200% of required capital."
+        },
+        "targetPeriod": {
+          "zh": "持续目标",
+          "en": "Ongoing target"
+        },
+        "targetMetric": {
+          "zh": "股东资本比率高于 200%",
+          "en": "Shareholder capital ratio above 200%"
+        },
+        "actualResult": {
+          "zh": "FY2024 为 236%、FY2025 为 221%、1H2026 为 210%，均高于 200%。",
+          "en": "The ratio was 236% in FY2024, 221% in FY2025 and 210% in 1H2026, all above 200%."
+        },
+        "achievementRatioPct": null,
+        "status": "ongoing",
+        "sourcePromise": {
+          "zh": "T1 AIA 1Q2024 公告 p.2：https://www.aia.com/content/dam/group-wise/en/docs/investor-relations/2024/AIA%20Group%20First%20Quarter%202024%20Update%20(Eng).pdf",
+          "en": "T1 AIA 1Q2024 Update, p.2: https://www.aia.com/content/dam/group-wise/en/docs/investor-relations/2024/AIA%20Group%20First%20Quarter%202024%20Update%20(Eng).pdf"
+        },
+        "sourceActual": {
+          "zh": "T1 AIA 1H2026 中期业绩公告 p.3：https://www.aia.com/content/dam/group-wise/en/docs/investor-relations/2026/AIA%20Group%202026%20Interim%20Results%20Ann_Eng.pdf",
+          "en": "T1 AIA 1H2026 Interim Results Announcement, p.3: https://www.aia.com/content/dam/group-wise/en/docs/investor-relations/2026/AIA%20Group%202026%20Interim%20Results%20Ann_Eng.pdf"
+        },
+        "evidenceTier": "T1_company_official_disclosure",
+        "verificationNote": {
+          "zh": "持续资本目标不按单个时点提前判成功或失败，也不与 LCSM PCR 覆盖率混用。",
+          "en": "The ongoing capital target is not conclusively scored from one observation and is not conflated with LCSM PCR coverage."
+        },
+        "scoringMethod": {
+          "zh": "目标期尚未结束，列 ongoing，不纳入已到期评分分母。",
+          "en": "The target period remains open; ongoing and excluded from due-promise scoring."
+        }
+      },
+      {
+        "id": "CHINA_FOUR_APPROVALS",
+        "dateOrReportMade": {
+          "zh": "2024-10-28 至 2024-11-26",
+          "en": "2024-10-28 to 2024-11-26"
+        },
+        "executive": {
+          "zh": "李源祥／友邦董事会及管理层",
+          "en": "Lee Yuan Siong / AIA Board and Management"
+        },
+        "category": {
+          "zh": "内地扩张",
+          "en": "Mainland expansion"
+        },
+        "promiseStatement": {
+          "zh": "取得安徽、山东、重庆及浙江新分公司筹建批复。",
+          "en": "Secure approvals to prepare new branches in Anhui, Shandong, Chongqing and Zhejiang."
+        },
+        "targetPeriod": {
+          "zh": "2024 年第四季度",
+          "en": "4Q2024"
+        },
+        "targetMetric": {
+          "zh": "四地均获筹建批复",
+          "en": "Preparation approvals in all four geographies"
+        },
+        "actualResult": {
+          "zh": "四地均在 2024 年第四季度取得筹建批复。",
+          "en": "All four preparation approvals were obtained in 4Q2024."
+        },
+        "achievementRatioPct": null,
+        "status": "met",
+        "sourcePromise": {
+          "zh": "T1 AIA 安徽、山东、重庆、浙江官方公告：https://www.aia.com/en/media-centre/press-releases/2024/aia-group-press-release-20241028；https://www.aia.com/en/media-centre/press-releases/2024/aia-group-press-release-2024102801；https://www.aia.com/en/media-centre/press-releases/2024/aia-group-press-release-20241112；https://www.aia.com/en/media-centre/press-releases/2024/aia-group-press-release-20241126",
+          "en": "T1 AIA official Anhui, Shandong, Chongqing and Zhejiang announcements: https://www.aia.com/en/media-centre/press-releases/2024/aia-group-press-release-20241028; https://www.aia.com/en/media-centre/press-releases/2024/aia-group-press-release-2024102801; https://www.aia.com/en/media-centre/press-releases/2024/aia-group-press-release-20241112; https://www.aia.com/en/media-centre/press-releases/2024/aia-group-press-release-20241126"
+        },
+        "sourceActual": {
+          "zh": "T1 AIA FY2024 年报 pp.19、57：https://www.aia.com/content/dam/group-wise/en/docs/investor-relations/2025/2024%20Annual%20Report%20(Eng).pdf",
+          "en": "T1 AIA FY2024 Annual Report, pp.19,57: https://www.aia.com/content/dam/group-wise/en/docs/investor-relations/2025/2024%20Annual%20Report%20(Eng).pdf"
+        },
+        "evidenceTier": "T1_company_official_disclosure",
+        "verificationNote": {
+          "zh": "本项只评筹建批复，不与正式开业重复计分。",
+          "en": "This item assesses preparation approvals only and does not duplicate the subsequent launch milestone."
+        },
+        "scoringMethod": {
+          "zh": "已到期目标按官方同口径兑现，判 met，计 100 分。",
+          "en": "The due target was delivered on the stated official basis; met and 100 points."
+        }
+      },
+      {
+        "id": "CHINA_FOUR_LAUNCHES",
+        "dateOrReportMade": {
+          "zh": "2024-10-28 至 2024-11-26",
+          "en": "2024-10-28 to 2024-11-26"
+        },
+        "executive": {
+          "zh": "李源祥／友邦董事会及管理层",
+          "en": "Lee Yuan Siong / AIA Board and Management"
+        },
+        "category": {
+          "zh": "内地扩张",
+          "en": "Mainland expansion"
+        },
+        "promiseStatement": {
+          "zh": "四地在取得最终监管批准后开展业务。",
+          "en": "Commence operations in the four geographies after final regulatory approvals."
+        },
+        "targetPeriod": {
+          "zh": "最终批准后",
+          "en": "After final approvals"
+        },
+        "targetMetric": {
+          "zh": "四地正式开业",
+          "en": "Formal launch in all four geographies"
+        },
+        "actualResult": {
+          "zh": "四地于 2025 年 3–4 月全部开始营运，截至 1H2025 合计超过 1,700 名新代理。",
+          "en": "All four operations launched in March-April 2025, with more than 1,700 new agents by 1H2025."
+        },
+        "achievementRatioPct": null,
+        "status": "met",
+        "sourcePromise": {
+          "zh": "T1 AIA 四地筹建批复官方公告，同 CHINA_FOUR_APPROVALS 所列来源。",
+          "en": "T1 AIA official four-geography preparation announcements listed under CHINA_FOUR_APPROVALS."
+        },
+        "sourceActual": {
+          "zh": "T1 AIA 1H2025 中报 pp.5、39：https://www.aia.com/content/dam/group-wise/en/docs/investor-relations/2025/e_2025%20Interim%20Report%20(ESS).pdf",
+          "en": "T1 AIA 1H2025 Interim Report, pp.5,39: https://www.aia.com/content/dam/group-wise/en/docs/investor-relations/2025/e_2025%20Interim%20Report%20(ESS).pdf"
+        },
+        "evidenceTier": "T1_company_official_disclosure",
+        "verificationNote": {
+          "zh": "开业事件与筹建批复分别核验；代理人数是进度信息，不擅自设定额外量化目标。",
+          "en": "Launch events and preparation approvals are verified separately; agent numbers provide progress evidence without inventing an additional target."
+        },
+        "scoringMethod": {
+          "zh": "已到期目标按官方同口径兑现，判 met，计 100 分。",
+          "en": "The due target was delivered on the stated official basis; met and 100 points."
+        }
+      },
+      {
+        "id": "CHINA_NEW_GEO_VONB_2030",
+        "dateOrReportMade": {
+          "zh": "2025-08-21",
+          "en": "2025-08-21"
+        },
+        "executive": {
+          "zh": "李源祥／友邦董事会及管理层",
+          "en": "Lee Yuan Siong / AIA Board and Management"
+        },
+        "category": {
+          "zh": "新业务增长",
+          "en": "New-business growth"
+        },
+        "promiseStatement": {
+          "zh": "2019 年后进入的九个内地地区于 2025–2030 年实现 VONB 复合年增长率 40%。",
+          "en": "Achieve 40% VONB CAGR from 2025 to 2030 in nine Mainland geographies entered after 2019."
+        },
+        "targetPeriod": {
+          "zh": "2025–2030",
+          "en": "2025-2030"
+        },
+        "targetMetric": {
+          "zh": "新地区 VONB CAGR 40%（CER）",
+          "en": "New-geography VONB CAGR of 40% at CER"
+        },
+        "actualResult": {
+          "zh": "FY2025 新地区 VONB 为 118 百万美元、增长 45% CER；1H2026 占友邦中国 VONB 11%，管理层称进度符合目标。",
+          "en": "FY2025 new-geography VONB was USD 118 million, up 45% at CER; it represented 11% of AIA China's VONB in 1H2026 and management reported being on track."
+        },
+        "achievementRatioPct": null,
+        "status": "ongoing",
+        "sourcePromise": {
+          "zh": "T1 AIA 1H2025 分析师演示 slide 7：https://www.aia.com/content/dam/group-wise/en/docs/investor-relations/2025/AIA%20Group%202025%20Interim%20Results%20Analyst%20Presentation%20(Final).pdf",
+          "en": "T1 AIA 1H2025 Analyst Presentation, slide 7: https://www.aia.com/content/dam/group-wise/en/docs/investor-relations/2025/AIA%20Group%202025%20Interim%20Results%20Analyst%20Presentation%20(Final).pdf"
+        },
+        "sourceActual": {
+          "zh": "T1 AIA 1H2026 中期业绩公告 pp.5、38：https://www.aia.com/content/dam/group-wise/en/docs/investor-relations/2026/AIA%20Group%202026%20Interim%20Results%20Ann_Eng.pdf",
+          "en": "T1 AIA 1H2026 Interim Results Announcement, pp.5,38: https://www.aia.com/content/dam/group-wise/en/docs/investor-relations/2026/AIA%20Group%202026%20Interim%20Results%20Ann_Eng.pdf"
+        },
+        "evidenceTier": "T1_company_official_disclosure",
+        "verificationNote": {
+          "zh": "目标采用 CER、经济假设变动前口径；首年 45% 不等于整个五年 CAGR 已超额完成。",
+          "en": "The target uses CER before economic assumption changes; first-year growth of 45% does not complete the full five-year CAGR."
+        },
+        "scoringMethod": {
+          "zh": "目标期尚未结束，列 ongoing，不纳入已到期评分分母。",
+          "en": "The target period remains open; ongoing and excluded from due-promise scoring."
+        }
+      },
+      {
+        "id": "THAILAND_Q1_2026_DIRECTION",
+        "dateOrReportMade": {
+          "zh": "2026-03-19",
+          "en": "2026-03-19"
+        },
+        "executive": {
+          "zh": "李源祥／友邦董事会及管理层",
+          "en": "Lee Yuan Siong / AIA Board and Management"
+        },
+        "category": {
+          "zh": "短期业务指引",
+          "en": "Near-term business guidance"
+        },
+        "promiseStatement": {
+          "zh": "受 1Q2025 医疗共付规则实施前需求提前影响，预计泰国 1Q2026 VONB 下降。",
+          "en": "Thailand's VONB was expected to decline in 1Q2026 because demand had been brought forward before medical co-payment rules in 1Q2025."
+        },
+        "targetPeriod": {
+          "zh": "1Q2026",
+          "en": "1Q2026"
+        },
+        "targetMetric": {
+          "zh": "泰国 VONB 同比下降（CER）",
+          "en": "Year-on-year decline in Thailand VONB at CER"
+        },
+        "actualResult": {
+          "zh": "1Q2026 泰国 VONB 下降 18% CER，方向兑现。",
+          "en": "Thailand VONB decreased 18% at CER in 1Q2026, matching the directional guidance."
+        },
+        "achievementRatioPct": null,
+        "status": "met",
+        "sourcePromise": {
+          "zh": "T1 AIA FY2025 年报 p.15：https://www.aia.com/content/dam/group-wise/en/docs/investor-relations/2025/AIA%202025%20annual%20report_EN.pdf",
+          "en": "T1 AIA FY2025 Annual Report, p.15: https://www.aia.com/content/dam/group-wise/en/docs/investor-relations/2025/AIA%202025%20annual%20report_EN.pdf"
+        },
+        "sourceActual": {
+          "zh": "T1 AIA 1Q2026 新业务公告 pp.2–3：https://www.aia.com/content/dam/group-wise/en/docs/investor-relations/2026/AIA%20Group%202026%20Q1%20New%20Business%20Highlights%20(Eng).pdf",
+          "en": "T1 AIA 1Q2026 New Business Highlights, pp.2-3: https://www.aia.com/content/dam/group-wise/en/docs/investor-relations/2026/AIA%20Group%202026%20Q1%20New%20Business%20Highlights%20(Eng).pdf"
+        },
+        "evidenceTier": "T1_company_official_disclosure",
+        "verificationNote": {
+          "zh": "只评方向性指引，不将 -18% 扩写为管理层曾作出精确预测。",
+          "en": "Only the directional guidance is scored; the 18% decline is not presented as a previously precise forecast."
+        },
+        "scoringMethod": {
+          "zh": "已到期目标按官方同口径兑现，判 met，计 100 分。",
+          "en": "The due target was delivered on the stated official basis; met and 100 points."
+        }
+      }
+    ]
+  },
+  "fieldSources": {
+    "incomeStatement": {
+      "revenueTotal": [
+        {
+          "zh": "FY2023：AIA FY2023 年报 p.156；IFRS 合并利润表；费用以正数绝对值保存，净利润为股东应占口径。",
+          "en": "FY2023: AIA FY2023 Annual Report, p.156; IFRS consolidated income statement; expenses are positive absolute amounts and net profit is attributable to shareholders."
+        },
+        {
+          "zh": "FY2024：AIA FY2024 年报 p.164；IFRS 合并利润表；费用以正数绝对值保存，净利润为股东应占口径。",
+          "en": "FY2024: AIA FY2024 Annual Report, p.164; IFRS consolidated income statement; expenses are positive absolute amounts and net profit is attributable to shareholders."
+        },
+        {
+          "zh": "FY2025：AIA FY2025 年报 p.152；IFRS 合并利润表；费用以正数绝对值保存，净利润为股东应占口径。",
+          "en": "FY2025: AIA FY2025 Annual Report, p.152; IFRS consolidated income statement; expenses are positive absolute amounts and net profit is attributable to shareholders."
+        }
+      ],
+      "insuranceRevenue": [
+        {
+          "zh": "FY2023：AIA FY2023 年报 p.156；IFRS 合并利润表；费用以正数绝对值保存，净利润为股东应占口径。",
+          "en": "FY2023: AIA FY2023 Annual Report, p.156; IFRS consolidated income statement; expenses are positive absolute amounts and net profit is attributable to shareholders."
+        },
+        {
+          "zh": "FY2024：AIA FY2024 年报 p.164；IFRS 合并利润表；费用以正数绝对值保存，净利润为股东应占口径。",
+          "en": "FY2024: AIA FY2024 Annual Report, p.164; IFRS consolidated income statement; expenses are positive absolute amounts and net profit is attributable to shareholders."
+        },
+        {
+          "zh": "FY2025：AIA FY2025 年报 p.152；IFRS 合并利润表；费用以正数绝对值保存，净利润为股东应占口径。",
+          "en": "FY2025: AIA FY2025 Annual Report, p.152; IFRS consolidated income statement; expenses are positive absolute amounts and net profit is attributable to shareholders."
+        }
+      ],
+      "insuranceServiceExpenses": [
+        {
+          "zh": "FY2023：AIA FY2023 年报 p.156；IFRS 合并利润表；费用以正数绝对值保存，净利润为股东应占口径。",
+          "en": "FY2023: AIA FY2023 Annual Report, p.156; IFRS consolidated income statement; expenses are positive absolute amounts and net profit is attributable to shareholders."
+        },
+        {
+          "zh": "FY2024：AIA FY2024 年报 p.164；IFRS 合并利润表；费用以正数绝对值保存，净利润为股东应占口径。",
+          "en": "FY2024: AIA FY2024 Annual Report, p.164; IFRS consolidated income statement; expenses are positive absolute amounts and net profit is attributable to shareholders."
+        },
+        {
+          "zh": "FY2025：AIA FY2025 年报 p.152；IFRS 合并利润表；费用以正数绝对值保存，净利润为股东应占口径。",
+          "en": "FY2025: AIA FY2025 Annual Report, p.152; IFRS consolidated income statement; expenses are positive absolute amounts and net profit is attributable to shareholders."
+        }
+      ],
+      "netReinsuranceExpenses": [
+        {
+          "zh": "FY2023：AIA FY2023 年报 p.156；IFRS 合并利润表；费用以正数绝对值保存，净利润为股东应占口径。",
+          "en": "FY2023: AIA FY2023 Annual Report, p.156; IFRS consolidated income statement; expenses are positive absolute amounts and net profit is attributable to shareholders."
+        },
+        {
+          "zh": "FY2024：AIA FY2024 年报 p.164；IFRS 合并利润表；费用以正数绝对值保存，净利润为股东应占口径。",
+          "en": "FY2024: AIA FY2024 Annual Report, p.164; IFRS consolidated income statement; expenses are positive absolute amounts and net profit is attributable to shareholders."
+        },
+        {
+          "zh": "FY2025：AIA FY2025 年报 p.152；IFRS 合并利润表；费用以正数绝对值保存，净利润为股东应占口径。",
+          "en": "FY2025: AIA FY2025 Annual Report, p.152; IFRS consolidated income statement; expenses are positive absolute amounts and net profit is attributable to shareholders."
+        }
+      ],
+      "insuranceServiceResult": [
+        {
+          "zh": "FY2023：AIA FY2023 年报 p.156；IFRS 合并利润表；费用以正数绝对值保存，净利润为股东应占口径。",
+          "en": "FY2023: AIA FY2023 Annual Report, p.156; IFRS consolidated income statement; expenses are positive absolute amounts and net profit is attributable to shareholders."
+        },
+        {
+          "zh": "FY2024：AIA FY2024 年报 p.164；IFRS 合并利润表；费用以正数绝对值保存，净利润为股东应占口径。",
+          "en": "FY2024: AIA FY2024 Annual Report, p.164; IFRS consolidated income statement; expenses are positive absolute amounts and net profit is attributable to shareholders."
+        },
+        {
+          "zh": "FY2025：AIA FY2025 年报 p.152；IFRS 合并利润表；费用以正数绝对值保存，净利润为股东应占口径。",
+          "en": "FY2025: AIA FY2025 Annual Report, p.152; IFRS consolidated income statement; expenses are positive absolute amounts and net profit is attributable to shareholders."
+        }
+      ],
+      "netInvestmentResult": [
+        {
+          "zh": "FY2023：AIA FY2023 年报 p.156；IFRS 合并利润表；费用以正数绝对值保存，净利润为股东应占口径。",
+          "en": "FY2023: AIA FY2023 Annual Report, p.156; IFRS consolidated income statement; expenses are positive absolute amounts and net profit is attributable to shareholders."
+        },
+        {
+          "zh": "FY2024：AIA FY2024 年报 p.164；IFRS 合并利润表；费用以正数绝对值保存，净利润为股东应占口径。",
+          "en": "FY2024: AIA FY2024 Annual Report, p.164; IFRS consolidated income statement; expenses are positive absolute amounts and net profit is attributable to shareholders."
+        },
+        {
+          "zh": "FY2025：AIA FY2025 年报 p.152；IFRS 合并利润表；费用以正数绝对值保存，净利润为股东应占口径。",
+          "en": "FY2025: AIA FY2025 Annual Report, p.152; IFRS consolidated income statement; expenses are positive absolute amounts and net profit is attributable to shareholders."
+        }
+      ],
+      "profitBeforeTax": [
+        {
+          "zh": "FY2023：AIA FY2023 年报 p.156；IFRS 合并利润表；费用以正数绝对值保存，净利润为股东应占口径。",
+          "en": "FY2023: AIA FY2023 Annual Report, p.156; IFRS consolidated income statement; expenses are positive absolute amounts and net profit is attributable to shareholders."
+        },
+        {
+          "zh": "FY2024：AIA FY2024 年报 p.164；IFRS 合并利润表；费用以正数绝对值保存，净利润为股东应占口径。",
+          "en": "FY2024: AIA FY2024 Annual Report, p.164; IFRS consolidated income statement; expenses are positive absolute amounts and net profit is attributable to shareholders."
+        },
+        {
+          "zh": "FY2025：AIA FY2025 年报 p.152；IFRS 合并利润表；费用以正数绝对值保存，净利润为股东应占口径。",
+          "en": "FY2025: AIA FY2025 Annual Report, p.152; IFRS consolidated income statement; expenses are positive absolute amounts and net profit is attributable to shareholders."
+        }
+      ],
+      "netProfitIFRS": [
+        {
+          "zh": "FY2023：AIA FY2023 年报 p.156；IFRS 合并利润表；费用以正数绝对值保存，净利润为股东应占口径。",
+          "en": "FY2023: AIA FY2023 Annual Report, p.156; IFRS consolidated income statement; expenses are positive absolute amounts and net profit is attributable to shareholders."
+        },
+        {
+          "zh": "FY2024：AIA FY2024 年报 p.164；IFRS 合并利润表；费用以正数绝对值保存，净利润为股东应占口径。",
+          "en": "FY2024: AIA FY2024 Annual Report, p.164; IFRS consolidated income statement; expenses are positive absolute amounts and net profit is attributable to shareholders."
+        },
+        {
+          "zh": "FY2025：AIA FY2025 年报 p.152；IFRS 合并利润表；费用以正数绝对值保存，净利润为股东应占口径。",
+          "en": "FY2025: AIA FY2025 Annual Report, p.152; IFRS consolidated income statement; expenses are positive absolute amounts and net profit is attributable to shareholders."
+        }
+      ],
+      "operatingProfitAfterTax_OPAT": [
+        {
+          "zh": "FY2023：AIA FY2023 年报 p.32；税后、股东应占 OPAT；不得与 IFRS 净利润或含少数股东 OPAT 混用。",
+          "en": "FY2023: AIA FY2023 Annual Report, p.32; After-tax OPAT attributable to shareholders; not interchangeable with IFRS net profit or OPAT including NCI."
+        },
+        {
+          "zh": "FY2024：AIA FY2024 年报 p.34；税后、股东应占 OPAT；不得与 IFRS 净利润或含少数股东 OPAT 混用。",
+          "en": "FY2024: AIA FY2024 Annual Report, p.34; After-tax OPAT attributable to shareholders; not interchangeable with IFRS net profit or OPAT including NCI."
+        },
+        {
+          "zh": "FY2025：AIA FY2025 年报 p.33；税后、股东应占 OPAT；不得与 IFRS 净利润或含少数股东 OPAT 混用。",
+          "en": "FY2025: AIA FY2025 Annual Report, p.33; After-tax OPAT attributable to shareholders; not interchangeable with IFRS net profit or OPAT including NCI."
+        }
+      ],
+      "csmReleaseToProfit": [
+        {
+          "zh": "FY2023：AIA FY2023 年报 p.33；净再保险 CSM 滚动表中的释放额，以正数保存。",
+          "en": "FY2023: AIA FY2023 Annual Report, p.33; Release from the net-of-reinsurance CSM roll-forward, stored as a positive amount."
+        },
+        {
+          "zh": "FY2024：AIA FY2024 年报 p.35；净再保险 CSM 滚动表中的释放额，以正数保存。",
+          "en": "FY2024: AIA FY2024 Annual Report, p.35; Release from the net-of-reinsurance CSM roll-forward, stored as a positive amount."
+        },
+        {
+          "zh": "FY2025：AIA FY2025 年报 p.34；净再保险 CSM 滚动表中的释放额，以正数保存。",
+          "en": "FY2025: AIA FY2025 Annual Report, p.34; Release from the net-of-reinsurance CSM roll-forward, stored as a positive amount."
+        }
+      ],
+      "operatingMarginPct": [
+        {
+          "zh": "FY2023：AIA FY2023 年报 p.32；复算式为 OPAT ÷ 保险服务收入 × 100；不是公司按 TWPI 披露的营运利润率。",
+          "en": "FY2023: AIA FY2023 Annual Report, p.32; Recomputed as OPAT / insurance revenue * 100; not the company's TWPI-based operating margin."
+        },
+        {
+          "zh": "FY2024：AIA FY2024 年报 p.34；复算式为 OPAT ÷ 保险服务收入 × 100；不是公司按 TWPI 披露的营运利润率。",
+          "en": "FY2024: AIA FY2024 Annual Report, p.34; Recomputed as OPAT / insurance revenue * 100; not the company's TWPI-based operating margin."
+        },
+        {
+          "zh": "FY2025：AIA FY2025 年报 p.33；复算式为 OPAT ÷ 保险服务收入 × 100；不是公司按 TWPI 披露的营运利润率。",
+          "en": "FY2025: AIA FY2025 Annual Report, p.33; Recomputed as OPAT / insurance revenue * 100; not the company's TWPI-based operating margin."
+        }
+      ]
+    },
+    "balanceSheet": {
+      "cashAndEquivalents": [
+        {
+          "zh": "FY2023：AIA FY2023 年报 p.158；IFRS 合并财务状况表。",
+          "en": "FY2023: AIA FY2023 Annual Report, p.158; IFRS consolidated statement of financial position."
+        },
+        {
+          "zh": "FY2024：AIA FY2024 年报 p.166；IFRS 合并财务状况表。",
+          "en": "FY2024: AIA FY2024 Annual Report, p.166; IFRS consolidated statement of financial position."
+        },
+        {
+          "zh": "FY2025：AIA FY2025 年报 p.154；IFRS 合并财务状况表。",
+          "en": "FY2025: AIA FY2025 Annual Report, p.154; IFRS consolidated statement of financial position."
+        }
+      ],
+      "financialInvestmentsTotal": [
+        {
+          "zh": "FY2023：AIA FY2023 年报 p.158；IFRS 合并财务状况表。",
+          "en": "FY2023: AIA FY2023 Annual Report, p.158; IFRS consolidated statement of financial position."
+        },
+        {
+          "zh": "FY2024：AIA FY2024 年报 p.166；IFRS 合并财务状况表。",
+          "en": "FY2024: AIA FY2024 Annual Report, p.166; IFRS consolidated statement of financial position."
+        },
+        {
+          "zh": "FY2025：AIA FY2025 年报 p.154；IFRS 合并财务状况表。",
+          "en": "FY2025: AIA FY2025 Annual Report, p.154; IFRS consolidated statement of financial position."
+        }
+      ],
+      "termDepositsAndShortTermInvestments": [
+        {
+          "zh": "FY2023：AIA FY2023 年报 p.158；仅为首页兼容映射，等于金融投资总额；不代表短期投资或寿险净现金。",
+          "en": "FY2023: AIA FY2023 Annual Report, p.158; Compatibility mapping equal to total financial investments; it is neither short-term investments nor life-insurer net cash."
+        },
+        {
+          "zh": "FY2024：AIA FY2024 年报 p.166；仅为首页兼容映射，等于金融投资总额；不代表短期投资或寿险净现金。",
+          "en": "FY2024: AIA FY2024 Annual Report, p.166; Compatibility mapping equal to total financial investments; it is neither short-term investments nor life-insurer net cash."
+        },
+        {
+          "zh": "FY2025：AIA FY2025 年报 p.154；仅为首页兼容映射，等于金融投资总额；不代表短期投资或寿险净现金。",
+          "en": "FY2025: AIA FY2025 Annual Report, p.154; Compatibility mapping equal to total financial investments; it is neither short-term investments nor life-insurer net cash."
+        }
+      ],
+      "totalAssets": [
+        {
+          "zh": "FY2023：AIA FY2023 年报 p.158；IFRS 合并财务状况表。",
+          "en": "FY2023: AIA FY2023 Annual Report, p.158; IFRS consolidated statement of financial position."
+        },
+        {
+          "zh": "FY2024：AIA FY2024 年报 p.166；IFRS 合并财务状况表。",
+          "en": "FY2024: AIA FY2024 Annual Report, p.166; IFRS consolidated statement of financial position."
+        },
+        {
+          "zh": "FY2025：AIA FY2025 年报 p.154；IFRS 合并财务状况表。",
+          "en": "FY2025: AIA FY2025 Annual Report, p.154; IFRS consolidated statement of financial position."
+        }
+      ],
+      "insuranceContractLiabilities": [
+        {
+          "zh": "FY2023：AIA FY2023 年报 p.158；IFRS 主表保险合同负债单项，不含再保险合同负债。",
+          "en": "FY2023: AIA FY2023 Annual Report, p.158; Insurance contract liabilities line in the IFRS statement, excluding reinsurance contract liabilities."
+        },
+        {
+          "zh": "FY2024：AIA FY2024 年报 p.166；IFRS 主表保险合同负债单项，不含再保险合同负债。",
+          "en": "FY2024: AIA FY2024 Annual Report, p.166; Insurance contract liabilities line in the IFRS statement, excluding reinsurance contract liabilities."
+        },
+        {
+          "zh": "FY2025：AIA FY2025 年报 p.154；IFRS 主表保险合同负债单项，不含再保险合同负债。",
+          "en": "FY2025: AIA FY2025 Annual Report, p.154; Insurance contract liabilities line in the IFRS statement, excluding reinsurance contract liabilities."
+        }
+      ],
+      "contractualServiceMargin_CSM": [
+        {
+          "zh": "FY2023：AIA FY2023 年报 p.33；期末净再保险 CSM，未扣税及少数股东；FY2025 的 68,345 是释放及偏差前小计而非期末余额。",
+          "en": "FY2023: AIA FY2023 Annual Report, p.33; Closing CSM net of reinsurance before tax and NCI; FY2025's 68,345 is the subtotal before variances, FX and release, not closing CSM."
+        },
+        {
+          "zh": "FY2024：AIA FY2024 年报 p.35；期末净再保险 CSM，未扣税及少数股东；FY2025 的 68,345 是释放及偏差前小计而非期末余额。",
+          "en": "FY2024: AIA FY2024 Annual Report, p.35; Closing CSM net of reinsurance before tax and NCI; FY2025's 68,345 is the subtotal before variances, FX and release, not closing CSM."
+        },
+        {
+          "zh": "FY2025：AIA FY2025 年报 p.34；期末净再保险 CSM，未扣税及少数股东；FY2025 的 68,345 是释放及偏差前小计而非期末余额。",
+          "en": "FY2025: AIA FY2025 Annual Report, p.34; Closing CSM net of reinsurance before tax and NCI; FY2025's 68,345 is the subtotal before variances, FX and release, not closing CSM."
+        }
+      ],
+      "netCsmAfterTaxAndNci": [
+        {
+          "zh": "FY2023：AIA FY2023 年报 p.39；扣除再保险、税项及少数股东后的净 CSM，专用于全面权益。",
+          "en": "FY2023: AIA FY2023 Annual Report, p.39; Net CSM after reinsurance, tax and NCI, used in comprehensive equity."
+        },
+        {
+          "zh": "FY2024：AIA FY2024 年报 p.43；扣除再保险、税项及少数股东后的净 CSM，专用于全面权益。",
+          "en": "FY2024: AIA FY2024 Annual Report, p.43; Net CSM after reinsurance, tax and NCI, used in comprehensive equity."
+        },
+        {
+          "zh": "FY2025：AIA FY2025 年报 p.42；扣除再保险、税项及少数股东后的净 CSM，专用于全面权益。",
+          "en": "FY2025: AIA FY2025 Annual Report, p.42; Net CSM after reinsurance, tax and NCI, used in comprehensive equity."
+        }
+      ],
+      "bankBorrowingsTotal": [
+        {
+          "zh": "FY2023：AIA FY2023 年报 p.158；IFRS 合并财务状况表。",
+          "en": "FY2023: AIA FY2023 Annual Report, p.158; IFRS consolidated statement of financial position."
+        },
+        {
+          "zh": "FY2024：AIA FY2024 年报 p.166；IFRS 合并财务状况表。",
+          "en": "FY2024: AIA FY2024 Annual Report, p.166; IFRS consolidated statement of financial position."
+        },
+        {
+          "zh": "FY2025：AIA FY2025 年报 p.154；IFRS 合并财务状况表。",
+          "en": "FY2025: AIA FY2025 Annual Report, p.154; IFRS consolidated statement of financial position."
+        }
+      ],
+      "leaseLiabilitiesTotal_IFRS16": [
+        {
+          "zh": "FY2023：AIA FY2023 年报 p.278；附注 30 租赁负债，包含于其他负债。",
+          "en": "FY2023: AIA FY2023 Annual Report, p.278; Note 30 lease liabilities, included within other liabilities."
+        },
+        {
+          "zh": "FY2024：AIA FY2024 年报 p.284；附注 30 租赁负债，包含于其他负债。",
+          "en": "FY2024: AIA FY2024 Annual Report, p.284; Note 30 lease liabilities, included within other liabilities."
+        },
+        {
+          "zh": "FY2025：AIA FY2025 年报 p.274；附注 30 租赁负债，包含于其他负债。",
+          "en": "FY2025: AIA FY2025 Annual Report, p.274; Note 30 lease liabilities, included within other liabilities."
+        }
+      ],
+      "totalLiabilities": [
+        {
+          "zh": "FY2023：AIA FY2023 年报 p.158；IFRS 合并财务状况表。",
+          "en": "FY2023: AIA FY2023 Annual Report, p.158; IFRS consolidated statement of financial position."
+        },
+        {
+          "zh": "FY2024：AIA FY2024 年报 p.166；IFRS 合并财务状况表。",
+          "en": "FY2024: AIA FY2024 Annual Report, p.166; IFRS consolidated statement of financial position."
+        },
+        {
+          "zh": "FY2025：AIA FY2025 年报 p.154；IFRS 合并财务状况表。",
+          "en": "FY2025: AIA FY2025 Annual Report, p.154; IFRS consolidated statement of financial position."
+        }
+      ],
+      "shareholdersAllocatedEquity": [
+        {
+          "zh": "FY2023：AIA FY2023 年报 p.38；股东分配权益，剔除公允价值储备及保险金融储备。",
+          "en": "FY2023: AIA FY2023 Annual Report, p.38; Shareholders' allocated equity before fair-value and insurance-finance reserves."
+        },
+        {
+          "zh": "FY2024：AIA FY2024 年报 p.41；股东分配权益，剔除公允价值储备及保险金融储备。",
+          "en": "FY2024: AIA FY2024 Annual Report, p.41; Shareholders' allocated equity before fair-value and insurance-finance reserves."
+        },
+        {
+          "zh": "FY2025：AIA FY2025 年报 p.40；股东分配权益，剔除公允价值储备及保险金融储备。",
+          "en": "FY2025: AIA FY2025 Annual Report, p.40; Shareholders' allocated equity before fair-value and insurance-finance reserves."
+        }
+      ],
+      "shareholdersEquity": [
+        {
+          "zh": "FY2023：AIA FY2023 年报 p.159；股东应占权益，不含少数股东。",
+          "en": "FY2023: AIA FY2023 Annual Report, p.159; Equity attributable to shareholders, excluding NCI."
+        },
+        {
+          "zh": "FY2024：AIA FY2024 年报 p.167；股东应占权益，不含少数股东。",
+          "en": "FY2024: AIA FY2024 Annual Report, p.167; Equity attributable to shareholders, excluding NCI."
+        },
+        {
+          "zh": "FY2025：AIA FY2025 年报 p.155；股东应占权益，不含少数股东。",
+          "en": "FY2025: AIA FY2025 Annual Report, p.155; Equity attributable to shareholders, excluding NCI."
+        }
+      ],
+      "totalEquity": [
+        {
+          "zh": "FY2023：AIA FY2023 年报 p.159；总权益，含少数股东。",
+          "en": "FY2023: AIA FY2023 Annual Report, p.159; Total equity including NCI."
+        },
+        {
+          "zh": "FY2024：AIA FY2024 年报 p.167；总权益，含少数股东。",
+          "en": "FY2024: AIA FY2024 Annual Report, p.167; Total equity including NCI."
+        },
+        {
+          "zh": "FY2025：AIA FY2025 年报 p.155；总权益，含少数股东。",
+          "en": "FY2025: AIA FY2025 Annual Report, p.155; Total equity including NCI."
+        }
+      ],
+      "comprehensiveEquity": [
+        {
+          "zh": "FY2023：AIA FY2023 年报 p.39；股东应占权益加税后、扣少数股东净 CSM。",
+          "en": "FY2023: AIA FY2023 Annual Report, p.39; Shareholders' equity plus net CSM after tax and NCI."
+        },
+        {
+          "zh": "FY2024：AIA FY2024 年报 p.43；股东应占权益加税后、扣少数股东净 CSM。",
+          "en": "FY2024: AIA FY2024 Annual Report, p.43; Shareholders' equity plus net CSM after tax and NCI."
+        },
+        {
+          "zh": "FY2025：AIA FY2025 年报 p.42；股东应占权益加税后、扣少数股东净 CSM。",
+          "en": "FY2025: AIA FY2025 Annual Report, p.42; Shareholders' equity plus net CSM after tax and NCI."
+        }
+      ],
+      "adjustedNetWorth_ANW": [
+        {
+          "zh": "FY2023：AIA FY2023 年报 p.333；补充内含价值资料；EV = ANW + VIF，三年沿用传统确定性贴现现金流方法。",
+          "en": "FY2023: AIA FY2023 Annual Report, p.333; Supplementary EV information; EV = ANW + VIF using the traditional deterministic discounted-cash-flow methodology across all years."
+        },
+        {
+          "zh": "FY2024：AIA FY2024 年报 p.329；补充内含价值资料；EV = ANW + VIF，三年沿用传统确定性贴现现金流方法。",
+          "en": "FY2024: AIA FY2024 Annual Report, p.329; Supplementary EV information; EV = ANW + VIF using the traditional deterministic discounted-cash-flow methodology across all years."
+        },
+        {
+          "zh": "FY2025：AIA FY2025 年报 p.320；补充内含价值资料；EV = ANW + VIF，三年沿用传统确定性贴现现金流方法。",
+          "en": "FY2025: AIA FY2025 Annual Report, p.320; Supplementary EV information; EV = ANW + VIF using the traditional deterministic discounted-cash-flow methodology across all years."
+        }
+      ],
+      "valueOfInForce_VIF": [
+        {
+          "zh": "FY2023：AIA FY2023 年报 p.333；补充内含价值资料；EV = ANW + VIF，三年沿用传统确定性贴现现金流方法。",
+          "en": "FY2023: AIA FY2023 Annual Report, p.333; Supplementary EV information; EV = ANW + VIF using the traditional deterministic discounted-cash-flow methodology across all years."
+        },
+        {
+          "zh": "FY2024：AIA FY2024 年报 p.329；补充内含价值资料；EV = ANW + VIF，三年沿用传统确定性贴现现金流方法。",
+          "en": "FY2024: AIA FY2024 Annual Report, p.329; Supplementary EV information; EV = ANW + VIF using the traditional deterministic discounted-cash-flow methodology across all years."
+        },
+        {
+          "zh": "FY2025：AIA FY2025 年报 p.320；补充内含价值资料；EV = ANW + VIF，三年沿用传统确定性贴现现金流方法。",
+          "en": "FY2025: AIA FY2025 Annual Report, p.320; Supplementary EV information; EV = ANW + VIF using the traditional deterministic discounted-cash-flow methodology across all years."
+        }
+      ],
+      "embeddedValue_EV": [
+        {
+          "zh": "FY2023：AIA FY2023 年报 p.333；补充内含价值资料；EV = ANW + VIF，三年沿用传统确定性贴现现金流方法。",
+          "en": "FY2023: AIA FY2023 Annual Report, p.333; Supplementary EV information; EV = ANW + VIF using the traditional deterministic discounted-cash-flow methodology across all years."
+        },
+        {
+          "zh": "FY2024：AIA FY2024 年报 p.329；补充内含价值资料；EV = ANW + VIF，三年沿用传统确定性贴现现金流方法。",
+          "en": "FY2024: AIA FY2024 Annual Report, p.329; Supplementary EV information; EV = ANW + VIF using the traditional deterministic discounted-cash-flow methodology across all years."
+        },
+        {
+          "zh": "FY2025：AIA FY2025 年报 p.320；补充内含价值资料；EV = ANW + VIF，三年沿用传统确定性贴现现金流方法。",
+          "en": "FY2025: AIA FY2025 Annual Report, p.320; Supplementary EV information; EV = ANW + VIF using the traditional deterministic discounted-cash-flow methodology across all years."
+        }
+      ]
+    },
+    "cashFlow": {
+      "operatingCashFlow_IFRS": [
+        {
+          "zh": "FY2023：AIA FY2023 年报 p.162；IFRS 合并现金流量表经营活动现金净额。",
+          "en": "FY2023: AIA FY2023 Annual Report, p.162; Net cash from operating activities in the IFRS cash-flow statement."
+        },
+        {
+          "zh": "FY2024：AIA FY2024 年报 p.170；IFRS 合并现金流量表经营活动现金净额。",
+          "en": "FY2024: AIA FY2024 Annual Report, p.170; Net cash from operating activities in the IFRS cash-flow statement."
+        },
+        {
+          "zh": "FY2025：AIA FY2025 年报 p.158；IFRS 合并现金流量表经营活动现金净额。",
+          "en": "FY2025: AIA FY2025 Annual Report, p.158; Net cash from operating activities in the IFRS cash-flow statement."
+        }
+      ],
+      "underlyingFreeSurplusGeneration_UFSG": [
+        {
+          "zh": "FY2023：AIA FY2023 年报 p.331；补充内含价值资料摘要，AER 金额。",
+          "en": "FY2023: AIA FY2023 Annual Report, p.331; Supplementary EV summary, AER amounts."
+        },
+        {
+          "zh": "FY2024：AIA FY2024 年报 p.327；补充内含价值资料摘要，AER 金额。",
+          "en": "FY2024: AIA FY2024 Annual Report, p.327; Supplementary EV summary, AER amounts."
+        },
+        {
+          "zh": "FY2025：AIA FY2025 年报 p.318；补充内含价值资料摘要，AER 金额。",
+          "en": "FY2025: AIA FY2025 Annual Report, p.318; Supplementary EV summary, AER amounts."
+        }
+      ],
+      "netFreeSurplusGeneration_NFSG": [
+        {
+          "zh": "FY2023：AIA FY2023 年报 p.341；自由盈余滚动表；UFSG 扣新业务投资、集团办公室开支及融资成本等。",
+          "en": "FY2023: AIA FY2023 Annual Report, p.341; Free-surplus roll-forward; UFSG after new-business investment, Group Office expenses and finance costs."
+        },
+        {
+          "zh": "FY2024：AIA FY2024 年报 p.338；自由盈余滚动表；UFSG 扣新业务投资、集团办公室开支及融资成本等。",
+          "en": "FY2024: AIA FY2024 Annual Report, p.338; Free-surplus roll-forward; UFSG after new-business investment, Group Office expenses and finance costs."
+        },
+        {
+          "zh": "FY2025：AIA FY2025 年报 p.329；自由盈余滚动表；UFSG 扣新业务投资、集团办公室开支及融资成本等。",
+          "en": "FY2025: AIA FY2025 Annual Report, p.329; Free-surplus roll-forward; UFSG after new-business investment, Group Office expenses and finance costs."
+        }
+      ],
+      "freeSurplus": [
+        {
+          "zh": "FY2023：AIA FY2023 年报 p.331；补充内含价值资料摘要，AER 金额。",
+          "en": "FY2023: AIA FY2023 Annual Report, p.331; Supplementary EV summary, AER amounts."
+        },
+        {
+          "zh": "FY2024：AIA FY2024 年报 p.327；补充内含价值资料摘要，AER 金额。",
+          "en": "FY2024: AIA FY2024 Annual Report, p.327; Supplementary EV summary, AER amounts."
+        },
+        {
+          "zh": "FY2025：AIA FY2025 年报 p.318；补充内含价值资料摘要，AER 金额。",
+          "en": "FY2025: AIA FY2025 Annual Report, p.318; Supplementary EV summary, AER amounts."
+        }
+      ],
+      "dividendsPaid": [
+        {
+          "zh": "FY2023：AIA FY2023 年报 p.339；EV 变动桥中的年内实际股息及回购现金流，以正数保存；不等于归属当年宣派股息或新计划授权额。",
+          "en": "FY2023: AIA FY2023 Annual Report, p.339; Actual dividends and buy-backs in the EV movement, stored positive; not dividends attributed to the year or new programme authorisations."
+        },
+        {
+          "zh": "FY2024：AIA FY2024 年报 p.335；EV 变动桥中的年内实际股息及回购现金流，以正数保存；不等于归属当年宣派股息或新计划授权额。",
+          "en": "FY2024: AIA FY2024 Annual Report, p.335; Actual dividends and buy-backs in the EV movement, stored positive; not dividends attributed to the year or new programme authorisations."
+        },
+        {
+          "zh": "FY2025：AIA FY2025 年报 p.326；EV 变动桥中的年内实际股息及回购现金流，以正数保存；不等于归属当年宣派股息或新计划授权额。",
+          "en": "FY2025: AIA FY2025 Annual Report, p.326; Actual dividends and buy-backs in the EV movement, stored positive; not dividends attributed to the year or new programme authorisations."
+        }
+      ],
+      "shareBuybacks": [
+        {
+          "zh": "FY2023：AIA FY2023 年报 p.339；EV 变动桥中的年内实际股息及回购现金流，以正数保存；不等于归属当年宣派股息或新计划授权额。",
+          "en": "FY2023: AIA FY2023 Annual Report, p.339; Actual dividends and buy-backs in the EV movement, stored positive; not dividends attributed to the year or new programme authorisations."
+        },
+        {
+          "zh": "FY2024：AIA FY2024 年报 p.335；EV 变动桥中的年内实际股息及回购现金流，以正数保存；不等于归属当年宣派股息或新计划授权额。",
+          "en": "FY2024: AIA FY2024 Annual Report, p.335; Actual dividends and buy-backs in the EV movement, stored positive; not dividends attributed to the year or new programme authorisations."
+        },
+        {
+          "zh": "FY2025：AIA FY2025 年报 p.326；EV 变动桥中的年内实际股息及回购现金流，以正数保存；不等于归属当年宣派股息或新计划授权额。",
+          "en": "FY2025: AIA FY2025 Annual Report, p.326; Actual dividends and buy-backs in the EV movement, stored positive; not dividends attributed to the year or new programme authorisations."
+        }
+      ]
+    },
+    "operationalKPIs": {
+      "vonb": [
+        {
+          "zh": "FY2023：AIA FY2023 年报 p.331；补充内含价值资料摘要，AER 金额与官方比率。",
+          "en": "FY2023: AIA FY2023 Annual Report, p.331; Supplementary EV summary, AER amounts and official ratios."
+        },
+        {
+          "zh": "FY2024：AIA FY2024 年报 p.327；补充内含价值资料摘要，AER 金额与官方比率。",
+          "en": "FY2024: AIA FY2024 Annual Report, p.327; Supplementary EV summary, AER amounts and official ratios."
+        },
+        {
+          "zh": "FY2025：AIA FY2025 年报 p.318；补充内含价值资料摘要，AER 金额与官方比率。",
+          "en": "FY2025: AIA FY2025 Annual Report, p.318; Supplementary EV summary, AER amounts and official ratios."
+        }
+      ],
+      "vonbForMargin": [
+        {
+          "zh": "FY2023：AIA FY2023 年报 p.338；VONB margin 专用分子：剔除养老金、未扣少数股东；headline VONB 加回少数股东并扣养老金口径调整。",
+          "en": "FY2023: AIA FY2023 Annual Report, p.338; Official VONB-margin numerator excluding pension and gross of NCI; headline VONB plus NCI and pension-basis adjustments."
+        },
+        {
+          "zh": "FY2024：AIA FY2024 年报 p.334；VONB margin 专用分子：剔除养老金、未扣少数股东；headline VONB 加回少数股东并扣养老金口径调整。",
+          "en": "FY2024: AIA FY2024 Annual Report, p.334; Official VONB-margin numerator excluding pension and gross of NCI; headline VONB plus NCI and pension-basis adjustments."
+        },
+        {
+          "zh": "FY2025：AIA FY2025 年报 p.325；VONB margin 专用分子：剔除养老金、未扣少数股东；headline VONB 加回少数股东并扣养老金口径调整。",
+          "en": "FY2025: AIA FY2025 Annual Report, p.325; Official VONB-margin numerator excluding pension and gross of NCI; headline VONB plus NCI and pension-basis adjustments."
+        }
+      ],
+      "anp": [
+        {
+          "zh": "FY2023：AIA FY2023 年报 p.331；补充内含价值资料摘要，AER 金额与官方比率。",
+          "en": "FY2023: AIA FY2023 Annual Report, p.331; Supplementary EV summary, AER amounts and official ratios."
+        },
+        {
+          "zh": "FY2024：AIA FY2024 年报 p.327；补充内含价值资料摘要，AER 金额与官方比率。",
+          "en": "FY2024: AIA FY2024 Annual Report, p.327; Supplementary EV summary, AER amounts and official ratios."
+        },
+        {
+          "zh": "FY2025：AIA FY2025 年报 p.318；补充内含价值资料摘要，AER 金额与官方比率。",
+          "en": "FY2025: AIA FY2025 Annual Report, p.318; Supplementary EV summary, AER amounts and official ratios."
+        }
+      ],
+      "vonbMarginPct": [
+        {
+          "zh": "FY2023：AIA FY2023 年报 p.331；补充内含价值资料摘要，AER 金额与官方比率。",
+          "en": "FY2023: AIA FY2023 Annual Report, p.331; Supplementary EV summary, AER amounts and official ratios."
+        },
+        {
+          "zh": "FY2024：AIA FY2024 年报 p.327；补充内含价值资料摘要，AER 金额与官方比率。",
+          "en": "FY2024: AIA FY2024 Annual Report, p.327; Supplementary EV summary, AER amounts and official ratios."
+        },
+        {
+          "zh": "FY2025：AIA FY2025 年报 p.318；补充内含价值资料摘要，AER 金额与官方比率。",
+          "en": "FY2025: AIA FY2025 Annual Report, p.318; Supplementary EV summary, AER amounts and official ratios."
+        }
+      ],
+      "newBusinessCsm": [
+        {
+          "zh": "FY2023：AIA FY2023 年报 p.33；净再保险 CSM 滚动表新业务注入。",
+          "en": "FY2023: AIA FY2023 Annual Report, p.33; New-business addition in the net-of-reinsurance CSM roll-forward."
+        },
+        {
+          "zh": "FY2024：AIA FY2024 年报 p.35；净再保险 CSM 滚动表新业务注入。",
+          "en": "FY2024: AIA FY2024 Annual Report, p.35; New-business addition in the net-of-reinsurance CSM roll-forward."
+        },
+        {
+          "zh": "FY2025：AIA FY2025 年报 p.34；净再保险 CSM 滚动表新业务注入。",
+          "en": "FY2025: AIA FY2025 Annual Report, p.34; New-business addition in the net-of-reinsurance CSM roll-forward."
+        }
+      ],
+      "operatingRoevPct": [
+        {
+          "zh": "FY2023：AIA FY2023 年报 p.331；补充内含价值资料摘要，AER 金额与官方比率。",
+          "en": "FY2023: AIA FY2023 Annual Report, p.331; Supplementary EV summary, AER amounts and official ratios."
+        },
+        {
+          "zh": "FY2024：AIA FY2024 年报 p.327；补充内含价值资料摘要，AER 金额与官方比率。",
+          "en": "FY2024: AIA FY2024 Annual Report, p.327; Supplementary EV summary, AER amounts and official ratios."
+        },
+        {
+          "zh": "FY2025：AIA FY2025 年报 p.318；补充内含价值资料摘要，AER 金额与官方比率。",
+          "en": "FY2025: AIA FY2025 Annual Report, p.318; Supplementary EV summary, AER amounts and official ratios."
+        }
+      ],
+      "operatingRoePct": [
+        {
+          "zh": "FY2023：AIA FY2023 年报 p.32；OPAT 除以期初及期末股东分配权益平均值。",
+          "en": "FY2023: AIA FY2023 Annual Report, p.32; OPAT divided by average opening and closing shareholders' allocated equity."
+        },
+        {
+          "zh": "FY2024：AIA FY2024 年报 p.34；OPAT 除以期初及期末股东分配权益平均值。",
+          "en": "FY2024: AIA FY2024 Annual Report, p.34; OPAT divided by average opening and closing shareholders' allocated equity."
+        },
+        {
+          "zh": "FY2025：AIA FY2025 年报 p.32；OPAT 除以期初及期末股东分配权益平均值。",
+          "en": "FY2025: AIA FY2025 Annual Report, p.32; OPAT divided by average opening and closing shareholders' allocated equity."
+        }
+      ],
+      "evPerShare": [
+        {
+          "zh": "FY2023：AIA FY2023 年报 p.331；补充内含价值资料摘要，AER 金额与官方比率。",
+          "en": "FY2023: AIA FY2023 Annual Report, p.331; Supplementary EV summary, AER amounts and official ratios."
+        },
+        {
+          "zh": "FY2024：AIA FY2024 年报 p.327；补充内含价值资料摘要，AER 金额与官方比率。",
+          "en": "FY2024: AIA FY2024 Annual Report, p.327; Supplementary EV summary, AER amounts and official ratios."
+        },
+        {
+          "zh": "FY2025：AIA FY2025 年报 p.318；补充内含价值资料摘要，AER 金额与官方比率。",
+          "en": "FY2025: AIA FY2025 Annual Report, p.318; Supplementary EV summary, AER amounts and official ratios."
+        }
+      ],
+      "comprehensiveEquityPerShare": [
+        {
+          "zh": "FY2023：AIA FY2023 年报 p.39；全面权益除以官方期末流通股数。",
+          "en": "FY2023: AIA FY2023 Annual Report, p.39; Comprehensive equity divided by official period-end shares outstanding."
+        },
+        {
+          "zh": "FY2024：AIA FY2024 年报 p.43；全面权益除以官方期末流通股数。",
+          "en": "FY2024: AIA FY2024 Annual Report, p.43; Comprehensive equity divided by official period-end shares outstanding."
+        },
+        {
+          "zh": "FY2025：AIA FY2025 年报 p.44；全面权益除以官方期末流通股数。",
+          "en": "FY2025: AIA FY2025 Annual Report, p.44; Comprehensive equity divided by official period-end shares outstanding."
+        }
+      ],
+      "opatPerShare": [
+        {
+          "zh": "FY2023：AIA FY2023 年报 p.218；附注 12；每股 OPAT 由美元分转换为美元，股数为加权平均摊薄股数。",
+          "en": "FY2023: AIA FY2023 Annual Report, p.218; Note 12; OPAT per share converted from US cents to USD and shares are weighted-average diluted counts."
+        },
+        {
+          "zh": "FY2024：AIA FY2024 年报 p.223；附注 12；每股 OPAT 由美元分转换为美元，股数为加权平均摊薄股数。",
+          "en": "FY2024: AIA FY2024 Annual Report, p.223; Note 12; OPAT per share converted from US cents to USD and shares are weighted-average diluted counts."
+        },
+        {
+          "zh": "FY2025：AIA FY2025 年报 p.211；附注 12；每股 OPAT 由美元分转换为美元，股数为加权平均摊薄股数。",
+          "en": "FY2025: AIA FY2025 Annual Report, p.211; Note 12; OPAT per share converted from US cents to USD and shares are weighted-average diluted counts."
+        }
+      ],
+      "dps": [
+        {
+          "zh": "FY2023：AIA FY2023 年报 p.219；附注 13；由港仙转换为港元，包含中期及末期常规股息。",
+          "en": "FY2023: AIA FY2023 Annual Report, p.219; Note 13; converted from HK cents to HKD, including interim and final ordinary dividends."
+        },
+        {
+          "zh": "FY2024：AIA FY2024 年报 p.224；附注 13；由港仙转换为港元，包含中期及末期常规股息。",
+          "en": "FY2024: AIA FY2024 Annual Report, p.224; Note 13; converted from HK cents to HKD, including interim and final ordinary dividends."
+        },
+        {
+          "zh": "FY2025：AIA FY2025 年报 p.212；附注 13；由港仙转换为港元，包含中期及末期常规股息。",
+          "en": "FY2025: AIA FY2025 Annual Report, p.212; Note 13; converted from HK cents to HKD, including interim and final ordinary dividends."
+        }
+      ],
+      "lcsmCoverageRatioPct": [
+        {
+          "zh": "FY2023：AIA FY2023 年报 p.45；GWS 下 PCR 与股东口径分别列示；不得与 MCR 或股东资本比率混用。",
+          "en": "FY2023: AIA FY2023 Annual Report, p.45; GWS PCR and shareholder bases shown separately; not interchangeable with MCR or the shareholder capital ratio."
+        },
+        {
+          "zh": "FY2024：AIA FY2024 年报 p.49；GWS 下 PCR 与股东口径分别列示；不得与 MCR 或股东资本比率混用。",
+          "en": "FY2024: AIA FY2024 Annual Report, p.49; GWS PCR and shareholder bases shown separately; not interchangeable with MCR or the shareholder capital ratio."
+        },
+        {
+          "zh": "FY2025：AIA FY2025 年报 p.47；GWS 下 PCR 与股东口径分别列示；不得与 MCR 或股东资本比率混用。",
+          "en": "FY2025: AIA FY2025 Annual Report, p.47; GWS PCR and shareholder bases shown separately; not interchangeable with MCR or the shareholder capital ratio."
+        }
+      ],
+      "lcsmShareholderBasisCoverageRatioPct": [
+        {
+          "zh": "FY2023：AIA FY2023 年报 p.45；GWS 下 PCR 与股东口径分别列示；不得与 MCR 或股东资本比率混用。",
+          "en": "FY2023: AIA FY2023 Annual Report, p.45; GWS PCR and shareholder bases shown separately; not interchangeable with MCR or the shareholder capital ratio."
+        },
+        {
+          "zh": "FY2024：AIA FY2024 年报 p.49；GWS 下 PCR 与股东口径分别列示；不得与 MCR 或股东资本比率混用。",
+          "en": "FY2024: AIA FY2024 Annual Report, p.49; GWS PCR and shareholder bases shown separately; not interchangeable with MCR or the shareholder capital ratio."
+        },
+        {
+          "zh": "FY2025：AIA FY2025 年报 p.47；GWS 下 PCR 与股东口径分别列示；不得与 MCR 或股东资本比率混用。",
+          "en": "FY2025: AIA FY2025 Annual Report, p.47; GWS PCR and shareholder bases shown separately; not interchangeable with MCR or the shareholder capital ratio."
+        }
+      ],
+      "shareholderCapitalRatioPct": [
+        {
+          "zh": "FY2023：AIA FY2023 年报 p.48；股东资本资源除以 EV 所需资本；合资格二级债务已含在资本资源内，不重复加计。",
+          "en": "FY2023: AIA FY2023 Annual Report, p.48; Shareholder capital resources divided by EV required capital; eligible Tier 2 debt is already included and not added again."
+        },
+        {
+          "zh": "FY2024：AIA FY2024 年报 p.48；股东资本资源除以 EV 所需资本；合资格二级债务已含在资本资源内，不重复加计。",
+          "en": "FY2024: AIA FY2024 Annual Report, p.48; Shareholder capital resources divided by EV required capital; eligible Tier 2 debt is already included and not added again."
+        },
+        {
+          "zh": "FY2025：AIA FY2025 年报 p.46；股东资本资源除以 EV 所需资本；合资格二级债务已含在资本资源内，不重复加计。",
+          "en": "FY2025: AIA FY2025 Annual Report, p.46; Shareholder capital resources divided by EV required capital; eligible Tier 2 debt is already included and not added again."
+        }
+      ],
+      "dilutedSharesMillion": [
+        {
+          "zh": "FY2023：AIA FY2023 年报 p.218；附注 12；每股 OPAT 由美元分转换为美元，股数为加权平均摊薄股数。",
+          "en": "FY2023: AIA FY2023 Annual Report, p.218; Note 12; OPAT per share converted from US cents to USD and shares are weighted-average diluted counts."
+        },
+        {
+          "zh": "FY2024：AIA FY2024 年报 p.223；附注 12；每股 OPAT 由美元分转换为美元，股数为加权平均摊薄股数。",
+          "en": "FY2024: AIA FY2024 Annual Report, p.223; Note 12; OPAT per share converted from US cents to USD and shares are weighted-average diluted counts."
+        },
+        {
+          "zh": "FY2025：AIA FY2025 年报 p.211；附注 12；每股 OPAT 由美元分转换为美元，股数为加权平均摊薄股数。",
+          "en": "FY2025: AIA FY2025 Annual Report, p.211; Note 12; OPAT per share converted from US cents to USD and shares are weighted-average diluted counts."
+        }
+      ],
+      "periodEndSharesMillion": [
+        {
+          "zh": "FY2023：AIA FY2023 年报 p.279；附注 31 期末流通股数；官方 EV/share 不再次扣雇员信托持股。",
+          "en": "FY2023: AIA FY2023 Annual Report, p.279; Note 31 period-end shares outstanding; official EV/share does not deduct employee-trust shares again."
+        },
+        {
+          "zh": "FY2024：AIA FY2024 年报 p.285；附注 31 期末流通股数；官方 EV/share 不再次扣雇员信托持股。",
+          "en": "FY2024: AIA FY2024 Annual Report, p.285; Note 31 period-end shares outstanding; official EV/share does not deduct employee-trust shares again."
+        },
+        {
+          "zh": "FY2025：AIA FY2025 年报 p.275；附注 31 期末流通股数；官方 EV/share 不再次扣雇员信托持股。",
+          "en": "FY2025: AIA FY2025 Annual Report, p.275; Note 31 period-end shares outstanding; official EV/share does not deduct employee-trust shares again."
+        }
+      ]
+    },
+    "insuranceActuarialDetails": {
+      "csmOpening": [
+        {
+          "zh": "FY2023：AIA FY2023 年报 p.33；净再保险 CSM 滚动表；预期回报对应 interest/expected return，释放以正数保存。",
+          "en": "FY2023: AIA FY2023 Annual Report, p.33; Net-of-reinsurance CSM roll-forward; expected return maps to interest/expected return and release is positive."
+        },
+        {
+          "zh": "FY2024：AIA FY2024 年报 p.35；净再保险 CSM 滚动表；预期回报对应 interest/expected return，释放以正数保存。",
+          "en": "FY2024: AIA FY2024 Annual Report, p.35; Net-of-reinsurance CSM roll-forward; expected return maps to interest/expected return and release is positive."
+        },
+        {
+          "zh": "FY2025：AIA FY2025 年报 p.34；净再保险 CSM 滚动表；预期回报对应 interest/expected return，释放以正数保存。",
+          "en": "FY2025: AIA FY2025 Annual Report, p.34; Net-of-reinsurance CSM roll-forward; expected return maps to interest/expected return and release is positive."
+        }
+      ],
+      "csmNewBusiness": [
+        {
+          "zh": "FY2023：AIA FY2023 年报 p.33；净再保险 CSM 滚动表；预期回报对应 interest/expected return，释放以正数保存。",
+          "en": "FY2023: AIA FY2023 Annual Report, p.33; Net-of-reinsurance CSM roll-forward; expected return maps to interest/expected return and release is positive."
+        },
+        {
+          "zh": "FY2024：AIA FY2024 年报 p.35；净再保险 CSM 滚动表；预期回报对应 interest/expected return，释放以正数保存。",
+          "en": "FY2024: AIA FY2024 Annual Report, p.35; Net-of-reinsurance CSM roll-forward; expected return maps to interest/expected return and release is positive."
+        },
+        {
+          "zh": "FY2025：AIA FY2025 年报 p.34；净再保险 CSM 滚动表；预期回报对应 interest/expected return，释放以正数保存。",
+          "en": "FY2025: AIA FY2025 Annual Report, p.34; Net-of-reinsurance CSM roll-forward; expected return maps to interest/expected return and release is positive."
+        }
+      ],
+      "csmInterestAccretion": [
+        {
+          "zh": "FY2023：AIA FY2023 年报 p.33；净再保险 CSM 滚动表；预期回报对应 interest/expected return，释放以正数保存。",
+          "en": "FY2023: AIA FY2023 Annual Report, p.33; Net-of-reinsurance CSM roll-forward; expected return maps to interest/expected return and release is positive."
+        },
+        {
+          "zh": "FY2024：AIA FY2024 年报 p.35；净再保险 CSM 滚动表；预期回报对应 interest/expected return，释放以正数保存。",
+          "en": "FY2024: AIA FY2024 Annual Report, p.35; Net-of-reinsurance CSM roll-forward; expected return maps to interest/expected return and release is positive."
+        },
+        {
+          "zh": "FY2025：AIA FY2025 年报 p.34；净再保险 CSM 滚动表；预期回报对应 interest/expected return，释放以正数保存。",
+          "en": "FY2025: AIA FY2025 Annual Report, p.34; Net-of-reinsurance CSM roll-forward; expected return maps to interest/expected return and release is positive."
+        }
+      ],
+      "csmVariancesAndAssumptions": [
+        {
+          "zh": "FY2023：AIA FY2023 年报 p.33；净再保险 CSM 滚动表；预期回报对应 interest/expected return，释放以正数保存。",
+          "en": "FY2023: AIA FY2023 Annual Report, p.33; Net-of-reinsurance CSM roll-forward; expected return maps to interest/expected return and release is positive."
+        },
+        {
+          "zh": "FY2024：AIA FY2024 年报 p.35；净再保险 CSM 滚动表；预期回报对应 interest/expected return，释放以正数保存。",
+          "en": "FY2024: AIA FY2024 Annual Report, p.35; Net-of-reinsurance CSM roll-forward; expected return maps to interest/expected return and release is positive."
+        },
+        {
+          "zh": "FY2025：AIA FY2025 年报 p.34；净再保险 CSM 滚动表；预期回报对应 interest/expected return，释放以正数保存。",
+          "en": "FY2025: AIA FY2025 Annual Report, p.34; Net-of-reinsurance CSM roll-forward; expected return maps to interest/expected return and release is positive."
+        }
+      ],
+      "csmRelease": [
+        {
+          "zh": "FY2023：AIA FY2023 年报 p.33；净再保险 CSM 滚动表；预期回报对应 interest/expected return，释放以正数保存。",
+          "en": "FY2023: AIA FY2023 Annual Report, p.33; Net-of-reinsurance CSM roll-forward; expected return maps to interest/expected return and release is positive."
+        },
+        {
+          "zh": "FY2024：AIA FY2024 年报 p.35；净再保险 CSM 滚动表；预期回报对应 interest/expected return，释放以正数保存。",
+          "en": "FY2024: AIA FY2024 Annual Report, p.35; Net-of-reinsurance CSM roll-forward; expected return maps to interest/expected return and release is positive."
+        },
+        {
+          "zh": "FY2025：AIA FY2025 年报 p.34；净再保险 CSM 滚动表；预期回报对应 interest/expected return，释放以正数保存。",
+          "en": "FY2025: AIA FY2025 Annual Report, p.34; Net-of-reinsurance CSM roll-forward; expected return maps to interest/expected return and release is positive."
+        }
+      ],
+      "csmFxAndOther": [
+        {
+          "zh": "FY2023：AIA FY2023 年报 p.33；净再保险 CSM 滚动表；预期回报对应 interest/expected return，释放以正数保存。",
+          "en": "FY2023: AIA FY2023 Annual Report, p.33; Net-of-reinsurance CSM roll-forward; expected return maps to interest/expected return and release is positive."
+        },
+        {
+          "zh": "FY2024：AIA FY2024 年报 p.35；净再保险 CSM 滚动表；预期回报对应 interest/expected return，释放以正数保存。",
+          "en": "FY2024: AIA FY2024 Annual Report, p.35; Net-of-reinsurance CSM roll-forward; expected return maps to interest/expected return and release is positive."
+        },
+        {
+          "zh": "FY2025：AIA FY2025 年报 p.34；净再保险 CSM 滚动表；预期回报对应 interest/expected return，释放以正数保存。",
+          "en": "FY2025: AIA FY2025 Annual Report, p.34; Net-of-reinsurance CSM roll-forward; expected return maps to interest/expected return and release is positive."
+        }
+      ],
+      "csmClosing": [
+        {
+          "zh": "FY2023：AIA FY2023 年报 p.33；净再保险 CSM 滚动表；预期回报对应 interest/expected return，释放以正数保存。",
+          "en": "FY2023: AIA FY2023 Annual Report, p.33; Net-of-reinsurance CSM roll-forward; expected return maps to interest/expected return and release is positive."
+        },
+        {
+          "zh": "FY2024：AIA FY2024 年报 p.35；净再保险 CSM 滚动表；预期回报对应 interest/expected return，释放以正数保存。",
+          "en": "FY2024: AIA FY2024 Annual Report, p.35; Net-of-reinsurance CSM roll-forward; expected return maps to interest/expected return and release is positive."
+        },
+        {
+          "zh": "FY2025：AIA FY2025 年报 p.34；净再保险 CSM 滚动表；预期回报对应 interest/expected return，释放以正数保存。",
+          "en": "FY2025: AIA FY2025 Annual Report, p.34; Net-of-reinsurance CSM roll-forward; expected return maps to interest/expected return and release is positive."
+        }
+      ],
+      "evOpening": [
+        {
+          "zh": "FY2023：AIA FY2023 年报 p.339；补充 EV 变动桥；经济及其他项合并非营运、收购与汇率，资本流动含股息、回购及其他资本变动。",
+          "en": "FY2023: AIA FY2023 Annual Report, p.339; Supplementary EV movement; economic/other combines non-operating, acquisition and FX items, while capital flows include dividends, buy-backs and other capital movements."
+        },
+        {
+          "zh": "FY2024：AIA FY2024 年报 p.335；补充 EV 变动桥；经济及其他项合并非营运、收购与汇率，资本流动含股息、回购及其他资本变动。",
+          "en": "FY2024: AIA FY2024 Annual Report, p.335; Supplementary EV movement; economic/other combines non-operating, acquisition and FX items, while capital flows include dividends, buy-backs and other capital movements."
+        },
+        {
+          "zh": "FY2025：AIA FY2025 年报 p.326；补充 EV 变动桥；经济及其他项合并非营运、收购与汇率，资本流动含股息、回购及其他资本变动。",
+          "en": "FY2025: AIA FY2025 Annual Report, p.326; Supplementary EV movement; economic/other combines non-operating, acquisition and FX items, while capital flows include dividends, buy-backs and other capital movements."
+        }
+      ],
+      "evVonb": [
+        {
+          "zh": "FY2023：AIA FY2023 年报 p.339；补充 EV 变动桥；经济及其他项合并非营运、收购与汇率，资本流动含股息、回购及其他资本变动。",
+          "en": "FY2023: AIA FY2023 Annual Report, p.339; Supplementary EV movement; economic/other combines non-operating, acquisition and FX items, while capital flows include dividends, buy-backs and other capital movements."
+        },
+        {
+          "zh": "FY2024：AIA FY2024 年报 p.335；补充 EV 变动桥；经济及其他项合并非营运、收购与汇率，资本流动含股息、回购及其他资本变动。",
+          "en": "FY2024: AIA FY2024 Annual Report, p.335; Supplementary EV movement; economic/other combines non-operating, acquisition and FX items, while capital flows include dividends, buy-backs and other capital movements."
+        },
+        {
+          "zh": "FY2025：AIA FY2025 年报 p.326；补充 EV 变动桥；经济及其他项合并非营运、收购与汇率，资本流动含股息、回购及其他资本变动。",
+          "en": "FY2025: AIA FY2025 Annual Report, p.326; Supplementary EV movement; economic/other combines non-operating, acquisition and FX items, while capital flows include dividends, buy-backs and other capital movements."
+        }
+      ],
+      "evExpectedReturn": [
+        {
+          "zh": "FY2023：AIA FY2023 年报 p.339；补充 EV 变动桥；经济及其他项合并非营运、收购与汇率，资本流动含股息、回购及其他资本变动。",
+          "en": "FY2023: AIA FY2023 Annual Report, p.339; Supplementary EV movement; economic/other combines non-operating, acquisition and FX items, while capital flows include dividends, buy-backs and other capital movements."
+        },
+        {
+          "zh": "FY2024：AIA FY2024 年报 p.335；补充 EV 变动桥；经济及其他项合并非营运、收购与汇率，资本流动含股息、回购及其他资本变动。",
+          "en": "FY2024: AIA FY2024 Annual Report, p.335; Supplementary EV movement; economic/other combines non-operating, acquisition and FX items, while capital flows include dividends, buy-backs and other capital movements."
+        },
+        {
+          "zh": "FY2025：AIA FY2025 年报 p.326；补充 EV 变动桥；经济及其他项合并非营运、收购与汇率，资本流动含股息、回购及其他资本变动。",
+          "en": "FY2025: AIA FY2025 Annual Report, p.326; Supplementary EV movement; economic/other combines non-operating, acquisition and FX items, while capital flows include dividends, buy-backs and other capital movements."
+        }
+      ],
+      "evOperatingVariance": [
+        {
+          "zh": "FY2023：AIA FY2023 年报 p.339；补充 EV 变动桥；经济及其他项合并非营运、收购与汇率，资本流动含股息、回购及其他资本变动。",
+          "en": "FY2023: AIA FY2023 Annual Report, p.339; Supplementary EV movement; economic/other combines non-operating, acquisition and FX items, while capital flows include dividends, buy-backs and other capital movements."
+        },
+        {
+          "zh": "FY2024：AIA FY2024 年报 p.335；补充 EV 变动桥；经济及其他项合并非营运、收购与汇率，资本流动含股息、回购及其他资本变动。",
+          "en": "FY2024: AIA FY2024 Annual Report, p.335; Supplementary EV movement; economic/other combines non-operating, acquisition and FX items, while capital flows include dividends, buy-backs and other capital movements."
+        },
+        {
+          "zh": "FY2025：AIA FY2025 年报 p.326；补充 EV 变动桥；经济及其他项合并非营运、收购与汇率，资本流动含股息、回购及其他资本变动。",
+          "en": "FY2025: AIA FY2025 Annual Report, p.326; Supplementary EV movement; economic/other combines non-operating, acquisition and FX items, while capital flows include dividends, buy-backs and other capital movements."
+        }
+      ],
+      "evEconomicAndOtherVariance": [
+        {
+          "zh": "FY2023：AIA FY2023 年报 p.339；补充 EV 变动桥；经济及其他项合并非营运、收购与汇率，资本流动含股息、回购及其他资本变动。",
+          "en": "FY2023: AIA FY2023 Annual Report, p.339; Supplementary EV movement; economic/other combines non-operating, acquisition and FX items, while capital flows include dividends, buy-backs and other capital movements."
+        },
+        {
+          "zh": "FY2024：AIA FY2024 年报 p.335；补充 EV 变动桥；经济及其他项合并非营运、收购与汇率，资本流动含股息、回购及其他资本变动。",
+          "en": "FY2024: AIA FY2024 Annual Report, p.335; Supplementary EV movement; economic/other combines non-operating, acquisition and FX items, while capital flows include dividends, buy-backs and other capital movements."
+        },
+        {
+          "zh": "FY2025：AIA FY2025 年报 p.326；补充 EV 变动桥；经济及其他项合并非营运、收购与汇率，资本流动含股息、回购及其他资本变动。",
+          "en": "FY2025: AIA FY2025 Annual Report, p.326; Supplementary EV movement; economic/other combines non-operating, acquisition and FX items, while capital flows include dividends, buy-backs and other capital movements."
+        }
+      ],
+      "evCapitalFlows": [
+        {
+          "zh": "FY2023：AIA FY2023 年报 p.339；补充 EV 变动桥；经济及其他项合并非营运、收购与汇率，资本流动含股息、回购及其他资本变动。",
+          "en": "FY2023: AIA FY2023 Annual Report, p.339; Supplementary EV movement; economic/other combines non-operating, acquisition and FX items, while capital flows include dividends, buy-backs and other capital movements."
+        },
+        {
+          "zh": "FY2024：AIA FY2024 年报 p.335；补充 EV 变动桥；经济及其他项合并非营运、收购与汇率，资本流动含股息、回购及其他资本变动。",
+          "en": "FY2024: AIA FY2024 Annual Report, p.335; Supplementary EV movement; economic/other combines non-operating, acquisition and FX items, while capital flows include dividends, buy-backs and other capital movements."
+        },
+        {
+          "zh": "FY2025：AIA FY2025 年报 p.326；补充 EV 变动桥；经济及其他项合并非营运、收购与汇率，资本流动含股息、回购及其他资本变动。",
+          "en": "FY2025: AIA FY2025 Annual Report, p.326; Supplementary EV movement; economic/other combines non-operating, acquisition and FX items, while capital flows include dividends, buy-backs and other capital movements."
+        }
+      ],
+      "evClosing": [
+        {
+          "zh": "FY2023：AIA FY2023 年报 p.339；补充 EV 变动桥；经济及其他项合并非营运、收购与汇率，资本流动含股息、回购及其他资本变动。",
+          "en": "FY2023: AIA FY2023 Annual Report, p.339; Supplementary EV movement; economic/other combines non-operating, acquisition and FX items, while capital flows include dividends, buy-backs and other capital movements."
+        },
+        {
+          "zh": "FY2024：AIA FY2024 年报 p.335；补充 EV 变动桥；经济及其他项合并非营运、收购与汇率，资本流动含股息、回购及其他资本变动。",
+          "en": "FY2024: AIA FY2024 Annual Report, p.335; Supplementary EV movement; economic/other combines non-operating, acquisition and FX items, while capital flows include dividends, buy-backs and other capital movements."
+        },
+        {
+          "zh": "FY2025：AIA FY2025 年报 p.326；补充 EV 变动桥；经济及其他项合并非营运、收购与汇率，资本流动含股息、回购及其他资本变动。",
+          "en": "FY2025: AIA FY2025 Annual Report, p.326; Supplementary EV movement; economic/other combines non-operating, acquisition and FX items, while capital flows include dividends, buy-backs and other capital movements."
+        }
+      ],
+      "evOperatingProfit": [
+        {
+          "zh": "FY2023：AIA FY2023 年报 p.339；补充 EV 变动桥；经济及其他项合并非营运、收购与汇率，资本流动含股息、回购及其他资本变动。",
+          "en": "FY2023: AIA FY2023 Annual Report, p.339; Supplementary EV movement; economic/other combines non-operating, acquisition and FX items, while capital flows include dividends, buy-backs and other capital movements."
+        },
+        {
+          "zh": "FY2024：AIA FY2024 年报 p.335；补充 EV 变动桥；经济及其他项合并非营运、收购与汇率，资本流动含股息、回购及其他资本变动。",
+          "en": "FY2024: AIA FY2024 Annual Report, p.335; Supplementary EV movement; economic/other combines non-operating, acquisition and FX items, while capital flows include dividends, buy-backs and other capital movements."
+        },
+        {
+          "zh": "FY2025：AIA FY2025 年报 p.326；补充 EV 变动桥；经济及其他项合并非营运、收购与汇率，资本流动含股息、回购及其他资本变动。",
+          "en": "FY2025: AIA FY2025 Annual Report, p.326; Supplementary EV movement; economic/other combines non-operating, acquisition and FX items, while capital flows include dividends, buy-backs and other capital movements."
+        }
+      ],
+      "operatingExperienceVariances": [
+        {
+          "zh": "FY2023：AIA FY2023 年报 p.339；补充 EV 变动桥；经济及其他项合并非营运、收购与汇率，资本流动含股息、回购及其他资本变动。",
+          "en": "FY2023: AIA FY2023 Annual Report, p.339; Supplementary EV movement; economic/other combines non-operating, acquisition and FX items, while capital flows include dividends, buy-backs and other capital movements."
+        },
+        {
+          "zh": "FY2024：AIA FY2024 年报 p.335；补充 EV 变动桥；经济及其他项合并非营运、收购与汇率，资本流动含股息、回购及其他资本变动。",
+          "en": "FY2024: AIA FY2024 Annual Report, p.335; Supplementary EV movement; economic/other combines non-operating, acquisition and FX items, while capital flows include dividends, buy-backs and other capital movements."
+        },
+        {
+          "zh": "FY2025：AIA FY2025 年报 p.326；补充 EV 变动桥；经济及其他项合并非营运、收购与汇率，资本流动含股息、回购及其他资本变动。",
+          "en": "FY2025: AIA FY2025 Annual Report, p.326; Supplementary EV movement; economic/other combines non-operating, acquisition and FX items, while capital flows include dividends, buy-backs and other capital movements."
+        }
+      ],
+      "operatingAssumptionChanges": [
+        {
+          "zh": "FY2023：AIA FY2023 年报 p.339；补充 EV 变动桥；经济及其他项合并非营运、收购与汇率，资本流动含股息、回购及其他资本变动。",
+          "en": "FY2023: AIA FY2023 Annual Report, p.339; Supplementary EV movement; economic/other combines non-operating, acquisition and FX items, while capital flows include dividends, buy-backs and other capital movements."
+        },
+        {
+          "zh": "FY2024：AIA FY2024 年报 p.335；补充 EV 变动桥；经济及其他项合并非营运、收购与汇率，资本流动含股息、回购及其他资本变动。",
+          "en": "FY2024: AIA FY2024 Annual Report, p.335; Supplementary EV movement; economic/other combines non-operating, acquisition and FX items, while capital flows include dividends, buy-backs and other capital movements."
+        },
+        {
+          "zh": "FY2025：AIA FY2025 年报 p.326；补充 EV 变动桥；经济及其他项合并非营运、收购与汇率，资本流动含股息、回购及其他资本变动。",
+          "en": "FY2025: AIA FY2025 Annual Report, p.326; Supplementary EV movement; economic/other combines non-operating, acquisition and FX items, while capital flows include dividends, buy-backs and other capital movements."
+        }
+      ],
+      "financeCosts": [
+        {
+          "zh": "FY2023：AIA FY2023 年报 p.339；补充 EV 变动桥；经济及其他项合并非营运、收购与汇率，资本流动含股息、回购及其他资本变动。",
+          "en": "FY2023: AIA FY2023 Annual Report, p.339; Supplementary EV movement; economic/other combines non-operating, acquisition and FX items, while capital flows include dividends, buy-backs and other capital movements."
+        },
+        {
+          "zh": "FY2024：AIA FY2024 年报 p.335；补充 EV 变动桥；经济及其他项合并非营运、收购与汇率，资本流动含股息、回购及其他资本变动。",
+          "en": "FY2024: AIA FY2024 Annual Report, p.335; Supplementary EV movement; economic/other combines non-operating, acquisition and FX items, while capital flows include dividends, buy-backs and other capital movements."
+        },
+        {
+          "zh": "FY2025：AIA FY2025 年报 p.326；补充 EV 变动桥；经济及其他项合并非营运、收购与汇率，资本流动含股息、回购及其他资本变动。",
+          "en": "FY2025: AIA FY2025 Annual Report, p.326; Supplementary EV movement; economic/other combines non-operating, acquisition and FX items, while capital flows include dividends, buy-backs and other capital movements."
+        }
+      ],
+      "lcsmAvailableCapital": [
+        {
+          "zh": "FY2023：AIA FY2023 年报 p.45；GWS 下合资格资本资源及 GPCR，用于复算 PCR 覆盖率。",
+          "en": "FY2023: AIA FY2023 Annual Report, p.45; GWS eligible capital resources and GPCR used to recompute PCR coverage."
+        },
+        {
+          "zh": "FY2024：AIA FY2024 年报 p.49；GWS 下合资格资本资源及 GPCR，用于复算 PCR 覆盖率。",
+          "en": "FY2024: AIA FY2024 Annual Report, p.49; GWS eligible capital resources and GPCR used to recompute PCR coverage."
+        },
+        {
+          "zh": "FY2025：AIA FY2025 年报 p.47；GWS 下合资格资本资源及 GPCR，用于复算 PCR 覆盖率。",
+          "en": "FY2025: AIA FY2025 Annual Report, p.47; GWS eligible capital resources and GPCR used to recompute PCR coverage."
+        }
+      ],
+      "lcsmRequiredCapitalPCR": [
+        {
+          "zh": "FY2023：AIA FY2023 年报 p.45；GWS 下合资格资本资源及 GPCR，用于复算 PCR 覆盖率。",
+          "en": "FY2023: AIA FY2023 Annual Report, p.45; GWS eligible capital resources and GPCR used to recompute PCR coverage."
+        },
+        {
+          "zh": "FY2024：AIA FY2024 年报 p.49；GWS 下合资格资本资源及 GPCR，用于复算 PCR 覆盖率。",
+          "en": "FY2024: AIA FY2024 Annual Report, p.49; GWS eligible capital resources and GPCR used to recompute PCR coverage."
+        },
+        {
+          "zh": "FY2025：AIA FY2025 年报 p.47；GWS 下合资格资本资源及 GPCR，用于复算 PCR 覆盖率。",
+          "en": "FY2025: AIA FY2025 Annual Report, p.47; GWS eligible capital resources and GPCR used to recompute PCR coverage."
+        }
+      ],
+      "shareholderCapitalResources": [
+        {
+          "zh": "FY2023：AIA FY2023 年报 p.48；股东资本比率分子与分母；二级债务不重复加计。",
+          "en": "FY2023: AIA FY2023 Annual Report, p.48; Numerator and denominator of the shareholder capital ratio; Tier 2 debt is not double counted."
+        },
+        {
+          "zh": "FY2024：AIA FY2024 年报 p.48；股东资本比率分子与分母；二级债务不重复加计。",
+          "en": "FY2024: AIA FY2024 Annual Report, p.48; Numerator and denominator of the shareholder capital ratio; Tier 2 debt is not double counted."
+        },
+        {
+          "zh": "FY2025：AIA FY2025 年报 p.46；股东资本比率分子与分母；二级债务不重复加计。",
+          "en": "FY2025: AIA FY2025 Annual Report, p.46; Numerator and denominator of the shareholder capital ratio; Tier 2 debt is not double counted."
+        }
+      ],
+      "evRequiredCapital": [
+        {
+          "zh": "FY2023：AIA FY2023 年报 p.48；股东资本比率分子与分母；二级债务不重复加计。",
+          "en": "FY2023: AIA FY2023 Annual Report, p.48; Numerator and denominator of the shareholder capital ratio; Tier 2 debt is not double counted."
+        },
+        {
+          "zh": "FY2024：AIA FY2024 年报 p.48；股东资本比率分子与分母；二级债务不重复加计。",
+          "en": "FY2024: AIA FY2024 Annual Report, p.48; Numerator and denominator of the shareholder capital ratio; Tier 2 debt is not double counted."
+        },
+        {
+          "zh": "FY2025：AIA FY2025 年报 p.46；股东资本比率分子与分母；二级债务不重复加计。",
+          "en": "FY2025: AIA FY2025 Annual Report, p.46; Numerator and denominator of the shareholder capital ratio; Tier 2 debt is not double counted."
+        }
+      ],
+      "shortTermInvestmentFluctuations": [
+        {
+          "zh": "FY2023：AIA FY2023 年报 p.36；OPAT 至股东应占 IFRS 净利润的税后调节项，保留官方正负号。",
+          "en": "FY2023: AIA FY2023 Annual Report, p.36; After-tax reconciling items from OPAT to IFRS profit attributable to shareholders, retaining official signs."
+        },
+        {
+          "zh": "FY2024：AIA FY2024 年报 p.38；OPAT 至股东应占 IFRS 净利润的税后调节项，保留官方正负号。",
+          "en": "FY2024: AIA FY2024 Annual Report, p.38; After-tax reconciling items from OPAT to IFRS profit attributable to shareholders, retaining official signs."
+        },
+        {
+          "zh": "FY2025：AIA FY2025 年报 p.38；OPAT 至股东应占 IFRS 净利润的税后调节项，保留官方正负号。",
+          "en": "FY2025: AIA FY2025 Annual Report, p.38; After-tax reconciling items from OPAT to IFRS profit attributable to shareholders, retaining official signs."
+        }
+      ],
+      "otherNonOperatingItems": [
+        {
+          "zh": "FY2023：AIA FY2023 年报 p.36；OPAT 至股东应占 IFRS 净利润的税后调节项，保留官方正负号。",
+          "en": "FY2023: AIA FY2023 Annual Report, p.36; After-tax reconciling items from OPAT to IFRS profit attributable to shareholders, retaining official signs."
+        },
+        {
+          "zh": "FY2024：AIA FY2024 年报 p.38；OPAT 至股东应占 IFRS 净利润的税后调节项，保留官方正负号。",
+          "en": "FY2024: AIA FY2024 Annual Report, p.38; After-tax reconciling items from OPAT to IFRS profit attributable to shareholders, retaining official signs."
+        },
+        {
+          "zh": "FY2025：AIA FY2025 年报 p.38；OPAT 至股东应占 IFRS 净利润的税后调节项，保留官方正负号。",
+          "en": "FY2025: AIA FY2025 Annual Report, p.38; After-tax reconciling items from OPAT to IFRS profit attributable to shareholders, retaining official signs."
+        }
+      ],
+      "evInterestRateDown50BpsImpact": [
+        {
+          "zh": "FY2023：AIA FY2023 年报 p.343；补充 EV 敏感度，保留影响方向与正负号。",
+          "en": "FY2023: AIA FY2023 Annual Report, p.343; Supplementary EV sensitivities, retaining direction and signs."
+        },
+        {
+          "zh": "FY2024：AIA FY2024 年报 p.340；补充 EV 敏感度，保留影响方向与正负号。",
+          "en": "FY2024: AIA FY2024 Annual Report, p.340; Supplementary EV sensitivities, retaining direction and signs."
+        },
+        {
+          "zh": "FY2025：AIA FY2025 年报 p.331；补充 EV 敏感度，保留影响方向与正负号。",
+          "en": "FY2025: AIA FY2025 Annual Report, p.331; Supplementary EV sensitivities, retaining direction and signs."
+        }
+      ],
+      "evEquityMarketDown10PctImpact": [
+        {
+          "zh": "FY2023：AIA FY2023 年报 p.343；补充 EV 敏感度，保留影响方向与正负号。",
+          "en": "FY2023: AIA FY2023 Annual Report, p.343; Supplementary EV sensitivities, retaining direction and signs."
+        },
+        {
+          "zh": "FY2024：AIA FY2024 年报 p.340；补充 EV 敏感度，保留影响方向与正负号。",
+          "en": "FY2024: AIA FY2024 Annual Report, p.340; Supplementary EV sensitivities, retaining direction and signs."
+        },
+        {
+          "zh": "FY2025：AIA FY2025 年报 p.331；补充 EV 敏感度，保留影响方向与正负号。",
+          "en": "FY2025: AIA FY2025 Annual Report, p.331; Supplementary EV sensitivities, retaining direction and signs."
+        }
+      ],
+      "lcsmInterestRateDown50BpsImpactPp": [
+        {
+          "zh": "FY2023：AIA FY2023 年报 p.46；利率下降 50bps 对 LCSM PCR 覆盖率的影响，单位为百分点。",
+          "en": "FY2023: AIA FY2023 Annual Report, p.46; Impact of a 50bps rate decrease on LCSM PCR coverage, in percentage points."
+        },
+        {
+          "zh": "FY2024：AIA FY2024 年报 p.50；利率下降 50bps 对 LCSM PCR 覆盖率的影响，单位为百分点。",
+          "en": "FY2024: AIA FY2024 Annual Report, p.50; Impact of a 50bps rate decrease on LCSM PCR coverage, in percentage points."
+        },
+        {
+          "zh": "FY2025：AIA FY2025 年报 p.48；利率下降 50bps 对 LCSM PCR 覆盖率的影响，单位为百分点。",
+          "en": "FY2025: AIA FY2025 Annual Report, p.48; Impact of a 50bps rate decrease on LCSM PCR coverage, in percentage points."
+        }
+      ],
+      "segmentVonbByMarket": {
+        "hongKong": {
+          "vonb": [
+            {
+              "zh": "FY2023：AIA FY2023 年报 p.336；分市场 headline VONB，抵销前合计；其他市场含 49% Tata AIA Life。",
+              "en": "FY2023: AIA FY2023 Annual Report, p.336; Segment headline VONB before consolidation adjustments; Other Markets includes 49% of Tata AIA Life."
+            },
+            {
+              "zh": "FY2024：AIA FY2024 年报 p.332；分市场 headline VONB，抵销前合计；其他市场含 49% Tata AIA Life。",
+              "en": "FY2024: AIA FY2024 Annual Report, p.332; Segment headline VONB before consolidation adjustments; Other Markets includes 49% of Tata AIA Life."
+            },
+            {
+              "zh": "FY2025：AIA FY2025 年报 p.323；分市场 headline VONB，抵销前合计；其他市场含 49% Tata AIA Life。",
+              "en": "FY2025: AIA FY2025 Annual Report, p.323; Segment headline VONB before consolidation adjustments; Other Markets includes 49% of Tata AIA Life."
+            }
+          ],
+          "vonbForMargin": [
+            {
+              "zh": "FY2023：AIA FY2023 年报 p.338；分市场 margin-basis VONB，剔除养老金且未扣少数股东。",
+              "en": "FY2023: AIA FY2023 Annual Report, p.338; Segment margin-basis VONB excluding pension and gross of NCI."
+            },
+            {
+              "zh": "FY2024：AIA FY2024 年报 p.334；分市场 margin-basis VONB，剔除养老金且未扣少数股东。",
+              "en": "FY2024: AIA FY2024 Annual Report, p.334; Segment margin-basis VONB excluding pension and gross of NCI."
+            },
+            {
+              "zh": "FY2025：AIA FY2025 年报 p.325；分市场 margin-basis VONB，剔除养老金且未扣少数股东。",
+              "en": "FY2025: AIA FY2025 Annual Report, p.325; Segment margin-basis VONB excluding pension and gross of NCI."
+            }
+          ],
+          "vonbMarginPct": [
+            {
+              "zh": "FY2023：AIA FY2023 年报 p.338；官方分市场 VONB margin；泰国高读数受产品结构与医疗共付规则前需求提前影响。",
+              "en": "FY2023: AIA FY2023 Annual Report, p.338; Official segment VONB margin; Thailand reflects product mix and demand brought forward before medical co-payment rules."
+            },
+            {
+              "zh": "FY2024：AIA FY2024 年报 p.334；官方分市场 VONB margin；泰国高读数受产品结构与医疗共付规则前需求提前影响。",
+              "en": "FY2024: AIA FY2024 Annual Report, p.334; Official segment VONB margin; Thailand reflects product mix and demand brought forward before medical co-payment rules."
+            },
+            {
+              "zh": "FY2025：AIA FY2025 年报 p.325；官方分市场 VONB margin；泰国高读数受产品结构与医疗共付规则前需求提前影响。",
+              "en": "FY2025: AIA FY2025 Annual Report, p.325; Official segment VONB margin; Thailand reflects product mix and demand brought forward before medical co-payment rules."
+            }
+          ]
+        },
+        "mainlandChina": {
+          "vonb": [
+            {
+              "zh": "FY2023：AIA FY2023 年报 p.336；分市场 headline VONB，抵销前合计；其他市场含 49% Tata AIA Life。",
+              "en": "FY2023: AIA FY2023 Annual Report, p.336; Segment headline VONB before consolidation adjustments; Other Markets includes 49% of Tata AIA Life."
+            },
+            {
+              "zh": "FY2024：AIA FY2024 年报 p.332；分市场 headline VONB，抵销前合计；其他市场含 49% Tata AIA Life。",
+              "en": "FY2024: AIA FY2024 Annual Report, p.332; Segment headline VONB before consolidation adjustments; Other Markets includes 49% of Tata AIA Life."
+            },
+            {
+              "zh": "FY2025：AIA FY2025 年报 p.323；分市场 headline VONB，抵销前合计；其他市场含 49% Tata AIA Life。",
+              "en": "FY2025: AIA FY2025 Annual Report, p.323; Segment headline VONB before consolidation adjustments; Other Markets includes 49% of Tata AIA Life."
+            }
+          ],
+          "vonbForMargin": [
+            {
+              "zh": "FY2023：AIA FY2023 年报 p.338；分市场 margin-basis VONB，剔除养老金且未扣少数股东。",
+              "en": "FY2023: AIA FY2023 Annual Report, p.338; Segment margin-basis VONB excluding pension and gross of NCI."
+            },
+            {
+              "zh": "FY2024：AIA FY2024 年报 p.334；分市场 margin-basis VONB，剔除养老金且未扣少数股东。",
+              "en": "FY2024: AIA FY2024 Annual Report, p.334; Segment margin-basis VONB excluding pension and gross of NCI."
+            },
+            {
+              "zh": "FY2025：AIA FY2025 年报 p.325；分市场 margin-basis VONB，剔除养老金且未扣少数股东。",
+              "en": "FY2025: AIA FY2025 Annual Report, p.325; Segment margin-basis VONB excluding pension and gross of NCI."
+            }
+          ],
+          "vonbMarginPct": [
+            {
+              "zh": "FY2023：AIA FY2023 年报 p.338；官方分市场 VONB margin；泰国高读数受产品结构与医疗共付规则前需求提前影响。",
+              "en": "FY2023: AIA FY2023 Annual Report, p.338; Official segment VONB margin; Thailand reflects product mix and demand brought forward before medical co-payment rules."
+            },
+            {
+              "zh": "FY2024：AIA FY2024 年报 p.334；官方分市场 VONB margin；泰国高读数受产品结构与医疗共付规则前需求提前影响。",
+              "en": "FY2024: AIA FY2024 Annual Report, p.334; Official segment VONB margin; Thailand reflects product mix and demand brought forward before medical co-payment rules."
+            },
+            {
+              "zh": "FY2025：AIA FY2025 年报 p.325；官方分市场 VONB margin；泰国高读数受产品结构与医疗共付规则前需求提前影响。",
+              "en": "FY2025: AIA FY2025 Annual Report, p.325; Official segment VONB margin; Thailand reflects product mix and demand brought forward before medical co-payment rules."
+            }
+          ]
+        },
+        "thailand": {
+          "vonb": [
+            {
+              "zh": "FY2023：AIA FY2023 年报 p.336；分市场 headline VONB，抵销前合计；其他市场含 49% Tata AIA Life。",
+              "en": "FY2023: AIA FY2023 Annual Report, p.336; Segment headline VONB before consolidation adjustments; Other Markets includes 49% of Tata AIA Life."
+            },
+            {
+              "zh": "FY2024：AIA FY2024 年报 p.332；分市场 headline VONB，抵销前合计；其他市场含 49% Tata AIA Life。",
+              "en": "FY2024: AIA FY2024 Annual Report, p.332; Segment headline VONB before consolidation adjustments; Other Markets includes 49% of Tata AIA Life."
+            },
+            {
+              "zh": "FY2025：AIA FY2025 年报 p.323；分市场 headline VONB，抵销前合计；其他市场含 49% Tata AIA Life。",
+              "en": "FY2025: AIA FY2025 Annual Report, p.323; Segment headline VONB before consolidation adjustments; Other Markets includes 49% of Tata AIA Life."
+            }
+          ],
+          "vonbForMargin": [
+            {
+              "zh": "FY2023：AIA FY2023 年报 p.338；分市场 margin-basis VONB，剔除养老金且未扣少数股东。",
+              "en": "FY2023: AIA FY2023 Annual Report, p.338; Segment margin-basis VONB excluding pension and gross of NCI."
+            },
+            {
+              "zh": "FY2024：AIA FY2024 年报 p.334；分市场 margin-basis VONB，剔除养老金且未扣少数股东。",
+              "en": "FY2024: AIA FY2024 Annual Report, p.334; Segment margin-basis VONB excluding pension and gross of NCI."
+            },
+            {
+              "zh": "FY2025：AIA FY2025 年报 p.325；分市场 margin-basis VONB，剔除养老金且未扣少数股东。",
+              "en": "FY2025: AIA FY2025 Annual Report, p.325; Segment margin-basis VONB excluding pension and gross of NCI."
+            }
+          ],
+          "vonbMarginPct": [
+            {
+              "zh": "FY2023：AIA FY2023 年报 p.338；官方分市场 VONB margin；泰国高读数受产品结构与医疗共付规则前需求提前影响。",
+              "en": "FY2023: AIA FY2023 Annual Report, p.338; Official segment VONB margin; Thailand reflects product mix and demand brought forward before medical co-payment rules."
+            },
+            {
+              "zh": "FY2024：AIA FY2024 年报 p.334；官方分市场 VONB margin；泰国高读数受产品结构与医疗共付规则前需求提前影响。",
+              "en": "FY2024: AIA FY2024 Annual Report, p.334; Official segment VONB margin; Thailand reflects product mix and demand brought forward before medical co-payment rules."
+            },
+            {
+              "zh": "FY2025：AIA FY2025 年报 p.325；官方分市场 VONB margin；泰国高读数受产品结构与医疗共付规则前需求提前影响。",
+              "en": "FY2025: AIA FY2025 Annual Report, p.325; Official segment VONB margin; Thailand reflects product mix and demand brought forward before medical co-payment rules."
+            }
+          ]
+        },
+        "singapore": {
+          "vonb": [
+            {
+              "zh": "FY2023：AIA FY2023 年报 p.336；分市场 headline VONB，抵销前合计；其他市场含 49% Tata AIA Life。",
+              "en": "FY2023: AIA FY2023 Annual Report, p.336; Segment headline VONB before consolidation adjustments; Other Markets includes 49% of Tata AIA Life."
+            },
+            {
+              "zh": "FY2024：AIA FY2024 年报 p.332；分市场 headline VONB，抵销前合计；其他市场含 49% Tata AIA Life。",
+              "en": "FY2024: AIA FY2024 Annual Report, p.332; Segment headline VONB before consolidation adjustments; Other Markets includes 49% of Tata AIA Life."
+            },
+            {
+              "zh": "FY2025：AIA FY2025 年报 p.323；分市场 headline VONB，抵销前合计；其他市场含 49% Tata AIA Life。",
+              "en": "FY2025: AIA FY2025 Annual Report, p.323; Segment headline VONB before consolidation adjustments; Other Markets includes 49% of Tata AIA Life."
+            }
+          ],
+          "vonbForMargin": [
+            {
+              "zh": "FY2023：AIA FY2023 年报 p.338；分市场 margin-basis VONB，剔除养老金且未扣少数股东。",
+              "en": "FY2023: AIA FY2023 Annual Report, p.338; Segment margin-basis VONB excluding pension and gross of NCI."
+            },
+            {
+              "zh": "FY2024：AIA FY2024 年报 p.334；分市场 margin-basis VONB，剔除养老金且未扣少数股东。",
+              "en": "FY2024: AIA FY2024 Annual Report, p.334; Segment margin-basis VONB excluding pension and gross of NCI."
+            },
+            {
+              "zh": "FY2025：AIA FY2025 年报 p.325；分市场 margin-basis VONB，剔除养老金且未扣少数股东。",
+              "en": "FY2025: AIA FY2025 Annual Report, p.325; Segment margin-basis VONB excluding pension and gross of NCI."
+            }
+          ],
+          "vonbMarginPct": [
+            {
+              "zh": "FY2023：AIA FY2023 年报 p.338；官方分市场 VONB margin；泰国高读数受产品结构与医疗共付规则前需求提前影响。",
+              "en": "FY2023: AIA FY2023 Annual Report, p.338; Official segment VONB margin; Thailand reflects product mix and demand brought forward before medical co-payment rules."
+            },
+            {
+              "zh": "FY2024：AIA FY2024 年报 p.334；官方分市场 VONB margin；泰国高读数受产品结构与医疗共付规则前需求提前影响。",
+              "en": "FY2024: AIA FY2024 Annual Report, p.334; Official segment VONB margin; Thailand reflects product mix and demand brought forward before medical co-payment rules."
+            },
+            {
+              "zh": "FY2025：AIA FY2025 年报 p.325；官方分市场 VONB margin；泰国高读数受产品结构与医疗共付规则前需求提前影响。",
+              "en": "FY2025: AIA FY2025 Annual Report, p.325; Official segment VONB margin; Thailand reflects product mix and demand brought forward before medical co-payment rules."
+            }
+          ]
+        },
+        "malaysia": {
+          "vonb": [
+            {
+              "zh": "FY2023：AIA FY2023 年报 p.336；分市场 headline VONB，抵销前合计；其他市场含 49% Tata AIA Life。",
+              "en": "FY2023: AIA FY2023 Annual Report, p.336; Segment headline VONB before consolidation adjustments; Other Markets includes 49% of Tata AIA Life."
+            },
+            {
+              "zh": "FY2024：AIA FY2024 年报 p.332；分市场 headline VONB，抵销前合计；其他市场含 49% Tata AIA Life。",
+              "en": "FY2024: AIA FY2024 Annual Report, p.332; Segment headline VONB before consolidation adjustments; Other Markets includes 49% of Tata AIA Life."
+            },
+            {
+              "zh": "FY2025：AIA FY2025 年报 p.323；分市场 headline VONB，抵销前合计；其他市场含 49% Tata AIA Life。",
+              "en": "FY2025: AIA FY2025 Annual Report, p.323; Segment headline VONB before consolidation adjustments; Other Markets includes 49% of Tata AIA Life."
+            }
+          ],
+          "vonbForMargin": [
+            {
+              "zh": "FY2023：AIA FY2023 年报 p.338；分市场 margin-basis VONB，剔除养老金且未扣少数股东。",
+              "en": "FY2023: AIA FY2023 Annual Report, p.338; Segment margin-basis VONB excluding pension and gross of NCI."
+            },
+            {
+              "zh": "FY2024：AIA FY2024 年报 p.334；分市场 margin-basis VONB，剔除养老金且未扣少数股东。",
+              "en": "FY2024: AIA FY2024 Annual Report, p.334; Segment margin-basis VONB excluding pension and gross of NCI."
+            },
+            {
+              "zh": "FY2025：AIA FY2025 年报 p.325；分市场 margin-basis VONB，剔除养老金且未扣少数股东。",
+              "en": "FY2025: AIA FY2025 Annual Report, p.325; Segment margin-basis VONB excluding pension and gross of NCI."
+            }
+          ],
+          "vonbMarginPct": [
+            {
+              "zh": "FY2023：AIA FY2023 年报 p.338；官方分市场 VONB margin；泰国高读数受产品结构与医疗共付规则前需求提前影响。",
+              "en": "FY2023: AIA FY2023 Annual Report, p.338; Official segment VONB margin; Thailand reflects product mix and demand brought forward before medical co-payment rules."
+            },
+            {
+              "zh": "FY2024：AIA FY2024 年报 p.334；官方分市场 VONB margin；泰国高读数受产品结构与医疗共付规则前需求提前影响。",
+              "en": "FY2024: AIA FY2024 Annual Report, p.334; Official segment VONB margin; Thailand reflects product mix and demand brought forward before medical co-payment rules."
+            },
+            {
+              "zh": "FY2025：AIA FY2025 年报 p.325；官方分市场 VONB margin；泰国高读数受产品结构与医疗共付规则前需求提前影响。",
+              "en": "FY2025: AIA FY2025 Annual Report, p.325; Official segment VONB margin; Thailand reflects product mix and demand brought forward before medical co-payment rules."
+            }
+          ]
+        },
+        "otherMarkets": {
+          "vonb": [
+            {
+              "zh": "FY2023：AIA FY2023 年报 p.336；分市场 headline VONB，抵销前合计；其他市场含 49% Tata AIA Life。",
+              "en": "FY2023: AIA FY2023 Annual Report, p.336; Segment headline VONB before consolidation adjustments; Other Markets includes 49% of Tata AIA Life."
+            },
+            {
+              "zh": "FY2024：AIA FY2024 年报 p.332；分市场 headline VONB，抵销前合计；其他市场含 49% Tata AIA Life。",
+              "en": "FY2024: AIA FY2024 Annual Report, p.332; Segment headline VONB before consolidation adjustments; Other Markets includes 49% of Tata AIA Life."
+            },
+            {
+              "zh": "FY2025：AIA FY2025 年报 p.323；分市场 headline VONB，抵销前合计；其他市场含 49% Tata AIA Life。",
+              "en": "FY2025: AIA FY2025 Annual Report, p.323; Segment headline VONB before consolidation adjustments; Other Markets includes 49% of Tata AIA Life."
+            }
+          ],
+          "vonbForMargin": [
+            {
+              "zh": "FY2023：AIA FY2023 年报 p.338；分市场 margin-basis VONB，剔除养老金且未扣少数股东。",
+              "en": "FY2023: AIA FY2023 Annual Report, p.338; Segment margin-basis VONB excluding pension and gross of NCI."
+            },
+            {
+              "zh": "FY2024：AIA FY2024 年报 p.334；分市场 margin-basis VONB，剔除养老金且未扣少数股东。",
+              "en": "FY2024: AIA FY2024 Annual Report, p.334; Segment margin-basis VONB excluding pension and gross of NCI."
+            },
+            {
+              "zh": "FY2025：AIA FY2025 年报 p.325；分市场 margin-basis VONB，剔除养老金且未扣少数股东。",
+              "en": "FY2025: AIA FY2025 Annual Report, p.325; Segment margin-basis VONB excluding pension and gross of NCI."
+            }
+          ],
+          "vonbMarginPct": [
+            {
+              "zh": "FY2023：AIA FY2023 年报 p.338；官方分市场 VONB margin；泰国高读数受产品结构与医疗共付规则前需求提前影响。",
+              "en": "FY2023: AIA FY2023 Annual Report, p.338; Official segment VONB margin; Thailand reflects product mix and demand brought forward before medical co-payment rules."
+            },
+            {
+              "zh": "FY2024：AIA FY2024 年报 p.334；官方分市场 VONB margin；泰国高读数受产品结构与医疗共付规则前需求提前影响。",
+              "en": "FY2024: AIA FY2024 Annual Report, p.334; Official segment VONB margin; Thailand reflects product mix and demand brought forward before medical co-payment rules."
+            },
+            {
+              "zh": "FY2025：AIA FY2025 年报 p.325；官方分市场 VONB margin；泰国高读数受产品结构与医疗共付规则前需求提前影响。",
+              "en": "FY2025: AIA FY2025 Annual Report, p.325; Official segment VONB margin; Thailand reflects product mix and demand brought forward before medical co-payment rules."
+            }
+          ]
+        }
+      }
+    }
+  },
+  "calculationBaselines": {
+    "FY2022": {
+      "csmClosing": 50225,
+      "embeddedValue_EV": 68865,
+      "shareholdersAllocatedEquity": 47171,
+      "source": {
+        "zh": "FY2022 期末净 CSM 50,225：AIA FY2023 年报 p.33；期末 EV 68,865：pp.333、339；股东分配权益 47,171：p.38。仅用于 FY2023 期初余额、EV 桥及平均权益复算。",
+        "en": "FY2022 closing net CSM of USD 50,225 million: AIA FY2023 Annual Report, p.33; closing EV of USD 68,865 million: pp.333,339; shareholders' allocated equity of USD 47,171 million: p.38. Used only for FY2023 opening balances, the EV bridge and average-equity recomputation."
+      }
+    }
+  },
+  "citations": {
+    "statementConvention": {
+      "zh": "金额均为百万美元，历史序列采用 AER。保险服务费用与再保险净费用以正数绝对值保存，OPAT 调节项保留官方正负号；netProfitIFRS 与 OPAT 均为股东应占、不含少数股东。",
+      "en": "Amounts are USD million and historical series use AER. Insurance service and net reinsurance expenses are positive absolute amounts, OPAT adjustments retain official signs, and both IFRS net profit and OPAT are attributable to shareholders excluding NCI."
+    },
+    "actuarialConvention": {
+      "zh": "contractualServiceMargin_CSM 是税前、扣再保险的期末净 CSM；netCsmAfterTaxAndNci 才用于全面权益。VONB margin 使用剔除养老金、未扣少数股东的专用分子；revenueMix 则是抵销前 headline 分市场 VONB，两者不得混用。",
+      "en": "contractualServiceMargin_CSM is closing CSM net of reinsurance before tax; netCsmAfterTaxAndNci is used in comprehensive equity. VONB margin uses a numerator excluding pension and gross of NCI, while revenueMix uses segment headline VONB before adjustments; these bases are not interchangeable."
+    },
+    "marketPulseCompatibility": {
+      "zh": "revenueTotal 等于保险服务收入，operatingMarginPct 为 OPAT／保险服务收入；termDepositsAndShortTermInvestments 等于金融投资总额，仅为首页兼容，不能据此计算寿险净现金或企业 FCFF。",
+      "en": "revenueTotal equals insurance revenue and operatingMarginPct is OPAT divided by insurance revenue. termDepositsAndShortTermInvestments maps to total financial investments solely for homepage compatibility and must not be used to calculate life-insurer net cash or corporate FCFF."
+    }
+  },
+  "evidenceSources": [
+    {
+      "title": {
+        "zh": "AIA FY2023 年报",
+        "en": "AIA Annual Report 2023"
+      },
+      "url": "https://www.aia.com/content/dam/group-wise/en/docs/annual-report/2024041200326.pdf",
+      "scope": {
+        "zh": "FY2023 IFRS 17、CSM、EV、LCSM 及 FY2022 期初基数。",
+        "en": "FY2023 IFRS 17, CSM, EV, LCSM and FY2022 opening bases."
+      }
+    },
+    {
+      "title": {
+        "zh": "AIA FY2024 年报",
+        "en": "AIA Annual Report 2024"
+      },
+      "url": "https://www.aia.com/content/dam/group-wise/en/docs/investor-relations/2025/2024%20Annual%20Report%20(Eng).pdf",
+      "scope": {
+        "zh": "FY2024 与 FY2023 比较数、资本返还政策及内地扩张。",
+        "en": "FY2024 and FY2023 comparatives, capital-return policy and Mainland expansion."
+      }
+    },
+    {
+      "title": {
+        "zh": "AIA FY2025 年报",
+        "en": "AIA Annual Report 2025"
+      },
+      "url": "https://www.aia.com/content/dam/group-wise/en/docs/investor-relations/2025/AIA%202025%20annual%20report_EN.pdf",
+      "scope": {
+        "zh": "FY2025 IFRS 17、CSM、EV、UFSG、LCSM、敏感度与管理层目标。",
+        "en": "FY2025 IFRS 17, CSM, EV, UFSG, LCSM, sensitivities and management targets."
+      }
+    },
+    {
+      "title": {
+        "zh": "AIA 1Q2024 公告",
+        "en": "AIA 1Q2024 Update"
+      },
+      "url": "https://www.aia.com/content/dam/group-wise/en/docs/investor-relations/2024/AIA%20Group%20First%20Quarter%202024%20Update%20(Eng).pdf",
+      "scope": {
+        "zh": "120 亿美元回购扩增、75% Net FSG、渐进派息与资本目标。",
+        "en": "USD 12 billion buy-back expansion, 75% Net FSG, progressive dividends and capital targets."
+      }
+    },
+    {
+      "title": {
+        "zh": "AIA 1H2025 中报",
+        "en": "AIA 1H2025 Interim Report"
+      },
+      "url": "https://www.aia.com/content/dam/group-wise/en/docs/investor-relations/2025/e_2025%20Interim%20Report%20(ESS).pdf",
+      "scope": {
+        "zh": "16 亿美元回购完成及内地四地开业。",
+        "en": "Completion of the USD 1.6 billion buy-back and four Mainland launches."
+      }
+    },
+    {
+      "title": {
+        "zh": "AIA FY2025 年度业绩公告",
+        "en": "AIA FY2025 Annual Results Announcement"
+      },
+      "url": "https://www.aia.com/content/dam/group-wise/en/docs/investor-relations/2026/AIA%20Group%202025%20Annual%20Results%20Ann%20(Eng).pdf",
+      "scope": {
+        "zh": "1,743 百万美元 2026 回购计划与 FY2025 资本返还。",
+        "en": "USD 1,743 million 2026 buy-back and FY2025 capital returns."
+      }
+    },
+    {
+      "title": {
+        "zh": "AIA 1H2026 中期业绩公告",
+        "en": "AIA 1H2026 Interim Results Announcement"
+      },
+      "url": "https://www.aia.com/content/dam/group-wise/en/docs/investor-relations/2026/AIA%20Group%202026%20Interim%20Results%20Ann_Eng.pdf",
+      "scope": {
+        "zh": "2026 回购完成、OPAT CAGR 与资本目标进度，不混入历史数组。",
+        "en": "2026 buy-back completion and progress on OPAT CAGR and capital targets, excluded from historical arrays."
+      }
+    },
+    {
+      "title": {
+        "zh": "AIA 3Q2026 新业务公告",
+        "en": "AIA 3Q2026 New Business Highlights"
+      },
+      "url": "https://www.aia.com/content/dam/group-wise/en/docs/investor-relations/2026/AIA%20Group%202026%20Q3%20New%20Business%20Highlights%20(Eng).pdf",
+      "scope": {
+        "zh": "2023–2026 OPAT CAGR 最新持续目标进度。",
+        "en": "Latest progress on the ongoing 2023-2026 OPAT CAGR target."
+      }
+    },
+    {
+      "title": {
+        "zh": "Yahoo Finance 1299.HK 历史行情",
+        "en": "Yahoo Finance 1299.HK Historical Prices"
+      },
+      "url": "https://finance.yahoo.com/quote/1299.HK/history/",
+      "scope": {
+        "zh": "2026-12-15 港元收盘价 69.95，仅作市场快照。",
+        "en": "HKD close of 69.95 on 2026-12-15, used only as a market snapshot."
+      }
+    },
+    {
+      "title": {
+        "zh": "HKMA 月末 USD/HKD 汇率",
+        "en": "HKMA Month-end USD/HKD Exchange Rate"
+      },
+      "url": "https://api.hkma.gov.hk/public/market-data-and-statistics/monthly-statistical-bulletin/er-ir/hkd-fer-endperiod?offset=0",
+      "scope": {
+        "zh": "2025-12-31 汇率 7.78375，用于美元估值折算港元。",
+        "en": "Rate of 7.78375 at 2025-12-31 used to translate USD valuation into HKD."
+      }
+    },
+    {
+      "title": {
+        "zh": "AIA 2022 回购公告",
+        "en": "AIA 2022 Buy-back Announcement"
+      },
+      "url": "https://www.aia.com/en/media-centre/press-releases/2022/aia-group-press-release-20220311",
+      "scope": {
+        "zh": "最初 100 亿美元三年回购承诺。",
+        "en": "Original USD 10.0 billion three-year buy-back commitment."
+      }
+    },
+    {
+      "title": {
+        "zh": "AIA 1H2025 分析师演示",
+        "en": "AIA 1H2025 Analyst Presentation"
+      },
+      "url": "https://www.aia.com/content/dam/group-wise/en/docs/investor-relations/2025/AIA%20Group%202025%20Interim%20Results%20Analyst%20Presentation%20(Final).pdf",
+      "scope": {
+        "zh": "内地新地区 2025–2030 VONB CAGR 40% 目标。",
+        "en": "Mainland new-geography VONB CAGR target of 40% for 2025-2030."
+      }
+    }
+  ]
+}

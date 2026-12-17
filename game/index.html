@@ -16,7 +16,7 @@
         <h1 class="game-title" id="game-title">城市之王</h1>
         <span class="game-subtitle" id="game-subtitle">从深水埗一间小铺，做到称霸香港 18 区</span>
       </div>
-      <span class="cool04-pill" id="cool04-teaser">🕹️ Cool04 游乐场筹备中，迟点见</span>
+      <span class="cool04-pill" id="cool04-teaser">🕹️ 游乐场即将上线，迟点见</span>
     </div>
 
     <div class="masthead-controls">
@@ -32,13 +32,17 @@
   </header>
 
   <!-- 2. High-Dopamine Tycoon HUD: Hero Black-Gold Vault + Rival Chase Bar + Clock -->
-  <section class="hud-deck" aria-label="Business Dashboard">
+  <section class="hud-deck is-mobile-compact" id="hud-deck" aria-label="Business Dashboard">
     <div class="hud-top-row">
       <!-- C-Spot Hero Cash Vault -->
       <div class="vault-hero-card" id="hud-vault-card">
         <div class="vault-top-line">
           <span class="vault-label" id="lbl-cash">💰 钱包现金</span>
-          <span class="vault-profit-pill" id="sub-daily-profit">日净 HK$0</span>
+          <div class="vault-top-pills">
+            <span class="vault-profit-pill" id="sub-daily-profit">日净 HK$0</span>
+            <span class="mobile-hud-day-pill" id="mobile-hud-day-pill">第 1 天 · 0/54</span>
+            <button type="button" class="hud-collapse-btn" id="btn-hud-toggle" aria-expanded="false">📊 详情 ▾</button>
+          </div>
         </div>
         <div class="vault-amount" id="val-cash">HK$180,000</div>
       </div>
@@ -104,10 +108,11 @@
   <!-- 3. Main Split Workspace: Neon Night 18-District Map + Right Control Dock -->
   <main class="workspace-grid">
     <!-- Left Column: Hong Kong Neon Night Map Stage -->
-    <section class="map-stage-card" aria-label="Hong Kong 18-District Map">
+    <section class="map-stage-card" id="map-stage-card" aria-label="Hong Kong 18-District Map">
       <div class="map-toolbar">
         <div class="district-chips-scroll" id="district-filter-bar"></div>
         <div class="zoom-controls">
+          <button type="button" class="zoom-btn touch-pan-toggle" id="btn-touch-pan" aria-pressed="false">🖐️ 拖图</button>
           <button type="button" class="zoom-btn" id="btn-zoom-in" title="Zoom In">＋</button>
           <button type="button" class="zoom-btn" id="btn-zoom-out" title="Zoom Out">－</button>
           <button type="button" class="zoom-btn" id="btn-zoom-reset">复位视图</button>
@@ -144,7 +149,7 @@
     </section>
 
     <!-- Right Column: Tabbed Control Dock -->
-    <aside class="control-dock" aria-label="Management Control Dock">
+    <aside class="control-dock" id="control-dock" aria-label="Management Control Dock">
       <nav class="dock-tabs" id="dock-tabs">
         <button type="button" class="dock-tab-btn active" data-tab="map" id="tab-btn-map">🗺️ 全港地图</button>
         <button type="button" class="dock-tab-btn" data-tab="managers" id="tab-btn-managers">🧢 店长猎头</button>
@@ -156,6 +161,14 @@
       <div class="dock-body" id="dock-body"></div>
     </aside>
   </main>
+
+  <!-- Mobile Bottom Quick-Jump Dock (<= 768px) -->
+  <nav class="mobile-quick-nav" id="mobile-quick-nav" aria-label="Mobile quick navigation">
+    <button type="button" class="mnav-btn is-active" id="btn-mnav-map">🗺️ 看地图</button>
+    <button type="button" class="mnav-btn" id="btn-mnav-shop">🏪 开店管店</button>
+    <button type="button" class="mnav-btn" id="btn-mnav-mgr">🧢 抽店长</button>
+    <button type="button" class="mnav-btn" id="btn-mnav-rank">🏆 首富榜</button>
+  </nav>
 
   <!-- 4. Click-to-Inspect Bubble Incident Modal (Never auto-interrupts gameplay!) -->
   <div class="event-modal-backdrop" id="event-modal-backdrop" role="dialog" aria-modal="true">

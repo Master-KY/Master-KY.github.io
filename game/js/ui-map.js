@@ -83,6 +83,20 @@ let gAtmosphere = null;
 let onSelectPlotCallback = null;
 let onSelectDistrictCallback = null;
 let onClickBubbleCallback = null;
+let touchPanEnabled = false;
+
+export function setTouchPanMode(enabled) {
+  touchPanEnabled = Boolean(enabled);
+  const wrap = stageContainer?.closest(".map-canvas-wrap");
+  if (wrap) {
+    wrap.classList.toggle("is-touch-pan", touchPanEnabled);
+  }
+  return touchPanEnabled;
+}
+
+export function isTouchPanMode() {
+  return touchPanEnabled;
+}
 
 function elSvg(tag, attrs = {}, text = null) {
   const node = document.createElementNS(SVG_NS, tag);
@@ -1077,6 +1091,7 @@ function setCameraTarget(x, y, w, h) {
 
 export function resetMapCamera() {
   STATE.selectedDistrictId = "all";
+  setTouchPanMode(false);
   setCameraTarget(0, 0, MAP_W, MAP_H);
 }
 
@@ -1131,6 +1146,9 @@ function bindCameraInteractions() {
   svgRoot.addEventListener(
     "wheel",
     (e) => {
+      if (window.innerWidth <= 900 && !touchPanEnabled && !e.ctrlKey) {
+        return;
+      }
       e.preventDefault();
       const rect = svgRoot.getBoundingClientRect();
       const mx = (e.clientX - rect.left) / rect.width;
@@ -1146,6 +1164,12 @@ function bindCameraInteractions() {
 
   svgRoot.addEventListener("pointerdown", (e) => {
     if (e.button !== 0) return;
+    // On touch screens, preserve 1-finger vertical page scrolling unless touch-pan mode is explicitly armed
+    if (e.pointerType === "touch" && !touchPanEnabled) {
+      camera.isDragging = false;
+      camera.dragMoved = false;
+      return;
+    }
     camera.isDragging = true;
     camera.dragMoved = false;
     camera.startClientX = e.clientX;
@@ -1153,6 +1177,62 @@ function bindCameraInteractions() {
     camera.startCamX = camera.targetX;
     camera.startCamY = camera.targetY;
   });
+
+  // Two-finger pinch-zoom & pan on touch screens (never blocks 1-finger page scroll!)
+  let pinchState = null;
+  svgRoot.addEventListener(
+    "touchstart",
+    (e) => {
+      if (e.touches.length === 2) {
+        const [t1, t2] = [e.touches[0], e.touches[1]];
+        const dist = Math.hypot(t2.clientX - t1.clientX, t2.clientY - t1.clientY);
+        pinchState = {
+          startDist: Math.max(20, dist),
+          midX: (t1.clientX + t2.clientX) / 2,
+          midY: (t1.clientY + t2.clientY) / 2,
+          startW: camera.targetW,
+          startX: camera.targetX,
+          startY: camera.targetY
+        };
+      }
+    },
+    { passive: true }
+  );
+
+  svgRoot.addEventListener(
+    "touchmove",
+    (e) => {
+      if (e.touches.length === 2 && pinchState) {
+        e.preventDefault();
+        const [t1, t2] = [e.touches[0], e.touches[1]];
+        const dist = Math.max(20, Math.hypot(t2.clientX - t1.clientX, t2.clientY - t1.clientY));
+        const midX = (t1.clientX + t2.clientX) / 2;
+        const midY = (t1.clientY + t2.clientY) / 2;
+        const rect = svgRoot.getBoundingClientRect();
+        const scaleRatio = pinchState.startDist / dist;
+        const next = clampCamera(
+          0,
+          0,
+          pinchState.startW * scaleRatio,
+          (pinchState.startW * scaleRatio * MAP_H) / MAP_W
+        );
+        const dx = ((midX - pinchState.midX) / rect.width) * next.w;
+        const dy = ((midY - pinchState.midY) / rect.height) * next.h;
+        const cx = pinchState.startX + pinchState.startW / 2 - dx;
+        const cy = pinchState.startY + (pinchState.startW * MAP_H) / MAP_W / 2 - dy;
+        setCameraTarget(cx - next.w / 2, cy - next.h / 2, next.w, next.h);
+      }
+    },
+    { passive: false }
+  );
+
+  svgRoot.addEventListener(
+    "touchend",
+    (e) => {
+      if (e.touches.length < 2) pinchState = null;
+    },
+    { passive: true }
+  );
 
   window.addEventListener("pointermove", (e) => {
     if (!camera.isDragging || !svgRoot) return;

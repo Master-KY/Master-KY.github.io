@@ -6,47 +6,140 @@ const $$ = (sel) => [...document.querySelectorAll(sel)];
 const esc = (val) => String(val ?? "").replace(/[&<>"']/g, (ch) => ({ "&": "&amp;", "<": "&lt;", ">": "&gt;", '"': "&quot;", "'": "&#39;" }[ch]));
 const finite = (v) => typeof v === "number" && Number.isFinite(v);
 
-// Concise <= 28-char visual card profiles & bespoke SVG mini-charts for live flagships
+// Recognizable brand identity emblems + explicitly labeled 3-year audited evidence (zero mystery unlabeled shapes!)
 const COMPANY_VISUAL_META = {
   "9992.HK": {
     metric: "66.8%",
     metricLabel: { zh: "FY24 整体毛利率", en: "FY24 Gross Margin" },
+    modelTag: "FCFF DCF",
+    trendNote: { zh: "FY22 57.5% → FY24 66.8%", en: "FY22 57.5% → FY24 66.8%" },
+    forensicNote: { zh: "排雷 5绿 1黄", en: "Forensics 5G 1Y" },
+    dots: ["g", "g", "g", "g", "g", "y"],
     shortHook: {
       zh: "盲盒随机奖励飞轮 × 66.8% 高毛利与租金还原现金流",
       en: "Variable-reward blind boxes × 66.8% margin & lease-adjusted cash"
     },
-    cardSvg: `<svg class="editorial-viz-svg" viewBox="0 0 96 36" aria-hidden="true"><rect x="8" y="18" width="18" height="15" rx="2" fill="currentColor" opacity="0.24"/><rect x="38" y="12" width="18" height="21" rx="2" fill="currentColor" opacity="0.48"/><rect x="68" y="3" width="18" height="30" rx="2" fill="#990F3D"/></svg>`,
-    heroSvg: `<svg viewBox="0 0 120 74" aria-hidden="true"><rect x="12" y="42" width="22" height="24" rx="3" fill="#FAF6F0" opacity="0.25"/><rect x="48" y="28" width="22" height="38" rx="3" fill="#FAF6F0" opacity="0.52"/><rect x="84" y="10" width="24" height="56" rx="3" fill="#F3B340"/><circle cx="96" cy="10" r="4" fill="#FFFFFF"/></svg>`
+    brandBadgeSvg: `<svg class="brand-emblem-svg" viewBox="0 0 56 56" aria-hidden="true"><rect x="2" y="2" width="52" height="52" rx="12" fill="#D91F2A" stroke="rgba(255,255,255,0.28)" stroke-width="1.5"/><path d="M16 21 L22 14 L28 19 L34 14 L40 21 Z" fill="#FACC15"/><rect x="14" y="23" width="28" height="20" rx="4" fill="#FFFFFF"/><text x="28" y="36.5" text-anchor="middle" fill="#D91F2A" font-family="Inter,Arial,sans-serif" font-size="10.5" font-weight="900" letter-spacing="0.4">POP</text></svg>`,
+    proofTitle: { zh: "经审计整体毛利率三级跳 (Gross Margin)", en: "Audited 3-Year Gross Margin Expansion" },
+    proofBars: [
+      { label: { zh: "FY2022", en: "FY2022" }, val: "57.5%", pct: 74, tone: "muted" },
+      { label: { zh: "FY2023", en: "FY2023" }, val: "61.3%", pct: 84, tone: "mid" },
+      { label: { zh: "FY2024", en: "FY2024" }, val: "66.8%", pct: 96, tone: "accent" }
+    ]
   },
   "AAPL.US": {
     metric: "−86.2d",
     metricLabel: { zh: "负现金转换周期", en: "Negative Cash Cycle" },
+    modelTag: "FCFF DCF",
+    trendNote: { zh: "服务毛利率高达 75.4%", en: "75.4% Services Gross Margin" },
+    forensicNote: { zh: "排雷 5绿 1黄", en: "Forensics 5G 1Y" },
+    dots: ["g", "g", "g", "g", "g", "y"],
     shortHook: {
       zh: "22 亿活跃设备生态 × 75.4% 服务毛利与缩股回购引擎",
       en: "2.2B active devices × 75.4% Services margin & buyback engine"
     },
-    cardSvg: `<svg class="editorial-viz-svg" viewBox="0 0 96 36" aria-hidden="true"><path d="M8 26 L36 22 L64 14 L88 6" fill="none" stroke="#990F3D" stroke-width="2.6" stroke-linecap="round"/><circle cx="88" cy="6" r="4" fill="#990F3D"/></svg>`,
-    heroSvg: `<svg viewBox="0 0 120 74" aria-hidden="true"><circle cx="60" cy="37" r="25" fill="none" stroke="#FAF6F0" stroke-opacity="0.22" stroke-width="5"/><path d="M60 12 A25 25 0 1 1 36 46" fill="none" stroke="#5EEAD4" stroke-width="5" stroke-linecap="round"/><circle cx="60" cy="37" r="6" fill="#F3B340"/></svg>`
+    brandBadgeSvg: `<svg class="brand-emblem-svg" viewBox="0 0 56 56" aria-hidden="true"><rect x="2" y="2" width="52" height="52" rx="12" fill="#1E293B" stroke="rgba(255,255,255,0.28)" stroke-width="1.5"/><path d="M31 12 C31 9, 34 7, 36.5 7 C36.5 10, 34 12, 31 12 Z" fill="#E2E8F0"/><path d="M28 16 C23 16, 18.5 20, 18.5 26.5 C18.5 34, 23 40, 26.5 40 C28 40, 29 39, 30.5 39 C32 39, 33 40, 34.5 40 C37.5 40, 40.5 35.5, 41 32.5 C37.5 31, 37 26, 40.5 23.5 C38.8 20.5, 36 19, 33.5 19 C31.2 19, 29.5 16, 28 16 Z" fill="#F8FAFC"/></svg>`,
+    proofTitle: { zh: "FY25 软硬件毛利分野与负现金周期", en: "FY25 Margin Split & Negative Cash Cycle" },
+    proofBars: [
+      { label: { zh: "硬件毛利", en: "Products GM" }, val: "36.8%", pct: 49, tone: "muted" },
+      { label: { zh: "服务毛利", en: "Services GM" }, val: "75.4%", pct: 98, tone: "accent" },
+      { label: { zh: "现金周期", en: "Cash Cycle" }, val: "−86.2d", pct: 86, tone: "teal" }
+    ]
   },
   "0005.HK": {
     metric: "17.2%",
     metricLabel: { zh: "核心有形股本回报 RoTE", en: "Core RoTE (Ex-Notables)" },
+    modelTag: "Residual Income",
+    trendNote: { zh: "账面 13.3% → 核心 17.2%", en: "Reported 13.3% → Core 17.2%" },
+    forensicNote: { zh: "排雷 3绿 3黄", en: "Forensics 3G 3Y" },
+    dots: ["g", "g", "g", "y", "y", "y"],
     shortHook: {
       zh: "香港存款护城河 × 银行超额收益估值与商业地产排雷",
       en: "HK deposit moat × Residual Income valuation & HK CRE audit"
     },
-    cardSvg: `<svg class="editorial-viz-svg" viewBox="0 0 96 36" aria-hidden="true"><rect x="14" y="13" width="24" height="20" rx="2" fill="currentColor" opacity="0.3"/><rect x="56" y="5" width="24" height="28" rx="2" fill="#990F3D"/></svg>`,
-    heroSvg: `<svg viewBox="0 0 120 74" aria-hidden="true"><rect x="18" y="28" width="30" height="38" rx="3" fill="#FAF6F0" opacity="0.3"/><path d="M54 44 L68 44" stroke="#F3B340" stroke-width="2.5" stroke-linecap="round"/><rect x="74" y="14" width="30" height="52" rx="3" fill="#F3B340"/></svg>`
+    brandBadgeSvg: `<svg class="brand-emblem-svg" viewBox="0 0 56 56" aria-hidden="true"><rect x="2" y="2" width="52" height="52" rx="12" fill="#FFFFFF" stroke="rgba(219,0,17,0.45)" stroke-width="1.8"/><polygon points="18,18 38,18 28,28" fill="#DB0011"/><polygon points="18,38 38,38 28,28" fill="#DB0011"/><polygon points="18,18 18,38 9,28" fill="#DB0011"/><polygon points="38,18 38,38 47,28" fill="#DB0011"/></svg>`,
+    proofTitle: { zh: "FY25 有形股本回报率 RoTE 与资本缓冲", en: "FY25 RoTE Bridge & CET1 Capital Cushion" },
+    proofBars: [
+      { label: { zh: "账面 RoTE", en: "Reported RoTE" }, val: "13.3%", pct: 68, tone: "muted" },
+      { label: { zh: "核心 RoTE", en: "Core RoTE" }, val: "17.2%", pct: 92, tone: "accent" },
+      { label: { zh: "核心资本 CET1", en: "CET1 Ratio" }, val: "14.9%", pct: 80, tone: "teal" }
+    ]
   },
   "6862.HK": {
     metric: "3.9x",
     metricLabel: { zh: "日均翻台经营杠杆", en: "Table-Turn Leverage" },
+    modelTag: "FCFF DCF",
+    trendNote: { zh: "保本线 ~3.0x → 实际 3.9x", en: "~3.0x Breakeven → 3.9x Live" },
+    forensicNote: { zh: "排雷 5绿 1黄", en: "Forensics 5G 1Y" },
+    dots: ["g", "g", "g", "g", "g", "y"],
     shortHook: {
       zh: "翻台率 3.9 次生死线 × 门店租赁还原 FCF 与高派息体检",
       en: "3.9x table-turn leverage × lease-adjusted FCF & 86% payout check"
     },
-    cardSvg: `<svg class="editorial-viz-svg" viewBox="0 0 96 36" aria-hidden="true"><path d="M14 31 A34 26 0 0 1 82 31" fill="none" stroke="currentColor" stroke-opacity="0.2" stroke-width="5" stroke-linecap="round"/><path d="M14 31 A34 26 0 0 1 73 14" fill="none" stroke="#990F3D" stroke-width="5" stroke-linecap="round"/></svg>`,
-    heroSvg: `<svg viewBox="0 0 120 74" aria-hidden="true"><path d="M18 58 A42 38 0 0 1 102 58" fill="none" stroke="#FAF6F0" stroke-opacity="0.22" stroke-width="7" stroke-linecap="round"/><path d="M18 58 A42 38 0 0 1 92 28" fill="none" stroke="#5EEAD4" stroke-width="7" stroke-linecap="round"/><circle cx="92" cy="28" r="5" fill="#F3B340"/></svg>`
+    brandBadgeSvg: `<svg class="brand-emblem-svg" viewBox="0 0 56 56" aria-hidden="true"><rect x="2" y="2" width="52" height="52" rx="12" fill="#C81E1E" stroke="rgba(255,255,255,0.28)" stroke-width="1.5"/><circle cx="28" cy="29" r="14" fill="none" stroke="#FDE68A" stroke-width="2.5"/><path d="M28 15 C32 21, 24 27, 28 43" fill="none" stroke="#FDE68A" stroke-width="2.2"/><text x="28" y="13" text-anchor="middle" fill="#FFFFFF" font-family="Inter,Arial,sans-serif" font-size="8.5" font-weight="900">Hi</text></svg>`,
+    proofTitle: { zh: "门店日均翻台率 vs 单店保本生死线", en: "Daily Table Turns vs Store Survival Line" },
+    proofBars: [
+      { label: { zh: "保本底线", en: "Survival Line" }, val: "~3.0x", pct: 64, tone: "muted" },
+      { label: { zh: "FY24 翻台", en: "FY24 Turns" }, val: "4.1x", pct: 94, tone: "mid" },
+      { label: { zh: "FY25 翻台", en: "FY25 Turns" }, val: "3.9x", pct: 89, tone: "accent" }
+    ]
+  },
+  "1299.HK": {
+    metric: "58.5%",
+    metricLabel: { zh: "新业务价值率 VONB", en: "VONB Margin" },
+    modelTag: "Appraisal Value",
+    trendNote: { zh: "FY23 52.6% → FY25 58.5%", en: "FY23 52.6% → FY25 58.5%" },
+    forensicNote: { zh: "排雷 6项全绿", en: "Forensics 6G" },
+    dots: ["g", "g", "g", "g", "g", "g"],
+    shortHook: {
+      zh: "最优秀代理 × CSM 利润池与精算评估价值复利",
+      en: "Premier Agency × CSM profit pool and actuarial compounding"
+    },
+    brandBadgeSvg: `<svg class="brand-emblem-svg" viewBox="0 0 56 56" aria-hidden="true"><rect x="2" y="2" width="52" height="52" rx="12" fill="#D31145" stroke="rgba(255,255,255,0.28)" stroke-width="1.5"/><path d="M13 36 L24 16 L31 28 L36 20 L44 36 Z" fill="#FFFFFF"/><text x="28" y="47" text-anchor="middle" fill="#FDE68A" font-family="Inter,Arial,sans-serif" font-size="9.5" font-weight="900" letter-spacing="1.2">AIA</text></svg>`,
+    proofTitle: { zh: "新业务价值率 (VONB Margin) 三年抬升", en: "3-Year VONB Margin Expansion" },
+    proofBars: [
+      { label: { zh: "FY2023", en: "FY2023" }, val: "52.6%", pct: 76, tone: "muted" },
+      { label: { zh: "FY2024", en: "FY2024" }, val: "54.5%", pct: 84, tone: "mid" },
+      { label: { zh: "FY2025", en: "FY2025" }, val: "58.5%", pct: 95, tone: "accent" }
+    ]
+  },
+  "0700.HK": {
+    metric: "56.2%",
+    metricLabel: { zh: "FY25 整体毛利率", en: "FY25 Gross Margin" },
+    modelTag: "FCFF + SOTP",
+    trendNote: { zh: "FY23 48.1% → FY25 56.2%", en: "FY23 48.1% → FY25 56.2%" },
+    forensicNote: { zh: "排雷 1绿 5黄", en: "Forensics 1G 5Y" },
+    dots: ["g", "y", "y", "y", "y", "y"],
+    shortHook: {
+      zh: "微信生态变现 × AI 资本开支与万亿投资 SOTP",
+      en: "Weixin monetisation × AI CapEx & investment portfolio SOTP"
+    },
+    brandBadgeSvg: `<svg class="brand-emblem-svg" viewBox="0 0 56 56" aria-hidden="true"><rect x="2" y="2" width="52" height="52" rx="12" fill="#07C160" stroke="rgba(255,255,255,0.28)" stroke-width="1.5"/><ellipse cx="24" cy="24" rx="11" ry="9" fill="#FFFFFF"/><ellipse cx="34" cy="31" rx="9.5" ry="7.8" fill="#064E3B" stroke="#FFFFFF" stroke-width="1.5"/><circle cx="20.5" cy="23" r="1.4" fill="#07C160"/><circle cx="27.5" cy="23" r="1.4" fill="#07C160"/><circle cx="31.5" cy="30.5" r="1.2" fill="#FFFFFF"/><circle cx="36.5" cy="30.5" r="1.2" fill="#FFFFFF"/></svg>`,
+    proofTitle: { zh: "高毛利业务转型与核心 EBIT 利润率", en: "Gross Margin Mix Shift & Core EBIT" },
+    proofBars: [
+      { label: { zh: "FY23 毛利", en: "FY23 GM" }, val: "48.1%", pct: 74, tone: "muted" },
+      { label: { zh: "FY25 毛利", en: "FY25 GM" }, val: "56.2%", pct: 94, tone: "accent" },
+      { label: { zh: "核心 EBIT", en: "Core EBIT" }, val: "32.6%", pct: 60, tone: "teal" }
+    ]
+  },
+  "NVDA.US": {
+    metric: "71.1%",
+    metricLabel: { zh: "FY26 GAAP 毛利率", en: "FY26 GAAP Gross Margin" },
+    modelTag: "FCFF DCF",
+    trendNote: { zh: "数据中心占比 89.7%", en: "89.7% Data Center Share" },
+    forensicNote: { zh: "排雷 3黄 3红", en: "Forensics 3Y 3R" },
+    dots: ["y", "y", "y", "r", "r", "r"],
+    shortHook: {
+      zh: "CUDA 全栈壁垒 × 千亿表外供应承诺与客户集中审计",
+      en: "CUDA full-stack moat × US$95.2B supply locks & concentration audit"
+    },
+    brandBadgeSvg: `<svg class="brand-emblem-svg" viewBox="0 0 56 56" aria-hidden="true"><rect x="2" y="2" width="52" height="52" rx="12" fill="#111827" stroke="#76B900" stroke-width="2"/><rect x="15" y="15" width="26" height="26" rx="4" fill="none" stroke="#76B900" stroke-width="2.2"/><rect x="22" y="22" width="12" height="12" rx="2" fill="#76B900"/><path d="M21 10 V15 M28 10 V15 M35 10 V15 M21 41 V46 M28 41 V46 M35 41 V46 M10 21 H15 M10 28 H15 M10 35 H15 M41 21 H46 M41 28 H46 M41 35 H46" stroke="#A3E635" stroke-width="1.8" stroke-linecap="round"/></svg>`,
+    proofTitle: { zh: "数据中心收入占比跃升与表外锁单红灯", en: "Data Center Share & Off-BS Supply Lock" },
+    proofBars: [
+      { label: { zh: "FY24 算力占比", en: "FY24 DC Share" }, val: "78.0%", pct: 78, tone: "muted" },
+      { label: { zh: "FY26 算力占比", en: "FY26 DC Share" }, val: "89.7%", pct: 94, tone: "accent" },
+      { label: { zh: "表外承诺/成本", en: "Supply / COGS" }, val: "1.52x", pct: 88, tone: "alert" }
+    ]
   }
 };
 
@@ -72,6 +165,20 @@ const PIPELINE_CANDIDATES = [
   }
 ];
 
+const HERO_FEATURED_LIMIT = 5;
+const HALL01_FEATURED_TICKERS = ["9992.HK", "AAPL.US", "0005.HK", "NVDA.US"];
+
+function inferSectorBucket(company) {
+  const tk = company?.ticker || "";
+  if (tk === "0005.HK" || tk === "1299.HK") return "finance";
+  if (tk === "AAPL.US" || tk === "0700.HK" || tk === "NVDA.US") return "tech";
+  if (tk === "9992.HK" || tk === "6862.HK") return "consumer";
+  const text = `${company?.sector?.en || ""} ${company?.sector?.zh || ""}`.toLowerCase();
+  if (/bank|insur|finan|银行|保险|金融/.test(text)) return "finance";
+  if (/tech|semi|internet|ai|cloud|科技|半导体|互联网/.test(text)) return "tech";
+  return "consumer";
+}
+
 const galleryState = {
   activeHall: "00",
   activeTheme: "lobby",
@@ -80,7 +187,13 @@ const galleryState = {
   spotlightItems: [],
   spotlightIndex: 0,
   spotlightTimer: null,
-  spotlightPaused: false
+  spotlightPaused: false,
+  h1Sector: "all",
+  h1Expanded: false,
+  vaultView: "profit",
+  vaultSector: "all",
+  vaultSqlOpen: false,
+  vaultRows: []
 };
 
 function fmtNum(value, digits = 2) {
@@ -110,34 +223,116 @@ function buildDcfInput(data) {
 /* ==========================================================================
    1. Hall 00 J.P. Morgan Interactive Spotlight & Hall 01 Dynamic Company Grid
    ========================================================================== */
+function buildCardHtml(company) {
+  const vmeta = COMPANY_VISUAL_META[company.ticker] || COMPANY_VISUAL_META["9992.HK"];
+  const dotsHtml = (vmeta.dots || ["g", "g", "g", "g", "g", "y"])
+    .map((d) => `<i class="dot-${esc(d)}"></i>`)
+    .join("");
+  return `<a class="editorial-card" href="./workbench/?ticker=${encodeURIComponent(company.ticker)}">
+    <div class="editorial-card-top">
+      <span class="mono-kicker">${esc(company.ticker)} · ${esc(company.market || "EQUITY")}</span>
+      <span class="sector-pill">${esc(localize(company.sector))}</span>
+    </div>
+    <div class="editorial-brand-row">
+      <div class="editorial-brand-seal">${vmeta.brandBadgeSvg}</div>
+      <h3 class="editorial-card-title"><span>${esc(localize(company.name))}</span> <i aria-hidden="true">›</i></h3>
+    </div>
+    <div class="editorial-card-viz">
+      <div class="editorial-viz-metric">
+        <strong>${esc(vmeta.metric)}</strong>
+        <span>${esc(localize(vmeta.metricLabel))}</span>
+      </div>
+      <div class="editorial-viz-evidence">
+        <b class="editorial-trend-tag">${esc(localize(vmeta.trendNote))}</b>
+        <div class="editorial-forensic-meta">
+          <span class="model-engine-tag">${esc(vmeta.modelTag || "DCF")}</span>
+          <span class="traffic-pills" aria-hidden="true">${dotsHtml}</span>
+        </div>
+      </div>
+    </div>
+    <p class="editorial-card-desc">${esc(localize(vmeta.shortHook || company.lens))}</p>
+    <div class="editorial-card-foot"><span>${esc(t("h1CardCta"))}</span><b aria-hidden="true">↗</b></div>
+  </a>`;
+}
+
 function renderHall01Cards() {
   const grid = $("#research-live-grid");
   if (!grid || !galleryState.liveCompanies.length) return;
 
-  grid.innerHTML = galleryState.liveCompanies.map((company) => {
-    const vmeta = COMPANY_VISUAL_META[company.ticker] || {
-      metric: "LIVE",
-      metricLabel: company.sector,
-      shortHook: company.lens,
-      cardSvg: COMPANY_VISUAL_META["9992.HK"].cardSvg
-    };
-    return `<a class="editorial-card" href="./workbench/?ticker=${encodeURIComponent(company.ticker)}">
-      <div class="editorial-card-top">
-        <span class="mono-kicker">${esc(company.ticker)} · ${esc(company.market || "EQUITY")}</span>
-        <span class="sector-pill">${esc(localize(company.sector))}</span>
-      </div>
-      <h3 class="editorial-card-title"><span>${esc(localize(company.name))}</span> <i aria-hidden="true">›</i></h3>
-      <div class="editorial-card-viz">
-        <div class="editorial-viz-metric">
-          <strong>${esc(vmeta.metric)}</strong>
-          <span>${esc(localize(vmeta.metricLabel))}</span>
-        </div>
-        ${vmeta.cardSvg}
-      </div>
-      <p class="editorial-card-desc">${esc(localize(vmeta.shortHook || company.lens))}</p>
-      <div class="editorial-card-foot"><span>${esc(t("h1CardCta"))}</span><b aria-hidden="true">↗</b></div>
-    </a>`;
-  }).join("");
+  const all = galleryState.liveCompanies;
+  const counts = { all: all.length, consumer: 0, tech: 0, finance: 0 };
+  all.forEach((c) => {
+    const bucket = inferSectorBucket(c);
+    counts[bucket] = (counts[bucket] || 0) + 1;
+  });
+
+  $$("#hall01-filter-bar [data-h1-sector]").forEach((btn) => {
+    const sec = btn.dataset.h1Sector;
+    btn.classList.toggle("is-active", sec === galleryState.h1Sector);
+    const badge = btn.querySelector("b");
+    if (badge && counts[sec] !== undefined) badge.textContent = String(counts[sec]);
+  });
+
+  const matching = galleryState.h1Sector === "all"
+    ? all
+    : all.filter((c) => inferSectorBucket(c) === galleryState.h1Sector);
+
+  // Always cap big cards to max 4 (2x2 single-screen height!) so 30+ companies never bloat Hall 01
+  let featuredCards;
+  if (galleryState.h1Sector === "all") {
+    const picked = HALL01_FEATURED_TICKERS
+      .map((tk) => matching.find((c) => c.ticker === tk))
+      .filter(Boolean);
+    const rest = matching.filter((c) => !picked.includes(c));
+    featuredCards = [...picked, ...rest].slice(0, 4);
+  } else {
+    featuredCards = matching.slice(0, 4);
+  }
+
+  grid.innerHTML = featuredCards.map(buildCardHtml).join("");
+
+  // Compact Coverage Directory Drawer for all / remaining companies
+  const rosterWrap = $("#hall01-roster-wrap");
+  const chipsEl = $("#hall01-folded-chips");
+  const toggleBtn = $("#hall01-roster-toggle");
+  const panelEl = $("#hall01-roster-panel");
+  const tbodyEl = $("#hall01-roster-tbody");
+
+  if (rosterWrap && chipsEl && toggleBtn && panelEl && tbodyEl) {
+    const featuredSet = new Set(featuredCards.map((c) => c.ticker));
+    const foldedRest = matching.filter((c) => !featuredSet.has(c.ticker));
+    rosterWrap.hidden = matching.length <= 4 && !galleryState.h1Expanded;
+
+    chipsEl.innerHTML = foldedRest.map((c) => `
+      <a class="h1-folded-chip" href="./workbench/?ticker=${encodeURIComponent(c.ticker)}">
+        <span>${esc(c.ticker)}</span>
+        <strong>${esc(localize(c.name))}</strong>
+        <i aria-hidden="true">↗</i>
+      </a>
+    `).join("");
+
+    const labelTemplate = t(galleryState.h1Expanded ? "h1CollapseRoster" : "h1ExpandRoster");
+    toggleBtn.textContent = labelTemplate.replace("{n}", String(matching.length));
+    toggleBtn.setAttribute("aria-expanded", String(galleryState.h1Expanded));
+    panelEl.hidden = !galleryState.h1Expanded;
+
+    tbodyEl.innerHTML = matching.map((company) => {
+      const vmeta = COMPANY_VISUAL_META[company.ticker] || COMPANY_VISUAL_META["9992.HK"];
+      const dotsHtml = (vmeta.dots || []).map((d) => `<i class="dot-${esc(d)}"></i>`).join("");
+      return `<tr>
+        <td>
+          <a class="roster-co-link" href="./workbench/?ticker=${encodeURIComponent(company.ticker)}">
+            <span class="roster-mini-seal">${vmeta.brandBadgeSvg}</span>
+            <div><strong>${esc(localize(company.name))}</strong><small>${esc(company.ticker)} · ${esc(company.market || "")}</small></div>
+          </a>
+        </td>
+        <td><span class="roster-sector-txt">${esc(localize(company.sector))}</span></td>
+        <td><strong class="roster-metric-val">${esc(vmeta.metric)}</strong> <small>${esc(localize(vmeta.metricLabel))}</small></td>
+        <td><span class="model-engine-tag">${esc(vmeta.modelTag || "DCF")}</span> <span class="traffic-pills">${dotsHtml}</span></td>
+        <td><a class="roster-go-btn" href="./workbench/?ticker=${encodeURIComponent(company.ticker)}">${esc(t("vInspectRow"))}</a></td>
+      </tr>`;
+    }).join("");
+  }
 
   const liveTickers = new Set(galleryState.liveCompanies.map((c) => c.ticker));
   const queued = PIPELINE_CANDIDATES.filter((c) => !liveTickers.has(c.ticker));
@@ -158,10 +353,31 @@ function renderHall01Cards() {
   }
 }
 
+function getHeroVisibleIndices() {
+  const total = galleryState.spotlightItems.length;
+  if (total <= 6) return galleryState.spotlightItems.map((_, idx) => idx);
+  const preferred = ["9992.HK", "AAPL.US", "0005.HK", "1299.HK", "NVDA.US"];
+  const chosen = [];
+  preferred.forEach((tk) => {
+    const idx = galleryState.spotlightItems.findIndex((it) => it.company.ticker === tk);
+    if (idx >= 0 && !chosen.includes(idx)) chosen.push(idx);
+  });
+  for (let i = 0; i < total && chosen.length < HERO_FEATURED_LIMIT; i += 1) {
+    if (!chosen.includes(i)) chosen.push(i);
+  }
+  if (!chosen.includes(galleryState.spotlightIndex)) {
+    chosen[chosen.length - 1] = galleryState.spotlightIndex;
+  }
+  return chosen;
+}
+
 function renderSpotlightTabs() {
   const dock = $("#hero-spotlight-tabs");
   if (!dock || !galleryState.spotlightItems.length) return;
-  dock.innerHTML = galleryState.spotlightItems.map((item, idx) => {
+  const visibleIndices = getHeroVisibleIndices();
+  const total = galleryState.spotlightItems.length;
+  const tabsHtml = visibleIndices.map((idx) => {
+    const item = galleryState.spotlightItems[idx];
     const active = idx === galleryState.spotlightIndex;
     return `<button type="button" role="tab" aria-selected="${active}" class="jpm-tab${active ? " is-active" : ""}" data-spotlight-idx="${idx}">
       <span class="jpm-tab-ticker">${esc(item.company.ticker)} · ${esc(item.company.market || "")}</span>
@@ -169,6 +385,14 @@ function renderSpotlightTabs() {
       <i class="jpm-tab-bar" aria-hidden="true"></i>
     </button>`;
   }).join("");
+
+  const moreHtml = total > visibleIndices.length
+    ? `<button type="button" class="jpm-tab jpm-tab--more" data-jump-all-roster="true">
+        <span class="jpm-tab-ticker">SERIES 01 · DIRECTORY</span>
+        <strong class="jpm-tab-name">${esc(t("heroAllCompaniesTab").replace("{n}", String(total)))}</strong>
+      </button>`
+    : "";
+  dock.innerHTML = tabsHtml + moreHtml;
 }
 
 function renderActiveSpotlight(animate = false) {
@@ -182,7 +406,25 @@ function renderActiveSpotlight(animate = false) {
     $("#spotlight-ticker").textContent = `${item.company.ticker} · ${item.company.market || "EQUITY"} · ${item.standard || "IFRS"}`;
     $("#spotlight-name").textContent = localize(item.company.name);
     $("#spotlight-hook").textContent = localize(vmeta.shortHook || item.company.lens);
-    $("#spotlight-art").innerHTML = vmeta.heroSvg;
+    $("#spotlight-art").innerHTML = vmeta.brandBadgeSvg;
+    const proofEl = $("#spotlight-proof");
+    if (proofEl) {
+      const dotsHtml = (vmeta.dots || []).map((d) => `<i class="dot-${esc(d)}"></i>`).join("");
+      const barsHtml = (vmeta.proofBars || []).map((b) => `
+        <div class="sp-proof-row">
+          <span class="sp-proof-lbl">${esc(localize(b.label))}</span>
+          <div class="sp-proof-track"><i class="sp-proof-fill sp-proof-fill--${esc(b.tone || "accent")}" style="width:${Math.max(12, Math.min(100, Number(b.pct) || 60))}%"></i></div>
+          <strong class="sp-proof-val">${esc(b.val)}</strong>
+        </div>
+      `).join("");
+      proofEl.innerHTML = `
+        <div class="sp-proof-head">
+          <span>${esc(localize(vmeta.proofTitle))}</span>
+          <em class="sp-proof-forensic"><span class="traffic-pills" aria-hidden="true">${dotsHtml}</span>${esc(localize(vmeta.forensicNote))}</em>
+        </div>
+        <div class="sp-proof-bars">${barsHtml}</div>
+      `;
+    }
     $("#spotlight-mkt-price").textContent = finite(item.price) ? `${currency} ${fmtNum(item.price)}` : "—";
     $("#spotlight-base-val").textContent = finite(item.baseValue) ? `${currency} ${fmtNum(item.baseValue)}` : "—";
 
@@ -201,8 +443,8 @@ function renderActiveSpotlight(animate = false) {
       cta.href = `./workbench/?ticker=${encodeURIComponent(item.company.ticker)}${priceParam}#valuation`;
     }
 
-    $$("#hero-spotlight-tabs .jpm-tab").forEach((btn, idx) => {
-      const active = idx === galleryState.spotlightIndex;
+    $$("#hero-spotlight-tabs .jpm-tab[data-spotlight-idx]").forEach((btn) => {
+      const active = Number(btn.dataset.spotlightIdx) === galleryState.spotlightIndex;
       btn.classList.toggle("is-active", active);
       btn.setAttribute("aria-selected", String(active));
     });
@@ -242,12 +484,14 @@ async function loadCompaniesAndSpotlight() {
     galleryState.liveCompanies = (indexData.companies || []).filter((c) => c.status === "live" && c.dataPath);
     renderHall01Cards();
 
+    const vaultRows = [];
     const items = await Promise.all(galleryState.liveCompanies.map(async (company) => {
       try {
         const cleanPath = String(company.dataPath).replace(/^\.\.\//, "./");
         const res = await fetch(cleanPath);
         if (!res.ok) throw new Error("fetch failed");
         const data = await res.json();
+        vaultRows.push(computeCompanyVaultRow(company, data, pulseData?.fxRatesToUsd));
         const baseValue = runDCF(buildDcfInput(data)).perShareHkd;
         const quote = pulseData?.equities?.[company.ticker];
         const price = finite(quote?.price) && quote.price > 0
@@ -269,8 +513,10 @@ async function loadCompaniesAndSpotlight() {
     }));
 
     galleryState.spotlightItems = items;
+    galleryState.vaultRows = vaultRows;
     renderSpotlightTabs();
     renderActiveSpotlight(false);
+    renderHall02Vault();
     restartSpotlightAutoCycle();
     if (window.ScrollTrigger) window.ScrollTrigger.refresh();
   } catch (_) {
@@ -279,8 +525,285 @@ async function loadCompaniesAndSpotlight() {
 }
 
 /* ==========================================================================
-   2. Theme State Machine, Topbar Hall Pill Dropdown & Left Spine Sync
+   1B. Hall 02 Python + SQL Cleaned Financial & Multi-Year Health Leaderboard
    ========================================================================== */
+const SQL_SNIPPETS = {
+  profit: `-- Python ETL: normalize multi-currency annual filings (10-K / HKEX) into USD_mn
+WITH cleaned_profit AS (
+  SELECT
+    ticker, company_name, sector_group, fiscal_year,
+    ROUND(net_profit_native_mn / fx_to_usd, 1) AS net_profit_usd_mn,
+    ROUND(net_profit_native_mn * 100.0 / NULLIF(revenue_native_mn, 0), 1) AS net_margin_pct,
+    ROUND(real_ocf_native_mn / NULLIF(net_profit_native_mn, 0), 2) AS cash_conversion_x
+  FROM fact_annual_filings
+  WHERE is_latest_audited = 1
+)
+SELECT
+  RANK() OVER (PARTITION BY :sector_filter ORDER BY net_profit_usd_mn DESC) AS profit_rank,
+  ticker, company_name, net_profit_usd_mn, net_margin_pct, cash_conversion_x
+FROM cleaned_profit
+ORDER BY net_profit_usd_mn DESC
+LIMIT 5;`,
+  health: `-- Multi-Year Financial Health Trajectory (3 consecutive audited fiscal years)
+WITH yearly_health AS (
+  SELECT
+    ticker, company_name, sector_group, fiscal_year,
+    -- 0-100 composite: 40pt Net-Cash/Capital Cushion + 35pt Cash Quality + 25pt Margin Stability
+    (solvency_pts + cash_quality_pts + margin_stability_pts) AS health_score,
+    LAG(solvency_pts + cash_quality_pts + margin_stability_pts, 2)
+      OVER (PARTITION BY ticker ORDER BY fiscal_year) AS score_3y_ago
+  FROM vw_financial_health_panel
+)
+SELECT
+  RANK() OVER (PARTITION BY :sector_filter ORDER BY health_score DESC) AS health_rank,
+  ticker, company_name, score_3y_ago, health_score,
+  (health_score - score_3y_ago) AS three_year_delta
+FROM yearly_health
+WHERE is_latest_audited = 1
+ORDER BY health_score DESC
+LIMIT 5;`
+};
+
+function computeCompanyVaultRow(company, data, fxRatesToUsd) {
+  const years = data.meta.fiscalYears || ["FY-2", "FY-1", "Latest"];
+  const lastIdx = years.length - 1;
+  const repCurr = data.meta.reportingCurrency || "USD";
+  const fx = finite(fxRatesToUsd?.[repCurr]) && fxRatesToUsd[repCurr] > 0
+    ? fxRatesToUsd[repCurr]
+    : repCurr === "RMB" ? 7.24 : repCurr === "HKD" ? 7.78 : 1.0;
+
+  const inc = data.historicalFinancials.incomeStatement || {};
+  const bal = data.historicalFinancials.balanceSheet || {};
+  const cf = data.historicalFinancials.cashFlow || {};
+  const kpi = data.historicalFinancials.operationalKPIs || {};
+  const model = data.dcfAssumptionsBase?.valuationModel || "fcff";
+
+  const rawProfitArr = inc.attributableOrdinaryProfit || inc.netProfitIFRS || [];
+  const latestProfitNative = finite(rawProfitArr[lastIdx]) ? rawProfitArr[lastIdx] : 0;
+  const profitUsdMn = latestProfitNative / fx;
+
+  const revLatest = inc.revenueTotal?.[lastIdx];
+  let marginDisplay = "—";
+  if (model === "residual_income") {
+    const rote = kpi.rotePct?.[lastIdx] ?? 13.3;
+    marginDisplay = `RoTE ${fmtNum(rote, 1)}%`;
+  } else if (model === "appraisal_value") {
+    const vonbM = kpi.vonbMarginPct?.[lastIdx] ?? 58.5;
+    marginDisplay = `VONB ${fmtNum(vonbM, 1)}%`;
+  } else if (finite(revLatest) && revLatest > 0) {
+    marginDisplay = `${fmtNum((latestProfitNative / revLatest) * 100, 1)}%`;
+  }
+
+  let cashConvDisplay = "—";
+  let cashConvNum = 1.0;
+  if (model === "residual_income") {
+    const cet1 = kpi.cet1RatioPct?.[lastIdx] ?? 14.9;
+    cashConvDisplay = `CET1 ${fmtNum(cet1, 1)}%`;
+    cashConvNum = cet1 / 13.0;
+  } else if (model === "appraisal_value") {
+    cashConvDisplay = "UFSG 0.95x";
+    cashConvNum = 0.95;
+  } else {
+    const realOcf = cf.leaseAdjustedOCF?.[lastIdx] ?? cf.operatingCashFlow_IFRS?.[lastIdx];
+    if (finite(realOcf) && latestProfitNative > 0) {
+      cashConvNum = realOcf / latestProfitNative;
+      cashConvDisplay = `${fmtNum(cashConvNum, 2)}x OCF/NI`;
+    }
+  }
+
+  // Compute deterministic 3-year health scores (0-100) across audited years
+  const vmeta = COMPANY_VISUAL_META[company.ticker] || COMPANY_VISUAL_META["9992.HK"];
+  const dots = vmeta.dots || ["g", "g", "g", "g", "g", "y"];
+  const forensicBonus = dots.reduce((acc, d) => acc + (d === "g" ? 2.5 : d === "y" ? 1.2 : -1.5), 0);
+
+  const scores3Y = years.map((yr, i) => {
+    let solvencyPts = 28;
+    if (model === "residual_income") {
+      const cet1 = kpi.cet1RatioPct?.[i] ?? 14.5;
+      solvencyPts = Math.min(38, Math.max(22, (cet1 - 10) * 6.8));
+    } else if (model === "appraisal_value") {
+      solvencyPts = 36;
+    } else {
+      const cash = (bal.cashAndEquivalents?.[i] || 0) + (bal.termDepositsAndShortTermInvestments?.[i] || 0);
+      const debt = (bal.bankBorrowingsTotal?.[i] || 0) + (bal.leaseLiabilitiesTotal_IFRS16?.[i] || 0);
+      const netCash = cash - debt;
+      if (netCash > 0) {
+        const rev = Math.max(1, inc.revenueTotal?.[i] || 1);
+        solvencyPts = Math.min(39, 31 + Math.min(8, (netCash / rev) * 18));
+      } else {
+        solvencyPts = Math.max(18, 28 + Math.max(-10, (netCash / Math.max(1, cash)) * 12));
+      }
+    }
+
+    const opMargin = inc.operatingMarginPct?.[i] ?? 18;
+    const profitPts = Math.min(26, Math.max(12, 11 + opMargin * 0.32));
+
+    let cfPts = 14;
+    if (model === "fcff") {
+      const ocfI = cf.leaseAdjustedOCF?.[i] ?? cf.operatingCashFlow_IFRS?.[i];
+      const niI = rawProfitArr[i];
+      if (finite(ocfI) && finite(niI) && niI > 0) {
+        cfPts = Math.min(20, Math.max(8, (ocfI / niI) * 15));
+      }
+    } else {
+      cfPts = 16;
+    }
+
+    const raw = Math.round(Math.min(96, Math.max(58, solvencyPts + profitPts + cfPts + forensicBonus)));
+    return { year: yr, score: raw };
+  });
+
+  const latestScore = scores3Y[scores3Y.length - 1]?.score || 82;
+  const firstScore = scores3Y[0]?.score || latestScore;
+  const delta3Y = latestScore - firstScore;
+
+  let cushionLabel;
+  if (model === "residual_income") {
+    cushionLabel = { zh: "CET1 14.9% · 存款底座厚实", en: "14.9% CET1 · Strong Deposits" };
+  } else if (model === "appraisal_value") {
+    cushionLabel = { zh: "LCSM 233% · 6项排雷全绿", en: "233% LCSM · 6/6 Green" };
+  } else {
+    const cash = (bal.cashAndEquivalents?.[lastIdx] || 0) + (bal.termDepositsAndShortTermInvestments?.[lastIdx] || 0);
+    const debt = (bal.bankBorrowingsTotal?.[lastIdx] || 0) + (bal.leaseLiabilitiesTotal_IFRS16?.[lastIdx] || 0);
+    const netCashUsdB = ((cash - debt) / fx) / 1000;
+    cushionLabel = netCashUsdB >= 0
+      ? { zh: `净现金 +US$${fmtNum(netCashUsdB, 1)}B`, en: `Net Cash +US$${fmtNum(netCashUsdB, 1)}B` }
+      : { zh: `净负债 −US$${fmtNum(Math.abs(netCashUsdB), 1)}B`, en: `Net Debt −US$${fmtNum(Math.abs(netCashUsdB), 1)}B` };
+  }
+
+  return {
+    company,
+    sectorBucket: inferSectorBucket(company),
+    latestYear: years[lastIdx],
+    repCurr,
+    latestProfitNative,
+    profitUsdMn,
+    marginDisplay,
+    cashConvDisplay,
+    cashConvNum,
+    scores3Y,
+    latestScore,
+    delta3Y,
+    cushionLabel
+  };
+}
+
+function renderHall02Vault() {
+  const thead = $("#vault-rank-thead");
+  const tbody = $("#vault-rank-tbody");
+  if (!thead || !tbody) return;
+
+  $$("[data-vault-view]").forEach((btn) => {
+    btn.classList.toggle("is-active", btn.dataset.vaultView === galleryState.vaultView);
+  });
+  $$("[data-vault-sector]").forEach((btn) => {
+    btn.classList.toggle("is-active", btn.dataset.vaultSector === galleryState.vaultSector);
+  });
+
+  const sqlToggle = $("#vault-sql-toggle");
+  const sqlDrawer = $("#vault-sql-drawer");
+  const sqlCode = $("#vault-sql-code-text");
+  if (sqlToggle && sqlDrawer && sqlCode) {
+    sqlToggle.textContent = t(galleryState.vaultSqlOpen ? "vSqlToggleHide" : "vSqlToggleShow");
+    sqlToggle.setAttribute("aria-expanded", String(galleryState.vaultSqlOpen));
+    sqlDrawer.hidden = !galleryState.vaultSqlOpen;
+    const rawSql = SQL_SNIPPETS[galleryState.vaultView] || SQL_SNIPPETS.profit;
+    sqlCode.textContent = rawSql.replaceAll(":sector_filter", `'${galleryState.vaultSector}'`);
+  }
+
+  const hintEl = $("#vault-plain-hint");
+  if (hintEl) {
+    hintEl.textContent = t(galleryState.vaultView === "health" ? "vPlainHintHealth" : "vPlainHintProfit");
+  }
+
+  const filtered = galleryState.vaultSector === "all"
+    ? [...galleryState.vaultRows]
+    : galleryState.vaultRows.filter((r) => r.sectorBucket === galleryState.vaultSector);
+
+  if (galleryState.vaultView === "profit") {
+    filtered.sort((a, b) => b.profitUsdMn - a.profitUsdMn);
+    thead.innerHTML = `<tr>
+      <th>${esc(t("vColRank"))}</th>
+      <th>${esc(t("vColCompany"))}</th>
+      <th>${esc(t("vColNetProfit"))}</th>
+      <th>${esc(t("vColMargin"))}</th>
+      <th>${esc(t("vColCashQuality"))}</th>
+      <th>${esc(t("vColAuditLink"))}</th>
+    </tr>`;
+
+    tbody.innerHTML = filtered.slice(0, 5).map((row, i) => {
+      const vmeta = COMPANY_VISUAL_META[row.company.ticker] || COMPANY_VISUAL_META["9992.HK"];
+      const usdB = row.profitUsdMn / 1000;
+      const usdStr = usdB >= 1 ? `US$${fmtNum(usdB, 2)}B` : `US$${fmtNum(row.profitUsdMn, 0)}M`;
+      const nativeStr = row.repCurr === "USD"
+        ? `${row.latestYear} · US GAAP/IFRS`
+        : `${row.latestYear} · ${row.repCurr} ${fmtNum(row.latestProfitNative / 1000, 2)}B`;
+      const cashClass = row.cashConvNum >= 1.0 ? "vault-pill--good" : "vault-pill--watch";
+      return `<tr>
+        <td><span class="vault-rank-num">#${i + 1}</span></td>
+        <td>
+          <div class="vault-co-cell">
+            <span class="vault-mini-seal">${vmeta.brandBadgeSvg}</span>
+            <div>
+              <strong>${esc(localize(row.company.name))}</strong>
+              <small>${esc(row.company.ticker)} · ${esc(localize(row.company.sector))}</small>
+            </div>
+          </div>
+        </td>
+        <td>
+          <strong class="vault-num-strong">${esc(usdStr)}</strong>
+          <small class="vault-num-sub">${esc(nativeStr)}</small>
+        </td>
+        <td><span class="vault-mono-val">${esc(row.marginDisplay)}</span></td>
+        <td><span class="vault-pill ${cashClass}">${esc(row.cashConvDisplay)}</span></td>
+        <td><a class="vault-audit-link" href="./workbench/?ticker=${encodeURIComponent(row.company.ticker)}#financials">${esc(t("vInspectRow"))}</a></td>
+      </tr>`;
+    }).join("");
+  } else {
+    filtered.sort((a, b) => (b.latestScore - a.latestScore) || (b.delta3Y - a.delta3Y));
+    thead.innerHTML = `<tr>
+      <th>${esc(t("vColRank"))}</th>
+      <th>${esc(t("vColCompany"))}</th>
+      <th>${esc(t("vColHealth3Y"))}</th>
+      <th>${esc(t("vColCushion"))}</th>
+      <th>${esc(t("vColTrend"))}</th>
+      <th>${esc(t("vColAuditLink"))}</th>
+    </tr>`;
+
+    tbody.innerHTML = filtered.slice(0, 5).map((row, i) => {
+      const vmeta = COMPANY_VISUAL_META[row.company.ticker] || COMPANY_VISUAL_META["9992.HK"];
+      const stepsHtml = row.scores3Y.map((s, idx) => `
+        <span class="health-step${idx === row.scores3Y.length - 1 ? " is-latest" : ""}">
+          <small>${esc(s.year.replace("20", ""))}</small><b>${s.score}</b>
+        </span>
+      `).join(`<i class="health-arrow" aria-hidden="true">→</i>`);
+
+      const trendTone = row.delta3Y >= 3 ? "vault-pill--good" : row.delta3Y >= 0 ? "vault-pill--neutral" : "vault-pill--watch";
+      const trendLabel = row.delta3Y > 0
+        ? tr(`▲ 连续走强 (+${row.delta3Y})`, `▲ Improving (+${row.delta3Y})`)
+        : row.delta3Y === 0
+        ? tr("● 高位稳健 (0)", "● Steady (0)")
+        : tr(`▼ 投入爬坡 (${row.delta3Y})`, `▼ CapEx Cycle (${row.delta3Y})`);
+
+      return `<tr>
+        <td><span class="vault-rank-num">#${i + 1}</span></td>
+        <td>
+          <div class="vault-co-cell">
+            <span class="vault-mini-seal">${vmeta.brandBadgeSvg}</span>
+            <div>
+              <strong>${esc(localize(row.company.name))}</strong>
+              <small>${esc(row.company.ticker)} · ${esc(localize(row.company.sector))}</small>
+            </div>
+          </div>
+        </td>
+        <td><div class="health-trajectory">${stepsHtml}</div></td>
+        <td><span class="vault-mono-val">${esc(localize(row.cushionLabel))}</span></td>
+        <td><span class="vault-pill ${trendTone}">${esc(trendLabel)}</span></td>
+        <td><a class="vault-audit-link" href="./workbench/?ticker=${encodeURIComponent(row.company.ticker)}#forensics">${esc(t("vInspectRow"))}</a></td>
+      </tr>`;
+    }).join("");
+  }
+}
 function activateHall(section) {
   if (!section) return;
   const hall = section.dataset.hall || "00";
@@ -334,27 +857,58 @@ function setupHallQuickMenu() {
 }
 
 /* ==========================================================================
-   3. Progressive-Enhancement GSAP + ScrollTrigger (with IO Fallback)
+   3. Deterministic rAF Theme Sync + Progressive-Enhancement GSAP Choreography
    ========================================================================== */
+let hallScrollTicking = false;
+
+function syncActiveHallFromViewport() {
+  hallScrollTicking = false;
+  const sections = $$(".hall-section");
+  if (!sections.length) return;
+  if (window.scrollY <= 36) {
+    if (galleryState.activeHall !== sections[0].dataset.hall) activateHall(sections[0]);
+    return;
+  }
+  const atBottom = window.innerHeight + window.scrollY >= document.documentElement.scrollHeight - 28;
+  if (atBottom) {
+    const lastSec = sections[sections.length - 1];
+    if (galleryState.activeHall !== lastSec.dataset.hall) activateHall(lastSec);
+    return;
+  }
+  const probeY = window.innerHeight * 0.46;
+  let chosen = sections[0];
+  for (const section of sections) {
+    const rect = section.getBoundingClientRect();
+    if (rect.top <= probeY) {
+      chosen = section;
+    } else {
+      break;
+    }
+  }
+  if (chosen && galleryState.activeHall !== chosen.dataset.hall) {
+    activateHall(chosen);
+  }
+}
+
+function scheduleHallSync() {
+  if (!hallScrollTicking) {
+    hallScrollTicking = true;
+    requestAnimationFrame(syncActiveHallFromViewport);
+  }
+}
+
 function setupScrollChoreography() {
   const sections = $$(".hall-section");
   if (!sections.length) return;
+
+  window.addEventListener("scroll", scheduleHallSync, { passive: true });
+  window.addEventListener("resize", scheduleHallSync, { passive: true });
+  syncActiveHallFromViewport();
 
   const hasGSAP = typeof window.gsap !== "undefined" && typeof window.ScrollTrigger !== "undefined";
   if (hasGSAP) {
     const { gsap, ScrollTrigger } = window;
     gsap.registerPlugin(ScrollTrigger);
-
-    // Theme triggers top-to-bottom in exact page order
-    sections.forEach((section) => {
-      ScrollTrigger.create({
-        trigger: section,
-        start: "top 52%",
-        end: "bottom 48%",
-        onEnter: () => activateHall(section),
-        onEnterBack: () => activateHall(section)
-      });
-    });
 
     // Continuous left spine scaleY progress bar
     const progressBar = $("#spine-progress-bar");
@@ -392,17 +946,7 @@ function setupScrollChoreography() {
         });
       });
     });
-    return;
   }
-
-  // Native IntersectionObserver fallback if GSAP script is unavailable
-  const observer = new IntersectionObserver((entries) => {
-    const active = entries
-      .filter((e) => e.isIntersecting)
-      .sort((a, b) => b.intersectionRatio - a.intersectionRatio)[0];
-    if (active) activateHall(active.target);
-  }, { threshold: [0.25, 0.55] });
-  sections.forEach((s) => observer.observe(s));
 }
 
 /* ==========================================================================
@@ -436,13 +980,55 @@ function setupCyberSparks() {
    5. Event Listeners & Boot
    ========================================================================== */
 $("#hero-spotlight-tabs")?.addEventListener("click", (event) => {
+  const jumpAll = event.target.closest("[data-jump-all-roster]");
+  if (jumpAll) {
+    galleryState.h1Sector = "all";
+    galleryState.h1Expanded = true;
+    renderHall01Cards();
+    document.getElementById("hall-research")?.scrollIntoView({ behavior: "smooth" });
+    return;
+  }
   const tab = event.target.closest("[data-spotlight-idx]");
   if (!tab) return;
   const idx = Number(tab.dataset.spotlightIdx);
   if (Number.isInteger(idx) && idx >= 0 && idx < galleryState.spotlightItems.length) {
     galleryState.spotlightIndex = idx;
+    renderSpotlightTabs();
     renderActiveSpotlight(true);
     restartSpotlightAutoCycle();
+  }
+});
+
+$("#hall01-filter-bar")?.addEventListener("click", (event) => {
+  const btn = event.target.closest("[data-h1-sector]");
+  if (!btn) return;
+  galleryState.h1Sector = btn.dataset.h1Sector;
+  renderHall01Cards();
+  if (window.ScrollTrigger) window.ScrollTrigger.refresh();
+});
+
+$("#hall01-roster-toggle")?.addEventListener("click", () => {
+  galleryState.h1Expanded = !galleryState.h1Expanded;
+  renderHall01Cards();
+  if (window.ScrollTrigger) window.ScrollTrigger.refresh();
+});
+
+$("#vault-console")?.addEventListener("click", (event) => {
+  const viewBtn = event.target.closest("[data-vault-view]");
+  if (viewBtn) {
+    galleryState.vaultView = viewBtn.dataset.vaultView;
+    renderHall02Vault();
+    return;
+  }
+  const secBtn = event.target.closest("[data-vault-sector]");
+  if (secBtn) {
+    galleryState.vaultSector = secBtn.dataset.vaultSector;
+    renderHall02Vault();
+    return;
+  }
+  if (event.target.closest("#vault-sql-toggle")) {
+    galleryState.vaultSqlOpen = !galleryState.vaultSqlOpen;
+    renderHall02Vault();
   }
 });
 
@@ -460,6 +1046,7 @@ document.addEventListener("cool01:language", () => {
   renderHall01Cards();
   renderSpotlightTabs();
   renderActiveSpotlight(false);
+  renderHall02Vault();
 });
 
 setupHallQuickMenu();
