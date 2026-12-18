@@ -1,0 +1,2700 @@
+{
+  "schemaVersion": "1.0",
+  "targetMilestone": "Phase 1: 120 Core Liquid Equities (70 US + 50 HKEX); Extensible to 200 -> 300+ via batchTier 2/3 append",
+  "scalabilityProtocol": {
+    "incrementalCacheDir": "vault/pipeline/raw_cache/ (gitignored)",
+    "howToExpandTo200Or300": "Append new company objects with batchTier: 2 (or 3) to `companies[]`, then run `python vault/pipeline/build_vault.py --incremental`. Existing cached filings are reused without re-scraping, SQLite views recompute rankings dynamically across all N companies, and frontend pagination/search handles 500+ rows at 60fps."
+  },
+  "sectors": [
+    {
+      "code": "tech_ai",
+      "name": {
+        "zh": "科技与 AI 半导体",
+        "en": "Tech & AI Semiconductors"
+      }
+    },
+    {
+      "code": "internet_platform",
+      "name": {
+        "zh": "互联网与平台生态",
+        "en": "Internet & Platforms"
+      }
+    },
+    {
+      "code": "consumer_retail",
+      "name": {
+        "zh": "消费零售与餐饮",
+        "en": "Consumer & Dining"
+      }
+    },
+    {
+      "code": "healthcare",
+      "name": {
+        "zh": "医疗制药与器械",
+        "en": "Healthcare & MedTech"
+      }
+    },
+    {
+      "code": "industrials_moat",
+      "name": {
+        "zh": "工业基建与能源护城河",
+        "en": "Industrials, Utilities & Energy"
+      }
+    },
+    {
+      "code": "financials_fig",
+      "name": {
+        "zh": "银行保险与金融基础设施",
+        "en": "Banks, Insurers & Exchanges"
+      }
+    }
+  ],
+  "summaryCounts": {
+    "total": 120,
+    "US": 70,
+    "HKEX": 50,
+    "auditedDeepDiveFlagships": 7
+  },
+  "companies": [
+    {
+      "ticker": "AAPL.US",
+      "yfinanceSymbol": "AAPL",
+      "name": {
+        "zh": "苹果 Apple",
+        "en": "Apple Inc."
+      },
+      "market": "US",
+      "sectorCode": "tech_ai",
+      "subsector": {
+        "zh": "消费科技生态",
+        "en": "Consumer Tech Ecosystem"
+      },
+      "accountingStd": "US GAAP",
+      "reportingCurrency": "USD",
+      "tradingCurrency": "USD",
+      "accountingRegime": "NON_FIN",
+      "hasDeepDive": true,
+      "deepDiveUrl": "../workbench/?ticker=AAPL.US",
+      "batchTier": 1,
+      "preferredSource": "AUDITED_WORKBENCH"
+    },
+    {
+      "ticker": "NVDA.US",
+      "yfinanceSymbol": "NVDA",
+      "name": {
+        "zh": "英伟达 NVIDIA",
+        "en": "NVIDIA Corp."
+      },
+      "market": "US",
+      "sectorCode": "tech_ai",
+      "subsector": {
+        "zh": "AI 算力半导体",
+        "en": "AI Compute Semiconductors"
+      },
+      "accountingStd": "US GAAP",
+      "reportingCurrency": "USD",
+      "tradingCurrency": "USD",
+      "accountingRegime": "NON_FIN",
+      "hasDeepDive": true,
+      "deepDiveUrl": "../workbench/?ticker=NVDA.US",
+      "batchTier": 1,
+      "preferredSource": "AUDITED_WORKBENCH"
+    },
+    {
+      "ticker": "MSFT.US",
+      "yfinanceSymbol": "MSFT",
+      "name": {
+        "zh": "微软 Microsoft",
+        "en": "Microsoft Corp."
+      },
+      "market": "US",
+      "sectorCode": "tech_ai",
+      "subsector": {
+        "zh": "企业云与操作系统",
+        "en": "Cloud & Enterprise Software"
+      },
+      "accountingStd": "US GAAP",
+      "reportingCurrency": "USD",
+      "tradingCurrency": "USD",
+      "accountingRegime": "NON_FIN",
+      "hasDeepDive": false,
+      "deepDiveUrl": null,
+      "batchTier": 1,
+      "preferredSource": "SEC_EDGAR_OR_YFINANCE"
+    },
+    {
+      "ticker": "AVGO.US",
+      "yfinanceSymbol": "AVGO",
+      "name": {
+        "zh": "博通 Broadcom",
+        "en": "Broadcom Inc."
+      },
+      "market": "US",
+      "sectorCode": "tech_ai",
+      "subsector": {
+        "zh": "通信芯片与基础设施软件",
+        "en": "Semiconductors & Infra Software"
+      },
+      "accountingStd": "US GAAP",
+      "reportingCurrency": "USD",
+      "tradingCurrency": "USD",
+      "accountingRegime": "NON_FIN",
+      "hasDeepDive": false,
+      "deepDiveUrl": null,
+      "batchTier": 1,
+      "preferredSource": "SEC_EDGAR_OR_YFINANCE"
+    },
+    {
+      "ticker": "TSM.US",
+      "yfinanceSymbol": "TSM",
+      "name": {
+        "zh": "台积电 TSMC",
+        "en": "Taiwan Semiconductor (ADR)"
+      },
+      "market": "US",
+      "sectorCode": "tech_ai",
+      "subsector": {
+        "zh": "晶圆代工龙头",
+        "en": "Semiconductor Foundry"
+      },
+      "accountingStd": "IFRS",
+      "reportingCurrency": "TWD",
+      "tradingCurrency": "USD",
+      "accountingRegime": "NON_FIN",
+      "hasDeepDive": false,
+      "deepDiveUrl": null,
+      "batchTier": 1,
+      "preferredSource": "SEC_EDGAR_OR_YFINANCE"
+    },
+    {
+      "ticker": "ASML.US",
+      "yfinanceSymbol": "ASML",
+      "name": {
+        "zh": "阿斯麦 ASML",
+        "en": "ASML Holding N.V."
+      },
+      "market": "US",
+      "sectorCode": "tech_ai",
+      "subsector": {
+        "zh": "EUV 光刻机垄断",
+        "en": "Lithography Equipment"
+      },
+      "accountingStd": "US GAAP",
+      "reportingCurrency": "EUR",
+      "tradingCurrency": "USD",
+      "accountingRegime": "NON_FIN",
+      "hasDeepDive": false,
+      "deepDiveUrl": null,
+      "batchTier": 1,
+      "preferredSource": "SEC_EDGAR_OR_YFINANCE"
+    },
+    {
+      "ticker": "AMD.US",
+      "yfinanceSymbol": "AMD",
+      "name": {
+        "zh": "超威半导体 AMD",
+        "en": "Advanced Micro Devices"
+      },
+      "market": "US",
+      "sectorCode": "tech_ai",
+      "subsector": {
+        "zh": "CPU 与数据中心芯片",
+        "en": "CPUs & Accelerators"
+      },
+      "accountingStd": "US GAAP",
+      "reportingCurrency": "USD",
+      "tradingCurrency": "USD",
+      "accountingRegime": "NON_FIN",
+      "hasDeepDive": false,
+      "deepDiveUrl": null,
+      "batchTier": 1,
+      "preferredSource": "SEC_EDGAR_OR_YFINANCE"
+    },
+    {
+      "ticker": "ORCL.US",
+      "yfinanceSymbol": "ORCL",
+      "name": {
+        "zh": "甲骨文 Oracle",
+        "en": "Oracle Corp."
+      },
+      "market": "US",
+      "sectorCode": "tech_ai",
+      "subsector": {
+        "zh": "企业数据库与云基础设施",
+        "en": "Enterprise DB & Cloud"
+      },
+      "accountingStd": "US GAAP",
+      "reportingCurrency": "USD",
+      "tradingCurrency": "USD",
+      "accountingRegime": "NON_FIN",
+      "hasDeepDive": false,
+      "deepDiveUrl": null,
+      "batchTier": 1,
+      "preferredSource": "SEC_EDGAR_OR_YFINANCE"
+    },
+    {
+      "ticker": "CRM.US",
+      "yfinanceSymbol": "CRM",
+      "name": {
+        "zh": "赛富时 Salesforce",
+        "en": "Salesforce Inc."
+      },
+      "market": "US",
+      "sectorCode": "tech_ai",
+      "subsector": {
+        "zh": "企业级 CRM SaaS",
+        "en": "Enterprise CRM SaaS"
+      },
+      "accountingStd": "US GAAP",
+      "reportingCurrency": "USD",
+      "tradingCurrency": "USD",
+      "accountingRegime": "NON_FIN",
+      "hasDeepDive": false,
+      "deepDiveUrl": null,
+      "batchTier": 1,
+      "preferredSource": "SEC_EDGAR_OR_YFINANCE"
+    },
+    {
+      "ticker": "ADBE.US",
+      "yfinanceSymbol": "ADBE",
+      "name": {
+        "zh": "奥多比 Adobe",
+        "en": "Adobe Inc."
+      },
+      "market": "US",
+      "sectorCode": "tech_ai",
+      "subsector": {
+        "zh": "创意生产力软件",
+        "en": "Creative & Document SaaS"
+      },
+      "accountingStd": "US GAAP",
+      "reportingCurrency": "USD",
+      "tradingCurrency": "USD",
+      "accountingRegime": "NON_FIN",
+      "hasDeepDive": false,
+      "deepDiveUrl": null,
+      "batchTier": 1,
+      "preferredSource": "SEC_EDGAR_OR_YFINANCE"
+    },
+    {
+      "ticker": "QCOM.US",
+      "yfinanceSymbol": "QCOM",
+      "name": {
+        "zh": "高通 Qualcomm",
+        "en": "Qualcomm Inc."
+      },
+      "market": "US",
+      "sectorCode": "tech_ai",
+      "subsector": {
+        "zh": "移动通信芯片与专利",
+        "en": "Mobile SoC & Licensing"
+      },
+      "accountingStd": "US GAAP",
+      "reportingCurrency": "USD",
+      "tradingCurrency": "USD",
+      "accountingRegime": "NON_FIN",
+      "hasDeepDive": false,
+      "deepDiveUrl": null,
+      "batchTier": 1,
+      "preferredSource": "SEC_EDGAR_OR_YFINANCE"
+    },
+    {
+      "ticker": "TXN.US",
+      "yfinanceSymbol": "TXN",
+      "name": {
+        "zh": "德州仪器 TI",
+        "en": "Texas Instruments"
+      },
+      "market": "US",
+      "sectorCode": "tech_ai",
+      "subsector": {
+        "zh": "模拟芯片现金牛",
+        "en": "Analog Semiconductors"
+      },
+      "accountingStd": "US GAAP",
+      "reportingCurrency": "USD",
+      "tradingCurrency": "USD",
+      "accountingRegime": "NON_FIN",
+      "hasDeepDive": false,
+      "deepDiveUrl": null,
+      "batchTier": 1,
+      "preferredSource": "SEC_EDGAR_OR_YFINANCE"
+    },
+    {
+      "ticker": "AMAT.US",
+      "yfinanceSymbol": "AMAT",
+      "name": {
+        "zh": "应用材料 AMAT",
+        "en": "Applied Materials"
+      },
+      "market": "US",
+      "sectorCode": "tech_ai",
+      "subsector": {
+        "zh": "半导体设备龙头",
+        "en": "Wafer Fab Equipment"
+      },
+      "accountingStd": "US GAAP",
+      "reportingCurrency": "USD",
+      "tradingCurrency": "USD",
+      "accountingRegime": "NON_FIN",
+      "hasDeepDive": false,
+      "deepDiveUrl": null,
+      "batchTier": 1,
+      "preferredSource": "SEC_EDGAR_OR_YFINANCE"
+    },
+    {
+      "ticker": "LRCX.US",
+      "yfinanceSymbol": "LRCX",
+      "name": {
+        "zh": "泛林集团 Lam",
+        "en": "Lam Research"
+      },
+      "market": "US",
+      "sectorCode": "tech_ai",
+      "subsector": {
+        "zh": "刻蚀与薄膜沉积设备",
+        "en": "Etch & Deposition Equipment"
+      },
+      "accountingStd": "US GAAP",
+      "reportingCurrency": "USD",
+      "tradingCurrency": "USD",
+      "accountingRegime": "NON_FIN",
+      "hasDeepDive": false,
+      "deepDiveUrl": null,
+      "batchTier": 1,
+      "preferredSource": "SEC_EDGAR_OR_YFINANCE"
+    },
+    {
+      "ticker": "KLAC.US",
+      "yfinanceSymbol": "KLAC",
+      "name": {
+        "zh": "科磊 KLA",
+        "en": "KLA Corp."
+      },
+      "market": "US",
+      "sectorCode": "tech_ai",
+      "subsector": {
+        "zh": "半导体量测与良率检测",
+        "en": "Process Control & Metrology"
+      },
+      "accountingStd": "US GAAP",
+      "reportingCurrency": "USD",
+      "tradingCurrency": "USD",
+      "accountingRegime": "NON_FIN",
+      "hasDeepDive": false,
+      "deepDiveUrl": null,
+      "batchTier": 1,
+      "preferredSource": "SEC_EDGAR_OR_YFINANCE"
+    },
+    {
+      "ticker": "INTU.US",
+      "yfinanceSymbol": "INTU",
+      "name": {
+        "zh": "财捷 Intuit",
+        "en": "Intuit Inc."
+      },
+      "market": "US",
+      "sectorCode": "tech_ai",
+      "subsector": {
+        "zh": "财税与小微记账软件",
+        "en": "Tax & Accounting SaaS"
+      },
+      "accountingStd": "US GAAP",
+      "reportingCurrency": "USD",
+      "tradingCurrency": "USD",
+      "accountingRegime": "NON_FIN",
+      "hasDeepDive": false,
+      "deepDiveUrl": null,
+      "batchTier": 1,
+      "preferredSource": "SEC_EDGAR_OR_YFINANCE"
+    },
+    {
+      "ticker": "NOW.US",
+      "yfinanceSymbol": "NOW",
+      "name": {
+        "zh": "ServiceNow",
+        "en": "ServiceNow Inc."
+      },
+      "market": "US",
+      "sectorCode": "tech_ai",
+      "subsector": {
+        "zh": "企业工作流自动化 SaaS",
+        "en": "Workflow Automation SaaS"
+      },
+      "accountingStd": "US GAAP",
+      "reportingCurrency": "USD",
+      "tradingCurrency": "USD",
+      "accountingRegime": "NON_FIN",
+      "hasDeepDive": false,
+      "deepDiveUrl": null,
+      "batchTier": 1,
+      "preferredSource": "SEC_EDGAR_OR_YFINANCE"
+    },
+    {
+      "ticker": "1810.HK",
+      "yfinanceSymbol": "1810.HK",
+      "name": {
+        "zh": "小米集团-W",
+        "en": "Xiaomi Corp."
+      },
+      "market": "HKEX",
+      "sectorCode": "tech_ai",
+      "subsector": {
+        "zh": "人车家智能硬件生态",
+        "en": "Smart Hardware & EV"
+      },
+      "accountingStd": "IFRS",
+      "reportingCurrency": "RMB",
+      "tradingCurrency": "HKD",
+      "accountingRegime": "NON_FIN",
+      "hasDeepDive": false,
+      "deepDiveUrl": null,
+      "batchTier": 1,
+      "preferredSource": "YFINANCE"
+    },
+    {
+      "ticker": "0981.HK",
+      "yfinanceSymbol": "0981.HK",
+      "name": {
+        "zh": "中芯国际",
+        "en": "SMIC"
+      },
+      "market": "HKEX",
+      "sectorCode": "tech_ai",
+      "subsector": {
+        "zh": "本土晶圆代工核心",
+        "en": "Semiconductor Foundry"
+      },
+      "accountingStd": "IFRS",
+      "reportingCurrency": "USD",
+      "tradingCurrency": "HKD",
+      "accountingRegime": "NON_FIN",
+      "hasDeepDive": false,
+      "deepDiveUrl": null,
+      "batchTier": 1,
+      "preferredSource": "YFINANCE"
+    },
+    {
+      "ticker": "0992.HK",
+      "yfinanceSymbol": "0992.HK",
+      "name": {
+        "zh": "联想集团",
+        "en": "Lenovo Group"
+      },
+      "market": "HKEX",
+      "sectorCode": "tech_ai",
+      "subsector": {
+        "zh": "全球 PC 与 AI 服务器",
+        "en": "PCs & AI Infrastructure"
+      },
+      "accountingStd": "IFRS",
+      "reportingCurrency": "USD",
+      "tradingCurrency": "HKD",
+      "accountingRegime": "NON_FIN",
+      "hasDeepDive": false,
+      "deepDiveUrl": null,
+      "batchTier": 1,
+      "preferredSource": "YFINANCE"
+    },
+    {
+      "ticker": "2382.HK",
+      "yfinanceSymbol": "2382.HK",
+      "name": {
+        "zh": "舜宇光学科技",
+        "en": "Sunny Optical"
+      },
+      "market": "HKEX",
+      "sectorCode": "tech_ai",
+      "subsector": {
+        "zh": "手机与车载光学镜头",
+        "en": "Optical Modules & Lenses"
+      },
+      "accountingStd": "IFRS",
+      "reportingCurrency": "RMB",
+      "tradingCurrency": "HKD",
+      "accountingRegime": "NON_FIN",
+      "hasDeepDive": false,
+      "deepDiveUrl": null,
+      "batchTier": 1,
+      "preferredSource": "YFINANCE"
+    },
+    {
+      "ticker": "0285.HK",
+      "yfinanceSymbol": "0285.HK",
+      "name": {
+        "zh": "比亚迪电子",
+        "en": "BYD Electronic"
+      },
+      "market": "HKEX",
+      "sectorCode": "tech_ai",
+      "subsector": {
+        "zh": "精密结构件与车载电子",
+        "en": "Precision EMS & Auto Tech"
+      },
+      "accountingStd": "IFRS",
+      "reportingCurrency": "RMB",
+      "tradingCurrency": "HKD",
+      "accountingRegime": "NON_FIN",
+      "hasDeepDive": false,
+      "deepDiveUrl": null,
+      "batchTier": 1,
+      "preferredSource": "YFINANCE"
+    },
+    {
+      "ticker": "2018.HK",
+      "yfinanceSymbol": "2018.HK",
+      "name": {
+        "zh": "瑞声科技",
+        "en": "AAC Technologies"
+      },
+      "market": "HKEX",
+      "sectorCode": "tech_ai",
+      "subsector": {
+        "zh": "声学光学与精密感知",
+        "en": "Acoustics & Haptics"
+      },
+      "accountingStd": "IFRS",
+      "reportingCurrency": "RMB",
+      "tradingCurrency": "HKD",
+      "accountingRegime": "NON_FIN",
+      "hasDeepDive": false,
+      "deepDiveUrl": null,
+      "batchTier": 1,
+      "preferredSource": "YFINANCE"
+    },
+    {
+      "ticker": "3888.HK",
+      "yfinanceSymbol": "3888.HK",
+      "name": {
+        "zh": "金山软件",
+        "en": "Kingsoft Corp."
+      },
+      "market": "HKEX",
+      "sectorCode": "tech_ai",
+      "subsector": {
+        "zh": "WPS 办公软件与游戏",
+        "en": "Office Software & Gaming"
+      },
+      "accountingStd": "IFRS",
+      "reportingCurrency": "RMB",
+      "tradingCurrency": "HKD",
+      "accountingRegime": "NON_FIN",
+      "hasDeepDive": false,
+      "deepDiveUrl": null,
+      "batchTier": 1,
+      "preferredSource": "YFINANCE"
+    },
+    {
+      "ticker": "GOOGL.US",
+      "yfinanceSymbol": "GOOGL",
+      "name": {
+        "zh": "谷歌 Alphabet",
+        "en": "Alphabet Inc."
+      },
+      "market": "US",
+      "sectorCode": "internet_platform",
+      "subsector": {
+        "zh": "全球搜索、YouTube 与云",
+        "en": "Search, YouTube & Cloud"
+      },
+      "accountingStd": "US GAAP",
+      "reportingCurrency": "USD",
+      "tradingCurrency": "USD",
+      "accountingRegime": "NON_FIN",
+      "hasDeepDive": false,
+      "deepDiveUrl": null,
+      "batchTier": 1,
+      "preferredSource": "SEC_EDGAR_OR_YFINANCE"
+    },
+    {
+      "ticker": "META.US",
+      "yfinanceSymbol": "META",
+      "name": {
+        "zh": "Meta Platforms",
+        "en": "Meta Platforms Inc."
+      },
+      "market": "US",
+      "sectorCode": "internet_platform",
+      "subsector": {
+        "zh": "全球社交网络与广告引擎",
+        "en": "Social Graph & Digital Ads"
+      },
+      "accountingStd": "US GAAP",
+      "reportingCurrency": "USD",
+      "tradingCurrency": "USD",
+      "accountingRegime": "NON_FIN",
+      "hasDeepDive": false,
+      "deepDiveUrl": null,
+      "batchTier": 1,
+      "preferredSource": "SEC_EDGAR_OR_YFINANCE"
+    },
+    {
+      "ticker": "AMZN.US",
+      "yfinanceSymbol": "AMZN",
+      "name": {
+        "zh": "亚马逊 Amazon",
+        "en": "Amazon.com Inc."
+      },
+      "market": "US",
+      "sectorCode": "internet_platform",
+      "subsector": {
+        "zh": "电商履约网络与 AWS 云",
+        "en": "E-Commerce & AWS Cloud"
+      },
+      "accountingStd": "US GAAP",
+      "reportingCurrency": "USD",
+      "tradingCurrency": "USD",
+      "accountingRegime": "NON_FIN",
+      "hasDeepDive": false,
+      "deepDiveUrl": null,
+      "batchTier": 1,
+      "preferredSource": "SEC_EDGAR_OR_YFINANCE"
+    },
+    {
+      "ticker": "NFLX.US",
+      "yfinanceSymbol": "NFLX",
+      "name": {
+        "zh": "奈飞 Netflix",
+        "en": "Netflix Inc."
+      },
+      "market": "US",
+      "sectorCode": "internet_platform",
+      "subsector": {
+        "zh": "全球流媒体订阅霸主",
+        "en": "Streaming Entertainment"
+      },
+      "accountingStd": "US GAAP",
+      "reportingCurrency": "USD",
+      "tradingCurrency": "USD",
+      "accountingRegime": "NON_FIN",
+      "hasDeepDive": false,
+      "deepDiveUrl": null,
+      "batchTier": 1,
+      "preferredSource": "SEC_EDGAR_OR_YFINANCE"
+    },
+    {
+      "ticker": "BKNG.US",
+      "yfinanceSymbol": "BKNG",
+      "name": {
+        "zh": "Booking 控股",
+        "en": "Booking Holdings"
+      },
+      "market": "US",
+      "sectorCode": "internet_platform",
+      "subsector": {
+        "zh": "全球在线旅游 OTA 印钞机",
+        "en": "Global Online Travel OTA"
+      },
+      "accountingStd": "US GAAP",
+      "reportingCurrency": "USD",
+      "tradingCurrency": "USD",
+      "accountingRegime": "NON_FIN",
+      "hasDeepDive": false,
+      "deepDiveUrl": null,
+      "batchTier": 1,
+      "preferredSource": "SEC_EDGAR_OR_YFINANCE"
+    },
+    {
+      "ticker": "UBER.US",
+      "yfinanceSymbol": "UBER",
+      "name": {
+        "zh": "优步 Uber",
+        "en": "Uber Technologies"
+      },
+      "market": "US",
+      "sectorCode": "internet_platform",
+      "subsector": {
+        "zh": "全球共享出行与即时配送",
+        "en": "Mobility & Delivery Network"
+      },
+      "accountingStd": "US GAAP",
+      "reportingCurrency": "USD",
+      "tradingCurrency": "USD",
+      "accountingRegime": "NON_FIN",
+      "hasDeepDive": false,
+      "deepDiveUrl": null,
+      "batchTier": 1,
+      "preferredSource": "SEC_EDGAR_OR_YFINANCE"
+    },
+    {
+      "ticker": "ABNB.US",
+      "yfinanceSymbol": "ABNB",
+      "name": {
+        "zh": "爱彼迎 Airbnb",
+        "en": "Airbnb Inc."
+      },
+      "market": "US",
+      "sectorCode": "internet_platform",
+      "subsector": {
+        "zh": "全球民宿双边平台",
+        "en": "Alternative Lodging Platform"
+      },
+      "accountingStd": "US GAAP",
+      "reportingCurrency": "USD",
+      "tradingCurrency": "USD",
+      "accountingRegime": "NON_FIN",
+      "hasDeepDive": false,
+      "deepDiveUrl": null,
+      "batchTier": 1,
+      "preferredSource": "SEC_EDGAR_OR_YFINANCE"
+    },
+    {
+      "ticker": "SPOT.US",
+      "yfinanceSymbol": "SPOT",
+      "name": {
+        "zh": "声田 Spotify",
+        "en": "Spotify Technology"
+      },
+      "market": "US",
+      "sectorCode": "internet_platform",
+      "subsector": {
+        "zh": "全球音乐与播客订阅平台",
+        "en": "Audio Streaming Platform"
+      },
+      "accountingStd": "IFRS",
+      "reportingCurrency": "EUR",
+      "tradingCurrency": "USD",
+      "accountingRegime": "NON_FIN",
+      "hasDeepDive": false,
+      "deepDiveUrl": null,
+      "batchTier": 1,
+      "preferredSource": "SEC_EDGAR_OR_YFINANCE"
+    },
+    {
+      "ticker": "0700.HK",
+      "yfinanceSymbol": "0700.HK",
+      "name": {
+        "zh": "腾讯控股",
+        "en": "Tencent Holdings"
+      },
+      "market": "HKEX",
+      "sectorCode": "internet_platform",
+      "subsector": {
+        "zh": "微信通信生态、游戏与金融科技",
+        "en": "WeChat Ecosystem & Gaming"
+      },
+      "accountingStd": "IFRS",
+      "reportingCurrency": "RMB",
+      "tradingCurrency": "HKD",
+      "accountingRegime": "NON_FIN",
+      "hasDeepDive": true,
+      "deepDiveUrl": "../workbench/?ticker=0700.HK",
+      "batchTier": 1,
+      "preferredSource": "AUDITED_WORKBENCH"
+    },
+    {
+      "ticker": "9988.HK",
+      "yfinanceSymbol": "9988.HK",
+      "name": {
+        "zh": "阿里巴巴-W",
+        "en": "Alibaba Group"
+      },
+      "market": "HKEX",
+      "sectorCode": "internet_platform",
+      "subsector": {
+        "zh": "淘天电商矩阵与阿里云",
+        "en": "China E-Commerce & Cloud"
+      },
+      "accountingStd": "US GAAP",
+      "reportingCurrency": "RMB",
+      "tradingCurrency": "HKD",
+      "accountingRegime": "NON_FIN",
+      "hasDeepDive": false,
+      "deepDiveUrl": null,
+      "batchTier": 1,
+      "preferredSource": "YFINANCE"
+    },
+    {
+      "ticker": "3690.HK",
+      "yfinanceSymbol": "3690.HK",
+      "name": {
+        "zh": "美团-W",
+        "en": "Meituan"
+      },
+      "market": "HKEX",
+      "sectorCode": "internet_platform",
+      "subsector": {
+        "zh": "本地生活外卖与到店履约",
+        "en": "Local Commerce & Delivery"
+      },
+      "accountingStd": "IFRS",
+      "reportingCurrency": "RMB",
+      "tradingCurrency": "HKD",
+      "accountingRegime": "NON_FIN",
+      "hasDeepDive": false,
+      "deepDiveUrl": null,
+      "batchTier": 1,
+      "preferredSource": "YFINANCE"
+    },
+    {
+      "ticker": "9618.HK",
+      "yfinanceSymbol": "9618.HK",
+      "name": {
+        "zh": "京东集团-SW",
+        "en": "JD.com Inc."
+      },
+      "market": "HKEX",
+      "sectorCode": "internet_platform",
+      "subsector": {
+        "zh": "自营供应链电商与物流",
+        "en": "1P Supply-Chain Retail"
+      },
+      "accountingStd": "US GAAP",
+      "reportingCurrency": "RMB",
+      "tradingCurrency": "HKD",
+      "accountingRegime": "NON_FIN",
+      "hasDeepDive": false,
+      "deepDiveUrl": null,
+      "batchTier": 1,
+      "preferredSource": "YFINANCE"
+    },
+    {
+      "ticker": "9999.HK",
+      "yfinanceSymbol": "9999.HK",
+      "name": {
+        "zh": "网易-S",
+        "en": "NetEase Inc."
+      },
+      "market": "HKEX",
+      "sectorCode": "internet_platform",
+      "subsector": {
+        "zh": "长青端手游研发精品厂",
+        "en": "Online Games & Content"
+      },
+      "accountingStd": "US GAAP",
+      "reportingCurrency": "RMB",
+      "tradingCurrency": "HKD",
+      "accountingRegime": "NON_FIN",
+      "hasDeepDive": false,
+      "deepDiveUrl": null,
+      "batchTier": 1,
+      "preferredSource": "YFINANCE"
+    },
+    {
+      "ticker": "9888.HK",
+      "yfinanceSymbol": "9888.HK",
+      "name": {
+        "zh": "百度集团-SW",
+        "en": "Baidu Inc."
+      },
+      "market": "HKEX",
+      "sectorCode": "internet_platform",
+      "subsector": {
+        "zh": "中文搜索广告与智能云驾驶",
+        "en": "Search, AI Cloud & Robotaxi"
+      },
+      "accountingStd": "US GAAP",
+      "reportingCurrency": "RMB",
+      "tradingCurrency": "HKD",
+      "accountingRegime": "NON_FIN",
+      "hasDeepDive": false,
+      "deepDiveUrl": null,
+      "batchTier": 1,
+      "preferredSource": "YFINANCE"
+    },
+    {
+      "ticker": "9961.HK",
+      "yfinanceSymbol": "9961.HK",
+      "name": {
+        "zh": "携程集团-S",
+        "en": "Trip.com Group"
+      },
+      "market": "HKEX",
+      "sectorCode": "internet_platform",
+      "subsector": {
+        "zh": "国内外在线酒旅 OTA 龙头",
+        "en": "China & Outbound OTA"
+      },
+      "accountingStd": "US GAAP",
+      "reportingCurrency": "RMB",
+      "tradingCurrency": "HKD",
+      "accountingRegime": "NON_FIN",
+      "hasDeepDive": false,
+      "deepDiveUrl": null,
+      "batchTier": 1,
+      "preferredSource": "YFINANCE"
+    },
+    {
+      "ticker": "1024.HK",
+      "yfinanceSymbol": "1024.HK",
+      "name": {
+        "zh": "快手-W",
+        "en": "Kuaishou Technology"
+      },
+      "market": "HKEX",
+      "sectorCode": "internet_platform",
+      "subsector": {
+        "zh": "短视频社区与直播电商",
+        "en": "Short Video & Live Commerce"
+      },
+      "accountingStd": "IFRS",
+      "reportingCurrency": "RMB",
+      "tradingCurrency": "HKD",
+      "accountingRegime": "NON_FIN",
+      "hasDeepDive": false,
+      "deepDiveUrl": null,
+      "batchTier": 1,
+      "preferredSource": "YFINANCE"
+    },
+    {
+      "ticker": "9626.HK",
+      "yfinanceSymbol": "9626.HK",
+      "name": {
+        "zh": "哔哩哔哩-W",
+        "en": "Bilibili Inc."
+      },
+      "market": "HKEX",
+      "sectorCode": "internet_platform",
+      "subsector": {
+        "zh": "年轻世代中长视频社区",
+        "en": "Youth Video Community"
+      },
+      "accountingStd": "US GAAP",
+      "reportingCurrency": "RMB",
+      "tradingCurrency": "HKD",
+      "accountingRegime": "NON_FIN",
+      "hasDeepDive": false,
+      "deepDiveUrl": null,
+      "batchTier": 1,
+      "preferredSource": "YFINANCE"
+    },
+    {
+      "ticker": "2423.HK",
+      "yfinanceSymbol": "2423.HK",
+      "name": {
+        "zh": "贝壳-W",
+        "en": "KE Holdings"
+      },
+      "market": "HKEX",
+      "sectorCode": "internet_platform",
+      "subsector": {
+        "zh": "居住房产交易 ACN 平台",
+        "en": "Housing Transaction Platform"
+      },
+      "accountingStd": "US GAAP",
+      "reportingCurrency": "RMB",
+      "tradingCurrency": "HKD",
+      "accountingRegime": "NON_FIN",
+      "hasDeepDive": false,
+      "deepDiveUrl": null,
+      "batchTier": 1,
+      "preferredSource": "YFINANCE"
+    },
+    {
+      "ticker": "COST.US",
+      "yfinanceSymbol": "COST",
+      "name": {
+        "zh": "开市客 Costco",
+        "en": "Costco Wholesale"
+      },
+      "market": "US",
+      "sectorCode": "consumer_retail",
+      "subsector": {
+        "zh": "会员制仓储超市标杆",
+        "en": "Membership Warehouse Club"
+      },
+      "accountingStd": "US GAAP",
+      "reportingCurrency": "USD",
+      "tradingCurrency": "USD",
+      "accountingRegime": "NON_FIN",
+      "hasDeepDive": false,
+      "deepDiveUrl": null,
+      "batchTier": 1,
+      "preferredSource": "SEC_EDGAR_OR_YFINANCE"
+    },
+    {
+      "ticker": "WMT.US",
+      "yfinanceSymbol": "WMT",
+      "name": {
+        "zh": "沃尔玛 Walmart",
+        "en": "Walmart Inc."
+      },
+      "market": "US",
+      "sectorCode": "consumer_retail",
+      "subsector": {
+        "zh": "全球平价商超供应链霸主",
+        "en": "Omnichannel Mass Retail"
+      },
+      "accountingStd": "US GAAP",
+      "reportingCurrency": "USD",
+      "tradingCurrency": "USD",
+      "accountingRegime": "NON_FIN",
+      "hasDeepDive": false,
+      "deepDiveUrl": null,
+      "batchTier": 1,
+      "preferredSource": "SEC_EDGAR_OR_YFINANCE"
+    },
+    {
+      "ticker": "KO.US",
+      "yfinanceSymbol": "KO",
+      "name": {
+        "zh": "可口可乐 Coca-Cola",
+        "en": "The Coca-Cola Co."
+      },
+      "market": "US",
+      "sectorCode": "consumer_retail",
+      "subsector": {
+        "zh": "巴菲特浓缩糖浆品牌经典",
+        "en": "Global Beverage Concentrates"
+      },
+      "accountingStd": "US GAAP",
+      "reportingCurrency": "USD",
+      "tradingCurrency": "USD",
+      "accountingRegime": "NON_FIN",
+      "hasDeepDive": false,
+      "deepDiveUrl": null,
+      "batchTier": 1,
+      "preferredSource": "SEC_EDGAR_OR_YFINANCE"
+    },
+    {
+      "ticker": "PEP.US",
+      "yfinanceSymbol": "PEP",
+      "name": {
+        "zh": "百事公司 PepsiCo",
+        "en": "PepsiCo Inc."
+      },
+      "market": "US",
+      "sectorCode": "consumer_retail",
+      "subsector": {
+        "zh": "咸味零食与饮料双轮巨头",
+        "en": "Snacks & Beverages"
+      },
+      "accountingStd": "US GAAP",
+      "reportingCurrency": "USD",
+      "tradingCurrency": "USD",
+      "accountingRegime": "NON_FIN",
+      "hasDeepDive": false,
+      "deepDiveUrl": null,
+      "batchTier": 1,
+      "preferredSource": "SEC_EDGAR_OR_YFINANCE"
+    },
+    {
+      "ticker": "PG.US",
+      "yfinanceSymbol": "PG",
+      "name": {
+        "zh": "宝洁 P&G",
+        "en": "Procter & Gamble"
+      },
+      "market": "US",
+      "sectorCode": "consumer_retail",
+      "subsector": {
+        "zh": "日化消费品分红贵族",
+        "en": "Household & Personal Care"
+      },
+      "accountingStd": "US GAAP",
+      "reportingCurrency": "USD",
+      "tradingCurrency": "USD",
+      "accountingRegime": "NON_FIN",
+      "hasDeepDive": false,
+      "deepDiveUrl": null,
+      "batchTier": 1,
+      "preferredSource": "SEC_EDGAR_OR_YFINANCE"
+    },
+    {
+      "ticker": "MCD.US",
+      "yfinanceSymbol": "MCD",
+      "name": {
+        "zh": "麦当劳 McDonald's",
+        "en": "McDonald's Corp."
+      },
+      "market": "US",
+      "sectorCode": "consumer_retail",
+      "subsector": {
+        "zh": "特许经营租金与汉堡帝国",
+        "en": "Franchise QSR Dining"
+      },
+      "accountingStd": "US GAAP",
+      "reportingCurrency": "USD",
+      "tradingCurrency": "USD",
+      "accountingRegime": "NON_FIN",
+      "hasDeepDive": false,
+      "deepDiveUrl": null,
+      "batchTier": 1,
+      "preferredSource": "SEC_EDGAR_OR_YFINANCE"
+    },
+    {
+      "ticker": "SBUX.US",
+      "yfinanceSymbol": "SBUX",
+      "name": {
+        "zh": "星巴克 Starbucks",
+        "en": "Starbucks Corp."
+      },
+      "market": "US",
+      "sectorCode": "consumer_retail",
+      "subsector": {
+        "zh": "全球现磨咖啡连锁网络",
+        "en": "Specialty Coffee Chains"
+      },
+      "accountingStd": "US GAAP",
+      "reportingCurrency": "USD",
+      "tradingCurrency": "USD",
+      "accountingRegime": "NON_FIN",
+      "hasDeepDive": false,
+      "deepDiveUrl": null,
+      "batchTier": 1,
+      "preferredSource": "SEC_EDGAR_OR_YFINANCE"
+    },
+    {
+      "ticker": "CMG.US",
+      "yfinanceSymbol": "CMG",
+      "name": {
+        "zh": "奇波雷 Chipotle",
+        "en": "Chipotle Mexican Grill"
+      },
+      "market": "US",
+      "sectorCode": "consumer_retail",
+      "subsector": {
+        "zh": "高翻台直营快休闲餐饮标杆",
+        "en": "Fast-Casual Dining"
+      },
+      "accountingStd": "US GAAP",
+      "reportingCurrency": "USD",
+      "tradingCurrency": "USD",
+      "accountingRegime": "NON_FIN",
+      "hasDeepDive": false,
+      "deepDiveUrl": null,
+      "batchTier": 1,
+      "preferredSource": "SEC_EDGAR_OR_YFINANCE"
+    },
+    {
+      "ticker": "NKE.US",
+      "yfinanceSymbol": "NKE",
+      "name": {
+        "zh": "耐克 Nike",
+        "en": "NIKE Inc."
+      },
+      "market": "US",
+      "sectorCode": "consumer_retail",
+      "subsector": {
+        "zh": "全球运动鞋服品牌龙头",
+        "en": "Athletic Footwear & Apparel"
+      },
+      "accountingStd": "US GAAP",
+      "reportingCurrency": "USD",
+      "tradingCurrency": "USD",
+      "accountingRegime": "NON_FIN",
+      "hasDeepDive": false,
+      "deepDiveUrl": null,
+      "batchTier": 1,
+      "preferredSource": "SEC_EDGAR_OR_YFINANCE"
+    },
+    {
+      "ticker": "LULU.US",
+      "yfinanceSymbol": "LULU",
+      "name": {
+        "zh": "露露乐蒙 Lululemon",
+        "en": "Lululemon Athletica"
+      },
+      "market": "US",
+      "sectorCode": "consumer_retail",
+      "subsector": {
+        "zh": "高毛利瑜伽运动休闲服饰",
+        "en": "Premium Athleisure Retail"
+      },
+      "accountingStd": "US GAAP",
+      "reportingCurrency": "USD",
+      "tradingCurrency": "USD",
+      "accountingRegime": "NON_FIN",
+      "hasDeepDive": false,
+      "deepDiveUrl": null,
+      "batchTier": 1,
+      "preferredSource": "SEC_EDGAR_OR_YFINANCE"
+    },
+    {
+      "ticker": "HD.US",
+      "yfinanceSymbol": "HD",
+      "name": {
+        "zh": "家得宝 Home Depot",
+        "en": "The Home Depot"
+      },
+      "market": "US",
+      "sectorCode": "consumer_retail",
+      "subsector": {
+        "zh": "北美家居建材零售寡头",
+        "en": "Home Improvement Retail"
+      },
+      "accountingStd": "US GAAP",
+      "reportingCurrency": "USD",
+      "tradingCurrency": "USD",
+      "accountingRegime": "NON_FIN",
+      "hasDeepDive": false,
+      "deepDiveUrl": null,
+      "batchTier": 1,
+      "preferredSource": "SEC_EDGAR_OR_YFINANCE"
+    },
+    {
+      "ticker": "MNST.US",
+      "yfinanceSymbol": "MNST",
+      "name": {
+        "zh": "怪兽饮料 Monster",
+        "en": "Monster Beverage"
+      },
+      "market": "US",
+      "sectorCode": "consumer_retail",
+      "subsector": {
+        "zh": "轻资产功能能量饮料长牛",
+        "en": "Energy Drinks"
+      },
+      "accountingStd": "US GAAP",
+      "reportingCurrency": "USD",
+      "tradingCurrency": "USD",
+      "accountingRegime": "NON_FIN",
+      "hasDeepDive": false,
+      "deepDiveUrl": null,
+      "batchTier": 1,
+      "preferredSource": "SEC_EDGAR_OR_YFINANCE"
+    },
+    {
+      "ticker": "PM.US",
+      "yfinanceSymbol": "PM",
+      "name": {
+        "zh": "菲莫国际 Philip Morris",
+        "en": "Philip Morris Int'l"
+      },
+      "market": "US",
+      "sectorCode": "consumer_retail",
+      "subsector": {
+        "zh": "全球无烟替烟高现金流龙头",
+        "en": "Smoke-Free & Tobacco"
+      },
+      "accountingStd": "US GAAP",
+      "reportingCurrency": "USD",
+      "tradingCurrency": "USD",
+      "accountingRegime": "NON_FIN",
+      "hasDeepDive": false,
+      "deepDiveUrl": null,
+      "batchTier": 1,
+      "preferredSource": "SEC_EDGAR_OR_YFINANCE"
+    },
+    {
+      "ticker": "TSLA.US",
+      "yfinanceSymbol": "TSLA",
+      "name": {
+        "zh": "特斯拉 Tesla",
+        "en": "Tesla Inc."
+      },
+      "market": "US",
+      "sectorCode": "consumer_retail",
+      "subsector": {
+        "zh": "智能电动车与储能网络",
+        "en": "EVs, Energy & Autonomy"
+      },
+      "accountingStd": "US GAAP",
+      "reportingCurrency": "USD",
+      "tradingCurrency": "USD",
+      "accountingRegime": "NON_FIN",
+      "hasDeepDive": false,
+      "deepDiveUrl": null,
+      "batchTier": 1,
+      "preferredSource": "SEC_EDGAR_OR_YFINANCE"
+    },
+    {
+      "ticker": "9992.HK",
+      "yfinanceSymbol": "9992.HK",
+      "name": {
+        "zh": "泡泡玛特",
+        "en": "Pop Mart Int'l"
+      },
+      "market": "HKEX",
+      "sectorCode": "consumer_retail",
+      "subsector": {
+        "zh": "潮玩 IP 盲盒与毛绒直营",
+        "en": "IP Designer Toys & Retail"
+      },
+      "accountingStd": "IFRS",
+      "reportingCurrency": "RMB",
+      "tradingCurrency": "HKD",
+      "accountingRegime": "NON_FIN",
+      "hasDeepDive": true,
+      "deepDiveUrl": "../workbench/?ticker=9992.HK",
+      "batchTier": 1,
+      "preferredSource": "AUDITED_WORKBENCH"
+    },
+    {
+      "ticker": "6862.HK",
+      "yfinanceSymbol": "6862.HK",
+      "name": {
+        "zh": "海底捞",
+        "en": "Haidilao Int'l"
+      },
+      "market": "HKEX",
+      "sectorCode": "consumer_retail",
+      "subsector": {
+        "zh": "直营连锁火锅餐饮龙头",
+        "en": "Chain Hotpot Dining"
+      },
+      "accountingStd": "IFRS",
+      "reportingCurrency": "RMB",
+      "tradingCurrency": "HKD",
+      "accountingRegime": "NON_FIN",
+      "hasDeepDive": true,
+      "deepDiveUrl": "../workbench/?ticker=6862.HK",
+      "batchTier": 1,
+      "preferredSource": "AUDITED_WORKBENCH"
+    },
+    {
+      "ticker": "9987.HK",
+      "yfinanceSymbol": "9987.HK",
+      "name": {
+        "zh": "百胜中国",
+        "en": "Yum China Holdings"
+      },
+      "market": "HKEX",
+      "sectorCode": "consumer_retail",
+      "subsector": {
+        "zh": "肯德基与必胜客中国运营商",
+        "en": "China QSR Chains"
+      },
+      "accountingStd": "US GAAP",
+      "reportingCurrency": "USD",
+      "tradingCurrency": "HKD",
+      "accountingRegime": "NON_FIN",
+      "hasDeepDive": false,
+      "deepDiveUrl": null,
+      "batchTier": 1,
+      "preferredSource": "YFINANCE"
+    },
+    {
+      "ticker": "2020.HK",
+      "yfinanceSymbol": "2020.HK",
+      "name": {
+        "zh": "安踏体育",
+        "en": "ANTA Sports"
+      },
+      "market": "HKEX",
+      "sectorCode": "consumer_retail",
+      "subsector": {
+        "zh": "多品牌运动鞋服矩阵龙头",
+        "en": "Multi-Brand Sportswear"
+      },
+      "accountingStd": "IFRS",
+      "reportingCurrency": "RMB",
+      "tradingCurrency": "HKD",
+      "accountingRegime": "NON_FIN",
+      "hasDeepDive": false,
+      "deepDiveUrl": null,
+      "batchTier": 1,
+      "preferredSource": "YFINANCE"
+    },
+    {
+      "ticker": "9633.HK",
+      "yfinanceSymbol": "9633.HK",
+      "name": {
+        "zh": "农夫山泉",
+        "en": "Nongfu Spring"
+      },
+      "market": "HKEX",
+      "sectorCode": "consumer_retail",
+      "subsector": {
+        "zh": "包装饮用水与无糖茶印钞机",
+        "en": "Packaged Water & Tea"
+      },
+      "accountingStd": "IFRS",
+      "reportingCurrency": "RMB",
+      "tradingCurrency": "HKD",
+      "accountingRegime": "NON_FIN",
+      "hasDeepDive": false,
+      "deepDiveUrl": null,
+      "batchTier": 1,
+      "preferredSource": "YFINANCE"
+    },
+    {
+      "ticker": "0291.HK",
+      "yfinanceSymbol": "0291.HK",
+      "name": {
+        "zh": "华润啤酒",
+        "en": "China Resources Beer"
+      },
+      "market": "HKEX",
+      "sectorCode": "consumer_retail",
+      "subsector": {
+        "zh": "高端化啤酒消费龙头",
+        "en": "Brewing & Beverages"
+      },
+      "accountingStd": "IFRS",
+      "reportingCurrency": "RMB",
+      "tradingCurrency": "HKD",
+      "accountingRegime": "NON_FIN",
+      "hasDeepDive": false,
+      "deepDiveUrl": null,
+      "batchTier": 1,
+      "preferredSource": "YFINANCE"
+    },
+    {
+      "ticker": "2313.HK",
+      "yfinanceSymbol": "2313.HK",
+      "name": {
+        "zh": "申洲国际",
+        "en": "Shenzhou Int'l"
+      },
+      "market": "HKEX",
+      "sectorCode": "consumer_retail",
+      "subsector": {
+        "zh": "纵向一体化运动服饰代工王",
+        "en": "Vertically Integrated Apparel"
+      },
+      "accountingStd": "IFRS",
+      "reportingCurrency": "RMB",
+      "tradingCurrency": "HKD",
+      "accountingRegime": "NON_FIN",
+      "hasDeepDive": false,
+      "deepDiveUrl": null,
+      "batchTier": 1,
+      "preferredSource": "YFINANCE"
+    },
+    {
+      "ticker": "1929.HK",
+      "yfinanceSymbol": "1929.HK",
+      "name": {
+        "zh": "周大福",
+        "en": "Chow Tai Fook"
+      },
+      "market": "HKEX",
+      "sectorCode": "consumer_retail",
+      "subsector": {
+        "zh": "大中华黄金珠宝连锁龙头",
+        "en": "Gold & Jewelry Retail"
+      },
+      "accountingStd": "IFRS",
+      "reportingCurrency": "HKD",
+      "tradingCurrency": "HKD",
+      "accountingRegime": "NON_FIN",
+      "hasDeepDive": false,
+      "deepDiveUrl": null,
+      "batchTier": 1,
+      "preferredSource": "YFINANCE"
+    },
+    {
+      "ticker": "2331.HK",
+      "yfinanceSymbol": "2331.HK",
+      "name": {
+        "zh": "李宁",
+        "en": "Li Ning Co."
+      },
+      "market": "HKEX",
+      "sectorCode": "consumer_retail",
+      "subsector": {
+        "zh": "本土专业运动服饰品牌",
+        "en": "Athletic Apparel & Footwear"
+      },
+      "accountingStd": "IFRS",
+      "reportingCurrency": "RMB",
+      "tradingCurrency": "HKD",
+      "accountingRegime": "NON_FIN",
+      "hasDeepDive": false,
+      "deepDiveUrl": null,
+      "batchTier": 1,
+      "preferredSource": "YFINANCE"
+    },
+    {
+      "ticker": "1211.HK",
+      "yfinanceSymbol": "1211.HK",
+      "name": {
+        "zh": "比亚迪股份",
+        "en": "BYD Company"
+      },
+      "market": "HKEX",
+      "sectorCode": "consumer_retail",
+      "subsector": {
+        "zh": "垂直整合新能源汽车与电池",
+        "en": "New Energy Vehicles & Batteries"
+      },
+      "accountingStd": "IFRS",
+      "reportingCurrency": "RMB",
+      "tradingCurrency": "HKD",
+      "accountingRegime": "NON_FIN",
+      "hasDeepDive": false,
+      "deepDiveUrl": null,
+      "batchTier": 1,
+      "preferredSource": "YFINANCE"
+    },
+    {
+      "ticker": "0669.HK",
+      "yfinanceSymbol": "0669.HK",
+      "name": {
+        "zh": "创科实业",
+        "en": "Techtronic Industries"
+      },
+      "market": "HKEX",
+      "sectorCode": "consumer_retail",
+      "subsector": {
+        "zh": "Milwaukee 无绳电动工具巨头",
+        "en": "Cordless Power Tools"
+      },
+      "accountingStd": "IFRS",
+      "reportingCurrency": "USD",
+      "tradingCurrency": "HKD",
+      "accountingRegime": "NON_FIN",
+      "hasDeepDive": false,
+      "deepDiveUrl": null,
+      "batchTier": 1,
+      "preferredSource": "YFINANCE"
+    },
+    {
+      "ticker": "0027.HK",
+      "yfinanceSymbol": "0027.HK",
+      "name": {
+        "zh": "银河娱乐",
+        "en": "Galaxy Entertainment"
+      },
+      "market": "HKEX",
+      "sectorCode": "consumer_retail",
+      "subsector": {
+        "zh": "澳门综合文旅度假村净现金王",
+        "en": "Integrated Resorts & Leisure"
+      },
+      "accountingStd": "IFRS",
+      "reportingCurrency": "HKD",
+      "tradingCurrency": "HKD",
+      "accountingRegime": "NON_FIN",
+      "hasDeepDive": false,
+      "deepDiveUrl": null,
+      "batchTier": 1,
+      "preferredSource": "YFINANCE"
+    },
+    {
+      "ticker": "LLY.US",
+      "yfinanceSymbol": "LLY",
+      "name": {
+        "zh": "礼来 Eli Lilly",
+        "en": "Eli Lilly and Co."
+      },
+      "market": "US",
+      "sectorCode": "healthcare",
+      "subsector": {
+        "zh": "GLP-1 代谢与创新药龙头",
+        "en": "Metabolic & Biopharma"
+      },
+      "accountingStd": "US GAAP",
+      "reportingCurrency": "USD",
+      "tradingCurrency": "USD",
+      "accountingRegime": "NON_FIN",
+      "hasDeepDive": false,
+      "deepDiveUrl": null,
+      "batchTier": 1,
+      "preferredSource": "SEC_EDGAR_OR_YFINANCE"
+    },
+    {
+      "ticker": "UNH.US",
+      "yfinanceSymbol": "UNH",
+      "name": {
+        "zh": "联合健康 UnitedHealth",
+        "en": "UnitedHealth Group"
+      },
+      "market": "US",
+      "sectorCode": "healthcare",
+      "subsector": {
+        "zh": "北美医疗健康险与诊疗管理",
+        "en": "Managed Healthcare & Optum"
+      },
+      "accountingStd": "US GAAP",
+      "reportingCurrency": "USD",
+      "tradingCurrency": "USD",
+      "accountingRegime": "NON_FIN",
+      "hasDeepDive": false,
+      "deepDiveUrl": null,
+      "batchTier": 1,
+      "preferredSource": "SEC_EDGAR_OR_YFINANCE"
+    },
+    {
+      "ticker": "JNJ.US",
+      "yfinanceSymbol": "JNJ",
+      "name": {
+        "zh": "强生 J&J",
+        "en": "Johnson & Johnson"
+      },
+      "market": "US",
+      "sectorCode": "healthcare",
+      "subsector": {
+        "zh": "创新制药与高值医疗器械",
+        "en": "Pharma & MedTech"
+      },
+      "accountingStd": "US GAAP",
+      "reportingCurrency": "USD",
+      "tradingCurrency": "USD",
+      "accountingRegime": "NON_FIN",
+      "hasDeepDive": false,
+      "deepDiveUrl": null,
+      "batchTier": 1,
+      "preferredSource": "SEC_EDGAR_OR_YFINANCE"
+    },
+    {
+      "ticker": "ABBV.US",
+      "yfinanceSymbol": "ABBV",
+      "name": {
+        "zh": "艾伯维 AbbVie",
+        "en": "AbbVie Inc."
+      },
+      "market": "US",
+      "sectorCode": "healthcare",
+      "subsector": {
+        "zh": "自免与肿瘤创新药高股息巨头",
+        "en": "Immunology & Oncology"
+      },
+      "accountingStd": "US GAAP",
+      "reportingCurrency": "USD",
+      "tradingCurrency": "USD",
+      "accountingRegime": "NON_FIN",
+      "hasDeepDive": false,
+      "deepDiveUrl": null,
+      "batchTier": 1,
+      "preferredSource": "SEC_EDGAR_OR_YFINANCE"
+    },
+    {
+      "ticker": "MRK.US",
+      "yfinanceSymbol": "MRK",
+      "name": {
+        "zh": "默沙东 Merck",
+        "en": "Merck & Co."
+      },
+      "market": "US",
+      "sectorCode": "healthcare",
+      "subsector": {
+        "zh": "Keytruda 肿瘤免疫与疫苗",
+        "en": "Oncology & Vaccines"
+      },
+      "accountingStd": "US GAAP",
+      "reportingCurrency": "USD",
+      "tradingCurrency": "USD",
+      "accountingRegime": "NON_FIN",
+      "hasDeepDive": false,
+      "deepDiveUrl": null,
+      "batchTier": 1,
+      "preferredSource": "SEC_EDGAR_OR_YFINANCE"
+    },
+    {
+      "ticker": "TMO.US",
+      "yfinanceSymbol": "TMO",
+      "name": {
+        "zh": "赛默飞 Thermo Fisher",
+        "en": "Thermo Fisher Scientific"
+      },
+      "market": "US",
+      "sectorCode": "healthcare",
+      "subsector": {
+        "zh": "生命科学实验仪器卖水人",
+        "en": "Life Science Tools & Lab"
+      },
+      "accountingStd": "US GAAP",
+      "reportingCurrency": "USD",
+      "tradingCurrency": "USD",
+      "accountingRegime": "NON_FIN",
+      "hasDeepDive": false,
+      "deepDiveUrl": null,
+      "batchTier": 1,
+      "preferredSource": "SEC_EDGAR_OR_YFINANCE"
+    },
+    {
+      "ticker": "ISRG.US",
+      "yfinanceSymbol": "ISRG",
+      "name": {
+        "zh": "直觉外科 Intuitive",
+        "en": "Intuitive Surgical"
+      },
+      "market": "US",
+      "sectorCode": "healthcare",
+      "subsector": {
+        "zh": "达芬奇手术机器人及耗材剃刀",
+        "en": "Robotic Surgery Systems"
+      },
+      "accountingStd": "US GAAP",
+      "reportingCurrency": "USD",
+      "tradingCurrency": "USD",
+      "accountingRegime": "NON_FIN",
+      "hasDeepDive": false,
+      "deepDiveUrl": null,
+      "batchTier": 1,
+      "preferredSource": "SEC_EDGAR_OR_YFINANCE"
+    },
+    {
+      "ticker": "ABT.US",
+      "yfinanceSymbol": "ABT",
+      "name": {
+        "zh": "雅培 Abbott",
+        "en": "Abbott Laboratories"
+      },
+      "market": "US",
+      "sectorCode": "healthcare",
+      "subsector": {
+        "zh": "血糖监测器械、诊断与营养品",
+        "en": "Medical Devices & Diagnostics"
+      },
+      "accountingStd": "US GAAP",
+      "reportingCurrency": "USD",
+      "tradingCurrency": "USD",
+      "accountingRegime": "NON_FIN",
+      "hasDeepDive": false,
+      "deepDiveUrl": null,
+      "batchTier": 1,
+      "preferredSource": "SEC_EDGAR_OR_YFINANCE"
+    },
+    {
+      "ticker": "SYK.US",
+      "yfinanceSymbol": "SYK",
+      "name": {
+        "zh": "史赛克 Stryker",
+        "en": "Stryker Corp."
+      },
+      "market": "US",
+      "sectorCode": "healthcare",
+      "subsector": {
+        "zh": "骨科关节与外科手术器械",
+        "en": "Orthopedics & MedSurg"
+      },
+      "accountingStd": "US GAAP",
+      "reportingCurrency": "USD",
+      "tradingCurrency": "USD",
+      "accountingRegime": "NON_FIN",
+      "hasDeepDive": false,
+      "deepDiveUrl": null,
+      "batchTier": 1,
+      "preferredSource": "SEC_EDGAR_OR_YFINANCE"
+    },
+    {
+      "ticker": "AMGN.US",
+      "yfinanceSymbol": "AMGN",
+      "name": {
+        "zh": "安进 Amgen",
+        "en": "Amgen Inc."
+      },
+      "market": "US",
+      "sectorCode": "healthcare",
+      "subsector": {
+        "zh": "生物制剂老牌现金流药企",
+        "en": "Biotechnology"
+      },
+      "accountingStd": "US GAAP",
+      "reportingCurrency": "USD",
+      "tradingCurrency": "USD",
+      "accountingRegime": "NON_FIN",
+      "hasDeepDive": false,
+      "deepDiveUrl": null,
+      "batchTier": 1,
+      "preferredSource": "SEC_EDGAR_OR_YFINANCE"
+    },
+    {
+      "ticker": "1093.HK",
+      "yfinanceSymbol": "1093.HK",
+      "name": {
+        "zh": "石药集团",
+        "en": "CSPC Pharmaceutical"
+      },
+      "market": "HKEX",
+      "sectorCode": "healthcare",
+      "subsector": {
+        "zh": "神经与抗肿瘤成药龙头",
+        "en": "Finished Drugs & Pharma"
+      },
+      "accountingStd": "IFRS",
+      "reportingCurrency": "RMB",
+      "tradingCurrency": "HKD",
+      "accountingRegime": "NON_FIN",
+      "hasDeepDive": false,
+      "deepDiveUrl": null,
+      "batchTier": 1,
+      "preferredSource": "YFINANCE"
+    },
+    {
+      "ticker": "1177.HK",
+      "yfinanceSymbol": "1177.HK",
+      "name": {
+        "zh": "中国生物制药",
+        "en": "Sino Biopharmaceutical"
+      },
+      "market": "HKEX",
+      "sectorCode": "healthcare",
+      "subsector": {
+        "zh": "肿瘤与肝病创新转型药企",
+        "en": "Oncology & Hepatology Pharma"
+      },
+      "accountingStd": "IFRS",
+      "reportingCurrency": "RMB",
+      "tradingCurrency": "HKD",
+      "accountingRegime": "NON_FIN",
+      "hasDeepDive": false,
+      "deepDiveUrl": null,
+      "batchTier": 1,
+      "preferredSource": "YFINANCE"
+    },
+    {
+      "ticker": "2269.HK",
+      "yfinanceSymbol": "2269.HK",
+      "name": {
+        "zh": "药明生物",
+        "en": "WuXi Biologics"
+      },
+      "market": "HKEX",
+      "sectorCode": "healthcare",
+      "subsector": {
+        "zh": "生物药全球 CRDMO 外包平台",
+        "en": "Biologics CRDMO"
+      },
+      "accountingStd": "IFRS",
+      "reportingCurrency": "RMB",
+      "tradingCurrency": "HKD",
+      "accountingRegime": "NON_FIN",
+      "hasDeepDive": false,
+      "deepDiveUrl": null,
+      "batchTier": 1,
+      "preferredSource": "YFINANCE"
+    },
+    {
+      "ticker": "2359.HK",
+      "yfinanceSymbol": "2359.HK",
+      "name": {
+        "zh": "药明康德",
+        "en": "WuXi AppTec"
+      },
+      "market": "HKEX",
+      "sectorCode": "healthcare",
+      "subsector": {
+        "zh": "小分子新药研发生产 CXO",
+        "en": "Small-Molecule Pharma CXO"
+      },
+      "accountingStd": "IFRS",
+      "reportingCurrency": "RMB",
+      "tradingCurrency": "HKD",
+      "accountingRegime": "NON_FIN",
+      "hasDeepDive": false,
+      "deepDiveUrl": null,
+      "batchTier": 1,
+      "preferredSource": "YFINANCE"
+    },
+    {
+      "ticker": "3692.HK",
+      "yfinanceSymbol": "3692.HK",
+      "name": {
+        "zh": "翰森制药",
+        "en": "Hansoh Pharmaceutical"
+      },
+      "market": "HKEX",
+      "sectorCode": "healthcare",
+      "subsector": {
+        "zh": "中枢神经与抗肿瘤创新药",
+        "en": "Innovative Biopharma"
+      },
+      "accountingStd": "IFRS",
+      "reportingCurrency": "RMB",
+      "tradingCurrency": "HKD",
+      "accountingRegime": "NON_FIN",
+      "hasDeepDive": false,
+      "deepDiveUrl": null,
+      "batchTier": 1,
+      "preferredSource": "YFINANCE"
+    },
+    {
+      "ticker": "CAT.US",
+      "yfinanceSymbol": "CAT",
+      "name": {
+        "zh": "卡特彼勒 Caterpillar",
+        "en": "Caterpillar Inc."
+      },
+      "market": "US",
+      "sectorCode": "industrials_moat",
+      "subsector": {
+        "zh": "全球工程机械与矿山设备王",
+        "en": "Construction & Mining Machinery"
+      },
+      "accountingStd": "US GAAP",
+      "reportingCurrency": "USD",
+      "tradingCurrency": "USD",
+      "accountingRegime": "NON_FIN",
+      "hasDeepDive": false,
+      "deepDiveUrl": null,
+      "batchTier": 1,
+      "preferredSource": "SEC_EDGAR_OR_YFINANCE"
+    },
+    {
+      "ticker": "GE.US",
+      "yfinanceSymbol": "GE",
+      "name": {
+        "zh": "通用航空 GE Aerospace",
+        "en": "GE Aerospace"
+      },
+      "market": "US",
+      "sectorCode": "industrials_moat",
+      "subsector": {
+        "zh": "商用航空发动机及售后维保",
+        "en": "Jet Engines & Aftermarket"
+      },
+      "accountingStd": "US GAAP",
+      "reportingCurrency": "USD",
+      "tradingCurrency": "USD",
+      "accountingRegime": "NON_FIN",
+      "hasDeepDive": false,
+      "deepDiveUrl": null,
+      "batchTier": 1,
+      "preferredSource": "SEC_EDGAR_OR_YFINANCE"
+    },
+    {
+      "ticker": "DE.US",
+      "yfinanceSymbol": "DE",
+      "name": {
+        "zh": "迪尔股份 John Deere",
+        "en": "Deere & Co."
+      },
+      "market": "US",
+      "sectorCode": "industrials_moat",
+      "subsector": {
+        "zh": "精准农业机械与自动化",
+        "en": "Precision Ag Machinery"
+      },
+      "accountingStd": "US GAAP",
+      "reportingCurrency": "USD",
+      "tradingCurrency": "USD",
+      "accountingRegime": "NON_FIN",
+      "hasDeepDive": false,
+      "deepDiveUrl": null,
+      "batchTier": 1,
+      "preferredSource": "SEC_EDGAR_OR_YFINANCE"
+    },
+    {
+      "ticker": "UNP.US",
+      "yfinanceSymbol": "UNP",
+      "name": {
+        "zh": "联合太平洋铁路 UNP",
+        "en": "Union Pacific Corp."
+      },
+      "market": "US",
+      "sectorCode": "industrials_moat",
+      "subsector": {
+        "zh": "北美西部货运铁路天然垄断",
+        "en": "Freight Rail Monopoly"
+      },
+      "accountingStd": "US GAAP",
+      "reportingCurrency": "USD",
+      "tradingCurrency": "USD",
+      "accountingRegime": "NON_FIN",
+      "hasDeepDive": false,
+      "deepDiveUrl": null,
+      "batchTier": 1,
+      "preferredSource": "SEC_EDGAR_OR_YFINANCE"
+    },
+    {
+      "ticker": "HON.US",
+      "yfinanceSymbol": "HON",
+      "name": {
+        "zh": "霍尼韦尔 Honeywell",
+        "en": "Honeywell Int'l"
+      },
+      "market": "US",
+      "sectorCode": "industrials_moat",
+      "subsector": {
+        "zh": "航空电子与工业自动化",
+        "en": "Aerospace & Automation"
+      },
+      "accountingStd": "US GAAP",
+      "reportingCurrency": "USD",
+      "tradingCurrency": "USD",
+      "accountingRegime": "NON_FIN",
+      "hasDeepDive": false,
+      "deepDiveUrl": null,
+      "batchTier": 1,
+      "preferredSource": "SEC_EDGAR_OR_YFINANCE"
+    },
+    {
+      "ticker": "ETN.US",
+      "yfinanceSymbol": "ETN",
+      "name": {
+        "zh": "伊顿 Eaton",
+        "en": "Eaton Corp."
+      },
+      "market": "US",
+      "sectorCode": "industrials_moat",
+      "subsector": {
+        "zh": "数据中心与电网配电设备",
+        "en": "Electrical & Power Management"
+      },
+      "accountingStd": "US GAAP",
+      "reportingCurrency": "USD",
+      "tradingCurrency": "USD",
+      "accountingRegime": "NON_FIN",
+      "hasDeepDive": false,
+      "deepDiveUrl": null,
+      "batchTier": 1,
+      "preferredSource": "SEC_EDGAR_OR_YFINANCE"
+    },
+    {
+      "ticker": "LIN.US",
+      "yfinanceSymbol": "LIN",
+      "name": {
+        "zh": "林德气体 Linde",
+        "en": "Linde plc"
+      },
+      "market": "US",
+      "sectorCode": "industrials_moat",
+      "subsector": {
+        "zh": "全球工业气体长约护城河",
+        "en": "Industrial Gases Monopoly"
+      },
+      "accountingStd": "US GAAP",
+      "reportingCurrency": "USD",
+      "tradingCurrency": "USD",
+      "accountingRegime": "NON_FIN",
+      "hasDeepDive": false,
+      "deepDiveUrl": null,
+      "batchTier": 1,
+      "preferredSource": "SEC_EDGAR_OR_YFINANCE"
+    },
+    {
+      "ticker": "WM.US",
+      "yfinanceSymbol": "WM",
+      "name": {
+        "zh": "美国废物管理 WM",
+        "en": "Waste Management Inc."
+      },
+      "market": "US",
+      "sectorCode": "industrials_moat",
+      "subsector": {
+        "zh": "垃圾填埋场牌照垄断收息王",
+        "en": "Waste Collection & Landfills"
+      },
+      "accountingStd": "US GAAP",
+      "reportingCurrency": "USD",
+      "tradingCurrency": "USD",
+      "accountingRegime": "NON_FIN",
+      "hasDeepDive": false,
+      "deepDiveUrl": null,
+      "batchTier": 1,
+      "preferredSource": "SEC_EDGAR_OR_YFINANCE"
+    },
+    {
+      "ticker": "XOM.US",
+      "yfinanceSymbol": "XOM",
+      "name": {
+        "zh": "埃克森美孚 ExxonMobil",
+        "en": "Exxon Mobil Corp."
+      },
+      "market": "US",
+      "sectorCode": "industrials_moat",
+      "subsector": {
+        "zh": "全球一体化油气与股东回报巨头",
+        "en": "Integrated Oil & Gas"
+      },
+      "accountingStd": "US GAAP",
+      "reportingCurrency": "USD",
+      "tradingCurrency": "USD",
+      "accountingRegime": "NON_FIN",
+      "hasDeepDive": false,
+      "deepDiveUrl": null,
+      "batchTier": 1,
+      "preferredSource": "SEC_EDGAR_OR_YFINANCE"
+    },
+    {
+      "ticker": "CVX.US",
+      "yfinanceSymbol": "CVX",
+      "name": {
+        "zh": "雪佛龙 Chevron",
+        "en": "Chevron Corp."
+      },
+      "market": "US",
+      "sectorCode": "industrials_moat",
+      "subsector": {
+        "zh": "低成本上游油气高派息巨头",
+        "en": "Integrated Energy"
+      },
+      "accountingStd": "US GAAP",
+      "reportingCurrency": "USD",
+      "tradingCurrency": "USD",
+      "accountingRegime": "NON_FIN",
+      "hasDeepDive": false,
+      "deepDiveUrl": null,
+      "batchTier": 1,
+      "preferredSource": "SEC_EDGAR_OR_YFINANCE"
+    },
+    {
+      "ticker": "0066.HK",
+      "yfinanceSymbol": "0066.HK",
+      "name": {
+        "zh": "港铁公司",
+        "en": "MTR Corporation"
+      },
+      "market": "HKEX",
+      "sectorCode": "industrials_moat",
+      "subsector": {
+        "zh": "香港轨道交通+上盖物业模式",
+        "en": "Rail + Property Infrastructure"
+      },
+      "accountingStd": "IFRS",
+      "reportingCurrency": "HKD",
+      "tradingCurrency": "HKD",
+      "accountingRegime": "NON_FIN",
+      "hasDeepDive": false,
+      "deepDiveUrl": null,
+      "batchTier": 1,
+      "preferredSource": "YFINANCE"
+    },
+    {
+      "ticker": "0002.HK",
+      "yfinanceSymbol": "0002.HK",
+      "name": {
+        "zh": "中电控股",
+        "en": "CLP Holdings"
+      },
+      "market": "HKEX",
+      "sectorCode": "industrials_moat",
+      "subsector": {
+        "zh": "九龙新界准许利润管制电力",
+        "en": "Regulated Electric Utility"
+      },
+      "accountingStd": "IFRS",
+      "reportingCurrency": "HKD",
+      "tradingCurrency": "HKD",
+      "accountingRegime": "NON_FIN",
+      "hasDeepDive": false,
+      "deepDiveUrl": null,
+      "batchTier": 1,
+      "preferredSource": "YFINANCE"
+    },
+    {
+      "ticker": "0003.HK",
+      "yfinanceSymbol": "0003.HK",
+      "name": {
+        "zh": "香港中华煤气",
+        "en": "HK & China Gas"
+      },
+      "market": "HKEX",
+      "sectorCode": "industrials_moat",
+      "subsector": {
+        "zh": "香港管道燃气公用事业",
+        "en": "Town Gas Utility"
+      },
+      "accountingStd": "IFRS",
+      "reportingCurrency": "HKD",
+      "tradingCurrency": "HKD",
+      "accountingRegime": "NON_FIN",
+      "hasDeepDive": false,
+      "deepDiveUrl": null,
+      "batchTier": 1,
+      "preferredSource": "YFINANCE"
+    },
+    {
+      "ticker": "0001.HK",
+      "yfinanceSymbol": "0001.HK",
+      "name": {
+        "zh": "长和 CK Hutchison",
+        "en": "CK Hutchison Holdings"
+      },
+      "market": "HKEX",
+      "sectorCode": "industrials_moat",
+      "subsector": {
+        "zh": "全球港口、屈臣氏零售与基建",
+        "en": "Ports, Retail & Infrastructure"
+      },
+      "accountingStd": "IFRS",
+      "reportingCurrency": "HKD",
+      "tradingCurrency": "HKD",
+      "accountingRegime": "NON_FIN",
+      "hasDeepDive": false,
+      "deepDiveUrl": null,
+      "batchTier": 1,
+      "preferredSource": "YFINANCE"
+    },
+    {
+      "ticker": "0016.HK",
+      "yfinanceSymbol": "0016.HK",
+      "name": {
+        "zh": "新鸿基地产",
+        "en": "Sun Hung Kai Properties"
+      },
+      "market": "HKEX",
+      "sectorCode": "industrials_moat",
+      "subsector": {
+        "zh": "香港核心商场收租与住宅龙头",
+        "en": "Prime Rental & Property"
+      },
+      "accountingStd": "IFRS",
+      "reportingCurrency": "HKD",
+      "tradingCurrency": "HKD",
+      "accountingRegime": "NON_FIN",
+      "hasDeepDive": false,
+      "deepDiveUrl": null,
+      "batchTier": 1,
+      "preferredSource": "YFINANCE"
+    },
+    {
+      "ticker": "0883.HK",
+      "yfinanceSymbol": "0883.HK",
+      "name": {
+        "zh": "中国海洋石油",
+        "en": "CNOOC Limited"
+      },
+      "market": "HKEX",
+      "sectorCode": "industrials_moat",
+      "subsector": {
+        "zh": "低桶油成本海上油气现金牛",
+        "en": "Offshore Oil & Gas E&P"
+      },
+      "accountingStd": "IFRS",
+      "reportingCurrency": "RMB",
+      "tradingCurrency": "HKD",
+      "accountingRegime": "NON_FIN",
+      "hasDeepDive": false,
+      "deepDiveUrl": null,
+      "batchTier": 1,
+      "preferredSource": "YFINANCE"
+    },
+    {
+      "ticker": "0941.HK",
+      "yfinanceSymbol": "0941.HK",
+      "name": {
+        "zh": "中国移动",
+        "en": "China Mobile"
+      },
+      "market": "HKEX",
+      "sectorCode": "industrials_moat",
+      "subsector": {
+        "zh": "十亿用户通信网络高分红底座",
+        "en": "Telecom Carrier & Cloud"
+      },
+      "accountingStd": "IFRS",
+      "reportingCurrency": "RMB",
+      "tradingCurrency": "HKD",
+      "accountingRegime": "NON_FIN",
+      "hasDeepDive": false,
+      "deepDiveUrl": null,
+      "batchTier": 1,
+      "preferredSource": "YFINANCE"
+    },
+    {
+      "ticker": "BRK-B.US",
+      "yfinanceSymbol": "BRK-B",
+      "name": {
+        "zh": "伯克希尔·哈撒韦",
+        "en": "Berkshire Hathaway"
+      },
+      "market": "US",
+      "sectorCode": "financials_fig",
+      "subsector": {
+        "zh": "巴菲特保险浮存金与实业复利母舰",
+        "en": "Insurance Float & Conglomerate"
+      },
+      "accountingStd": "US GAAP",
+      "reportingCurrency": "USD",
+      "tradingCurrency": "USD",
+      "accountingRegime": "INSURER",
+      "hasDeepDive": false,
+      "deepDiveUrl": null,
+      "batchTier": 1,
+      "preferredSource": "SEC_EDGAR_OR_YFINANCE"
+    },
+    {
+      "ticker": "JPM.US",
+      "yfinanceSymbol": "JPM",
+      "name": {
+        "zh": "摩根大通 JPMorgan",
+        "en": "JPMorgan Chase & Co."
+      },
+      "market": "US",
+      "sectorCode": "financials_fig",
+      "subsector": {
+        "zh": "全球全能商业与投资银行霸主",
+        "en": "Universal Money-Center Bank"
+      },
+      "accountingStd": "US GAAP",
+      "reportingCurrency": "USD",
+      "tradingCurrency": "USD",
+      "accountingRegime": "BANK",
+      "hasDeepDive": false,
+      "deepDiveUrl": null,
+      "batchTier": 1,
+      "preferredSource": "SEC_EDGAR_OR_YFINANCE"
+    },
+    {
+      "ticker": "BAC.US",
+      "yfinanceSymbol": "BAC",
+      "name": {
+        "zh": "美国银行 Bank of America",
+        "en": "Bank of America Corp."
+      },
+      "market": "US",
+      "sectorCode": "financials_fig",
+      "subsector": {
+        "zh": "北美低成本零售存款底座银行",
+        "en": "Retail & Commercial Banking"
+      },
+      "accountingStd": "US GAAP",
+      "reportingCurrency": "USD",
+      "tradingCurrency": "USD",
+      "accountingRegime": "BANK",
+      "hasDeepDive": false,
+      "deepDiveUrl": null,
+      "batchTier": 1,
+      "preferredSource": "SEC_EDGAR_OR_YFINANCE"
+    },
+    {
+      "ticker": "WFC.US",
+      "yfinanceSymbol": "WFC",
+      "name": {
+        "zh": "富国银行 Wells Fargo",
+        "en": "Wells Fargo & Co."
+      },
+      "market": "US",
+      "sectorCode": "financials_fig",
+      "subsector": {
+        "zh": "北美社区零售与按揭银行",
+        "en": "US Commercial Banking"
+      },
+      "accountingStd": "US GAAP",
+      "reportingCurrency": "USD",
+      "tradingCurrency": "USD",
+      "accountingRegime": "BANK",
+      "hasDeepDive": false,
+      "deepDiveUrl": null,
+      "batchTier": 1,
+      "preferredSource": "SEC_EDGAR_OR_YFINANCE"
+    },
+    {
+      "ticker": "GS.US",
+      "yfinanceSymbol": "GS",
+      "name": {
+        "zh": "高盛 Goldman Sachs",
+        "en": "The Goldman Sachs Group"
+      },
+      "market": "US",
+      "sectorCode": "financials_fig",
+      "subsector": {
+        "zh": "全球顶级投行并购与交易机构",
+        "en": "Investment Banking & Markets"
+      },
+      "accountingStd": "US GAAP",
+      "reportingCurrency": "USD",
+      "tradingCurrency": "USD",
+      "accountingRegime": "BANK",
+      "hasDeepDive": false,
+      "deepDiveUrl": null,
+      "batchTier": 1,
+      "preferredSource": "SEC_EDGAR_OR_YFINANCE"
+    },
+    {
+      "ticker": "MS.US",
+      "yfinanceSymbol": "MS",
+      "name": {
+        "zh": "摩根士丹利 Morgan Stanley",
+        "en": "Morgan Stanley"
+      },
+      "market": "US",
+      "sectorCode": "financials_fig",
+      "subsector": {
+        "zh": "全球财富管理转型投行标杆",
+        "en": "Wealth Management & IB"
+      },
+      "accountingStd": "US GAAP",
+      "reportingCurrency": "USD",
+      "tradingCurrency": "USD",
+      "accountingRegime": "BANK",
+      "hasDeepDive": false,
+      "deepDiveUrl": null,
+      "batchTier": 1,
+      "preferredSource": "SEC_EDGAR_OR_YFINANCE"
+    },
+    {
+      "ticker": "AXP.US",
+      "yfinanceSymbol": "AXP",
+      "name": {
+        "zh": "美国运通 Amex",
+        "en": "American Express Co."
+      },
+      "market": "US",
+      "sectorCode": "financials_fig",
+      "subsector": {
+        "zh": "高端闭环信用卡消费网络",
+        "en": "Closed-Loop Card Network"
+      },
+      "accountingStd": "US GAAP",
+      "reportingCurrency": "USD",
+      "tradingCurrency": "USD",
+      "accountingRegime": "BANK",
+      "hasDeepDive": false,
+      "deepDiveUrl": null,
+      "batchTier": 1,
+      "preferredSource": "SEC_EDGAR_OR_YFINANCE"
+    },
+    {
+      "ticker": "V.US",
+      "yfinanceSymbol": "V",
+      "name": {
+        "zh": "维萨 Visa",
+        "en": "Visa Inc."
+      },
+      "market": "US",
+      "sectorCode": "financials_fig",
+      "subsector": {
+        "zh": "全球电子支付清算过路费网络",
+        "en": "Global Payment Rail"
+      },
+      "accountingStd": "US GAAP",
+      "reportingCurrency": "USD",
+      "tradingCurrency": "USD",
+      "accountingRegime": "NON_FIN",
+      "hasDeepDive": false,
+      "deepDiveUrl": null,
+      "batchTier": 1,
+      "preferredSource": "SEC_EDGAR_OR_YFINANCE"
+    },
+    {
+      "ticker": "MA.US",
+      "yfinanceSymbol": "MA",
+      "name": {
+        "zh": "万事达卡 Mastercard",
+        "en": "Mastercard Inc."
+      },
+      "market": "US",
+      "sectorCode": "financials_fig",
+      "subsector": {
+        "zh": "全球跨境支付清算双寡头",
+        "en": "Global Payment Network"
+      },
+      "accountingStd": "US GAAP",
+      "reportingCurrency": "USD",
+      "tradingCurrency": "USD",
+      "accountingRegime": "NON_FIN",
+      "hasDeepDive": false,
+      "deepDiveUrl": null,
+      "batchTier": 1,
+      "preferredSource": "SEC_EDGAR_OR_YFINANCE"
+    },
+    {
+      "ticker": "SPGI.US",
+      "yfinanceSymbol": "SPGI",
+      "name": {
+        "zh": "标普全球 S&P Global",
+        "en": "S&P Global Inc."
+      },
+      "market": "US",
+      "sectorCode": "financials_fig",
+      "subsector": {
+        "zh": "信用评级与标普指数定价权寡头",
+        "en": "Credit Ratings & Benchmarks"
+      },
+      "accountingStd": "US GAAP",
+      "reportingCurrency": "USD",
+      "tradingCurrency": "USD",
+      "accountingRegime": "NON_FIN",
+      "hasDeepDive": false,
+      "deepDiveUrl": null,
+      "batchTier": 1,
+      "preferredSource": "SEC_EDGAR_OR_YFINANCE"
+    },
+    {
+      "ticker": "CB.US",
+      "yfinanceSymbol": "CB",
+      "name": {
+        "zh": "安达保险 Chubb",
+        "en": "Chubb Limited"
+      },
+      "market": "US",
+      "sectorCode": "financials_fig",
+      "subsector": {
+        "zh": "全球高承保利润财险龙头",
+        "en": "Global P&C Insurance"
+      },
+      "accountingStd": "US GAAP",
+      "reportingCurrency": "USD",
+      "tradingCurrency": "USD",
+      "accountingRegime": "INSURER",
+      "hasDeepDive": false,
+      "deepDiveUrl": null,
+      "batchTier": 1,
+      "preferredSource": "SEC_EDGAR_OR_YFINANCE"
+    },
+    {
+      "ticker": "0005.HK",
+      "yfinanceSymbol": "0005.HK",
+      "name": {
+        "zh": "汇丰控股",
+        "en": "HSBC Holdings"
+      },
+      "market": "HKEX",
+      "sectorCode": "financials_fig",
+      "subsector": {
+        "zh": "香港存款底座与亚太跨国银行",
+        "en": "International Universal Bank"
+      },
+      "accountingStd": "IFRS",
+      "reportingCurrency": "USD",
+      "tradingCurrency": "HKD",
+      "accountingRegime": "BANK",
+      "hasDeepDive": true,
+      "deepDiveUrl": "../workbench/?ticker=0005.HK",
+      "batchTier": 1,
+      "preferredSource": "AUDITED_WORKBENCH"
+    },
+    {
+      "ticker": "1299.HK",
+      "yfinanceSymbol": "1299.HK",
+      "name": {
+        "zh": "友邦保险",
+        "en": "AIA Group"
+      },
+      "market": "HKEX",
+      "sectorCode": "financials_fig",
+      "subsector": {
+        "zh": "泛亚高价值精英代理人寿险龙头",
+        "en": "Pan-Asian Life Insurance"
+      },
+      "accountingStd": "IFRS",
+      "reportingCurrency": "USD",
+      "tradingCurrency": "HKD",
+      "accountingRegime": "INSURER",
+      "hasDeepDive": true,
+      "deepDiveUrl": "../workbench/?ticker=1299.HK",
+      "batchTier": 1,
+      "preferredSource": "AUDITED_WORKBENCH"
+    },
+    {
+      "ticker": "0388.HK",
+      "yfinanceSymbol": "0388.HK",
+      "name": {
+        "zh": "香港交易所",
+        "en": "HKEX"
+      },
+      "market": "HKEX",
+      "sectorCode": "financials_fig",
+      "subsector": {
+        "zh": "香港股票衍生品与互联互通垄断所",
+        "en": "Exchange & Clearing Monopoly"
+      },
+      "accountingStd": "IFRS",
+      "reportingCurrency": "HKD",
+      "tradingCurrency": "HKD",
+      "accountingRegime": "NON_FIN",
+      "hasDeepDive": false,
+      "deepDiveUrl": null,
+      "batchTier": 1,
+      "preferredSource": "YFINANCE"
+    },
+    {
+      "ticker": "2388.HK",
+      "yfinanceSymbol": "2388.HK",
+      "name": {
+        "zh": "中银香港",
+        "en": "BOC Hong Kong"
+      },
+      "market": "HKEX",
+      "sectorCode": "financials_fig",
+      "subsector": {
+        "zh": "香港三大发钞行与人民币清算行",
+        "en": "Hong Kong Note-Issuing Bank"
+      },
+      "accountingStd": "IFRS",
+      "reportingCurrency": "HKD",
+      "tradingCurrency": "HKD",
+      "accountingRegime": "BANK",
+      "hasDeepDive": false,
+      "deepDiveUrl": null,
+      "batchTier": 1,
+      "preferredSource": "YFINANCE"
+    },
+    {
+      "ticker": "0011.HK",
+      "yfinanceSymbol": "0011.HK",
+      "name": {
+        "zh": "恒生银行",
+        "en": "Hang Seng Bank"
+      },
+      "market": "HKEX",
+      "sectorCode": "financials_fig",
+      "subsector": {
+        "zh": "香港本地零售与财富管理银行",
+        "en": "HK Local Retail Banking"
+      },
+      "accountingStd": "IFRS",
+      "reportingCurrency": "HKD",
+      "tradingCurrency": "HKD",
+      "accountingRegime": "BANK",
+      "hasDeepDive": false,
+      "deepDiveUrl": null,
+      "batchTier": 1,
+      "preferredSource": "YFINANCE"
+    },
+    {
+      "ticker": "1398.HK",
+      "yfinanceSymbol": "1398.HK",
+      "name": {
+        "zh": "工商银行",
+        "en": "ICBC"
+      },
+      "market": "HKEX",
+      "sectorCode": "financials_fig",
+      "subsector": {
+        "zh": "资产规模第一国有大型商业银行",
+        "en": "State-Owned Commercial Bank"
+      },
+      "accountingStd": "IFRS",
+      "reportingCurrency": "RMB",
+      "tradingCurrency": "HKD",
+      "accountingRegime": "BANK",
+      "hasDeepDive": false,
+      "deepDiveUrl": null,
+      "batchTier": 1,
+      "preferredSource": "YFINANCE"
+    },
+    {
+      "ticker": "0939.HK",
+      "yfinanceSymbol": "0939.HK",
+      "name": {
+        "zh": "建设银行",
+        "en": "China Construction Bank"
+      },
+      "market": "HKEX",
+      "sectorCode": "financials_fig",
+      "subsector": {
+        "zh": "基建按揭高股息大型商业银行",
+        "en": "Commercial Banking"
+      },
+      "accountingStd": "IFRS",
+      "reportingCurrency": "RMB",
+      "tradingCurrency": "HKD",
+      "accountingRegime": "BANK",
+      "hasDeepDive": false,
+      "deepDiveUrl": null,
+      "batchTier": 1,
+      "preferredSource": "YFINANCE"
+    },
+    {
+      "ticker": "3988.HK",
+      "yfinanceSymbol": "3988.HK",
+      "name": {
+        "zh": "中国银行",
+        "en": "Bank of China"
+      },
+      "market": "HKEX",
+      "sectorCode": "financials_fig",
+      "subsector": {
+        "zh": "全球化跨境外汇特色大型银行",
+        "en": "Globalized Commercial Bank"
+      },
+      "accountingStd": "IFRS",
+      "reportingCurrency": "RMB",
+      "tradingCurrency": "HKD",
+      "accountingRegime": "BANK",
+      "hasDeepDive": false,
+      "deepDiveUrl": null,
+      "batchTier": 1,
+      "preferredSource": "YFINANCE"
+    },
+    {
+      "ticker": "2318.HK",
+      "yfinanceSymbol": "2318.HK",
+      "name": {
+        "zh": "中国平安",
+        "en": "Ping An Insurance"
+      },
+      "market": "HKEX",
+      "sectorCode": "financials_fig",
+      "subsector": {
+        "zh": "综合寿险财险与医疗养老金融集团",
+        "en": "Integrated Life & P&C Insurer"
+      },
+      "accountingStd": "IFRS",
+      "reportingCurrency": "RMB",
+      "tradingCurrency": "HKD",
+      "accountingRegime": "INSURER",
+      "hasDeepDive": false,
+      "deepDiveUrl": null,
+      "batchTier": 1,
+      "preferredSource": "YFINANCE"
+    }
+  ]
+}

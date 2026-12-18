@@ -1,0 +1,228 @@
+<!doctype html>
+<html lang="zh-Hans">
+<head>
+  <meta charset="utf-8">
+  <meta name="viewport" content="width=device-width, initial-scale=1">
+  <meta name="description" content="HKYHUGH 系列 02：跨市场财报清洗、赚钱实力与多年健康度排行、长期复利沙盘及公开 SQL 车间。">
+  <title>价值投资百企数据库 — HKYHUGH</title>
+  <link rel="preconnect" href="https://fonts.googleapis.com">
+  <link rel="preconnect" href="https://fonts.gstatic.com" crossorigin>
+  <link rel="stylesheet" href="../assets/css/main.css">
+  <link rel="stylesheet" href="./vault.css">
+</head>
+<body class="tools-page vault-page">
+  <a class="vault-skip-link" href="#vault-workbench" data-i18n="skipToWorkbench">跳至数据库工作台</a>
+  <header class="site-header workbench-header tools-header vault-header">
+    <a class="brand" href="../index.html">
+      <span>HKYHUGH</span>
+      <small data-i18n="brandSubWorkbench">← 返回作品收藏夹</small>
+    </a>
+    <span class="series-header-tag" data-i18n="seriesBadge">SERIES 02 · 价值投资百企数据库</span>
+    <div class="header-actions">
+      <a class="header-ext-link" href="../tools/" data-i18n="toolkitLink">口袋工具箱 ↗</a>
+      <a class="header-ext-link" href="mailto:hkyhugh@gmail.com">Email ↗</a>
+      <a class="header-ext-link" href="https://www.linkedin.com/in/hugh-hon" target="_blank" rel="noopener noreferrer">LinkedIn ↗</a>
+      <div class="language-control" role="group" aria-label="Language">
+        <button type="button" data-set-language="zh" class="is-active">简</button>
+        <button type="button" data-set-language="tc">繁</button>
+        <button type="button" data-set-language="en">ENG</button>
+      </div>
+    </div>
+  </header>
+
+  <main class="vault-main">
+    <section class="vault-hero" aria-labelledby="vault-title">
+      <div class="vault-hero-grid" aria-hidden="true"></div>
+      <div class="vault-folio-bar" aria-hidden="true">
+        <span>SECTION B · ARCHIVAL CLIPPINGS &amp; LEDGER DOSSIERS</span>
+        <strong>◆ THE HKYHUGH FINANCIAL GAZETTE ◆</strong>
+        <span>PYTHON 3.12 · SQLITE 3.45 · PRIMARY FILINGS</span>
+      </div>
+      <div class="vault-hero-inner">
+        <div class="vault-hero-copy">
+          <p class="collection-eyebrow" data-i18n="heroEyebrow">ANNUAL FILINGS → CLEAN TABLES → COMPARABLE EVIDENCE</p>
+          <h1 id="vault-title" data-i18n="heroTitle">把不同账本，放上同一把尺。</h1>
+          <p class="vault-hero-lead" data-i18n="heroLead">跨市场年度财报经会计口径清洗后，以统一美元百万与原财报币种双轨呈现；排名、现金质量、资本配置和复利假设都可亲手复核。</p>
+          <div class="vault-hero-actions">
+            <a class="vault-primary-link" href="#profit" data-i18n="heroPrimary">查看赚钱实力榜 ↓</a>
+            <a class="vault-text-link" href="#sandbox" data-i18n="heroSecondary">打开复利沙盘 ↗</a>
+          </div>
+        </div>
+        <aside class="vault-edition-card" aria-label="Dataset edition">
+          <div class="vault-edition-top"><span>HKYHUGH / DATA EDITION</span><span id="schema-version">SCHEMA —</span></div>
+          <strong id="hero-company-count">—</strong>
+          <span data-i18n="heroCompanyUnit">家公司 · 连续年度轨迹</span>
+          <dl class="vault-edition-stats">
+            <div><dt data-i18n="marketUsShort">美股 US</dt><dd id="hero-us-count">—</dd></div>
+            <div><dt data-i18n="marketHkShort">港股 HKEX</dt><dd id="hero-hk-count">—</dd></div>
+            <div><dt data-i18n="fiscalSpan">财年跨度</dt><dd id="hero-fy-span">—</dd></div>
+          </dl>
+          <p id="generated-at">—</p>
+        </aside>
+      </div>
+    </section>
+
+    <div id="boot-state" class="vault-state vault-state--loading" role="status" aria-live="polite">
+      <span class="vault-loader" aria-hidden="true"></span>
+      <div><strong data-i18n="loadingTitle">正在读取清洗后的财务数据包</strong><p data-i18n="loadingBody">加载三语字典、三大 SQL 视图与公司年度轨迹…</p></div>
+    </div>
+    <div id="error-state" class="vault-state vault-state--error" role="alert" hidden>
+      <div><strong data-i18n="errorTitle">数据暂时无法载入</strong><p id="error-detail" data-i18n="errorBody">请确认静态 JSON 数据包完整，然后重试。</p></div>
+      <button id="retry-load" type="button" class="vault-button" data-i18n="retry">重新载入</button>
+    </div>
+    <noscript><p class="vault-state vault-state--error" data-i18n="noscript">此交互数据库需要启用 JavaScript；清洗后的 CSV 仍可通过数据目录获取。</p></noscript>
+
+    <section id="vault-workbench" class="vault-workbench" aria-label="Financial database workbench" hidden>
+      <nav class="vault-tabs" role="tablist" aria-label="Database views">
+        <a id="tab-profit" href="#profit" role="tab" data-route="profit" aria-controls="panel-profit" aria-selected="true"><span>01</span><b data-i18n="tabProfit">赚钱实力榜</b><small data-i18n="tabProfitSub">利润 · 利润率 · 现金含金量</small></a>
+        <a id="tab-capital" href="#capital" role="tab" data-route="capital" aria-controls="panel-capital" aria-selected="false" tabindex="-1"><span>02</span><b data-i18n="tabCapital">多年健康度与资本配置</b><small data-i18n="tabCapitalSub">健康轨迹 · 缩股 · 分红回购</small></a>
+        <a id="tab-sandbox" href="#sandbox" role="tab" data-route="sandbox" aria-controls="panel-sandbox" aria-selected="false" tabindex="-1"><span>03</span><b data-i18n="tabSandbox">长期复利沙盘与 SQL 车间</b><small data-i18n="tabSandboxSub">透明推演 · 源码 · CSV</small></a>
+      </nav>
+
+      <section id="explorer-controls" class="vault-controls" aria-label="Search and filters">
+        <fieldset id="filter-fieldset" disabled>
+          <div class="vault-search-row">
+            <label class="vault-search" for="company-filter">
+              <span class="sr-only" data-i18n="searchLabel">搜索代码、中文名或英文名</span>
+              <svg viewBox="0 0 24 24" width="18" height="18" aria-hidden="true"><circle cx="10.5" cy="10.5" r="6.5" fill="none" stroke="currentColor" stroke-width="1.7"/><path d="m15.5 15.5 5 5" fill="none" stroke="currentColor" stroke-width="1.7"/></svg>
+              <input id="company-filter" type="search" autocomplete="off" spellcheck="false" placeholder="搜索 0700、NVDA、腾讯、Apple…" aria-keyshortcuts="Control+K Meta+K">
+              <kbd>Ctrl / ⌘ K</kbd>
+            </label>
+            <label class="vault-compounder-toggle" for="compounder-only">
+              <input id="compounder-only" type="checkbox">
+              <span data-i18n="compounderOnly">只看长期复利候选</span>
+              <b id="candidate-count">0</b>
+            </label>
+            <div class="vault-currency-switch" role="group" aria-label="Amount currency">
+              <button type="button" data-currency="usd" class="is-active" aria-pressed="true" data-i18n="currencyUsd">统一美元 USD mn</button>
+              <button type="button" data-currency="native" aria-pressed="false" data-i18n="currencyNative">原财报币种对照</button>
+            </div>
+          </div>
+          <div class="vault-filter-group">
+            <span class="vault-filter-label" data-i18n="marketFilter">市场</span>
+            <div id="market-filters" class="vault-filter-pills" role="group" aria-label="Market filter">
+              <button type="button" data-market="ALL" class="is-active" aria-pressed="true"><span data-i18n="allMarkets">全部市场</span> <b id="market-count-all">0</b></button>
+              <button type="button" data-market="US" aria-pressed="false"><span data-i18n="marketUs">美股 US</span> <b id="market-count-us">0</b></button>
+              <button type="button" data-market="HKEX" aria-pressed="false"><span data-i18n="marketHk">港股 HKEX</span> <b id="market-count-hk">0</b></button>
+            </div>
+          </div>
+          <div class="vault-filter-group vault-filter-group--sectors">
+            <span class="vault-filter-label" data-i18n="sectorFilter">六大赛道</span>
+            <div id="sector-filters" class="vault-filter-pills" role="group" aria-label="Sector filter"></div>
+          </div>
+        </fieldset>
+      </section>
+
+      <section id="panel-profit" class="vault-tab-panel" role="tabpanel" aria-labelledby="tab-profit" data-panel="profit">
+        <header class="vault-section-heading">
+          <div><span class="section-code">VIEW 01 / PROFIT POWER</span><h2 data-i18n="profitTitle">赚得真不真，看利润也看现金。</h2></div>
+          <p data-i18n="profitLead">最新完整财年同台比较。点击数字列头即时排序；金融机构不以实体企业毛利率作比较。</p>
+        </header>
+        <details class="vault-plain-card">
+          <summary data-i18n="plainCardTitle">口径与方法小贴士</summary>
+          <div class="vault-plain-grid"><p data-i18n="plainCash">现金含金量：经营现金流 ÷ 净利润。若长期显著低于 1.0x，需重点核查应收账款账期或存货积压。</p><p data-i18n="plainFinancial">金融分轨：银行与保险机构以利差、准备金及资本金为经营核心，不适用传统商品毛利率口径，故保留空白并统一考察 ROE。</p><p data-i18n="plainRank">RANK() OVER：按所属赛道独立计算名次；页面前端筛选仅过滤当前视图，不篡改底层 SQL 原始排名。</p></div>
+        </details>
+        <div class="vault-table-shell" id="profit-table-shell" aria-busy="false">
+          <div class="vault-table-scroll" tabindex="0" role="region" aria-label="Profit ranking table">
+            <table class="vault-table" id="profit-table">
+              <caption class="sr-only" data-i18n="profitCaption">最新财年利润、利润率与现金含金量排行</caption>
+              <thead id="profit-thead"></thead>
+              <tbody id="profit-tbody"></tbody>
+            </table>
+          </div>
+        </div>
+      </section>
+
+      <section id="panel-capital" class="vault-tab-panel" role="tabpanel" aria-labelledby="tab-capital" data-panel="capital" hidden>
+        <header class="vault-section-heading">
+          <div><span class="section-code">VIEW 02 / HEALTH &amp; CAPITAL</span><h2 data-i18n="capitalTitle">好公司，还要看底子与分钱方式。</h2></div>
+          <p data-i18n="capitalLead">把连续 3–4 年健康分、净现金、核心回报与股数变化放在一起，区分真注销缩股和发股稀释。</p>
+        </header>
+        <details class="vault-plain-card">
+          <summary data-i18n="plainCardTitle">口径与方法小贴士</summary>
+          <div class="vault-plain-grid"><p data-i18n="plainBuyback">回购注销：总利润不变时，回购并真正注销股份将直接缩减总股本分母、增厚每股收益（EPS）；仅回购作库存股或抵消股权激励发股则不能混为一谈。</p><p data-i18n="plainHealth">健康分：0–100 分的透明规则评分，综合净现金安全垫、现金含金量与核心资本回报；核心在于观察连续 3–4 年的演变方向。</p><p data-i18n="plainLag">LAG() 与 FIRST_VALUE()：将基期与过往年度数据对齐至同一行，直接测算财务健康分与总股本的跨期增减。</p></div>
+        </details>
+        <div class="vault-table-shell" id="capital-table-shell" aria-busy="false">
+          <div class="vault-table-scroll" tabindex="0" role="region" aria-label="Capital allocation ranking table">
+            <table class="vault-table vault-table--capital" id="capital-table">
+              <caption class="sr-only" data-i18n="capitalCaption">多年健康轨迹、净现金、回报、股数变化与资本返还排行</caption>
+              <thead id="capital-thead"></thead>
+              <tbody id="capital-tbody"></tbody>
+            </table>
+          </div>
+        </div>
+      </section>
+
+      <div id="table-pagination" class="vault-pagination">
+        <p id="pagination-summary" aria-live="polite">—</p>
+        <div class="vault-pagination-actions">
+          <label for="page-size"><span data-i18n="rowsPerPage">每页行数</span><select id="page-size"><option value="25">25</option><option value="50">50</option><option value="100">100</option><option value="all" data-i18n="showAll">全部</option></select></label>
+          <nav id="page-buttons" aria-label="Pagination"></nav>
+        </div>
+      </div>
+
+      <section id="panel-sandbox" class="vault-tab-panel" role="tabpanel" aria-labelledby="tab-sandbox" data-panel="sandbox" hidden>
+        <header class="vault-section-heading">
+          <div><span class="section-code">VIEW 03 / COMPOUNDER SANDBOX</span><h2 data-i18n="sandboxTitle">把长期回报，拆成四笔明白账。</h2></div>
+          <p data-i18n="sandboxLead">任选库内公司载入真实基准，再调整五个假设。模型不复投分红、不预测目标价，只展示透明的情景算术。</p>
+        </header>
+        <details class="vault-plain-card">
+          <summary data-i18n="plainCardTitle">口径与方法小贴士</summary>
+          <div class="vault-plain-grid"><p data-i18n="plainDrivers"><strong>四个驱动：</strong>业务利润变厚、每股份额变厚、现金分红落袋，以及市场情绪带来的估值变化；最后一项既可能加分，也可能扣分。</p><p data-i18n="plainDividend"><strong>审慎分红口径：</strong>每年分红按当年期初利润尺度累计，不假设免税复投。四驱动相加正好解释期末总价值相对初始本金的变化。</p><p data-i18n="plainLimits"><strong>不是预言：</strong>历史缩股与收入增速只是滑块起点，不代表未来承诺；亏损、周期与会计制度差异仍需另查底稿。</p></div>
+        </details>
+
+        <div class="sandbox-selector-panel">
+          <div class="company-combobox" id="company-combobox">
+            <label for="sandbox-company" data-i18n="companyPickerLabel">搜索并选择公司</label>
+            <div class="company-combobox-control">
+              <input id="sandbox-company" type="text" role="combobox" aria-autocomplete="list" aria-expanded="false" aria-controls="company-options" autocomplete="off" spellcheck="false" placeholder="输入代码或公司名称">
+              <span aria-hidden="true">↓</span>
+            </div>
+            <div id="company-options" class="company-options" role="listbox" hidden></div>
+            <p class="vault-field-note" data-i18n="companyPickerHint">输入即筛选；方向键移动，Enter 载入，Esc 关闭。</p>
+          </div>
+          <dl id="sandbox-base-metrics" class="sandbox-base-metrics" aria-live="polite"></dl>
+          <button id="reset-sandbox" type="button" class="vault-button vault-button--ghost" data-i18n="resetScenario">恢复该公司历史基准</button>
+        </div>
+
+        <div class="sandbox-workspace">
+          <form id="sandbox-form" class="sandbox-sliders">
+            <div class="panel-kicker" data-i18n="scenarioInputs">SCENARIO INPUTS · 五项假设</div>
+            <p id="entry-pe-assumption" class="vault-field-note" role="note" hidden></p>
+            <div class="sandbox-range"><label for="input-years"><span data-i18n="yearsLabel">推演年限</span><output id="output-years" for="input-years">5 年</output></label><input id="input-years" data-sandbox-field="years" type="range" min="5" max="10" step="1" value="5"><div class="range-bounds"><span>5</span><span>10</span></div></div>
+            <div class="sandbox-range"><label for="input-growth"><span data-i18n="growthLabel">年均业务利润增速 g</span><output id="output-growth" for="input-growth">8.0%</output></label><input id="input-growth" data-sandbox-field="growthPct" type="range" min="-5" max="30" step="0.5" value="8"><div class="range-bounds"><span>−5%</span><span>+30%</span></div></div>
+            <div class="sandbox-range"><label for="input-shrink"><span data-i18n="shrinkLabel">每年净回购注销缩股率</span><output id="output-shrink" for="input-shrink">0.0%</output></label><input id="input-shrink" data-sandbox-field="buybackShrinkPct" type="range" min="-3" max="8" step="0.1" value="0"><div class="range-bounds"><span data-i18n="dilutionBound">−3% 稀释</span><span>+8%</span></div></div>
+            <div class="sandbox-range"><label for="input-dividend"><span data-i18n="dividendLabel">每年现金分红收益率</span><output id="output-dividend" for="input-dividend">0.0%</output></label><input id="input-dividend" data-sandbox-field="dividendYieldPct" type="range" min="0" max="10" step="0.1" value="0"><div class="range-bounds"><span>0%</span><span>10%</span></div></div>
+            <div class="sandbox-range"><label for="input-exit"><span data-i18n="exitLabel">期末退出估值 Exit P/E</span><output id="output-exit" for="input-exit">18.0x</output></label><input id="input-exit" data-sandbox-field="exitPe" type="range" min="8" max="45" step="0.5" value="18"><div class="range-bounds"><span>8x</span><span>45x</span></div></div>
+            <p class="sandbox-formula" data-i18n="formulaNote">总价值 = 盈利增长 × 缩股增厚 × 退出/入场 P/E + 历年现金分红；年化回报 = 总价值^(1/T) − 1。</p>
+          </form>
+
+          <section class="sandbox-output" aria-labelledby="scenario-output-title" aria-live="polite">
+            <div class="panel-kicker panel-kicker--accent" data-i18n="scenarioOutput">LIVE SCENARIO · 实时推演</div>
+            <h3 id="scenario-output-title" data-i18n="outputTitle">1 元本金的情景结果</h3>
+            <div class="sandbox-headline"><div><span data-i18n="totalValueLabel">期末总价值倍数</span><strong id="result-total">—</strong></div><div><span data-i18n="cagrLabel">预期年化总回报</span><strong id="result-cagr">—</strong></div></div>
+            <dl class="sandbox-ratio-strip"><div><dt data-i18n="profitRatioLabel">总利润倍数</dt><dd id="result-profit">—</dd></div><div><dt data-i18n="epsRatioLabel">EPS 倍数</dt><dd id="result-eps">—</dd></div><div><dt data-i18n="priceRatioLabel">不含息股价倍数</dt><dd id="result-price">—</dd></div></dl>
+            <figure class="driver-chart" aria-labelledby="driver-chart-title">
+              <figcaption id="driver-chart-title" data-i18n="driverChartTitle">四驱动贡献 · 相对初始本金的倍数</figcaption>
+              <div class="driver-chart-scale" aria-hidden="true"><span data-i18n="negativeContribution">拖累</span><span>0</span><span data-i18n="positiveContribution">贡献</span></div>
+              <div id="driver-bars"></div>
+              <p class="vault-field-note" data-i18n="driverChartNote">中线为 0；绿色为增厚，墨红为拖累。贡献之和等于期末总价值倍数减 1。</p>
+            </figure>
+          </section>
+        </div>
+
+        <section class="sql-workshop" aria-labelledby="sql-title">
+          <header class="sql-workshop-header"><div><span class="section-code">OPEN SOURCE / SQLITE WINDOW FUNCTIONS</span><h2 id="sql-title" data-i18n="sqlTitle">SQL 源码车间</h2><p data-i18n="sqlLead">页面展示数据包内嵌的真实视图源码，而非重写一份示意查询。切换视图即可核对 RANK、PERCENT_RANK、FIRST_VALUE 与 LAG。</p></div><a class="vault-download" href="./data/vault_clean.csv" download><svg viewBox="0 0 24 24" width="17" height="17" aria-hidden="true"><path d="M12 3v12m-5-5 5 5 5-5M4 18v3h16v-3" fill="none" stroke="currentColor" stroke-width="1.7"/></svg><span data-i18n="downloadCsv">下载完整清洗后 CSV</span></a></header>
+          <div class="sql-quality-strip"><div><span data-i18n="qualityCompanies">入库公司</span><strong id="quality-companies">—</strong></div><div><span data-i18n="qualityAudited">旗舰深底稿覆盖</span><strong id="quality-audited">—</strong></div><div><span data-i18n="qualityYears">年度记录</span><strong id="quality-years">—</strong></div></div>
+          <div class="sql-tabs" role="tablist" aria-label="SQL views"><button type="button" role="tab" data-sql-view="tab1" aria-selected="true">vw_tab1_profit_power</button><button type="button" role="tab" data-sql-view="tab2" aria-selected="false" tabindex="-1">vw_tab2_health_capital</button><button type="button" role="tab" data-sql-view="tab3" aria-selected="false" tabindex="-1">vw_tab3_compounder_seed</button></div>
+          <pre class="sql-source" tabindex="0"><code id="sql-source-code">—</code></pre>
+        </section>
+      </section>
+      <p id="dataset-status" class="vault-dataset-status" role="status"></p>
+    </section>
+  </main>
+
+  <footer class="vault-footer"><p data-i18n="disclaimer">免责声明：本项目用于个人学术研究与数字作品展示；所有推演均为情景算术，不构成投资建议或目标价承诺。</p><div><a href="../index.html" data-i18n="backHome">返回作品收藏夹 ↑</a><a href="./data/vault_clean.csv" download data-i18n="footerCsv">下载 CSV ↓</a></div></footer>
+  <script type="module" src="./js/vault-page.js"></script>
+</body>
+</html>
