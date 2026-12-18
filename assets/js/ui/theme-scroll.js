@@ -925,25 +925,44 @@ function setupScrollChoreography() {
       });
     }
 
-    // Accessible motion-guarded reveal via gsap.matchMedia()
+    // Accessible motion-guarded reveal & flowing newspaper parallax via gsap.matchMedia()
     const mm = gsap.matchMedia();
     mm.add("(prefers-reduced-motion: no-preference)", () => {
       sections.forEach((section) => {
         const targets = section.querySelectorAll("[data-gsap-reveal]");
         if (!targets.length) return;
         gsap.from(targets, {
-          y: 22,
+          y: 18,
           opacity: 0,
-          duration: 0.65,
-          stagger: 0.08,
+          duration: 0.62,
+          stagger: 0.07,
           ease: "power2.out",
           clearProps: "transform,opacity",
           scrollTrigger: {
             trigger: section,
-            start: "top 82%",
+            start: "top 84%",
             once: true
           }
         });
+      });
+
+      // Flowing Broadsheet Parallax: gentle compositor-only drift on press watermarks & copperplate projector
+      $$(".broadsheet-watermark, .dossier-clipping-ghost, .projector-engraving-svg").forEach((el) => {
+        const host = el.closest(".hall-section") || el;
+        gsap.fromTo(
+          el,
+          { yPercent: -6 },
+          {
+            yPercent: 6,
+            ease: "none",
+            scrollTrigger: {
+              trigger: host,
+              start: "top bottom",
+              end: "bottom top",
+              scrub: 0.45
+            }
+          }
+        );
       });
     });
   }
@@ -960,11 +979,11 @@ function setupCyberSparks() {
   $$("[data-cyber-spark]").forEach((card) => {
     card.addEventListener("mouseenter", () => {
       if (document.body.dataset.theme !== "cyber" || window.innerWidth < 900) return;
-      for (let i = 0; i < 9; i += 1) {
+      for (let i = 0; i < 8; i += 1) {
         const spark = document.createElement("span");
         spark.className = "cyber-pixel-spark";
-        const isCyan = Math.random() > 0.45;
-        spark.style.background = isCyan ? "#00F0FF" : "#FF2A85";
+        const isTeal = Math.random() > 0.5;
+        spark.style.background = isTeal ? "#1D5B63" : "#9E2A2B";
         spark.style.left = `${12 + Math.random() * 76}%`;
         spark.style.bottom = `${8 + Math.random() * 28}px`;
         spark.style.setProperty("--dx", `${(Math.random() - 0.5) * 44}px`);

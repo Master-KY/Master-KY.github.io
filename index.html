@@ -3,8 +3,10 @@
 <head>
   <meta charset="utf-8">
   <meta name="viewport" content="width=device-width, initial-scale=1">
-  <meta name="description" content="HKYHUGH 数字作品收藏夹：《看懂一家公司》交互拆解工作台、百企财报清洗与健康度数据库、大白话商业短片与《城市之王》香港 18 区模拟游戏。">
-  <title>HKYHUGH — Cool Stuff 数字作品收藏夹</title>
+  <meta name="description" content="HKYHUGH 商业研究与数字作品集：《看懂一家公司》跨行业年报拆解工作台、118 企财报清洗与健康度数据库、商业与账本图解及《城市之王》香港 18 区经营模拟。">
+  <title>HKYHUGH — 商业研究与数字作品集</title>
+  <link rel="preconnect" href="https://fonts.googleapis.com">
+  <link rel="preconnect" href="https://fonts.gstatic.com" crossorigin>
   <link rel="stylesheet" href="./assets/css/main.css">
   <link rel="stylesheet" href="./assets/css/desk-widgets.css">
   <link rel="stylesheet" href="./assets/css/theme-scroll.css">
@@ -15,7 +17,7 @@
     <div class="topbar-left">
       <a class="brand" href="#top" aria-label="HKYHUGH Collection Home">
         <span>HKYHUGH</span>
-        <small data-i18n="brandSubPortfolio">COOL STUFF · 个人数字作品收藏夹</small>
+        <small data-i18n="brandSubPortfolio">商业研究与数字作品集</small>
       </a>
       <div class="hall-pill-wrap">
         <button type="button" id="hall-status-pill" class="hall-status-pill" aria-expanded="false" aria-controls="hall-quick-menu">
@@ -80,18 +82,37 @@
       </div>
 
       <div class="hall-container">
-        <!-- Newspaper Masthead Dateline Strip -->
+        <!-- Classic Broadsheet Banner Masthead (Inspired by The Moonlight Gazette) -->
+        <div class="gazette-masthead-block">
+          <div class="gazette-ear gazette-ear--left">
+            <span data-i18n="paperEarLeftKicker">本期主笔 · HKUST SBM</span>
+            <strong data-i18n="paperEarLeftTitle">从年报到判断</strong>
+            <small data-i18n="paperEarLeftSub">公司拆解 · 百企库 · 港式商战</small>
+          </div>
+          <div class="gazette-title-center">
+            <div class="gazette-display-name" data-i18n="paperMastheadTitle">商业账本新报</div>
+            <div class="gazette-sub-name" data-i18n="paperMastheadSub">The HKYHUGH Financial &amp; Business Gazette</div>
+            <p class="gazette-motto" data-i18n="paperMastheadMotto">READ THE LEDGER · KEEP YOUR JUDGMENT · 一纸看懂生意底牌</p>
+          </div>
+          <div class="gazette-ear gazette-ear--right">
+            <span data-i18n="paperEarRightKicker">馆藏实况 · ARCHIVE</span>
+            <strong data-i18n="paperEarRightTitle">7 精审 · 118 企</strong>
+            <small data-i18n="paperEarRightSub">465 份年报入库 · 一纸通读</small>
+          </div>
+        </div>
+
+        <!-- Newspaper Double-Rule Dateline Strip -->
         <div class="broadsheet-masthead" aria-hidden="true">
-          <span data-i18n="paperEditionLeft">VOL. II · NO. 007 · HONG KONG &amp; NEW YORK</span>
-          <strong data-i18n="paperEditionCenter">◆ THE HKYHUGH FINANCIAL BROADSHEET ◆</strong>
-          <span data-i18n="paperEditionRight">一手年报核验 · 7 大跨行业标的</span>
+          <span data-i18n="paperEditionLeft">第 003 卷 · 港美跨市场特刊 · HONG KONG &amp; NEW YORK</span>
+          <strong data-i18n="paperEditionCenter">◆ HKYHUGH 商业与账本特刊 · FOUR SERIES IN ONE SCROLL ◆</strong>
+          <span data-i18n="paperEditionRight">一手年报核验 · 7 大深度拆解 · 118 企财报库</span>
         </div>
 
         <div class="jpm-hero-stage">
           <div class="jpm-hero-copy" data-gsap-reveal>
-            <p class="hall-eyebrow" data-i18n="heroOverline">HKYHUGH'S DIGITAL SHELF · 01 公司拆解 · 02 数据库 · 03 短片 · 04 游戏</p>
-            <h1 class="jpm-hero-title" data-i18n-html="heroTitle">把好奇的商业脑洞，<br>装进能点、能玩的收藏夹。</h1>
-            <p class="jpm-hero-lead" data-i18n="heroSummary">翻年报拆公司、做港式开店小游戏，记录读书途中的好玩探索。</p>
+            <p class="hall-eyebrow" data-i18n="heroOverline">HKYHUGH FINANCIAL GAZETTE · 01 公司拆解 · 02 百企财报库 · 03 商业图解 · 04 经营模拟</p>
+            <h1 class="jpm-hero-title" data-i18n-html="heroTitle">从一手年报到商业推演，<br>一纸读透生意的底牌。</h1>
+            <p class="jpm-hero-lead" data-i18n="heroSummary">跨行业上市公司年报拆解、118 企财报清洗数据库、商业图解与香港 18 区经营模拟。</p>
 
             <!-- 2x2 Quick-Launch Matrix for All 4 Series -->
             <nav class="hero-series-matrix" aria-label="All 4 series quick links">
@@ -100,15 +121,15 @@
                 <strong data-i18n="quick01Title">看懂一家公司</strong>
                 <small data-i18n="quick01Sub">真年报拆解与估值滑块</small>
               </a>
-              <a class="hero-series-tile hero-series-tile--s2" href="#hall-vault">
-                <span class="tile-kicker"><i class="tile-dot tile-dot--s2"></i><b data-i18n="quick02Tag">系列 02 · PYTHON + SQL</b><em>↓</em></span>
+              <a class="hero-series-tile hero-series-tile--s2" href="./vault/">
+                <span class="tile-kicker"><i class="tile-dot tile-dot--s2"></i><b data-i18n="quick02Tag">系列 02 · 已上线</b><em>↗</em></span>
                 <strong data-i18n="quick02Title">百企财报数据库</strong>
                 <small data-i18n="quick02Sub">跨行业利润与多年健康度排行</small>
               </a>
               <a class="hero-series-tile hero-series-tile--s3" href="#hall-screening">
-                <span class="tile-kicker"><i class="tile-dot tile-dot--s3"></i><b data-i18n="quick03Tag">系列 03 · 分镜预览</b><em>↓</em></span>
-                <strong data-i18n="quick03Title">大白话讲账本</strong>
-                <small data-i18n="quick03Sub">3 分钟商业真相短片</small>
+                <span class="tile-kicker"><i class="tile-dot tile-dot--s3"></i><b data-i18n="quick03Tag">系列 03 · 交互图解</b><em>↓</em></span>
+                <strong data-i18n="quick03Title">商业与账本图解</strong>
+                <small data-i18n="quick03Sub">三分钟拆解真实商业逻辑</small>
               </a>
               <a class="hero-series-tile hero-series-tile--s4" href="./game/">
                 <span class="tile-kicker"><i class="tile-dot tile-dot--s4"></i><b data-i18n="quick04Tag">系列 04 · 可玩版</b><em>↗</em></span>
@@ -120,7 +141,7 @@
             <!-- Paired Toolkit & Upcoming Standalone Value Compounder Radar Bar -->
             <div class="hero-labs-bar">
               <a class="hero-lab-pill" href="./tools/" data-i18n="heroSecondaryCta">口袋算账工具箱 ↗</a>
-              <a id="cool-labs-entry" class="hero-lab-pill hero-lab-pill--reserved" href="#value-radar" data-open-modal="labs" data-i18n="coolLabsBtn">长期复利观察站 · 筹备路线图 →</a>
+              <a id="cool-labs-entry" class="hero-lab-pill" href="./vault/#capital" data-i18n="coolLabsBtn">长期复利与资本配置榜 ↗</a>
             </div>
           </div>
 
@@ -225,7 +246,7 @@
         <header class="hall-header" data-gsap-reveal>
           <div class="hall-header-main">
             <div class="hall-meta-row">
-              <span class="hall-code" data-i18n="h1Code">01 / FT EDITORIAL · 上市公司拆解合集</span>
+              <span class="hall-code" data-i18n="h1Code">第 A 版 / SECTION A · 上市公司年报拆解专刊</span>
               <span class="hall-badge hall-badge--live"><i class="live-dot"></i><b data-i18n="h1Status">7 家收官上线 · 跨行业全打通</b></span>
             </div>
             <h2 class="hall-title" data-i18n="h1Title">看懂一家公司</h2>
@@ -279,53 +300,60 @@
 
         <!-- Queued Pipeline Blueprint Strip -->
         <div class="pipeline-strip" id="research-pipeline-wrap" data-gsap-reveal>
-          <span class="pipeline-strip-label" data-i18n="h1PipelineLabel">NEXT IN PIPELINE · 正在啃年报排队中</span>
+          <span class="pipeline-strip-label" data-i18n="h1PipelineLabel">NEXT IN PIPELINE · 后续研究排期</span>
           <div id="research-pipeline-grid" class="pipeline-strip-grid"></div>
         </div>
       </div>
     </section>
 
-    <!-- HALL 02: PYTHON + SQL DATABASE — Corporate Profit & Multi-Year Financial Health Rankings -->
+    <!-- HALL 02: ARCHIVAL DOSSIER & CLIPPING BOARD — Corporate Profit & Multi-Year Financial Health Rankings -->
     <section id="hall-vault" class="hall-section hall-cleanroom" data-hall="02" data-hall-theme="cleanroom" data-hall-pill="hallPill02">
-      <!-- Forensic Data Lab & Archival Blueprint Scenery -->
-      <div class="cleanroom-backdrop" aria-hidden="true">
+      <!-- Newsprint Archival Dossier & Pinned Clippings Scenery -->
+      <div class="cleanroom-backdrop dossier-backdrop" aria-hidden="true">
         <div class="cleanroom-blueprint-grid"></div>
-        <div class="cleanroom-ruler-top">
-          <span>000</span><span>120</span><span>240</span><span>360</span><span>480</span><span>600</span><span>720</span><span>840</span><span>960 // PYTHON + SQL FINANCIAL PIPELINE</span>
+        <div class="dossier-clipping-ghost dossier-clipping-ghost--left">
+          <span>FILED // HKEX · NYSE · NASDAQ</span>
+          <strong>465 ANNUAL LEDGERS</strong>
         </div>
-        <svg class="cleanroom-schematic-svg" viewBox="0 0 520 520">
-          <circle cx="260" cy="260" r="220" fill="none" stroke="currentColor" stroke-width="1" stroke-dasharray="6 6"/>
-          <circle cx="260" cy="260" r="156" fill="none" stroke="currentColor" stroke-width="1"/>
-          <circle cx="260" cy="260" r="88" fill="none" stroke="currentColor" stroke-width="1" stroke-dasharray="3 4"/>
-          <line x1="16" y1="260" x2="504" y2="260" stroke="currentColor" stroke-width="0.9"/>
-          <line x1="260" y1="16" x2="260" y2="504" stroke="currentColor" stroke-width="0.9"/>
-          <rect x="242" y="242" width="36" height="36" fill="none" stroke="currentColor" stroke-width="1.2"/>
-        </svg>
-        <div class="cleanroom-cartouche">
-          <span>SQL PIPELINE // SERIES 02</span>
-          <strong>100–200 CO. TARGET</strong>
+        <div class="dossier-clipping-ghost dossier-clipping-ghost--right">
+          <span>INDEX CARD // SQLITE 3.45</span>
+          <strong>USD MN + NATIVE FX</strong>
+        </div>
+        <div class="cleanroom-cartouche dossier-stamp">
+          <span>ARCHIVAL DOSSIER // SEC. B</span>
+          <strong>118 EQUITIES FILED</strong>
         </div>
       </div>
 
       <div class="hall-container">
+        <div class="broadsheet-folio-bar" aria-hidden="true">
+          <span>SECTION B · ARCHIVAL CLIPPINGS &amp; LEDGER DOSSIERS</span>
+          <span>◆ 118-COMPANY FINANCIAL &amp; CAPITAL ARCHIVE ◆</span>
+          <span>PYTHON ETL · SQL WINDOW FUNCTIONS</span>
+        </div>
         <header class="hall-header" data-gsap-reveal>
           <div class="hall-header-main">
             <div class="hall-meta-row">
-              <span class="hall-code" data-i18n="h2Code">系列 02 / PYTHON + SQL PIPELINE · 百企财报数据库</span>
-              <span class="hall-badge" data-i18n="h2Status">龙头样本交互预览 · 百企全表筹备中</span>
+              <span class="hall-code" data-i18n="h2Code">第 B 版 / SECTION B · 报社调查档案与百企剪报库</span>
+              <span class="hall-badge hall-badge--live"><i class="live-dot"></i><b data-i18n="h2Status">118 企 · 465 份年报已归档 · SQL 驱动</b></span>
             </div>
             <h2 class="hall-title" data-i18n="h2Title">百企财报清洗与健康度数据库</h2>
             <p class="hall-lead" data-i18n="h2Lead">用 Python + SQL 批量清洗跨行业年报，一键排比纯利润实力与连续多年财务健康度。</p>
           </div>
-          <button type="button" class="hall-btn hall-btn--ghost" data-open-modal="s3" data-i18n="h2ModalBtn">查看百企清洗架构与路线图 →</button>
+          <a class="hall-header-link" href="./vault/" data-i18n="h2ModalBtn">翻阅 118 企完整档案库 ↗</a>
         </header>
 
-        <!-- Compact Single-Screen Interactive Top-5 SQL Leaderboard Console (Replaces 7 long cards!) -->
-        <div class="vault-console-card" id="vault-console" data-gsap-reveal>
+        <!-- Pinned Investigation Clipping Dossier Console (Top-5 Single-Screen Preview) -->
+        <div class="vault-console-card dossier-board-card" id="vault-console" data-gsap-reveal>
+          <div class="dossier-board-ear" aria-hidden="true">
+            <span class="dossier-paperclip"></span>
+            <b>CLIPPING FILE NO. B-118 // VERIFIED CROSS-MARKET LEDGERS</b>
+            <em>FILED &amp; AUDITED</em>
+          </div>
           <div class="vault-console-toolbar">
             <div class="vault-view-tabs" role="tablist" aria-label="Database ranking view">
-              <button type="button" class="vault-view-btn is-active" data-vault-view="profit" data-i18n="vTabProfit">💰 同业赚钱实力榜</button>
-              <button type="button" class="vault-view-btn" data-vault-view="health" data-i18n="vTabHealth">🛡️ 连续 3 年财务健康度榜</button>
+              <button type="button" class="vault-view-btn is-active" data-vault-view="profit" data-i18n="vTabProfit">同业赚钱实力榜</button>
+              <button type="button" class="vault-view-btn" data-vault-view="health" data-i18n="vTabHealth">连续 3 年财务健康度榜</button>
             </div>
 
             <div class="vault-sector-pills" role="group" aria-label="Filter ranking by sector">
@@ -354,169 +382,220 @@
 
           <!-- Built-in Plain-English Principle Tooltip & Roadmap Footer -->
           <div class="vault-console-footer">
-            <p class="vault-plain-hint" id="vault-plain-hint" data-i18n="vPlainHintProfit">💡 人话小贴士：【纯利润统一折算】把人民币/港元财报按统一汇率换算成美元方便跨市场同台比拼；【现金含金量 = 经营真实现金流 ÷ 净利润】，大于 1.0x 说明赚到的利润实打实变成了兜里现金。</p>
+            <p class="vault-plain-hint" id="vault-plain-hint" data-i18n="vPlainHintProfit">小贴士：【跨币种折算】将人民币与港元财报按基准汇率统一折算为美元，便于跨市场同台比较；【现金含金量 = 经营现金流 ÷ 净利润】，高于 1.0x 代表账面利润有充沛的经营现金流入支撑。</p>
             <div class="vault-footer-meta">
-              <span data-i18n="vPreviewFootNote">当前展示已核验跨行业龙头样本（Top 5 单屏收纳）· 覆盖 100–200 家港/美股的完整清洗库正在构建中</span>
-              <button type="button" class="vault-blueprint-link" data-open-modal="s3" data-i18n="s3Btn">查看百企数据库架构预览 →</button>
+              <span data-i18n="vPreviewFootNote">118 家港/美股（465 条年度记录）完整档案库已上线 · 本版贴出 Top 5 剪报预览，点击查阅全库</span>
+              <a class="vault-blueprint-link" href="./vault/#sandbox" data-i18n="s3Btn">进入长期复利沙盘 &amp; SQL 车间 ↗</a>
             </div>
           </div>
         </div>
       </div>
     </section>
 
-    <!-- HALL 03: SCREENING ROOM — Vintage Reel-to-Reel & VCR Player Deck -->
+    <!-- HALL 03: ILLUSTRATED FEATURE — Copperplate Charcoal Mechanical Projector on Yellowed Newsprint -->
     <section id="hall-screening" class="hall-section hall-screening" data-hall="03" data-hall-theme="screening" data-hall-pill="hallPill03">
-      <!-- Retro Analog Projector, 35mm Film Sprockets & Spinning Tape Reels Backdrop -->
+      <!-- Copperplate Charcoal Line-Art Vintage Film Projector & Gear Train Backdrop (Ref. Mechanical Engraving Style) -->
       <div class="screening-backdrop" aria-hidden="true">
-        <div class="projector-beam"></div>
-        <div class="crt-scanlines"></div>
-        <div class="film-sprocket-rail film-sprocket-rail--left"></div>
-        <div class="film-sprocket-rail film-sprocket-rail--right"></div>
+        <svg class="vcr-deck-svg projector-engraving-svg" viewBox="0 0 1040 460" preserveAspectRatio="xMidYMid meet">
+          <!-- Fine Technical Framing Hairlines -->
+          <line x1="48" y1="398" x2="992" y2="398" stroke="rgba(30,27,24,0.24)" stroke-width="1.2"/>
+          <line x1="48" y1="404" x2="992" y2="404" stroke="rgba(30,27,24,0.12)" stroke-width="0.8"/>
 
-        <!-- Illustrated Retro Reel-to-Reel / VCR Tape Deck Mechanism -->
-        <svg class="vcr-deck-svg" viewBox="0 0 920 360" preserveAspectRatio="xMidYMid meet">
-          <!-- Outer Vintage Player Chassis -->
-          <rect x="40" y="24" width="840" height="312" rx="18" fill="none" stroke="rgba(229,169,60,0.16)" stroke-width="1.6"/>
-          <rect x="64" y="46" width="792" height="268" rx="10" fill="rgba(20,18,16,0.35)" stroke="rgba(245,239,230,0.08)" stroke-width="1"/>
-          <!-- Cassette / Reel Window -->
-          <rect x="150" y="64" width="620" height="214" rx="12" fill="none" stroke="rgba(229,169,60,0.22)" stroke-width="1.4" stroke-dasharray="8 6"/>
+          <!-- Cast-Iron Curved Pedestal & Mechanical Chassis (Charcoal Etching Lines) -->
+          <path d="M290,398 C320,342 356,304 392,272 L564,272 C592,312 624,352 656,398 Z" fill="none" stroke="rgba(30,27,24,0.32)" stroke-width="1.8"/>
+          <path d="M318,398 C346,350 374,316 404,286 L550,286 C578,318 604,352 628,398" fill="none" stroke="rgba(30,27,24,0.18)" stroke-width="1" stroke-dasharray="4 3"/>
+          <rect x="260" y="390" width="424" height="8" rx="2" fill="none" stroke="rgba(30,27,24,0.36)" stroke-width="1.5"/>
 
-          <!-- Left Spinning Film/Tape Reel -->
-          <g transform="translate(310, 170)">
+          <!-- Central Projector Mechanism Housing & Cooling Louvers -->
+          <rect x="372" y="148" width="212" height="136" rx="8" fill="rgba(239,230,213,0.55)" stroke="rgba(30,27,24,0.42)" stroke-width="2"/>
+          <rect x="382" y="158" width="192" height="116" rx="4" fill="none" stroke="rgba(30,27,24,0.22)" stroke-width="1"/>
+          <path d="M398,176 H444 M398,186 H444 M398,196 H444 M398,206 H444 M398,216 H444" stroke="rgba(30,27,24,0.26)" stroke-width="1.4"/>
+
+          <!-- Internal Precision Gear Train (Mechanical Watch Etching Style) -->
+          <g transform="translate(504, 214)">
             <g class="vcr-reel-spin">
-              <circle r="84" fill="rgba(229,169,60,0.04)" stroke="rgba(229,169,60,0.32)" stroke-width="2"/>
-              <circle r="62" fill="none" stroke="rgba(245,239,230,0.14)" stroke-width="14" stroke-dasharray="28 18"/>
-              <circle r="26" fill="rgba(24,23,21,0.9)" stroke="rgba(229,169,60,0.45)" stroke-width="2"/>
-              <line x1="0" y1="-84" x2="0" y2="-26" stroke="rgba(229,169,60,0.36)" stroke-width="3"/>
-              <line x1="-72" y1="42" x2="-22" y2="13" stroke="rgba(229,169,60,0.36)" stroke-width="3"/>
-              <line x1="72" y1="42" x2="22" y2="13" stroke="rgba(229,169,60,0.36)" stroke-width="3"/>
-              <circle r="7" fill="rgba(229,169,60,0.65)"/>
+              <circle r="40" fill="none" stroke="rgba(30,27,24,0.38)" stroke-width="1.6"/>
+              <circle r="44" fill="none" stroke="rgba(30,27,24,0.34)" stroke-width="4" stroke-dasharray="4 4.6"/>
+              <circle r="28" fill="none" stroke="rgba(30,27,24,0.22)" stroke-width="1"/>
+              <circle r="9" fill="none" stroke="rgba(30,27,24,0.45)" stroke-width="1.8"/>
+              <line x1="-40" y1="0" x2="40" y2="0" stroke="rgba(30,27,24,0.28)" stroke-width="1.4"/>
+              <line x1="0" y1="-40" x2="0" y2="40" stroke="rgba(30,27,24,0.28)" stroke-width="1.4"/>
+              <line x1="-28" y1="-28" x2="28" y2="28" stroke="rgba(30,27,24,0.22)" stroke-width="1.2"/>
+              <line x1="-28" y1="28" x2="28" y2="-28" stroke="rgba(30,27,24,0.22)" stroke-width="1.2"/>
             </g>
           </g>
-
-          <!-- Right Spinning Film/Tape Reel -->
-          <g transform="translate(610, 170)">
+          <g transform="translate(442, 242)">
             <g class="vcr-reel-spin vcr-reel-spin--slow">
-              <circle r="84" fill="rgba(229,169,60,0.04)" stroke="rgba(229,169,60,0.32)" stroke-width="2"/>
-              <circle r="54" fill="none" stroke="rgba(245,239,230,0.14)" stroke-width="12" stroke-dasharray="24 16"/>
-              <circle r="26" fill="rgba(24,23,21,0.9)" stroke="rgba(229,169,60,0.45)" stroke-width="2"/>
-              <line x1="0" y1="-84" x2="0" y2="-26" stroke="rgba(229,169,60,0.36)" stroke-width="3"/>
-              <line x1="-72" y1="42" x2="-22" y2="13" stroke="rgba(229,169,60,0.36)" stroke-width="3"/>
-              <line x1="72" y1="42" x2="22" y2="13" stroke="rgba(229,169,60,0.36)" stroke-width="3"/>
-              <circle r="7" fill="rgba(229,169,60,0.65)"/>
+              <circle r="22" fill="none" stroke="rgba(30,27,24,0.36)" stroke-width="1.5"/>
+              <circle r="25" fill="none" stroke="rgba(30,27,24,0.32)" stroke-width="3.2" stroke-dasharray="3.4 4"/>
+              <circle r="6" fill="none" stroke="rgba(30,27,24,0.42)" stroke-width="1.5"/>
+              <line x1="-22" y1="0" x2="22" y2="0" stroke="rgba(30,27,24,0.25)" stroke-width="1.2"/>
+              <line x1="0" y1="-22" x2="0" y2="22" stroke="rgba(30,27,24,0.25)" stroke-width="1.2"/>
             </g>
           </g>
 
-          <!-- Magnetic Tape Threading Path & Playhead -->
-          <path d="M250,232 L355,264 L460,270 L565,264 L670,232" fill="none" stroke="rgba(229,169,60,0.42)" stroke-width="1.8"/>
-          <circle cx="355" cy="264" r="6" fill="#181715" stroke="rgba(229,169,60,0.55)" stroke-width="1.8"/>
-          <circle cx="565" cy="264" r="6" fill="#181715" stroke="rgba(229,169,60,0.55)" stroke-width="1.8"/>
-          <rect x="442" y="258" width="36" height="20" rx="3" fill="rgba(229,169,60,0.2)" stroke="rgba(229,169,60,0.55)" stroke-width="1.4"/>
-
-          <!-- Retro Mechanical Transport Buttons Silhouette -->
-          <g transform="translate(88, 292)" fill="rgba(245,239,230,0.14)" stroke="rgba(229,169,60,0.28)" stroke-width="1">
-            <rect x="0" y="0" width="34" height="14" rx="2"/>
-            <rect x="40" y="0" width="34" height="14" rx="2" fill="rgba(229,169,60,0.28)"/>
-            <rect x="80" y="0" width="34" height="14" rx="2"/>
-            <rect x="120" y="0" width="34" height="14" rx="2"/>
+          <!-- Upper-Left Supply Spool Arm & Etched 35mm Film Reel -->
+          <path d="M394,154 L276,92 L264,104 L376,170" fill="none" stroke="rgba(30,27,24,0.35)" stroke-width="1.7"/>
+          <g transform="translate(256, 98)">
+            <g class="vcr-reel-spin">
+              <circle r="82" fill="rgba(239,230,213,0.38)" stroke="rgba(30,27,24,0.44)" stroke-width="2"/>
+              <circle r="76" fill="none" stroke="rgba(30,27,24,0.2)" stroke-width="1"/>
+              <circle r="54" fill="none" stroke="rgba(30,27,24,0.24)" stroke-width="16" stroke-dasharray="2.5 3.5"/>
+              <circle r="22" fill="rgba(239,230,213,0.85)" stroke="rgba(30,27,24,0.46)" stroke-width="1.8"/>
+              <circle r="7" fill="none" stroke="rgba(30,27,24,0.55)" stroke-width="1.8"/>
+              <line x1="0" y1="-76" x2="0" y2="-22" stroke="rgba(30,27,24,0.36)" stroke-width="2.4"/>
+              <line x1="-66" y1="38" x2="-19" y2="11" stroke="rgba(30,27,24,0.36)" stroke-width="2.4"/>
+              <line x1="66" y1="38" x2="19" y2="11" stroke="rgba(30,27,24,0.36)" stroke-width="2.4"/>
+            </g>
           </g>
-          <text x="720" y="303" fill="rgba(229,169,60,0.45)" font-family="monospace" font-size="11" letter-spacing="2">HI-FI STEREO // AUTO TRACKING</text>
+
+          <!-- Upper-Right Take-Up Spool Arm & Etched 35mm Film Reel -->
+          <path d="M554,154 L668,84 L680,96 L574,170" fill="none" stroke="rgba(30,27,24,0.35)" stroke-width="1.7"/>
+          <g transform="translate(682, 92)">
+            <g class="vcr-reel-spin vcr-reel-spin--slow">
+              <circle r="74" fill="rgba(239,230,213,0.38)" stroke="rgba(30,27,24,0.44)" stroke-width="2"/>
+              <circle r="68" fill="none" stroke="rgba(30,27,24,0.2)" stroke-width="1"/>
+              <circle r="46" fill="none" stroke="rgba(30,27,24,0.24)" stroke-width="14" stroke-dasharray="2.5 3.5"/>
+              <circle r="20" fill="rgba(239,230,213,0.85)" stroke="rgba(30,27,24,0.46)" stroke-width="1.8"/>
+              <circle r="6.5" fill="none" stroke="rgba(30,27,24,0.55)" stroke-width="1.8"/>
+              <line x1="0" y1="-68" x2="0" y2="-20" stroke="rgba(30,27,24,0.36)" stroke-width="2.2"/>
+              <line x1="-59" y1="34" x2="-17" y2="10" stroke="rgba(30,27,24,0.36)" stroke-width="2.2"/>
+              <line x1="59" y1="34" x2="17" y2="10" stroke="rgba(30,27,24,0.36)" stroke-width="2.2"/>
+            </g>
+          </g>
+
+          <!-- Stepped Optical Projection Lens Cone & Fine Projection Axis -->
+          <rect x="584" y="182" width="38" height="54" rx="3" fill="rgba(239,230,213,0.7)" stroke="rgba(30,27,24,0.44)" stroke-width="1.8"/>
+          <rect x="622" y="190" width="34" height="38" rx="2" fill="rgba(239,230,213,0.7)" stroke="rgba(30,27,24,0.44)" stroke-width="1.8"/>
+          <polygon points="656,192 696,176 696,242 656,226" fill="rgba(239,230,213,0.55)" stroke="rgba(30,27,24,0.46)" stroke-width="1.8"/>
+          <line x1="698" y1="184" x2="980" y2="112" stroke="rgba(30,27,24,0.22)" stroke-width="1.1" stroke-dasharray="6 5"/>
+          <line x1="698" y1="234" x2="980" y2="306" stroke="rgba(30,27,24,0.22)" stroke-width="1.1" stroke-dasharray="6 5"/>
+          <line x1="698" y1="209" x2="972" y2="209" stroke="rgba(43,84,154,0.38)" stroke-width="1.2" stroke-dasharray="3 4"/>
+
+          <!-- Rear Lamphouse Chimney & Finned Condenser -->
+          <rect x="292" y="164" width="80" height="106" rx="5" fill="rgba(239,230,213,0.5)" stroke="rgba(30,27,24,0.38)" stroke-width="1.7"/>
+          <path d="M310,164 V142 H354 V164" fill="none" stroke="rgba(30,27,24,0.36)" stroke-width="1.6"/>
+          <line x1="306" y1="182" x2="306" y2="254" stroke="rgba(30,27,24,0.24)" stroke-width="1.2"/>
+          <line x1="320" y1="182" x2="320" y2="254" stroke="rgba(30,27,24,0.24)" stroke-width="1.2"/>
+          <line x1="334" y1="182" x2="334" y2="254" stroke="rgba(30,27,24,0.24)" stroke-width="1.2"/>
+
+          <!-- Restrained Blueprint-Blue Power & Film-Transport Callout Path (Inspired by Watch Diagram) -->
+          <path d="M256,98 L442,242 L504,214 L656,209 L682,92" fill="none" stroke="rgba(43,84,154,0.42)" stroke-width="2.4" stroke-linecap="round" stroke-linejoin="round"/>
+          <circle cx="256" cy="98" r="4.5" fill="#2B549A"/>
+          <circle cx="442" cy="242" r="4.5" fill="#2B549A"/>
+          <circle cx="504" cy="214" r="5" fill="#2B549A"/>
+          <circle cx="656" cy="209" r="4.5" fill="#8F2B24"/>
+          <circle cx="682" cy="92" r="4.5" fill="#2B549A"/>
+
+          <!-- Technical Copperplate Callout Annotations -->
+          <g font-family="monospace" font-size="10.5" fill="rgba(30,27,24,0.62)" font-weight="700" letter-spacing="1.2">
+            <line x1="174" y1="62" x2="210" y2="78" stroke="rgba(43,84,154,0.55)" stroke-width="1"/>
+            <text x="68" y="58">主供片卷盘 · SUPPLY</text>
+            <line x1="504" y1="258" x2="528" y2="324" stroke="rgba(43,84,154,0.55)" stroke-width="1"/>
+            <text x="534" y="332">传动轮系 · GEAR TRAIN</text>
+            <line x1="676" y1="238" x2="726" y2="278" stroke="rgba(143,43,36,0.58)" stroke-width="1"/>
+            <text x="732" y="284" fill="rgba(143,43,36,0.78)">光学放映镜组 · OPTICS</text>
+            <line x1="744" y1="60" x2="718" y2="74" stroke="rgba(43,84,154,0.55)" stroke-width="1"/>
+            <text x="750" y="58">收片卷盘 · TAKE-UP</text>
+          </g>
         </svg>
       </div>
 
       <div class="hall-container">
-        <!-- Retro VCR On-Screen Display (OSD) Status Strip -->
+        <!-- Newspaper Illustrated Feature Folio Bar -->
         <div class="vcr-osd-bar" aria-hidden="true">
-          <span class="vcr-osd-play"><i class="vcr-rec-dot"></i> PLAY ▶ · SP</span>
-          <span data-i18n="vcrDeckBadge">VHS // CH-03 · 复古放映机</span>
-          <span class="vcr-osd-tc">TC 00:03:40:18 · 16:9</span>
+          <span class="vcr-osd-play"><i class="vcr-rec-dot"></i> FEATURE CHRONICLE · 35MM</span>
+          <span data-i18n="vcrDeckBadge">FIG. 03 // 铜版机械放映机 · 35MM CHRONICLE</span>
+          <span class="vcr-osd-tc">3-MIN LEDGER STORIES · 16:9</span>
         </div>
 
         <header class="hall-header" data-gsap-reveal>
           <div class="hall-header-main">
             <div class="hall-meta-row">
-              <span class="hall-code" data-i18n="h3Code">03 / SCREENING ROOM · 知识讲解短片</span>
-              <span class="hall-badge" data-i18n="h3Status">首季分镜筹备中</span>
+              <span class="hall-code" data-i18n="h3Code">第 C 版 / SECTION C · 影音副刊 · 商业真相图解</span>
+              <span class="hall-badge hall-badge--live"><i class="live-dot"></i><b data-i18n="h3Status">首季 3 期交互图解已上线</b></span>
             </div>
-            <h2 class="hall-title" data-i18n="h3Title">大白话讲商业与账本</h2>
-            <p class="hall-lead" data-i18n="h3Lead">不念教科书，三分钟聊透日常生意背后的真账本。</p>
+            <h2 class="hall-title" data-i18n="h3Title">商业与账本图解</h2>
+            <p class="hall-lead" data-i18n="h3Lead">不照本宣科，三分钟拆解日常生意背后的真实财务逻辑。</p>
           </div>
-          <button type="button" class="hall-btn hall-btn--ghost" data-open-modal="s4" data-i18n="h3ModalBtn">查看完整首期片单 →</button>
+          <button type="button" class="hall-btn hall-btn--ghost" data-open-modal="s4" data-episode="ep1" data-i18n="h3ModalBtn">打开交互图解放映厅 →</button>
         </header>
 
         <div class="screening-grid">
           <button type="button" class="cinema-card" data-open-modal="s4" data-episode="ep1" data-gsap-reveal>
             <div class="cinema-screen">
               <svg class="cinema-art" viewBox="0 0 320 180" aria-hidden="true">
-                <!-- Viewfinder Corner Brackets -->
-                <path d="M22 34 V20 H36 M284 20 H298 V34 M22 122 V136 H36 M284 136 H298 V122" fill="none" stroke="rgba(229,169,60,0.45)" stroke-width="1.6"/>
-                <text x="36" y="36" fill="#E5A93C" font-size="10.5" font-family="monospace" font-weight="700">9992.HK · GROSS MARGIN JUMP</text>
-                <!-- Labeled 3-Year Margin Bars (positioned cleanly above bottom timecode strip) -->
-                <rect x="46" y="88" width="52" height="28" rx="3" fill="rgba(245,239,230,0.22)"/>
-                <text x="72" y="82" text-anchor="middle" fill="#F5EFE6" font-size="11" font-family="monospace">57.5%</text>
-                <text x="72" y="129" text-anchor="middle" fill="#B8B0A4" font-size="10" font-family="monospace">FY22</text>
+                <!-- Etched Registration Corner Brackets -->
+                <path d="M22 34 V20 H36 M284 20 H298 V34 M22 122 V136 H36 M284 136 H298 V122" fill="none" stroke="rgba(30,27,24,0.45)" stroke-width="1.5"/>
+                <text x="36" y="35" fill="#8F2B24" font-size="10.5" font-family="monospace" font-weight="700">FIG 3.1 · 9992.HK GROSS MARGIN</text>
+                <line x1="36" y1="116" x2="284" y2="116" stroke="rgba(30,27,24,0.32)" stroke-width="1"/>
+                <!-- Labeled 3-Year Margin Bars in Letterpress Ink on Warm Parchment -->
+                <rect x="46" y="88" width="52" height="28" rx="2" fill="rgba(30,27,24,0.16)" stroke="#1E1B18" stroke-width="1"/>
+                <text x="72" y="82" text-anchor="middle" fill="#1E1B18" font-size="11" font-family="monospace" font-weight="700">57.5%</text>
+                <text x="72" y="130" text-anchor="middle" fill="#5B5348" font-size="10" font-family="monospace">FY22</text>
 
-                <rect x="132" y="74" width="52" height="42" rx="3" fill="rgba(229,169,60,0.5)"/>
-                <text x="158" y="68" text-anchor="middle" fill="#F5EFE6" font-size="11" font-family="monospace">61.3%</text>
-                <text x="158" y="129" text-anchor="middle" fill="#B8B0A4" font-size="10" font-family="monospace">FY23</text>
+                <rect x="132" y="74" width="52" height="42" rx="2" fill="rgba(43,84,154,0.24)" stroke="#2B549A" stroke-width="1.2"/>
+                <text x="158" y="68" text-anchor="middle" fill="#2B549A" font-size="11" font-family="monospace" font-weight="700">61.3%</text>
+                <text x="158" y="130" text-anchor="middle" fill="#5B5348" font-size="10" font-family="monospace">FY23</text>
 
-                <rect x="218" y="54" width="56" height="62" rx="3" fill="#E5A93C"/>
-                <text x="246" y="48" text-anchor="middle" fill="#FDE68A" font-size="12" font-weight="700" font-family="monospace">66.8%</text>
-                <text x="246" y="129" text-anchor="middle" fill="#E5A93C" font-size="10" font-weight="700" font-family="monospace">FY24</text>
+                <rect x="218" y="54" width="56" height="62" rx="2" fill="#8F2B24" stroke="#1E1B18" stroke-width="1.2"/>
+                <text x="246" y="47" text-anchor="middle" fill="#8F2B24" font-size="12" font-weight="800" font-family="monospace">66.8%</text>
+                <text x="246" y="130" text-anchor="middle" fill="#8F2B24" font-size="10" font-weight="700" font-family="monospace">FY24</text>
               </svg>
               <span class="cinema-timecode" data-i18n="ep1Dur">EP.01 · 03:40</span>
               <span class="cinema-play-badge" aria-hidden="true">▶</span>
             </div>
             <div class="cinema-body">
-              <h3 class="cinema-title"><span data-i18n="ep1Title">69 块塑料盲盒，凭什么赚出 66.8% 奢侈品毛利？</span></h3>
-              <p class="cinema-sub" data-i18n="ep1Sub">拆解随机奖励机制与海外溢价</p>
-              <span class="cinema-cta"><b data-i18n="epWatchOutline">看分镜提纲</b> ›</span>
+              <h3 class="cinema-title"><span data-i18n="ep1Title">69 元盲盒背后的定价权：66.8% 毛利率如何炼成？</span></h3>
+              <p class="cinema-sub" data-i18n="ep1Sub">拆解随机奖励机制、海外渠道溢价与单 IP 集中度</p>
+              <span class="cinema-cta"><b data-i18n="epWatchOutline">放映交互图解</b> ›</span>
             </div>
           </button>
 
           <button type="button" class="cinema-card" data-open-modal="s4" data-episode="ep2" data-gsap-reveal>
             <div class="cinema-screen">
               <svg class="cinema-art" viewBox="0 0 320 180" aria-hidden="true">
-                <path d="M22 34 V20 H36 M284 20 H298 V34 M22 122 V136 H36 M284 136 H298 V122" fill="none" stroke="rgba(229,169,60,0.45)" stroke-width="1.6"/>
-                <text x="36" y="36" fill="#E5A93C" font-size="10.5" font-family="monospace" font-weight="700">PROFIT vs REAL CASH FLOW</text>
-                <path d="M42 104 Q124 68, 266 52" fill="none" stroke="rgba(245,239,230,0.55)" stroke-width="2.4" stroke-dasharray="5 4"/>
-                <text x="266" y="46" text-anchor="end" fill="#F5EFE6" font-size="10.5" font-family="monospace">BOOK PROFIT ↑</text>
-                <path d="M42 86 Q132 94, 262 118" fill="none" stroke="#E5A93C" stroke-width="3" stroke-linecap="round"/>
-                <circle cx="262" cy="118" r="4.5" fill="#E5A93C"/>
-                <text x="254" y="131" text-anchor="end" fill="#E5A93C" font-size="10.5" font-weight="700" font-family="monospace">FREE CASH ↓</text>
+                <path d="M22 34 V20 H36 M284 20 H298 V34 M22 122 V136 H36 M284 136 H298 V122" fill="none" stroke="rgba(30,27,24,0.45)" stroke-width="1.5"/>
+                <text x="36" y="35" fill="#8F2B24" font-size="10.5" font-family="monospace" font-weight="700">FIG 3.2 · PROFIT vs REAL CASH</text>
+                <path d="M42 104 Q124 68, 266 54" fill="none" stroke="#1E1B18" stroke-width="2.2" stroke-dasharray="5 4"/>
+                <text x="266" y="47" text-anchor="end" fill="#1E1B18" font-size="10.5" font-weight="700" font-family="monospace">BOOK PROFIT ↑</text>
+                <path d="M42 84 Q132 94, 262 116" fill="none" stroke="#8F2B24" stroke-width="2.8" stroke-linecap="round"/>
+                <circle cx="262" cy="116" r="4.2" fill="#8F2B24"/>
+                <text x="254" y="131" text-anchor="end" fill="#8F2B24" font-size="10.5" font-weight="700" font-family="monospace">FREE CASH ↓</text>
               </svg>
               <span class="cinema-timecode" data-i18n="ep2Dur">EP.02 · 04:15</span>
               <span class="cinema-play-badge" aria-hidden="true">▶</span>
             </div>
             <div class="cinema-body">
-              <h3 class="cinema-title"><span data-i18n="ep2Title">三分钟看穿“纸面富贵”：利润表与现金流的温差</span></h3>
-              <p class="cinema-sub" data-i18n="ep2Sub">为什么账上赚钱，现金却在悄悄流血</p>
-              <span class="cinema-cta"><b data-i18n="epWatchOutline">看分镜提纲</b> ›</span>
+              <h3 class="cinema-title"><span data-i18n="ep2Title">识别“纸面盈利”：损益表利润与自由现金流的温差</span></h3>
+              <p class="cinema-sub" data-i18n="ep2Sub">为何账面盈利稳健，现金流与拨备却亮起黄灯</p>
+              <span class="cinema-cta"><b data-i18n="epWatchOutline">放映交互图解</b> ›</span>
             </div>
           </button>
 
           <button type="button" class="cinema-card" data-open-modal="s4" data-episode="ep3" data-gsap-reveal>
             <div class="cinema-screen">
               <svg class="cinema-art" viewBox="0 0 320 180" aria-hidden="true">
-                <path d="M22 34 V20 H36 M284 20 H298 V34 M22 122 V136 H36 M284 136 H298 V122" fill="none" stroke="rgba(229,169,60,0.45)" stroke-width="1.6"/>
-                <text x="36" y="36" fill="#E5A93C" font-size="10.5" font-family="monospace" font-weight="700">6862.HK · TABLE-TURN BREAKEVEN</text>
-                <rect x="46" y="92" width="52" height="24" rx="3" fill="rgba(245,239,230,0.2)"/>
-                <text x="72" y="129" text-anchor="middle" fill="#B8B0A4" font-size="10" font-family="monospace">2.2x LOSS</text>
-                <rect x="134" y="62" width="52" height="54" rx="3" fill="rgba(229,169,60,0.58)"/>
-                <text x="160" y="129" text-anchor="middle" fill="#F5EFE6" font-size="10" font-family="monospace">3.8x FY23</text>
-                <rect x="220" y="56" width="52" height="60" rx="3" fill="#E5A93C"/>
-                <text x="246" y="50" text-anchor="middle" fill="#FDE68A" font-size="11.5" font-weight="700" font-family="monospace">3.9x</text>
-                <text x="246" y="129" text-anchor="middle" fill="#E5A93C" font-size="10" font-weight="700" font-family="monospace">FY25 LIVE</text>
-                <line x1="36" y1="78" x2="282" y2="78" stroke="#F87171" stroke-width="1.8" stroke-dasharray="6 4"/>
-                <text x="38" y="72" fill="#FCA5A5" font-size="9.5" font-weight="700" font-family="monospace">~3.0x BREAKEVEN</text>
+                <path d="M22 34 V20 H36 M284 20 H298 V34 M22 122 V136 H36 M284 136 H298 V122" fill="none" stroke="rgba(30,27,24,0.45)" stroke-width="1.5"/>
+                <text x="36" y="35" fill="#8F2B24" font-size="10.5" font-family="monospace" font-weight="700">FIG 3.3 · 6862.HK BREAKEVEN</text>
+                <line x1="36" y1="116" x2="284" y2="116" stroke="rgba(30,27,24,0.32)" stroke-width="1"/>
+                <rect x="46" y="92" width="52" height="24" rx="2" fill="rgba(30,27,24,0.16)" stroke="#1E1B18" stroke-width="1"/>
+                <text x="72" y="130" text-anchor="middle" fill="#5B5348" font-size="10" font-family="monospace">2.2x LOSS</text>
+                <rect x="134" y="62" width="52" height="54" rx="2" fill="rgba(43,84,154,0.24)" stroke="#2B549A" stroke-width="1.2"/>
+                <text x="160" y="130" text-anchor="middle" fill="#1E1B18" font-size="10" font-family="monospace">3.8x FY23</text>
+                <rect x="220" y="56" width="52" height="60" rx="2" fill="#245E52" stroke="#1E1B18" stroke-width="1.2"/>
+                <text x="246" y="49" text-anchor="middle" fill="#245E52" font-size="11.5" font-weight="800" font-family="monospace">3.9x</text>
+                <text x="246" y="130" text-anchor="middle" fill="#245E52" font-size="10" font-weight="700" font-family="monospace">FY25 LIVE</text>
+                <line x1="36" y1="78" x2="282" y2="78" stroke="#8F2B24" stroke-width="1.8" stroke-dasharray="6 4"/>
+                <text x="38" y="72" fill="#8F2B24" font-size="9.5" font-weight="800" font-family="monospace">~3.0x BREAKEVEN</text>
               </svg>
               <span class="cinema-timecode" data-i18n="ep3Dur">EP.03 · 03:50</span>
               <span class="cinema-play-badge" aria-hidden="true">▶</span>
             </div>
             <div class="cinema-body">
-              <h3 class="cinema-title"><span data-i18n="ep3Title">火锅店翻台 3.9 次生死线：街边门店怎么算回本？</span></h3>
-              <p class="cinema-sub" data-i18n="ep3Sub">每天开门前多少单，全是在给房东打工</p>
-              <span class="cinema-cta"><b data-i18n="epWatchOutline">看分镜提纲</b> ›</span>
+              <h3 class="cinema-title"><span data-i18n="ep3Title">火锅店翻台 3.9 次保本线：连锁门店如何测算经营杠杆？</span></h3>
+              <p class="cinema-sub" data-i18n="ep3Sub">拆解租金与人工刚性成本及单店盈亏平衡点</p>
+              <span class="cinema-cta"><b data-i18n="epWatchOutline">放映交互图解</b> ›</span>
             </div>
           </button>
         </div>
@@ -539,28 +618,28 @@
           <small class="neon-sign-sub">HK PAWN</small>
         </div>
 
-        <!-- Stepped 8-Bit Victoria Harbour Skyline + Twinkling Pixel Building Windows -->
+        <!-- Stepped Charcoal Line-Art Victoria Harbour Skyline + Two-Color Letterpress Windows -->
         <svg class="cyber-skyline-svg" viewBox="0 0 1440 420" preserveAspectRatio="xMidYMax slice">
-          <!-- Distant Pixel Stars / Arcade Pixels -->
+          <!-- Distant Letterpress Registration Stars -->
           <g class="px-stars">
-            <rect class="px-twinkle-a" x="88" y="38" width="4" height="4" fill="#00F0FF"/>
-            <rect class="px-twinkle-b" x="214" y="68" width="4" height="4" fill="#FF2A85"/>
-            <rect class="px-twinkle-c" x="356" y="28" width="5" height="5" fill="#FBBF24"/>
-            <rect class="px-twinkle-d" x="518" y="52" width="4" height="4" fill="#00F0FF"/>
-            <rect class="px-twinkle-a" x="742" y="34" width="4" height="4" fill="#FF2A85"/>
-            <rect class="px-twinkle-c" x="920" y="60" width="4" height="4" fill="#00F0FF"/>
-            <rect class="px-twinkle-b" x="1115" y="30" width="5" height="5" fill="#FBBF24"/>
-            <rect class="px-twinkle-d" x="1290" y="54" width="4" height="4" fill="#FF2A85"/>
-            <rect class="px-twinkle-a" x="1376" y="88" width="4" height="4" fill="#00F0FF"/>
+            <rect class="px-twinkle-a" x="88" y="38" width="4" height="4" fill="#8F2B24"/>
+            <rect class="px-twinkle-b" x="214" y="68" width="4" height="4" fill="#1D5B63"/>
+            <rect class="px-twinkle-c" x="356" y="28" width="5" height="5" fill="#1E1B18"/>
+            <rect class="px-twinkle-d" x="518" y="52" width="4" height="4" fill="#8F2B24"/>
+            <rect class="px-twinkle-a" x="742" y="34" width="4" height="4" fill="#1D5B63"/>
+            <rect class="px-twinkle-c" x="920" y="60" width="4" height="4" fill="#1E1B18"/>
+            <rect class="px-twinkle-b" x="1115" y="30" width="5" height="5" fill="#8F2B24"/>
+            <rect class="px-twinkle-d" x="1290" y="54" width="4" height="4" fill="#1D5B63"/>
+            <rect class="px-twinkle-a" x="1376" y="88" width="4" height="4" fill="#1E1B18"/>
           </g>
 
-          <!-- Stepped Pixel Skyscraper Silhouettes -->
-          <g fill="#0E1425" stroke="rgba(0,240,255,0.16)" stroke-width="1">
+          <!-- Stepped Pen-and-Ink Harbour Skyscraper Silhouettes on Aged Newsprint -->
+          <g fill="rgba(222,208,183,0.68)" stroke="rgba(30,27,24,0.34)" stroke-width="1.3">
             <path d="M0,420 L0,210 L24,210 L24,174 L68,174 L68,140 L74,140 L74,174 L108,174 L108,246 L136,246 L136,126 L154,126 L154,92 L160,92 L160,126 L196,126 L196,268 L234,268 L234,192 L292,192 L292,294 L350,294 L350,224 L412,224 L412,312 L486,312 L486,252 L554,252 L554,324 L640,324 L640,260 L714,260 L714,320 L792,320 L792,238 L858,238 L858,306 L934,306 L934,198 L996,198 L996,282 L1052,282 L1052,152 L1076,152 L1076,104 L1082,104 L1082,152 L1124,152 L1124,256 L1172,256 L1172,176 L1244,176 L1244,244 L1288,244 L1288,134 L1318,134 L1318,96 L1324,96 L1324,134 L1364,134 L1364,216 L1440,216 L1440,420 Z"/>
           </g>
 
-          <!-- Twinkling 8-Bit Neon Pixel Windows (4 staggered compositor opacity phases) -->
-          <g class="px-twinkle-a" fill="#00F0FF">
+          <!-- Two-Color Letterpress Window Lights (Charcoal, Vermilion & Vintage Teal) -->
+          <g class="px-twinkle-a" fill="rgba(29,91,99,0.55)">
             <rect x="38" y="192" width="6" height="6"/><rect x="54" y="192" width="6" height="6"/>
             <rect x="38" y="214" width="6" height="6"/><rect x="82" y="204" width="6" height="6"/>
             <rect x="148" y="146" width="6" height="6"/><rect x="172" y="146" width="6" height="6"/>
@@ -570,7 +649,7 @@
             <rect x="1068" y="198" width="6" height="6"/><rect x="1304" y="156" width="6" height="6"/>
             <rect x="1336" y="156" width="6" height="6"/><rect x="1336" y="182" width="6" height="6"/>
           </g>
-          <g class="px-twinkle-b" fill="#FF2A85">
+          <g class="px-twinkle-b" fill="rgba(143,43,36,0.55)">
             <rect x="54" y="214" width="6" height="6"/><rect x="82" y="228" width="6" height="6"/>
             <rect x="160" y="158" width="6" height="6"/><rect x="148" y="216" width="6" height="6"/>
             <rect x="250" y="212" width="6" height="6"/><rect x="270" y="232" width="6" height="6"/>
@@ -579,7 +658,7 @@
             <rect x="1192" y="196" width="6" height="6"/><rect x="1218" y="216" width="6" height="6"/>
             <rect x="1304" y="182" width="6" height="6"/><rect x="1392" y="238" width="6" height="6"/>
           </g>
-          <g class="px-twinkle-c" fill="#FBBF24">
+          <g class="px-twinkle-c" fill="rgba(30,27,24,0.45)">
             <rect x="38" y="238" width="6" height="6"/><rect x="172" y="170" width="6" height="6"/>
             <rect x="250" y="232" width="6" height="6"/><rect x="270" y="212" width="6" height="6"/>
             <rect x="506" y="272" width="6" height="6"/><rect x="528" y="272" width="6" height="6"/>
@@ -588,7 +667,7 @@
             <rect x="1192" y="216" width="6" height="6"/><rect x="1320" y="206" width="6" height="6"/>
             <rect x="1410" y="260" width="6" height="6"/>
           </g>
-          <g class="px-twinkle-d" fill="#A78BFA">
+          <g class="px-twinkle-d" fill="rgba(168,110,36,0.5)">
             <rect x="82" y="252" width="6" height="6"/><rect x="160" y="238" width="6" height="6"/>
             <rect x="368" y="264" width="6" height="6"/><rect x="686" y="280" width="6" height="6"/>
             <rect x="974" y="218" width="6" height="6"/><rect x="1068" y="222" width="6" height="6"/>
@@ -598,6 +677,11 @@
       </div>
 
       <div class="hall-container">
+        <div class="broadsheet-folio-bar" aria-hidden="true">
+          <span>SECTION D · HONG KONG ARCADE SUPPLEMENT</span>
+          <span>◆ KING OF THE CITY · 18-DISTRICT TYCOON ◆</span>
+          <span>54 PLOTS · 9 RIVALS · TRILINGUAL</span>
+        </div>
         <div class="cyber-stage">
           <article class="cyber-narrative-card" data-cyber-spark data-gsap-reveal>
             <div class="hall-meta-row">
@@ -684,16 +768,21 @@
         <div class="colophon-watermark">COLOPHON // HKYHUGH · HKUST SBM</div>
       </div>
       <div class="hall-container">
+        <div class="broadsheet-folio-bar" aria-hidden="true">
+          <span>FINAL PAGE · COLOPHON &amp; EDITOR'S NOTE</span>
+          <span>◆ HKYHUGH · HKUST BUSINESS SCHOOL ◆</span>
+          <span>PRINTED IN DIGITAL INK · HONG KONG</span>
+        </div>
         <header class="hall-header" data-gsap-reveal>
           <div class="hall-header-main">
-            <span class="hall-code" data-i18n="profileSectionCode">05 / ABOUT ME</span>
+            <span class="hall-code" data-i18n="profileSectionCode">末版 / COLOPHON · 主笔印记与编者按</span>
             <h2 class="hall-title" data-i18n="profileTitle">关于我与这个收藏夹</h2>
           </div>
         </header>
 
         <div class="profile-bookend-grid" data-gsap-reveal>
           <div class="profile-bio-col">
-            <p class="statement" data-i18n="profileStatement">你好，我是 Hugh，现就读于香港科技大学商学院（此前毕业于 IVE）。这里装着我读书途中觉得好奇的公司拆解、开店小游戏、数据标本与短片脑洞，欢迎随便逛逛！</p>
+            <p class="statement" data-i18n="profileStatement">你好，我是 Hugh，现就读于香港科技大学商学院（此前毕业于 IVE）。这份报刊式作品集收录了我在求学途中持续打磨的上市公司年报拆解、百企财报清洗数据库、财务小工具与香港商业模拟游戏，欢迎翻阅交流。</p>
             <div class="profile-contact-links">
               <a class="hall-btn hall-btn--primary" href="https://www.linkedin.com/in/hugh-hon" target="_blank" rel="noopener noreferrer" data-i18n="profileLinkedinBtn">LinkedIn 找我交流 (hugh-hon) ↗</a>
               <a class="hall-btn hall-btn--ghost" href="mailto:hkyhugh@gmail.com" data-i18n="profileEmailBtn">发邮件联系 (hkyhugh@gmail.com) ↗</a>
@@ -724,7 +813,7 @@
       <h3 id="modal-title" class="modal-title"></h3>
       <p id="modal-intro" class="modal-intro"></p>
       <div id="modal-body" class="modal-body"></div>
-      <p class="modal-foot-note" data-i18n="modalFooterNote">短片与完整数据库正在制作中，你可以先点进配套的已上线互动工作台亲手推演！</p>
+      <p class="modal-foot-note" data-i18n="modalFooterNote">支持自动放映或手动逐幕翻阅；点击下方按钮可直接进入配套互动工作台与算账工具复核一手原数。</p>
       <div id="modal-dynamic-actions" class="modal-actions">
         <a id="modal-primary-cta" class="folder-btn folder-btn--primary" href="./workbench/" data-i18n="s1Btn">进入《看懂一家公司》 ↗</a>
         <a id="modal-secondary-cta" class="folder-btn folder-btn--secondary" href="https://www.linkedin.com/in/hugh-hon" target="_blank" rel="noopener noreferrer">LinkedIn ↗</a>
@@ -735,11 +824,12 @@
   <footer class="portfolio-footer gallery-footer">
     <div class="footer-inner">
       <div class="footer-main">
-        <span class="footer-brand">HKYHUGH · COOL STUFF COLLECTION</span>
-        <p data-i18n="footerTagline">一个装满好奇心、公司拆解与好玩小作品的个人数字收藏夹。</p>
+        <span class="footer-brand">HKYHUGH · FINANCIAL GAZETTE &amp; ARCHIVE</span>
+        <p data-i18n="footerTagline">以一手年报、清洗数据与交互沙盘记录商业观察的个人数字作品集。</p>
       </div>
       <div class="footer-links">
         <a class="text-link text-link--light" href="./workbench/" data-i18n="footerCta">进入《看懂一家公司》 ↗</a>
+        <a class="text-link text-link--light" href="./vault/" data-i18n="footerVaultCta">翻阅《百企财报数据库》 ↗</a>
         <a class="text-link text-link--light" href="./game/" data-i18n="footerGameCta">试玩《城市之王》 ↗</a>
         <a class="text-link text-link--light" href="./tools/" data-i18n="footerToolsCta">口袋算账工具箱 ↗</a>
         <a class="text-link text-link--light" href="https://www.linkedin.com/in/hugh-hon" target="_blank" rel="noopener noreferrer" data-i18n="footerLinkedin">LinkedIn: hugh-hon ↗</a>

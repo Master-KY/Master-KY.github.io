@@ -17,3 +17,9 @@ dist/
 # Large raw annual report PDFs & SEC HTML/TXT dumps (official URLs are linked in README.md & company JSONs)
 research/raw-notes/source-pdfs/*
 research/raw-notes/*_10k_official.*
+
+# Series 02 (/vault/) local SQLite binaries & incremental raw API cache (only .sql, .py & static JSON/CSV are tracked)
+*.sqlite
+*.sqlite-*
+*.db
+raw_cache/
