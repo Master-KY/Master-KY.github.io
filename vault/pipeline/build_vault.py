@@ -470,6 +470,8 @@ def load_audited_company(company: dict[str, Any], rates: dict[str, float]
         capex_intangible = finite(series_value(doc, "cashFlow", "capexIntangibles", index))
         capex = sum_present(capex_ppe, capex_intangible)
         if capex is None:
+            capex = finite(series_value(doc, "cashFlow", "capexTotal", index))
+        if capex is None:
             capex = finite(series_value(doc, "cashFlow", "capexPaidCash", index))
             if capex is not None:
                 notes.append("CapEx uses capexPaidCash; FCF is uniform OCF-CapEx, not issuer-defined FCF")
@@ -484,7 +486,16 @@ def load_audited_company(company: dict[str, Any], rates: dict[str, float]
             roe_equity = series_value(doc, "balanceSheet", "shareholdersEquity", index)
         else:
             roe_numerator = series_value(doc, "incomeStatement", "attributableProfit", index)
-            roe_equity = series_value(doc, "balanceSheet", "attributableEquity", index)
+            roe_equity = (
+                series_value(doc, "balanceSheet", "attributableEquity", index)
+                if series_value(doc, "balanceSheet", "attributableEquity", index) is not None
+                else series_value(doc, "balanceSheet", "ordinaryShareholdersEquity", index)
+            )
+        dividends_paid = series_value(doc, "cashFlow", "dividendsPaid", index)
+        if dividends_paid is None:
+            dividends_paid = series_value(doc, "cashFlow", "dividendsPaidOrdinary", index)
+        if dividends_paid is None:
+            dividends_paid = series_value(doc, "cashFlow", "dividendsPaidCommon", index)
         values = {
             "revenue": series_value(doc, "incomeStatement", "revenueTotal", index),
             "gross": series_value(doc, "incomeStatement", "grossProfit", index),
@@ -499,7 +510,7 @@ def load_audited_company(company: dict[str, Any], rates: dict[str, float]
                 series_value(doc, "balanceSheet", "bankBorrowingsTotal", index),
                 series_value(doc, "balanceSheet", "leaseLiabilitiesTotal_IFRS16", index)),
             "total_equity": series_value(doc, "balanceSheet", "totalEquity", index),
-            "dividends": series_value(doc, "cashFlow", "dividendsPaid", index),
+            "dividends": dividends_paid,
             "buybacks": series_value(doc, "cashFlow", "shareBuybacks", index),
             "diluted_shares": series_value(doc, "operationalKPIs", "dilutedSharesMillion", index),
             "pretax_income": series_value(doc, "incomeStatement", "profitBeforeTax", index),

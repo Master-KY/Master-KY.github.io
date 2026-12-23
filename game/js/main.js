@@ -550,7 +550,6 @@ function renderMasthead() {
   setTxt("back-hub-link", `← ${T("backToHub")}`);
   setTxt("game-title", T("gameTitle"));
   setTxt("game-subtitle", T("gameSubtitle"));
-  setTxt("cool04-teaser", `🕹️ ${T("cool04Teaser")}`);
   setTxt("btn-sound-toggle", isMuted() ? T("soundOff") : T("soundOn"));
   setTxt("btn-save-code", T("saveCodeBtn"));
   setTxt("btn-reset-save", `🗑️ ${T("saveResetBtn")}`);
@@ -1642,9 +1641,6 @@ function renderWardrobeTab(container) {
       <div class="wardrobe-feature-card">${T("wardrobePreviewCard1")}</div>
       <div class="wardrobe-feature-card">${T("wardrobePreviewCard2")}</div>
       <div class="wardrobe-feature-card">${T("wardrobePreviewCard3")}</div>
-    </div>
-    <div class="inspector-header-card" style="margin-top:12px;text-align:center;">
-      <div class="cool04-pill" style="justify-content:center;">🕹️ ${T("cool04Teaser")}</div>
     </div>
   `;
 }

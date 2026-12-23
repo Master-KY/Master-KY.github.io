@@ -161,6 +161,167 @@
         "validatorPath": "../research/scripts/validate_nvda.py"
       },
       "status": "live"
+    },
+    {
+      "ticker": "0066.HK",
+      "name": {
+        "zh": "港铁公司",
+        "en": "MTR Corporation"
+      },
+      "sector": {
+        "zh": "工业基建与公用事业 · 轨道交通与上盖物业",
+        "en": "Infrastructure & Utilities · Rail Transit & Property"
+      },
+      "lens": {
+        "zh": "铁路+物业闭环 · HKAS 40 重估与 235 亿永续债穿透 · HK$848 亿资本开支悬崖",
+        "en": "Rail + Property Model · HKAS 40 & Perpetual Debt Audit · HK$84.8B CapEx Peak"
+      },
+      "market": "HKEX",
+      "dataPath": "../data/companies/0066.HK.json",
+      "auditTrail": {
+        "reportPath": "../research/raw-notes/mtr_rail_property_and_audit_report.md",
+        "jsonPath": "../data/companies/0066.HK.json",
+        "validatorPath": "../research/scripts/validate_mtr.py"
+      },
+      "status": "live"
+    },
+    {
+      "ticker": "LLY.US",
+      "name": {
+        "zh": "礼来公司",
+        "en": "Eli Lilly"
+      },
+      "sector": {
+        "zh": "医疗制药 · GLP-1 代谢与创新药龙头",
+        "en": "Pharmaceuticals · GLP-1 & Innovative Biopharma"
+      },
+      "lens": {
+        "zh": "替尔泊肽 56% 集中与 83% 毛利 · 174 亿返利预提 · 外购研发与 130 亿在建工程审计",
+        "en": "56% Tirzepatide Share & 83% Margin · US$17.4B Rebates · Acquired IPR&D & CIP Audit"
+      },
+      "market": "NYSE",
+      "dataPath": "../data/companies/LLY.US.json",
+      "auditTrail": {
+        "reportPath": "../research/raw-notes/lilly_pharma_and_audit_report.md",
+        "jsonPath": "../data/companies/LLY.US.json",
+        "validatorPath": "../research/scripts/validate_lly.py"
+      },
+      "status": "live"
+    },
+    {
+      "ticker": "COST.US",
+      "name": {
+        "zh": "开市客 Costco",
+        "en": "Costco Wholesale"
+      },
+      "sector": {
+        "zh": "消费零售 · 会员制仓储超市标杆",
+        "en": "Consumer Retail · Membership Warehouse Club"
+      },
+      "lens": {
+        "zh": "11.1% 极低商品毛利 · 会员费贡献 50.6% 营业利润 · LIFO 存货储备与 116.9% 应付款覆盖",
+        "en": "11.1% Merchandise Margin · 50.6% Membership EBIT Share · LIFO Reserve & 116.9% AP Float"
+      },
+      "market": "NASDAQ",
+      "dataPath": "../data/companies/COST.US.json",
+      "auditTrail": {
+        "reportPath": "../research/raw-notes/costco_membership_and_audit_report.md",
+        "jsonPath": "../data/companies/COST.US.json",
+        "validatorPath": "../research/scripts/validate_cost.py"
+      },
+      "status": "live"
+    },
+    {
+      "ticker": "0388.HK",
+      "name": {
+        "zh": "香港交易所",
+        "en": "HKEX"
+      },
+      "sector": {
+        "zh": "金融基础设施 · 证券与衍生品交易所",
+        "en": "Financial Infrastructure · Multi-Asset Exchange"
+      },
+      "lens": {
+        "zh": "79% EBITDA 率与 ADT 经营杠杆 · 严隔客户保证金双边虚增 · 利率 NII 与 LME 商誉审计",
+        "en": "79% EBITDA Margin & ADT Leverage · Client Margin Isolation · NII Sensitivity & LME Goodwill"
+      },
+      "market": "HKEX",
+      "dataPath": "../data/companies/0388.HK.json",
+      "auditTrail": {
+        "reportPath": "../research/raw-notes/hkex_exchange_and_audit_report.md",
+        "jsonPath": "../data/companies/0388.HK.json",
+        "validatorPath": "../research/scripts/validate_hkex.py"
+      },
+      "status": "live"
+    },
+    {
+      "ticker": "GS.US",
+      "name": {
+        "zh": "高盛集团",
+        "en": "Goldman Sachs"
+      },
+      "sector": {
+        "zh": "投资银行 · 全球市场与资产财富管理",
+        "en": "Investment Banking · Global Markets & AWM"
+      },
+      "lens": {
+        "zh": "GBM 投行做市 × AWM 资管转型 · 薪酬比与 Level 3 资产排雷 · 超额收益 Residual Income 模型",
+        "en": "GBM Markets × AWM Shift · Comp Ratio & Level 3 Audit · Residual Income Valuation Model"
+      },
+      "market": "NYSE",
+      "dataPath": "../data/companies/GS.US.json",
+      "auditTrail": {
+        "reportPath": "../research/raw-notes/goldman_ib_and_audit_report.md",
+        "jsonPath": "../data/companies/GS.US.json",
+        "validatorPath": "../research/scripts/validate_gs.py"
+      },
+      "status": "live"
+    },
+    {
+      "ticker": "TSM.US",
+      "name": {
+        "zh": "台积电 TSMC",
+        "en": "TSMC (ADR)"
+      },
+      "sector": {
+        "zh": "半导体晶圆代工 · 先进制程制造垄断",
+        "en": "Semiconductor Foundry · Leading-Edge Manufacturing"
+      },
+      "lens": {
+        "zh": "74% 先进制程与 59.9% 毛利率 · NT$1.27T 重资本开支与 EUV 折旧 · 1:5 ADR 换算与 78% 客户集中审计",
+        "en": "74% Advanced Nodes & 59.9% Margin · NT$1.27T CapEx & EUV Depreciation · 1:5 ADR Bridge & 78% Client Risk"
+      },
+      "market": "NYSE",
+      "dataPath": "../data/companies/TSM.US.json",
+      "auditTrail": {
+        "reportPath": "../research/raw-notes/tsmc_foundry_and_audit_report.md",
+        "jsonPath": "../data/companies/TSM.US.json",
+        "validatorPath": "../research/scripts/validate_tsm.py"
+      },
+      "status": "live"
+    },
+    {
+      "ticker": "CB.US",
+      "name": {
+        "zh": "安达保险 Chubb",
+        "en": "Chubb Limited"
+      },
+      "sector": {
+        "zh": "全球财产险与再保险 · 承保利润与浮存金复利",
+        "en": "Global P&C Insurance · Underwriting & Float Compounding"
+      },
+      "lens": {
+        "zh": "85.7% 综合成本率三层拆解 · US$168.7B 浮存金与 AOCI 陷阱 · 剥离商誉后的 P/TBV 超额收益模型",
+        "en": "85.7% Combined Ratio Bridge · US$168.7B Float & AOCI · Tangible Equity Residual Income (P/TBV)"
+      },
+      "market": "NYSE",
+      "dataPath": "../data/companies/CB.US.json",
+      "auditTrail": {
+        "reportPath": "../research/raw-notes/chubb_pc_insurance_and_audit_report.md",
+        "jsonPath": "../data/companies/CB.US.json",
+        "validatorPath": "../research/scripts/validate_cb.py"
+      },
+      "status": "live"
     }
   ]
 }

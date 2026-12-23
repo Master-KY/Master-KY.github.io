@@ -44,6 +44,13 @@ FLAGSHIPS = (
     "1299.HK",
     "0700.HK",
     "NVDA.US",
+    "0066.HK",
+    "LLY.US",
+    "COST.US",
+    "0388.HK",
+    "GS.US",
+    "TSM.US",
+    "CB.US",
 )
 VIEW_NAMES = (
     "vw_tab1_profit_power",
@@ -1350,10 +1357,12 @@ def check_locales_html_and_codes(group: Group) -> None:
     group.note(f"local ES-module imports resolved={module_imports}")
 
     combined = html_text + "\n" + page_text
-    for hash_name in ("#profit", "#capital", "#sandbox"): 
+    for hash_name in ("#profit", "#capital", "#sandbox"):
         group.check(hash_name in combined, f"{relative(INDEX_HTML)} / {relative(PAGE_JS)}", f"missing URL hash route {hash_name}")
+    group.check("./data/index.json" in page_text, relative(PAGE_JS), "v2 vault-page.js must fetch ./data/index.json on boot")
+    group.check("./data/vault_clean_v2.csv" in combined, f"{relative(INDEX_HTML)} / {relative(PAGE_JS)}", "v2 vault must wire ./data/vault_clean_v2.csv")
 
-    forbidden = re.compile(r"\bcool\s*0[1-4]\b", re.IGNORECASE)
+    forbidden = re.compile(r"\bcool\s*0[1-4]\b|Cool\s+Stuff|\u5927\u767d\u8bdd|\u4eba\u8bdd|\u515c\u91cc", re.IGNORECASE)
     text_suffixes = {".html", ".json", ".js", ".sql", ".css", ".py", ".csv", ".md", ".txt"}
     scanned = 0
     if not VAULT.is_dir():

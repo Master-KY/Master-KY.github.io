@@ -1,5 +1,5 @@
 /* HKYHUGH Equity Research Portfolio & Workbench Design System */
-@import url("https://fonts.googleapis.com/css2?family=Newsreader:ital,opsz,wght@0,6..72,400..700;1,6..72,400..600&family=Noto+Serif+SC:wght@500;600;700&family=Noto+Serif+TC:wght@500;600;700&display=swap");
+/* System serif/sans/mono stacks avoid China mainland Google Fonts render-blocking */
 
 :root {
   --p-ink: #1e1b18;

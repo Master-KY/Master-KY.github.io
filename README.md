@@ -1,103 +1,125 @@
-# HKYHUGH — Cool Stuff 个人数字作品收藏夹 (`cool01`)
+# HKYHUGH — 商业研究与数字作品集 (`Master-KY.github.io`)
 
-这是一个持续生长的个人数字作品收藏夹（Digital Collection & Lab），收录商业拆解、文字模拟小游戏、趣味商业数据库与大白话知识短片。
+> **Live Site**: https://master-ky.github.io/  
+> **Architecture**: Zero-build static ES Modules + Python 3.12 / SQLite 3.45 ETL & Validation + Two-Layer Lazy Ledger + Trilingual (`简 / 繁 / ENG`)  
+> **Updated**: `2026-12-23`
 
-当前已正式上线 **系列 01：《看懂一家公司》（`Inside a Company`）** —— 首发标杆案例为 **泡泡玛特（`9992.HK`）**：以消费心理学与品类扩圈拆解高毛利定价权，用 FY2022–FY2024 官方年报还原 IFRS 16 门店租赁现金流质量，并通过六项 CPA 附注排雷（5 绿 · 1 黄关注）、管理层 Say–Do 兑现度追踪以及「FCFF DCF + 同业 P/E、EV/EBITDA 倍数走廊」完整展示一家公司的真实底牌。
+这是一个围绕「一手年报审计、跨市场财务数据库、商业图解与交互模拟」构建的个人商业研究与数字作品集，全站采用统一流动报刊视觉体系（`The HKYHUGH Financial Gazette`），零前端构建依赖、零运行时服务器费用。
 
-项目采用原生 HTML、CSS、ES Modules 与 Python 标准库，零构建、无前端运行时依赖。个人主页与公司数据、计算引擎、交互视图三层解耦，全部展示文字支持中文 / English 即时切换。
+---
+
+## 核心模块版图
+
+| 模块 | 路径 | 当前状态与规模 |
+| :--- | :--- | :--- |
+| **首页报刊导览** | `/` (`index.html`) | 流动暖黄报刊主版、Live Valuation Spotlight、Market Pulse 全球定价锚、第 B 版 Top 5 剪报预览与第 C 版 3 期 × 4 幕 35mm 交互图解放映厅 |
+| **系列 01 · 《看懂一家公司》** | `/workbench/` | **14 家跨行业逐页精审旗舰（7 港股 + 7 美股）**：泡泡玛特 (`9992.HK`)、苹果 (`AAPL.US`)、汇丰 (`0005.HK`)、海底捞 (`6862.HK`)、友邦 (`1299.HK`)、腾讯 (`0700.HK`)、英伟达 (`NVDA.US`)、港铁 (`0066.HK`)、礼来 (`LLY.US`)、开市客 (`COST.US`)、港交所 (`0388.HK`)、高盛 (`GS.US`)、台积电 (`TSM.US`)、安达保险 (`CB.US`)。支持 `FCFF DCF`、金融 `Residual Income`（P/B & P/TBV × ROTE）与寿险 `Appraisal Value` 三轨交互模型、六项 CPA 附注排雷及管理层 Say–Do 兑现追踪 |
+| **系列 02 · 港美全市场财报数据库 (v2.0)** | `/vault/` | **599 家港美股（500 美股 + 99 港股，2,376 条多年期财报记录）**：覆盖 `S&P 500`（99.40%）、`HSI`（98.95%）与精选核心池（98.33%），按 `GENERAL / FINANCIAL / REIT / UTILITY` 四轨清洗；采用两层静态懒加载（`288 KB` 列式索引 `index.json` + 599 份按需单企详情 `details/{us\|hk}/*.json`）、长期复利四驱动沙盘与浏览器端按需懒加载 SQLite 3.45 WASM 实验室 |
+| **口袋算账工具箱** | `/tools/` | Reverse DCF 预期反推、单店保本生死线、跨币种财报单位换算与复利计算器 |
+| **系列 04 · 《城市之王》** | `/game/` | 香港 18 区 54 铺经营模拟策略游戏 |
+
+---
 
 ## 本地预览
 
-推荐使用本机已安装的 Python 3（零依赖一键启动）：
+推荐使用本机 Python 3 静态服务器（页面依赖 `fetch()` 与 ES Modules，请勿直接 `file://` 双击打开）：
 
 ```powershell
-cd "G:\我的雲端硬碟\Cool Stuff\cool01"
-python -m http.server 7100 --bind 127.0.0.1
+python -m http.server 4173 --bind 127.0.0.1 --directory "C:\Dev\Master-KY.github.io"
 ```
 
-（如安装了 Node.js 18+，也可运行 `npm run dev -- --host 127.0.0.1 --port 7100`。）
+访问路径：
+- `http://127.0.0.1:4173/` — 报刊首页
+- `http://127.0.0.1:4173/workbench/` — 14 家跨行业年报拆解与估值工作台
+- `http://127.0.0.1:4173/vault/` — 599 企四轨财报数据库、复利沙盘与 SQL 车间
+- `http://127.0.0.1:4173/tools/` — 口袋算账工具箱
+- `http://127.0.0.1:4173/game/` — 城市之王
 
-浏览器打开 `http://127.0.0.1:7100/`。由于页面通过 `fetch()` 动态加载独立双语 JSON 数据包，请通过本地静态服务器访问，不要直接双击 `file://` 打开 HTML。
+---
 
-- `/`：个人作品集首页
-- `/workbench/`：泡泡玛特交互研究工作台
+## Vault v2.0 双层静态架构与数据管线
 
-## 自动校验
-
-```bash
-# 三表勾稽、六项排雷独立复算、管理层评分及双语完整性
-python research/scripts/validate_9992.py
-
-# DCF、排雷阈值与管理层评分引擎单元测试
-node research/scripts/test_engines.mjs
-
-# 从已审计提取底稿重新生成公司数据包
-python research/scripts/build_9992.py
+```text
+SEC EDGAR XBRL / Yahoo Finance / 14 Audited Workpapers (data/companies/*.json)
+        │
+        ▼  vault/pipeline/build_universe.py (四轨核算 + 跨币种 P/B 守卫 + SQLite 3.45 校验)
+        ├── vault/data/index.json              (288 KB 列式紧凑索引，首屏唯一必需数据请求)
+        ├── vault/data/details/{us,hk}/*.json  (599 份单企多年详情，点击抽屉时按需拉取 + 40 企 LRU 缓存)
+        ├── vault/data/vault_clean_v2.csv      (1.85 MB，2,376 条多年期宽表，仅进 SQL 车间时按需懒加载)
+        └── vault/data/quantime_catalog.json   (146 KB，递归黑名单零股价/零估值锚点，专供 Quantime 消费)
 ```
 
-校验脚本只使用 `json`、`math`、`pathlib`，可在任意工作目录调用。任何关键勾稽或双语检查失败都会以退出码 `1` 结束。修改原始提取底稿后，应先重新构建，再重新运行两项测试。
+- **双层信任边界**：
+  - **Tier 1（14 家精审旗舰）**：直接读取 `data/companies/*.json` 逐页经审计底稿，与工作台保持 `0.00000%` 原币营收零偏差，直连估值工作台。
+  - **Tier 2（585 家自动化初筛）**：由 `SEC_EDGAR_XBRL` / `SEC_EDGAR_HYBRID` / `YFINANCE` 自动清洗入库，未逐页人工核对附注；单企档案抽屉显式标注数据源、质检等级与信任边界。
+- **四轨会计分流**：
+  - `GENERAL`（451 家）：完整毛利率、净现金、ROIC 与 `OCF / 净利润` 现金含金量分级。
+  - `FINANCIAL`（83 家）：银行、保险、交易所与多元金融不强套实体毛利率、净现金或 ROIC（严格置 `NULL`），聚焦 ROE 与资本充足度口径。
+  - `REIT`（28 家）：不强算 ROIC，聚焦资产负债率、OCF 债务覆盖与分派可持续性。
+  - `UTILITY`（37 家）：侧重受监管公用事业盈利稳定性、OCF 偿债覆盖与分红稳健度。
+- **物理隔离红线**：
+  - `raw_cache/`、`*.sqlite` 与 `*.db` 均由 `.gitignore` 严格忽略，绝不提交进 Git 仓库。
+  - `quantime_catalog.json` 经递归键名黑名单拦截，严禁包含任何股价、市值、P/E、P/B、P/FCF、股息率或 `fair_value` 字段。
+  - `.github/workflows/deploy-pages.yml` 仅执行轻量行情刷新与静态发布，不承载重型 600 企财报抓取。
+
+---
+
+## 自动化验证套件（22 份零依赖 Python 校验脚本）
+
+所有校验脚本仅依赖 Python 3.12 标准库，只读访问源数据并在 `:memory:` SQLite 中完成重放：
+
+```powershell
+# 1. Vault v2.0 管线 7 大组验收（规模/覆盖、14 家 Tier 1 零误差、双层体积、四轨 NULL、Quantime 黑名单、SQLite 真实回放、v1 回归）
+python research/scripts/validate_vault_v2_pipeline.py
+
+# 2. Vault 前端与 v1 基线 8 大组验收（含零 DOM 引擎静态结构、228 组双语键对称与全库禁用词扫描）
+python research/scripts/validate_vault.py
+
+# 3. 跨行业三轨估值模型与 Market Pulse / 字段标签契约测试
+python research/scripts/test_cross_industry.py
+
+# 4. 口袋工具箱与双语静态扫描
+python research/scripts/test_tools.py
+
+# 5. 14 家旗舰独立 CPA 勾稽体检（逐家独立验证）
+Get-ChildItem research/scripts/validate_*.py | ForEach-Object { python $_.FullName }
+```
+
+本地缓存重算 Vault v2（离线秒级刷新，自动同步最新 `status: "live"` Tier 1 旗舰）：
+
+```powershell
+python vault/pipeline/build_universe.py
+```
+
+---
 
 ## 目录结构
 
 ```text
-cool01/
-├── index.html                         # 个人作品集入口
-├── workbench/index.html               # 估值、排雷与兑现度工作台
-├── assets/
-│   ├── css/main.css                   # 响应式机构终端视觉系统
-│   └── js/
-│       ├── engines/                   # 纯 DCF、排雷、信誉评分引擎
-│       └── ui/                        # 图表、i18n 与交互视图
-├── data/
-│   ├── companies.json                 # 多公司索引
-│   ├── schema.template.json           # 新公司数据模板与字段约定
-│   └── companies/9992.HK.json         # 完整双语公司数据包
-├── research/
-│   ├── kimi-prompts/01_popmart_mission.md
-│   ├── raw-notes/
-│   │   ├── popmart_psychology_and_audit_report.md
-│   │   ├── fy2022_extraction.json
-│   │   ├── fy2023_extraction.json
-│   │   ├── fy2024_extraction.json
-│   │   ├── management_and_behavior_evidence.json
-│   │   └── source-pdfs/               # 三份官方年报原文
-│   └── scripts/
-│       ├── build_9992.py
-│       ├── validate_9992.py
-│       └── test_engines.mjs
-├── scripts/dev-server.mjs             # Node 内置模块静态服务器
-└── package.json
+Master-KY.github.io/
+├── index.html                            # 流动报刊首页（四系列总入口 + Top 5 剪报预览）
+├── workbench/index.html                  # 系列 01：14 家旗舰深度拆解与三轨估值工作台
+├── vault/
+│   ├── index.html                        # 系列 02：599 企四轨数据库 + 复利沙盘 + SQL 车间
+│   ├── vault.css                         # 报刊档案风样式 + 抽屉 + SQL 实验室样式
+│   ├── locales.json                      # 简/英 228 组对称词典（繁中自动转换）
+│   ├── js/
+│   │   ├── vault-engine.js               # 零 DOM 纯引擎（列式解码、四轨筛选、CSV 解析、复利公式）
+│   │   └── vault-page.js                 # 页面控制器（双层抽屉 LRU、懒加载 sql.js WASM / 降级执行）
+│   ├── sql/                              # schema_v2.sql, views_v2.sql (+ v1 baseline)
+│   ├── pipeline/                         # build_universe.py, constituent_sync.py, xbrl_tag_map.json, audit_report.md
+│   └── data/                             # index.json, quantime_catalog.json, vault_clean_v2.csv, details/{us,hk}/*.json
+├── tools/                                # 口袋算账工具箱
+├── game/                                 # 系列 04：城市之王
+├── assets/                               # 共享 CSS、三轨估值引擎、图表与三语框架
+├── data/                                 # companies.json、14 份精审公司数据包、market-pulse.json
+└── research/
+    ├── raw-notes/                        # 14 份官方年报逐页精审研究底稿
+    └── scripts/                          # 22 份自动化构建与 CPA/工程校验脚本
 ```
 
-## 数据与会计口径
+---
 
-1. **期间和单位**：历史数据覆盖 FY2022–FY2024，按此顺序排列；金额为人民币百万元，费用以正数列示，百分比及百分点通常保留 1 位小数。
-2. **未披露不估算**：FY2024 未按“自主及独家 IP”精确口径披露占比，因此对应值为 `null`。FY2023 的 76.5% 是 Artist IPs 合并口径，不能机械视为完全同名指标。
-3. **IFRS 16 现金还原**：租赁付款采用融资现金流中的本金及利息总额，不把损益表的利息费用当作现金利息。`leaseAdjustedOCF = OCF − 租赁本息付款`；自由现金流再扣除 PP&E 与无形资产资本开支。
-4. **周转指标**：DIO 使用平均净存货 / 销售成本 × 365；DSO 使用平均贸易应收款 / 集团总收入 × 365。FY2021 比较基期来自 FY2022 年报比较列。DSO 会被较高的 DTC 占比稀释，不能替代批发账龄与期后回款检查。
-5. **IP 集中度**：Top 1 与 Top 5 均由各年前五大 IP 收入和总收入独立复算。FY2024 集中度上升，不能写成“持续下降”。海外门店数含合营，FY2022 还含加盟，不与直营店渠道口径混用。
-6. **证据等级**：T1 为公司公告、年报等官方披露；T2 为权威媒体对业绩会的报道，不等于官方逐字稿。承诺可以是 T2，但实际结果仍单独回溯 T1 官方披露。
-7. **行为解释边界**：随机奖励、情绪轻奢与收集完形用于提出假说，不把同步变化冒充因果。`1/144` 只用于条件概率演算，期望不是保底，不同系列概率可能不同。
-8. **市场与估值假设**：参考价快照日期为 2026-12-12；数据源未返回货币字段，港元解释依 HKEX 交易口径。摊薄股数是 FY2024 加权平均摊薄股数，不是期末法定股本。人民币兑港元汇率与全部 DCF 参数均为可修改的情景假设。
+## 免责声明
 
-## DCF 计算约定
-
-引擎采用 FCFF：以基期收入为起点，收入按设定 CAGR 增长，EBIT 利润率从基期线性过渡至目标值。
-
-```text
-FCFF = EBIT × (1 − 税率) + 折旧摊销 − 资本开支 − 营运资金增加
-企业价值 = 显性期 FCFF 现值 + 终值现值
-股权价值 = 企业价值 + 现金及短期投资 − 银行借款 − 租赁负债
-```
-
-显性期与终值均使用年末折现。`WACC <= g` 时拒绝计算，敏感性矩阵对应单元格显示无效而不是 Infinity。下载的 JSON 包含当前假设、逐年预测、估值结果与免责声明。
-
-## 官方证据入口
-
-- [FY2022 官方年报](https://prod-out-res.popmart.com/cms/ANNUAL_REPORT_2022_e5c3886181.pdf?updated_at=2023-04-21T11%3A24%3A00.017Z)
-- [FY2023 官方年报](https://prod-out-res.popmart.com/cms/ANNUAL_REPORT_2023_c2e4bab1ae.pdf)
-- [FY2024 官方年报](https://prod-out-res.popmart.com/cms/ANNUAL_REPORT_2024_976e7e443e.pdf)
-
-逐字段页码见 `data/companies/9992.HK.json` 的 `fieldSources`、`citations`、`forensicChecks[].source` 与 `evidenceSources`；完整推导、管理层承诺证据等级和未解决事项见研究底稿。
-
-本项目仅用于学术研究与个人作品展示，不构成投资建议。DCF 输出由使用者假设驱动，不代表目标价或收益承诺。
+本项目仅用于个人学术研究与数字作品展示。所有估值模型、复利推演与 SQL 查询结果均属情景算术或历史财报整理，不构成任何投资建议、目标价承诺或收益保证。

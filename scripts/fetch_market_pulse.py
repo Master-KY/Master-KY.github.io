@@ -25,7 +25,8 @@ ROOT = Path(__file__).resolve().parents[1]
 OUTPUT_PATH = ROOT / "data" / "market-pulse.json"
 COMPANIES_PATH = ROOT / "data" / "companies.json"
 HKT = ZoneInfo("Asia/Hong_Kong")
-FX_SYMBOLS = {"HKD": "HKD=X", "RMB": "CNY=X", "JPY": "JPY=X"}
+FX_SYMBOLS = {"HKD": "HKD=X", "RMB": "CNY=X", "JPY": "JPY=X", "TWD": "TWD=X"}
+FX_BOUNDS = {"HKD": (7.0, 8.5), "RMB": (5.5, 9.0), "JPY": (80.0, 240.0), "TWD": (24.0, 42.0)}
 TOP_LEVEL_KEYS = {
     "schemaVersion",
     "updatedAtUtc",
@@ -223,9 +224,10 @@ def fetch_open_fx_rates() -> dict[str, float]:
             payload = json.loads(response.read().decode("utf-8"))
         rates = payload.get("rates", {})
         result: dict[str, float] = {}
-        for currency, api_code in (("HKD", "HKD"), ("RMB", "CNY"), ("JPY", "JPY")):
+        for currency, api_code in (("HKD", "HKD"), ("RMB", "CNY"), ("JPY", "JPY"), ("TWD", "TWD")):
             value = positive_number(rates.get(api_code))
-            if value is not None:
+            lo, hi = FX_BOUNDS.get(currency, (0.0, math.inf))
+            if value is not None and lo <= value <= hi:
                 result[currency] = value
         return result
     except Exception as error:
@@ -246,6 +248,11 @@ def update_fx(snapshot: dict[str, Any]) -> int:
             missing.append(currency)
             continue
         current, previous = quote
+        lo, hi = FX_BOUNDS.get(currency, (0.0, math.inf))
+        if not (lo <= current <= hi):
+            warn(f"{symbol}: FX quote {current} outside plausible band [{lo}, {hi}]; falling back")
+            missing.append(currency)
+            continue
         rates[currency] = current
         refreshed += 1
         if currency == "HKD":
@@ -317,16 +324,19 @@ def update_equities(snapshot: dict[str, Any], timestamp_hkt: str) -> int:
         quote = fetch_yahoo_quote(symbol)
         if quote is not None:
             current, previous = quote
-            updated_equities[ticker] = {
-                "ticker": ticker,
-                "yfinanceSymbol": symbol,
-                "currency": currency,
-                "price": round(current, 4),
-                "changePct": round((current - previous) / previous * 100, 4),
-                "updatedAtHkt": timestamp_hkt,
-            }
-            refreshed += 1
-            continue
+            daily_move = abs((current - previous) / previous) if previous > 0 else math.inf
+            if daily_move <= 0.65:
+                updated_equities[ticker] = {
+                    "ticker": ticker,
+                    "yfinanceSymbol": symbol,
+                    "currency": currency,
+                    "price": round(current, 4),
+                    "changePct": round((current - previous) / previous * 100, 4),
+                    "updatedAtHkt": timestamp_hkt,
+                }
+                refreshed += 1
+                continue
+            warn(f"{symbol}: single-day jump {daily_move:.1%} exceeds 65% sanity guard; retaining baseline")
 
         cached_price = positive_number(cached.get("price"))
         cached_change = finite_number(cached.get("changePct"))
@@ -370,8 +380,18 @@ def validate_snapshot(snapshot: dict[str, Any]) -> None:
     if set(snapshot) != TOP_LEVEL_KEYS or snapshot["schemaVersion"] != "1.0":
         raise ValueError("Output top-level Schema mismatch")
     for currency in ("USD", "HKD", "RMB", "JPY"):
-        if positive_number(snapshot["fxRatesToUsd"].get(currency)) is None:
+        val = positive_number(snapshot["fxRatesToUsd"].get(currency))
+        if val is None:
             raise ValueError(f"Invalid FX rate: {currency}")
+        if currency in FX_BOUNDS:
+            lo, hi = FX_BOUNDS[currency]
+            if not (lo <= val <= hi):
+                raise ValueError(f"FX rate {currency}={val} outside plausible bounds [{lo}, {hi}]")
+    if "TWD" in snapshot["fxRatesToUsd"]:
+        twd_val = positive_number(snapshot["fxRatesToUsd"].get("TWD"))
+        lo, hi = FX_BOUNDS["TWD"]
+        if twd_val is None or not (lo <= twd_val <= hi):
+            raise ValueError(f"Invalid TWD FX rate: {twd_val}")
     if len(snapshot["macroAnchors"]) != 5:
         raise ValueError("Output must contain exactly five macro anchors")
     for anchor in snapshot["macroAnchors"]:

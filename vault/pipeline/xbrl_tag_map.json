@@ -1,0 +1,754 @@
+{
+  "schemaVersion": "2.0",
+  "description": "Declarative SEC EDGAR XBRL tag priorities for four accounting tracks.",
+  "namespaces": [
+    "us-gaap",
+    "ifrs-full",
+    "dei"
+  ],
+  "conventions": {
+    "amountScale": "millions",
+    "reportingCurrencies": [
+      "USD",
+      "RMB",
+      "HKD",
+      "EUR",
+      "TWD",
+      "JPY",
+      "GBP",
+      "CHF",
+      "CAD"
+    ],
+    "tagPriority": "Outer arrays are ordered from highest to lowest priority. Each inner array is a tag group whose component tags belong to one field.",
+    "missingTags": "An empty namespace or track array declares that no tag is mapped."
+  },
+  "fields": {
+    "revenue": {
+      "kind": "flow",
+      "unit": "reporting_currency",
+      "acceptedUnits": ["USD", "RMB", "HKD", "EUR", "TWD", "JPY", "GBP", "CHF", "CAD"],
+      "tracks": {
+        "GENERAL": {
+          "us-gaap": [
+            ["Revenues"],
+            ["RevenueFromContractWithCustomerExcludingAssessedTax"],
+            ["SalesRevenueNet"]
+          ],
+          "ifrs-full": [
+            ["Revenue"],
+            ["RevenueFromContractsWithCustomers"]
+          ],
+          "dei": []
+        },
+        "FINANCIAL": {
+          "us-gaap": [
+            ["RevenuesNetOfInterestExpense"],
+            ["InterestIncomeExpenseNet", "NoninterestIncome"],
+            ["Revenues"],
+            ["RevenueFromContractWithCustomerExcludingAssessedTax"],
+            ["PremiumsEarnedNet", "NetInvestmentIncome"]
+          ],
+          "ifrs-full": [
+            ["Revenue"],
+            ["InterestRevenueExpenseNet", "FeeAndCommissionIncomeExpenseNet"],
+            ["InsuranceRevenue", "InvestmentIncome"]
+          ],
+          "dei": []
+        },
+        "REIT": {
+          "us-gaap": [
+            ["Revenues"],
+            ["RealEstateRevenueNet"],
+            ["OperatingLeaseLeaseIncome"],
+            ["RevenueFromContractWithCustomerExcludingAssessedTax"]
+          ],
+          "ifrs-full": [
+            ["Revenue"],
+            ["RentalIncomeFromInvestmentProperty"],
+            ["RevenueFromContractsWithCustomers"]
+          ],
+          "dei": []
+        },
+        "UTILITY": {
+          "us-gaap": [
+            ["RegulatedAndUnregulatedOperatingRevenue"],
+            ["Revenues"],
+            ["RevenueFromContractWithCustomerExcludingAssessedTax"],
+            ["SalesRevenueNet"]
+          ],
+          "ifrs-full": [
+            ["Revenue"],
+            ["RevenueFromContractsWithCustomers"]
+          ],
+          "dei": []
+        }
+      }
+    },
+    "gross_profit": {
+      "kind": "flow",
+      "unit": "reporting_currency",
+      "acceptedUnits": ["USD", "RMB", "HKD", "EUR", "TWD", "JPY", "GBP", "CHF", "CAD"],
+      "tracks": {
+        "GENERAL": {
+          "us-gaap": [["GrossProfit"]],
+          "ifrs-full": [["GrossProfit"]],
+          "dei": []
+        },
+        "FINANCIAL": {
+          "us-gaap": [],
+          "ifrs-full": [],
+          "dei": []
+        },
+        "REIT": {
+          "us-gaap": [["GrossProfit"]],
+          "ifrs-full": [["GrossProfit"]],
+          "dei": []
+        },
+        "UTILITY": {
+          "us-gaap": [["GrossProfit"]],
+          "ifrs-full": [["GrossProfit"]],
+          "dei": []
+        }
+      }
+    },
+    "operating_income": {
+      "kind": "flow",
+      "unit": "reporting_currency",
+      "acceptedUnits": ["USD", "RMB", "HKD", "EUR", "TWD", "JPY", "GBP", "CHF", "CAD"],
+      "tracks": {
+        "GENERAL": {
+          "us-gaap": [["OperatingIncomeLoss"]],
+          "ifrs-full": [["ProfitLossFromOperatingActivities"]],
+          "dei": []
+        },
+        "FINANCIAL": {
+          "us-gaap": [["OperatingIncomeLoss"]],
+          "ifrs-full": [["ProfitLossFromOperatingActivities"]],
+          "dei": []
+        },
+        "REIT": {
+          "us-gaap": [["OperatingIncomeLoss"]],
+          "ifrs-full": [["ProfitLossFromOperatingActivities"]],
+          "dei": []
+        },
+        "UTILITY": {
+          "us-gaap": [["OperatingIncomeLoss"]],
+          "ifrs-full": [["ProfitLossFromOperatingActivities"]],
+          "dei": []
+        }
+      }
+    },
+    "net_income": {
+      "kind": "flow",
+      "unit": "reporting_currency",
+      "acceptedUnits": ["USD", "RMB", "HKD", "EUR", "TWD", "JPY", "GBP", "CHF", "CAD"],
+      "tracks": {
+        "GENERAL": {
+          "us-gaap": [["NetIncomeLoss"], ["ProfitLoss"]],
+          "ifrs-full": [["ProfitLossAttributableToOwnersOfParent"], ["ProfitLoss"]],
+          "dei": []
+        },
+        "FINANCIAL": {
+          "us-gaap": [["NetIncomeLoss"], ["ProfitLoss"]],
+          "ifrs-full": [["ProfitLossAttributableToOwnersOfParent"], ["ProfitLoss"]],
+          "dei": []
+        },
+        "REIT": {
+          "us-gaap": [["NetIncomeLoss"], ["ProfitLoss"]],
+          "ifrs-full": [["ProfitLossAttributableToOwnersOfParent"], ["ProfitLoss"]],
+          "dei": []
+        },
+        "UTILITY": {
+          "us-gaap": [["NetIncomeLoss"], ["ProfitLoss"]],
+          "ifrs-full": [["ProfitLossAttributableToOwnersOfParent"], ["ProfitLoss"]],
+          "dei": []
+        }
+      }
+    },
+    "ocf": {
+      "kind": "flow",
+      "unit": "reporting_currency",
+      "acceptedUnits": ["USD", "RMB", "HKD", "EUR", "TWD", "JPY", "GBP", "CHF", "CAD"],
+      "tracks": {
+        "GENERAL": {
+          "us-gaap": [
+            ["NetCashProvidedByUsedInOperatingActivities"],
+            ["NetCashProvidedByUsedInOperatingActivitiesContinuingOperations"]
+          ],
+          "ifrs-full": [
+            ["CashFlowsFromUsedInOperatingActivities"],
+            ["CashFlowsFromUsedInOperatingActivitiesContinuingOperations"]
+          ],
+          "dei": []
+        },
+        "FINANCIAL": {
+          "us-gaap": [
+            ["NetCashProvidedByUsedInOperatingActivities"],
+            ["NetCashProvidedByUsedInOperatingActivitiesContinuingOperations"]
+          ],
+          "ifrs-full": [
+            ["CashFlowsFromUsedInOperatingActivities"],
+            ["CashFlowsFromUsedInOperatingActivitiesContinuingOperations"]
+          ],
+          "dei": []
+        },
+        "REIT": {
+          "us-gaap": [
+            ["NetCashProvidedByUsedInOperatingActivities"],
+            ["NetCashProvidedByUsedInOperatingActivitiesContinuingOperations"]
+          ],
+          "ifrs-full": [
+            ["CashFlowsFromUsedInOperatingActivities"],
+            ["CashFlowsFromUsedInOperatingActivitiesContinuingOperations"]
+          ],
+          "dei": []
+        },
+        "UTILITY": {
+          "us-gaap": [
+            ["NetCashProvidedByUsedInOperatingActivities"],
+            ["NetCashProvidedByUsedInOperatingActivitiesContinuingOperations"]
+          ],
+          "ifrs-full": [
+            ["CashFlowsFromUsedInOperatingActivities"],
+            ["CashFlowsFromUsedInOperatingActivitiesContinuingOperations"]
+          ],
+          "dei": []
+        }
+      }
+    },
+    "capex": {
+      "kind": "flow",
+      "unit": "reporting_currency",
+      "acceptedUnits": ["USD", "RMB", "HKD", "EUR", "TWD", "JPY", "GBP", "CHF", "CAD"],
+      "tracks": {
+        "GENERAL": {
+          "us-gaap": [
+            ["PaymentsToAcquirePropertyPlantAndEquipment"],
+            ["PaymentsToAcquireProductiveAssets"]
+          ],
+          "ifrs-full": [
+            ["PurchaseOfPropertyPlantAndEquipment"],
+            ["AdditionsToPropertyPlantAndEquipment"]
+          ],
+          "dei": []
+        },
+        "FINANCIAL": {
+          "us-gaap": [
+            ["PaymentsToAcquirePropertyPlantAndEquipment"],
+            ["PaymentsToAcquireProductiveAssets"]
+          ],
+          "ifrs-full": [
+            ["PurchaseOfPropertyPlantAndEquipment"],
+            ["AdditionsToPropertyPlantAndEquipment"]
+          ],
+          "dei": []
+        },
+        "REIT": {
+          "us-gaap": [
+            ["PaymentsToAcquireRealEstate"],
+            ["PaymentsToAcquirePropertyPlantAndEquipment"],
+            ["PaymentsToAcquireProductiveAssets"]
+          ],
+          "ifrs-full": [
+            ["PurchaseOfInvestmentProperty"],
+            ["PurchaseOfPropertyPlantAndEquipment"],
+            ["AdditionsToPropertyPlantAndEquipment"]
+          ],
+          "dei": []
+        },
+        "UTILITY": {
+          "us-gaap": [
+            ["PaymentsToAcquirePropertyPlantAndEquipment"],
+            ["PaymentsToAcquireProductiveAssets"]
+          ],
+          "ifrs-full": [
+            ["PurchaseOfPropertyPlantAndEquipment"],
+            ["AdditionsToPropertyPlantAndEquipment"]
+          ],
+          "dei": []
+        }
+      }
+    },
+    "cash_and_st": {
+      "kind": "instant",
+      "unit": "reporting_currency",
+      "acceptedUnits": ["USD", "RMB", "HKD", "EUR", "TWD", "JPY", "GBP", "CHF", "CAD"],
+      "tracks": {
+        "GENERAL": {
+          "us-gaap": [
+            ["CashAndCashEquivalentsAtCarryingValue", "ShortTermInvestments"],
+            ["CashAndCashEquivalentsAtCarryingValue"],
+            ["CashCashEquivalentsRestrictedCashAndRestrictedCashEquivalents"]
+          ],
+          "ifrs-full": [
+            ["CashAndCashEquivalents", "ShortTermInvestments"],
+            ["CashAndCashEquivalents"]
+          ],
+          "dei": []
+        },
+        "FINANCIAL": {
+          "us-gaap": [
+            ["CashAndCashEquivalentsAtCarryingValue", "ShortTermInvestments"],
+            ["CashAndCashEquivalentsAtCarryingValue"],
+            ["CashCashEquivalentsRestrictedCashAndRestrictedCashEquivalents"]
+          ],
+          "ifrs-full": [
+            ["CashAndCashEquivalents", "ShortTermInvestments"],
+            ["CashAndCashEquivalents"]
+          ],
+          "dei": []
+        },
+        "REIT": {
+          "us-gaap": [
+            ["CashAndCashEquivalentsAtCarryingValue", "ShortTermInvestments"],
+            ["CashAndCashEquivalentsAtCarryingValue"],
+            ["CashCashEquivalentsRestrictedCashAndRestrictedCashEquivalents"]
+          ],
+          "ifrs-full": [
+            ["CashAndCashEquivalents", "ShortTermInvestments"],
+            ["CashAndCashEquivalents"]
+          ],
+          "dei": []
+        },
+        "UTILITY": {
+          "us-gaap": [
+            ["CashAndCashEquivalentsAtCarryingValue", "ShortTermInvestments"],
+            ["CashAndCashEquivalentsAtCarryingValue"],
+            ["CashCashEquivalentsRestrictedCashAndRestrictedCashEquivalents"]
+          ],
+          "ifrs-full": [
+            ["CashAndCashEquivalents", "ShortTermInvestments"],
+            ["CashAndCashEquivalents"]
+          ],
+          "dei": []
+        }
+      }
+    },
+    "total_debt": {
+      "kind": "instant",
+      "unit": "reporting_currency",
+      "acceptedUnits": ["USD", "RMB", "HKD", "EUR", "TWD", "JPY", "GBP", "CHF", "CAD"],
+      "tracks": {
+        "GENERAL": {
+          "us-gaap": [
+            ["DebtLongtermAndShorttermCombinedAmount"],
+            ["LongTermDebtCurrent", "LongTermDebtNoncurrent"],
+            ["DebtCurrent", "LongTermDebtNoncurrent"],
+            ["ShortTermBorrowings", "LongTermDebtNoncurrent"],
+            ["LongTermDebt"]
+          ],
+          "ifrs-full": [
+            ["BorrowingsCurrent", "BorrowingsNoncurrent"],
+            ["CurrentBorrowings", "NoncurrentBorrowings"],
+            ["Borrowings"]
+          ],
+          "dei": []
+        },
+        "FINANCIAL": {
+          "us-gaap": [
+            ["DebtLongtermAndShorttermCombinedAmount"],
+            ["LongTermDebtCurrent", "LongTermDebtNoncurrent"],
+            ["ShortTermBorrowings", "LongTermDebtNoncurrent"],
+            ["LongTermDebt"]
+          ],
+          "ifrs-full": [
+            ["BorrowingsCurrent", "BorrowingsNoncurrent"],
+            ["CurrentBorrowings", "NoncurrentBorrowings"],
+            ["Borrowings"]
+          ],
+          "dei": []
+        },
+        "REIT": {
+          "us-gaap": [
+            ["DebtLongtermAndShorttermCombinedAmount"],
+            ["LongTermDebtCurrent", "LongTermDebtNoncurrent"],
+            ["DebtCurrent", "LongTermDebtNoncurrent"],
+            ["ShortTermBorrowings", "LongTermDebtNoncurrent"],
+            ["LongTermDebt"]
+          ],
+          "ifrs-full": [
+            ["BorrowingsCurrent", "BorrowingsNoncurrent"],
+            ["CurrentBorrowings", "NoncurrentBorrowings"],
+            ["Borrowings"]
+          ],
+          "dei": []
+        },
+        "UTILITY": {
+          "us-gaap": [
+            ["DebtLongtermAndShorttermCombinedAmount"],
+            ["LongTermDebtCurrent", "LongTermDebtNoncurrent"],
+            ["DebtCurrent", "LongTermDebtNoncurrent"],
+            ["ShortTermBorrowings", "LongTermDebtNoncurrent"],
+            ["LongTermDebt"]
+          ],
+          "ifrs-full": [
+            ["BorrowingsCurrent", "BorrowingsNoncurrent"],
+            ["CurrentBorrowings", "NoncurrentBorrowings"],
+            ["Borrowings"]
+          ],
+          "dei": []
+        }
+      }
+    },
+    "total_assets": {
+      "kind": "instant",
+      "unit": "reporting_currency",
+      "acceptedUnits": ["USD", "RMB", "HKD", "EUR", "TWD", "JPY", "GBP", "CHF", "CAD"],
+      "tracks": {
+        "GENERAL": {
+          "us-gaap": [["Assets"]],
+          "ifrs-full": [["Assets"]],
+          "dei": []
+        },
+        "FINANCIAL": {
+          "us-gaap": [["Assets"]],
+          "ifrs-full": [["Assets"]],
+          "dei": []
+        },
+        "REIT": {
+          "us-gaap": [["Assets"]],
+          "ifrs-full": [["Assets"]],
+          "dei": []
+        },
+        "UTILITY": {
+          "us-gaap": [["Assets"]],
+          "ifrs-full": [["Assets"]],
+          "dei": []
+        }
+      }
+    },
+    "total_equity": {
+      "kind": "instant",
+      "unit": "reporting_currency",
+      "acceptedUnits": ["USD", "RMB", "HKD", "EUR", "TWD", "JPY", "GBP", "CHF", "CAD"],
+      "tracks": {
+        "GENERAL": {
+          "us-gaap": [
+            ["StockholdersEquity"],
+            ["StockholdersEquityIncludingPortionAttributableToNoncontrollingInterest"]
+          ],
+          "ifrs-full": [["EquityAttributableToOwnersOfParent"], ["Equity"]],
+          "dei": []
+        },
+        "FINANCIAL": {
+          "us-gaap": [
+            ["StockholdersEquity"],
+            ["StockholdersEquityIncludingPortionAttributableToNoncontrollingInterest"]
+          ],
+          "ifrs-full": [["EquityAttributableToOwnersOfParent"], ["Equity"]],
+          "dei": []
+        },
+        "REIT": {
+          "us-gaap": [
+            ["StockholdersEquity"],
+            ["StockholdersEquityIncludingPortionAttributableToNoncontrollingInterest"]
+          ],
+          "ifrs-full": [["EquityAttributableToOwnersOfParent"], ["Equity"]],
+          "dei": []
+        },
+        "UTILITY": {
+          "us-gaap": [
+            ["StockholdersEquity"],
+            ["StockholdersEquityIncludingPortionAttributableToNoncontrollingInterest"]
+          ],
+          "ifrs-full": [["EquityAttributableToOwnersOfParent"], ["Equity"]],
+          "dei": []
+        }
+      }
+    },
+    "dividends": {
+      "kind": "flow",
+      "unit": "reporting_currency",
+      "acceptedUnits": ["USD", "RMB", "HKD", "EUR", "TWD", "JPY", "GBP", "CHF", "CAD"],
+      "tracks": {
+        "GENERAL": {
+          "us-gaap": [["PaymentsOfDividendsCommonStock"], ["PaymentsOfDividends"]],
+          "ifrs-full": [["DividendsPaidOrdinaryShares"], ["DividendsPaid"]],
+          "dei": []
+        },
+        "FINANCIAL": {
+          "us-gaap": [["PaymentsOfDividendsCommonStock"], ["PaymentsOfDividends"]],
+          "ifrs-full": [["DividendsPaidOrdinaryShares"], ["DividendsPaid"]],
+          "dei": []
+        },
+        "REIT": {
+          "us-gaap": [["PaymentsOfDividendsCommonStock"], ["PaymentsOfDividends"]],
+          "ifrs-full": [["DividendsPaidOrdinaryShares"], ["DividendsPaid"]],
+          "dei": []
+        },
+        "UTILITY": {
+          "us-gaap": [["PaymentsOfDividendsCommonStock"], ["PaymentsOfDividends"]],
+          "ifrs-full": [["DividendsPaidOrdinaryShares"], ["DividendsPaid"]],
+          "dei": []
+        }
+      }
+    },
+    "buybacks": {
+      "kind": "flow",
+      "unit": "reporting_currency",
+      "acceptedUnits": ["USD", "RMB", "HKD", "EUR", "TWD", "JPY", "GBP", "CHF", "CAD"],
+      "tracks": {
+        "GENERAL": {
+          "us-gaap": [["PaymentsForRepurchaseOfCommonStock"], ["PaymentsForRepurchaseOfEquity"]],
+          "ifrs-full": [["PaymentsToAcquireOrRedeemEntitysShares"]],
+          "dei": []
+        },
+        "FINANCIAL": {
+          "us-gaap": [["PaymentsForRepurchaseOfCommonStock"], ["PaymentsForRepurchaseOfEquity"]],
+          "ifrs-full": [["PaymentsToAcquireOrRedeemEntitysShares"]],
+          "dei": []
+        },
+        "REIT": {
+          "us-gaap": [["PaymentsForRepurchaseOfCommonStock"], ["PaymentsForRepurchaseOfEquity"]],
+          "ifrs-full": [["PaymentsToAcquireOrRedeemEntitysShares"]],
+          "dei": []
+        },
+        "UTILITY": {
+          "us-gaap": [["PaymentsForRepurchaseOfCommonStock"], ["PaymentsForRepurchaseOfEquity"]],
+          "ifrs-full": [["PaymentsToAcquireOrRedeemEntitysShares"]],
+          "dei": []
+        }
+      }
+    },
+    "diluted_shares": {
+      "kind": "shares",
+      "unit": "shares",
+      "acceptedUnits": ["shares"],
+      "tracks": {
+        "GENERAL": {
+          "us-gaap": [["WeightedAverageNumberOfDilutedSharesOutstanding"]],
+          "ifrs-full": [["WeightedAverageNumberOfDilutedOrdinarySharesOutstanding"]],
+          "dei": [["EntityCommonStockSharesOutstanding"]]
+        },
+        "FINANCIAL": {
+          "us-gaap": [["WeightedAverageNumberOfDilutedSharesOutstanding"]],
+          "ifrs-full": [["WeightedAverageNumberOfDilutedOrdinarySharesOutstanding"]],
+          "dei": [["EntityCommonStockSharesOutstanding"]]
+        },
+        "REIT": {
+          "us-gaap": [["WeightedAverageNumberOfDilutedSharesOutstanding"]],
+          "ifrs-full": [["WeightedAverageNumberOfDilutedOrdinarySharesOutstanding"]],
+          "dei": [["EntityCommonStockSharesOutstanding"]]
+        },
+        "UTILITY": {
+          "us-gaap": [["WeightedAverageNumberOfDilutedSharesOutstanding"]],
+          "ifrs-full": [["WeightedAverageNumberOfDilutedOrdinarySharesOutstanding"]],
+          "dei": [["EntityCommonStockSharesOutstanding"]]
+        }
+      }
+    },
+    "pretax_income": {
+      "kind": "flow",
+      "unit": "reporting_currency",
+      "acceptedUnits": ["USD", "RMB", "HKD", "EUR", "TWD", "JPY", "GBP", "CHF", "CAD"],
+      "tracks": {
+        "GENERAL": {
+          "us-gaap": [
+            ["IncomeLossFromContinuingOperationsBeforeIncomeTaxesExtraordinaryItemsNoncontrollingInterest"],
+            ["IncomeLossFromContinuingOperationsBeforeIncomeTaxesMinorityInterestAndIncomeLossFromEquityMethodInvestments"]
+          ],
+          "ifrs-full": [["ProfitLossBeforeTax"]],
+          "dei": []
+        },
+        "FINANCIAL": {
+          "us-gaap": [
+            ["IncomeLossFromContinuingOperationsBeforeIncomeTaxesExtraordinaryItemsNoncontrollingInterest"],
+            ["IncomeLossFromContinuingOperationsBeforeIncomeTaxesMinorityInterestAndIncomeLossFromEquityMethodInvestments"]
+          ],
+          "ifrs-full": [["ProfitLossBeforeTax"]],
+          "dei": []
+        },
+        "REIT": {
+          "us-gaap": [
+            ["IncomeLossFromContinuingOperationsBeforeIncomeTaxesExtraordinaryItemsNoncontrollingInterest"],
+            ["IncomeLossFromContinuingOperationsBeforeIncomeTaxesMinorityInterestAndIncomeLossFromEquityMethodInvestments"]
+          ],
+          "ifrs-full": [["ProfitLossBeforeTax"]],
+          "dei": []
+        },
+        "UTILITY": {
+          "us-gaap": [
+            ["IncomeLossFromContinuingOperationsBeforeIncomeTaxesExtraordinaryItemsNoncontrollingInterest"],
+            ["IncomeLossFromContinuingOperationsBeforeIncomeTaxesMinorityInterestAndIncomeLossFromEquityMethodInvestments"]
+          ],
+          "ifrs-full": [["ProfitLossBeforeTax"]],
+          "dei": []
+        }
+      }
+    },
+    "tax_expense": {
+      "kind": "flow",
+      "unit": "reporting_currency",
+      "acceptedUnits": ["USD", "RMB", "HKD", "EUR", "TWD", "JPY", "GBP", "CHF", "CAD"],
+      "tracks": {
+        "GENERAL": {
+          "us-gaap": [["IncomeTaxExpenseBenefit"]],
+          "ifrs-full": [["IncomeTaxExpenseContinuingOperations"], ["IncomeTaxExpense"]],
+          "dei": []
+        },
+        "FINANCIAL": {
+          "us-gaap": [["IncomeTaxExpenseBenefit"]],
+          "ifrs-full": [["IncomeTaxExpenseContinuingOperations"], ["IncomeTaxExpense"]],
+          "dei": []
+        },
+        "REIT": {
+          "us-gaap": [["IncomeTaxExpenseBenefit"]],
+          "ifrs-full": [["IncomeTaxExpenseContinuingOperations"], ["IncomeTaxExpense"]],
+          "dei": []
+        },
+        "UTILITY": {
+          "us-gaap": [["IncomeTaxExpenseBenefit"]],
+          "ifrs-full": [["IncomeTaxExpenseContinuingOperations"], ["IncomeTaxExpense"]],
+          "dei": []
+        }
+      }
+    },
+    "interest_income_expense_net": {
+      "kind": "flow",
+      "unit": "reporting_currency",
+      "acceptedUnits": ["USD", "RMB", "HKD", "EUR", "TWD", "JPY", "GBP", "CHF", "CAD"],
+      "tracks": {
+        "GENERAL": {"us-gaap": [], "ifrs-full": [], "dei": []},
+        "FINANCIAL": {
+          "us-gaap": [["InterestIncomeExpenseNet"], ["InterestAndDividendIncomeOperating", "InterestExpense"]],
+          "ifrs-full": [["InterestRevenueExpenseNet"]],
+          "dei": []
+        },
+        "REIT": {"us-gaap": [], "ifrs-full": [], "dei": []},
+        "UTILITY": {"us-gaap": [], "ifrs-full": [], "dei": []}
+      }
+    },
+    "noninterest_income": {
+      "kind": "flow",
+      "unit": "reporting_currency",
+      "acceptedUnits": ["USD", "RMB", "HKD", "EUR", "TWD", "JPY", "GBP", "CHF", "CAD"],
+      "tracks": {
+        "GENERAL": {"us-gaap": [], "ifrs-full": [], "dei": []},
+        "FINANCIAL": {
+          "us-gaap": [["NoninterestIncome"], ["FeesAndCommissions"]],
+          "ifrs-full": [["FeeAndCommissionIncomeExpenseNet"], ["OtherOperatingIncomeExpenseNet"]],
+          "dei": []
+        },
+        "REIT": {"us-gaap": [], "ifrs-full": [], "dei": []},
+        "UTILITY": {"us-gaap": [], "ifrs-full": [], "dei": []}
+      }
+    },
+    "premiums_earned_net": {
+      "kind": "flow",
+      "unit": "reporting_currency",
+      "acceptedUnits": ["USD", "RMB", "HKD", "EUR", "TWD", "JPY", "GBP", "CHF", "CAD"],
+      "tracks": {
+        "GENERAL": {"us-gaap": [], "ifrs-full": [], "dei": []},
+        "FINANCIAL": {
+          "us-gaap": [["PremiumsEarnedNet"]],
+          "ifrs-full": [],
+          "dei": []
+        },
+        "REIT": {"us-gaap": [], "ifrs-full": [], "dei": []},
+        "UTILITY": {"us-gaap": [], "ifrs-full": [], "dei": []}
+      }
+    },
+    "net_investment_income": {
+      "kind": "flow",
+      "unit": "reporting_currency",
+      "acceptedUnits": ["USD", "RMB", "HKD", "EUR", "TWD", "JPY", "GBP", "CHF", "CAD"],
+      "tracks": {
+        "GENERAL": {"us-gaap": [], "ifrs-full": [], "dei": []},
+        "FINANCIAL": {
+          "us-gaap": [["NetInvestmentIncome"], ["InvestmentIncomeInterestAndDividend"]],
+          "ifrs-full": [["InvestmentIncome"]],
+          "dei": []
+        },
+        "REIT": {"us-gaap": [], "ifrs-full": [], "dei": []},
+        "UTILITY": {"us-gaap": [], "ifrs-full": [], "dei": []}
+      }
+    },
+    "insurance_revenue": {
+      "kind": "flow",
+      "unit": "reporting_currency",
+      "acceptedUnits": ["USD", "RMB", "HKD", "EUR", "TWD", "JPY", "GBP", "CHF", "CAD"],
+      "tracks": {
+        "GENERAL": {"us-gaap": [], "ifrs-full": [], "dei": []},
+        "FINANCIAL": {
+          "us-gaap": [],
+          "ifrs-full": [["InsuranceRevenue"]],
+          "dei": []
+        },
+        "REIT": {"us-gaap": [], "ifrs-full": [], "dei": []},
+        "UTILITY": {"us-gaap": [], "ifrs-full": [], "dei": []}
+      }
+    },
+    "real_estate_revenue_net": {
+      "kind": "flow",
+      "unit": "reporting_currency",
+      "acceptedUnits": ["USD", "RMB", "HKD", "EUR", "TWD", "JPY", "GBP", "CHF", "CAD"],
+      "tracks": {
+        "GENERAL": {"us-gaap": [], "ifrs-full": [], "dei": []},
+        "FINANCIAL": {"us-gaap": [], "ifrs-full": [], "dei": []},
+        "REIT": {
+          "us-gaap": [["RealEstateRevenueNet"]],
+          "ifrs-full": [],
+          "dei": []
+        },
+        "UTILITY": {"us-gaap": [], "ifrs-full": [], "dei": []}
+      }
+    },
+    "operating_lease_lease_income": {
+      "kind": "flow",
+      "unit": "reporting_currency",
+      "acceptedUnits": ["USD", "RMB", "HKD", "EUR", "TWD", "JPY", "GBP", "CHF", "CAD"],
+      "tracks": {
+        "GENERAL": {"us-gaap": [], "ifrs-full": [], "dei": []},
+        "FINANCIAL": {"us-gaap": [], "ifrs-full": [], "dei": []},
+        "REIT": {
+          "us-gaap": [["OperatingLeaseLeaseIncome"]],
+          "ifrs-full": [],
+          "dei": []
+        },
+        "UTILITY": {"us-gaap": [], "ifrs-full": [], "dei": []}
+      }
+    },
+    "investment_property_rental_income": {
+      "kind": "flow",
+      "unit": "reporting_currency",
+      "acceptedUnits": ["USD", "RMB", "HKD", "EUR", "TWD", "JPY", "GBP", "CHF", "CAD"],
+      "tracks": {
+        "GENERAL": {"us-gaap": [], "ifrs-full": [], "dei": []},
+        "FINANCIAL": {"us-gaap": [], "ifrs-full": [], "dei": []},
+        "REIT": {
+          "us-gaap": [],
+          "ifrs-full": [["RentalIncomeFromInvestmentProperty"]],
+          "dei": []
+        },
+        "UTILITY": {"us-gaap": [], "ifrs-full": [], "dei": []}
+      }
+    },
+    "depreciation_amortization": {
+      "kind": "flow",
+      "unit": "reporting_currency",
+      "acceptedUnits": ["USD", "RMB", "HKD", "EUR", "TWD", "JPY", "GBP", "CHF", "CAD"],
+      "tracks": {
+        "GENERAL": {
+          "us-gaap": [["DepreciationDepletionAndAmortization"], ["DepreciationAmortizationAndAccretionNet"], ["Depreciation"]],
+          "ifrs-full": [["DepreciationAndAmortisationExpense"], ["DepreciationExpense"]],
+          "dei": []
+        },
+        "FINANCIAL": {
+          "us-gaap": [["DepreciationDepletionAndAmortization"], ["DepreciationAmortizationAndAccretionNet"], ["Depreciation"]],
+          "ifrs-full": [["DepreciationAndAmortisationExpense"], ["DepreciationExpense"]],
+          "dei": []
+        },
+        "REIT": {
+          "us-gaap": [["DepreciationDepletionAndAmortization"], ["DepreciationAmortizationAndAccretionNet"], ["Depreciation"]],
+          "ifrs-full": [["DepreciationAndAmortisationExpense"], ["DepreciationExpense"]],
+          "dei": []
+        },
+        "UTILITY": {
+          "us-gaap": [["DepreciationDepletionAndAmortization"], ["DepreciationAmortizationAndAccretionNet"], ["Depreciation"]],
+          "ifrs-full": [["DepreciationAndAmortisationExpense"], ["DepreciationExpense"]],
+          "dei": []
+        }
+      }
+    }
+  }
+}

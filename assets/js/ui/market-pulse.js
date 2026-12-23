@@ -71,7 +71,7 @@ function renderValuation(item) {
   const premium = item.premiumPct > 0;
   const change = finite(item.quote?.changePct) ? `<span class="market-change ${item.quote.changePct > 0 ? "up" : item.quote.changePct < 0 ? "down" : "flat"}">${directionMark(item.quote.changePct > 0 ? "up" : item.quote.changePct < 0 ? "down" : "flat")} ${signed(item.quote.changePct)}</span>` : "";
   const currency = item.quote?.currency || item.data.meta.tradingCurrency || "HKD";
-  return `<a class="coverage-card" href="./workbench/?ticker=${encodeURIComponent(item.company.ticker)}&mktPrice=${encodeURIComponent(item.price)}#valuation">
+  return `<a class="coverage-card" href="./workbench/?ticker=${encodeURIComponent(item.company.ticker)}#valuation">
     <div class="coverage-card-head"><strong>${esc(item.company.ticker)} · ${esc(localize(item.company.name))}</strong>${change}</div>
     <div class="coverage-prices">
       <div><span>${esc(t("marketPrice"))}</span><strong>${esc(currency)} ${number(item.price)}</strong></div>

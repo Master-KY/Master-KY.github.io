@@ -140,41 +140,178 @@ const COMPANY_VISUAL_META = {
       { label: { zh: "FY26 算力占比", en: "FY26 DC Share" }, val: "89.7%", pct: 94, tone: "accent" },
       { label: { zh: "表外承诺/成本", en: "Supply / COGS" }, val: "1.52x", pct: 88, tone: "alert" }
     ]
+  },
+  "0066.HK": {
+    metric: "HK$84.8B",
+    metricLabel: { zh: "未来三年资本开支", en: "2026–28 CapEx" },
+    modelTag: "FCFF + SOTP",
+    trendNote: { zh: "卖楼占基本利润 66.2%", en: "66.2% Property Profit Share" },
+    forensicNote: { zh: "排雷 2黄 4红", en: "Forensics 2Y 4R" },
+    dots: ["r", "r", "y", "y", "r", "r"],
+    shortHook: {
+      zh: "铁路加物业闭环 × HKAS 40 重估与 235 亿永续债穿透审计",
+      en: "Rail + Property model × HKAS 40 & HK$23.5B perpetual-debt audit"
+    },
+    brandBadgeSvg: `<svg class="brand-emblem-svg" viewBox="0 0 56 56" aria-hidden="true"><rect x="2" y="2" width="52" height="52" rx="12" fill="#AC2E44" stroke="rgba(255,255,255,0.32)" stroke-width="1.5"/><path d="M16 17 C22 17, 22 39, 16 39 M40 17 C34 17, 34 39, 40 39 M28 15 V41 M18 28 H38" fill="none" stroke="#FFFFFF" stroke-width="3.2" stroke-linecap="round"/></svg>`,
+    proofTitle: { zh: "FY25 物业依赖、穿透杠杆与车务 EBIT 真相", en: "FY25 Property Reliance, Look-Through Debt & Rail EBIT" },
+    proofBars: [
+      { label: { zh: "卖楼利润占比", en: "Property Share" }, val: "66.2%", pct: 88, tone: "alert" },
+      { label: { zh: "穿透净负债率", en: "Adj. Net Debt/Eq" }, val: "37.5%", pct: 74, tone: "mid" },
+      { label: { zh: "香港车务 EBIT", en: "HK Rail Margin" }, val: "−1.1%", pct: 24, tone: "alert" }
+    ]
+  },
+  "LLY.US": {
+    metric: "83.0%",
+    metricLabel: { zh: "FY25 GAAP 毛利率", en: "FY25 GAAP Gross Margin" },
+    modelTag: "FCFF DCF",
+    trendNote: { zh: "替尔泊肽占比 56.0%", en: "56.0% Tirzepatide Share" },
+    forensicNote: { zh: "排雷 2黄 4红", en: "Forensics 2Y 4R" },
+    dots: ["r", "r", "y", "r", "r", "y"],
+    shortHook: {
+      zh: "替尔泊肽双星 83% 毛利 × 返利预提、外购研发与扩产审计",
+      en: "83% GLP-1 margin × US$17.4B rebates, acquired IPR&D & CIP audit"
+    },
+    brandBadgeSvg: `<svg class="brand-emblem-svg" viewBox="0 0 56 56" aria-hidden="true"><rect x="2" y="2" width="52" height="52" rx="12" fill="#D52B1E" stroke="rgba(255,255,255,0.32)" stroke-width="1.5"/><rect x="13" y="21" width="30" height="14" rx="7" fill="none" stroke="#FFFFFF" stroke-width="2.2"/><path d="M28 21 V35" stroke="#FFFFFF" stroke-width="2"/><text x="28" y="47" text-anchor="middle" fill="#FDE68A" font-family="Georgia,serif" font-style="italic" font-size="10.5" font-weight="700">Lilly</text></svg>`,
+    proofTitle: { zh: "FY25 单分子集中度、在建工程与返利负债", en: "FY25 Molecule Concentration, CIP & Rebate Accrual" },
+    proofBars: [
+      { label: { zh: "替尔泊肽占比", en: "Tirzepatide %" }, val: "56.0%", pct: 86, tone: "alert" },
+      { label: { zh: "在建工程/PPE", en: "CIP / Net PPE" }, val: "52.7%", pct: 82, tone: "alert" },
+      { label: { zh: "返利负债/收入", en: "Rebates / Rev" }, val: "26.7%", pct: 68, tone: "mid" }
+    ]
+  },
+  "COST.US": {
+    metric: "11.1%",
+    metricLabel: { zh: "FY26 商品毛利率", en: "FY26 Merchandise GM" },
+    modelTag: "FCFF DCF",
+    trendNote: { zh: "会员费占营业利润 50.6%", en: "50.6% Membership EBIT Share" },
+    forensicNote: { zh: "排雷 3绿 2黄 1红", en: "Forensics 3G 2Y 1R" },
+    dots: ["y", "g", "y", "g", "g", "r"],
+    shortHook: {
+      zh: "11.1% 极低商品毛利 × 会员费引擎与 LIFO 存货储备审计",
+      en: "11.1% merchandise margin × membership engine & LIFO reserve audit"
+    },
+    brandBadgeSvg: `<svg class="brand-emblem-svg" viewBox="0 0 56 56" aria-hidden="true"><rect x="2" y="2" width="52" height="52" rx="12" fill="#005DAA" stroke="rgba(255,255,255,0.32)" stroke-width="1.5"/><rect x="9" y="15" width="38" height="10" rx="2.5" fill="#E31837"/><rect x="9" y="30" width="38" height="5" rx="2" fill="#FFFFFF" opacity="0.92"/><rect x="9" y="38" width="24" height="4" rx="2" fill="#93C5FD"/><text x="28" y="23" text-anchor="middle" fill="#FFFFFF" font-family="Inter,Arial,sans-serif" font-size="7.6" font-weight="900" letter-spacing="0.6">COSTCO</text></svg>`,
+    proofTitle: { zh: "FY26 极低商品毛利、会员费贡献与负营运资金", en: "FY26 Low Margin, Membership EBIT & Negative NWC" },
+    proofBars: [
+      { label: { zh: "商品毛利率", en: "Merchandise GM" }, val: "11.1%", pct: 26, tone: "muted" },
+      { label: { zh: "会员费/EBIT", en: "Fees / EBIT" }, val: "50.6%", pct: 76, tone: "mid" },
+      { label: { zh: "应付/存货", en: "AP / Inventory" }, val: "116.9%", pct: 95, tone: "teal" }
+    ]
+  },
+  "0388.HK": {
+    metric: "79%",
+    metricLabel: { zh: "FY25 官方 EBITDA 率", en: "FY25 EBITDA Margin" },
+    modelTag: "FCFF DCF",
+    trendNote: { zh: "标题 ADT HK$249.8B (+90%)", en: "Headline ADT HK$249.8B (+90%)" },
+    forensicNote: { zh: "排雷 2绿 3黄 1红", en: "Forensics 2G 3Y 1R" },
+    dots: ["r", "y", "y", "y", "g", "g"],
+    shortHook: {
+      zh: "79% EBITDA 率垄断杠杆 × 客户保证金双边虚增严格隔离",
+      en: "79% EBITDA monopoly leverage × strict client-margin fund isolation"
+    },
+    brandBadgeSvg: `<svg class="brand-emblem-svg" viewBox="0 0 56 56" aria-hidden="true"><rect x="2" y="2" width="52" height="52" rx="12" fill="#0B2E59" stroke="#22C55E" stroke-width="1.6"/><path d="M12 34 C19 18, 37 18, 44 34" fill="none" stroke="#22C55E" stroke-width="3" stroke-linecap="round"/><path d="M12 24 C19 40, 37 40, 44 24" fill="none" stroke="#FFFFFF" stroke-width="2.2" stroke-linecap="round" opacity="0.88"/><text x="28" y="47" text-anchor="middle" fill="#E2E8F0" font-family="Inter,Arial,sans-serif" font-size="8.2" font-weight="900" letter-spacing="1.1">HKEX</text></svg>`,
+    proofTitle: { zh: "FY25 极致 EBITDA 杠杆、客户保证金虚增与派息覆盖", en: "FY25 EBITDA Leverage, Client-Fund Gross-Up & Coverage" },
+    proofBars: [
+      { label: { zh: "EBITDA 率", en: "EBITDA Margin" }, val: "78.2%", pct: 92, tone: "teal" },
+      { label: { zh: "客户资金/总资产", en: "Client / Assets" }, val: "76.9%", pct: 88, tone: "alert" },
+      { label: { zh: "FCF/股息", en: "FCF / Dividend" }, val: "174.1%", pct: 96, tone: "accent" }
+    ]
+  },
+  "GS.US": {
+    metric: "15.0%",
+    metricLabel: { zh: "FY25 普通股 ROE", en: "FY25 Common ROE" },
+    modelTag: "Residual Income",
+    trendNote: { zh: "BVPS US$357.60 · CET1 14.3%", en: "BVPS US$357.60 · CET1 14.3%" },
+    forensicNote: { zh: "排雷 3绿 3黄", en: "Forensics 3G 3Y" },
+    dots: ["g", "y", "y", "g", "g", "y"],
+    shortHook: {
+      zh: "华尔街投行做市与资管转型 × 薪酬比、Level 3 与超额收益模型",
+      en: "Wall Street IB & AWM shift × comp ratio, Level 3 & Residual Income"
+    },
+    brandBadgeSvg: `<svg class="brand-emblem-svg" viewBox="0 0 56 56" aria-hidden="true"><rect x="2" y="2" width="52" height="52" rx="12" fill="#4B79A1" stroke="rgba(255,255,255,0.42)" stroke-width="1.6"/><rect x="8" y="8" width="40" height="40" rx="6" fill="none" stroke="rgba(255,255,255,0.55)" stroke-width="1.2"/><text x="28" y="34" text-anchor="middle" fill="#FFFFFF" font-family="Georgia,'Times New Roman',serif" font-size="21" font-weight="700" letter-spacing="0.5">GS</text></svg>`,
+    proofTitle: { zh: "FY25 普通股 ROE、标准化 CET1 与薪酬收入比", en: "FY25 Common ROE, Standardized CET1 & Comp Ratio" },
+    proofBars: [
+      { label: { zh: "普通股 ROE", en: "Common ROE" }, val: "15.0%", pct: 84, tone: "accent" },
+      { label: { zh: "标准化 CET1", en: "Std. CET1" }, val: "14.3%", pct: 80, tone: "teal" },
+      { label: { zh: "薪酬收入比", en: "Comp Ratio" }, val: "32.4%", pct: 64, tone: "mid" }
+    ]
+  },
+  "TSM.US": {
+    metric: "59.9%",
+    metricLabel: { zh: "FY25 毛利率", en: "FY25 Gross Margin" },
+    modelTag: "FCFF DCF",
+    trendNote: { zh: "≤7nm 先进制程 74% · CapEx 33.4%", en: "74% ≤7nm Nodes · 33.4% CapEx" },
+    forensicNote: { zh: "排雷 4绿 1黄 1红", en: "Forensics 4G 1Y 1R" },
+    dots: ["y", "r", "g", "g", "g", "g"],
+    shortHook: {
+      zh: "74% 先进制程良率垄断 × 重资本折旧与 78% 客户集中审计",
+      en: "74% leading-edge yield moat × heavy CapEx & 78% client concentration"
+    },
+    brandBadgeSvg: `<svg class="brand-emblem-svg" viewBox="0 0 56 56" aria-hidden="true"><rect x="2" y="2" width="52" height="52" rx="12" fill="#8B1D24" stroke="rgba(255,255,255,0.38)" stroke-width="1.5"/><circle cx="28" cy="24" r="14" fill="none" stroke="#FFFFFF" stroke-width="1.8"/><path d="M18 19 H38 M15 24 H41 M18 29 H38 M23 11 V37 M28 10 V38 M33 11 V37" stroke="rgba(255,255,255,0.55)" stroke-width="1"/><text x="28" y="48" text-anchor="middle" fill="#FDE68A" font-family="Inter,Arial,sans-serif" font-size="8.4" font-weight="900" letter-spacing="1.2">TSMC</text></svg>`,
+    proofTitle: { zh: "FY25 先进制程浓度、资本开支强度与客户集中度", en: "FY25 Advanced Nodes, CapEx Intensity & Client Risk" },
+    proofBars: [
+      { label: { zh: "先进制程 ≤7nm", en: "≤7nm Wafer %" }, val: "74.0%", pct: 90, tone: "teal" },
+      { label: { zh: "资本开支/收入", en: "CapEx / Rev" }, val: "33.4%", pct: 66, tone: "mid" },
+      { label: { zh: "前十大客户", en: "Top-10 Clients" }, val: "78.0%", pct: 92, tone: "alert" }
+    ]
+  },
+  "CB.US": {
+    metric: "85.7%",
+    metricLabel: { zh: "FY25 综合成本率", en: "FY25 Combined Ratio" },
+    modelTag: "Residual Income",
+    trendNote: { zh: "核心 ROTE 20.5% · TBVPS US$126.22", en: "20.5% Core ROTE · US$126.22 TBVPS" },
+    forensicNote: { zh: "排雷 4绿 1黄 1红", en: "Forensics 4G 1Y 1R" },
+    dots: ["g", "g", "y", "g", "r", "g"],
+    shortHook: {
+      zh: "85.7% 铁血承保负成本浮存金 × 商誉剥离后的 P/TBV 估值模型",
+      en: "85.7% underwriting float × tangible-equity P/TBV Residual Income"
+    },
+    brandBadgeSvg: `<svg class="brand-emblem-svg" viewBox="0 0 56 56" aria-hidden="true"><rect x="2" y="2" width="52" height="52" rx="12" fill="#1C2541" stroke="#38BDF8" stroke-width="1.5"/><path d="M28 10 L42 16 V28 C42 36 35.5 42 28 45 C20.5 42 14 36 14 28 V16 Z" fill="none" stroke="#FFFFFF" stroke-width="2"/><text x="28" y="31" text-anchor="middle" fill="#38BDF8" font-family="Georgia,serif" font-size="11.5" font-weight="700" letter-spacing="0.6">CB</text></svg>`,
+    proofTitle: { zh: "FY25 当期承保纪律、核心有形回报与商誉敞口", en: "FY25 CAY Discipline, Core ROTE & Goodwill Overhang" },
+    proofBars: [
+      { label: { zh: "CAY ex-Cat", en: "CAY ex-Cat CR" }, val: "81.9%", pct: 86, tone: "teal" },
+      { label: { zh: "核心经营 ROTE", en: "Core ROTE" }, val: "20.5%", pct: 88, tone: "accent" },
+      { label: { zh: "商誉无形/权益", en: "Goodwill / Eq" }, val: "35.9%", pct: 76, tone: "alert" }
+    ]
   }
 };
 
-// Fixed 3-company research pipeline (automatically excludes any ticker already live in companies.json)
+// Optional future research mirrors (automatically excludes any ticker already live in companies.json)
 const PIPELINE_CANDIDATES = [
   {
-    ticker: "1299.HK",
-    market: "HKEX · FIG",
-    name: { zh: "友邦保险 AIA Group", en: "AIA Group" },
-    note: { zh: "泛亚寿险龙头 · IFRS 17 CSM 与精算内含价值模型", en: "Pan-Asian Life · IFRS 17 CSM & Appraisal Value model" }
+    ticker: "MCD.US",
+    market: "NYSE · FRANCHISE",
+    name: { zh: "麦当劳 McDonald's", en: "McDonald's Corp." },
+    note: { zh: "95% 特许经营收租与负股东权益杠杆 · 镜像海底捞直营重运营模式", en: "95% franchised real-estate model & negative equity · mirror to Haidilao" }
   },
   {
-    ticker: "0700.HK",
-    market: "HKEX · TECH",
-    name: { zh: "腾讯控股 Tencent", en: "Tencent Holdings" },
-    note: { zh: "互联网生态 · 联营投资公允价值、Non-IFRS 与回购注销", en: "Internet Ecosystem · Investee fair value, Non-IFRS & buybacks" }
+    ticker: "ASML.US",
+    market: "NASDAQ · EUV",
+    name: { zh: "阿斯麦 ASML", en: "ASML Holding N.V." },
+    note: { zh: "全球唯一 EUV 光刻机垄断 · 向上延伸英伟达与台积电半导体产业链", en: "Sole EUV lithography monopoly · upstream anchor above TSMC & NVIDIA" }
   },
   {
-    ticker: "NVDA.US",
-    market: "NASDAQ · AI",
-    name: { zh: "英伟达 NVIDIA", en: "NVIDIA Corp." },
-    note: { zh: "AI 算力底座 · 供应链承诺、客户集中度与 SBC 还原现金流", en: "AI Compute · Supply commitments, concentration & SBC-adjusted FCF" }
+    ticker: "V.US",
+    market: "NYSE · PAYMENT RAIL",
+    name: { zh: "维萨 Visa", en: "Visa Inc." },
+    note: { zh: "全球支付清算过路费网络 · 66%+ 营业利润率镜像港交所金融基础设施", en: "Global payment-rail tollbooth · 66%+ EBIT margin mirror to HKEX" }
   }
 ];
 
 const HERO_FEATURED_LIMIT = 5;
-const HALL01_FEATURED_TICKERS = ["9992.HK", "AAPL.US", "0005.HK", "NVDA.US"];
+const HALL01_FEATURED_TICKERS = ["TSM.US", "CB.US", "GS.US", "0388.HK"];
 
 function inferSectorBucket(company) {
   const tk = company?.ticker || "";
-  if (tk === "0005.HK" || tk === "1299.HK") return "finance";
-  if (tk === "AAPL.US" || tk === "0700.HK" || tk === "NVDA.US") return "tech";
-  if (tk === "9992.HK" || tk === "6862.HK") return "consumer";
+  if (tk === "0005.HK" || tk === "1299.HK" || tk === "0388.HK" || tk === "GS.US" || tk === "CB.US") return "finance";
+  if (tk === "AAPL.US" || tk === "0700.HK" || tk === "NVDA.US" || tk === "TSM.US") return "tech";
+  if (tk === "9992.HK" || tk === "6862.HK" || tk === "COST.US") return "consumer";
+  if (tk === "LLY.US") return "healthcare";
+  if (tk === "0066.HK") return "infra";
   const text = `${company?.sector?.en || ""} ${company?.sector?.zh || ""}`.toLowerCase();
-  if (/bank|insur|finan|银行|保险|金融/.test(text)) return "finance";
+  if (/pharma|health|biotech|med|医疗|制药|生物/.test(text)) return "healthcare";
+  if (/infra|util|rail|industr|基建|公用|轨道|工业/.test(text)) return "infra";
+  if (/bank|insur|finan|exchange|银行|保险|金融|交易/.test(text)) return "finance";
   if (/tech|semi|internet|ai|cloud|科技|半导体|互联网/.test(text)) return "tech";
   return "consumer";
 }
@@ -260,7 +397,7 @@ function renderHall01Cards() {
   if (!grid || !galleryState.liveCompanies.length) return;
 
   const all = galleryState.liveCompanies;
-  const counts = { all: all.length, consumer: 0, tech: 0, finance: 0 };
+  const counts = { all: all.length, consumer: 0, tech: 0, finance: 0, healthcare: 0, infra: 0 };
   all.forEach((c) => {
     const bucket = inferSectorBucket(c);
     counts[bucket] = (counts[bucket] || 0) + 1;
@@ -356,7 +493,7 @@ function renderHall01Cards() {
 function getHeroVisibleIndices() {
   const total = galleryState.spotlightItems.length;
   if (total <= 6) return galleryState.spotlightItems.map((_, idx) => idx);
-  const preferred = ["9992.HK", "AAPL.US", "0005.HK", "1299.HK", "NVDA.US"];
+  const preferred = ["TSM.US", "CB.US", "COST.US", "0388.HK", "GS.US"];
   const chosen = [];
   preferred.forEach((tk) => {
     const idx = galleryState.spotlightItems.findIndex((it) => it.company.ticker === tk);
@@ -439,8 +576,7 @@ function renderActiveSpotlight(animate = false) {
 
     const cta = $("#spotlight-cta");
     if (cta) {
-      const priceParam = finite(item.price) ? `&mktPrice=${encodeURIComponent(item.price)}` : "";
-      cta.href = `./workbench/?ticker=${encodeURIComponent(item.company.ticker)}${priceParam}#valuation`;
+      cta.href = `./workbench/?ticker=${encodeURIComponent(item.company.ticker)}#valuation`;
     }
 
     $$("#hero-spotlight-tabs .jpm-tab[data-spotlight-idx]").forEach((btn) => {
@@ -570,7 +706,9 @@ function computeCompanyVaultRow(company, data, fxRatesToUsd) {
   const repCurr = data.meta.reportingCurrency || "USD";
   const fx = finite(fxRatesToUsd?.[repCurr]) && fxRatesToUsd[repCurr] > 0
     ? fxRatesToUsd[repCurr]
-    : repCurr === "RMB" ? 7.24 : repCurr === "HKD" ? 7.78 : 1.0;
+    : repCurr === "TWD"
+      ? (finite(data.meta.fxRateRmbToHkd) && data.meta.fxRateRmbToHkd > 0 ? 1 / data.meta.fxRateRmbToHkd : 32.0)
+      : repCurr === "RMB" ? 7.24 : repCurr === "HKD" ? 7.78 : 1.0;
 
   const inc = data.historicalFinancials.incomeStatement || {};
   const bal = data.historicalFinancials.balanceSheet || {};
@@ -585,7 +723,7 @@ function computeCompanyVaultRow(company, data, fxRatesToUsd) {
   const revLatest = inc.revenueTotal?.[lastIdx];
   let marginDisplay = "—";
   if (model === "residual_income") {
-    const rote = kpi.rotePct?.[lastIdx] ?? 13.3;
+    const rote = kpi.coreOperatingRotePct?.[lastIdx] ?? kpi.roteCommonPct?.[lastIdx] ?? kpi.rotePct?.[lastIdx] ?? kpi.roeCommonPct?.[lastIdx] ?? 13.3;
     marginDisplay = `RoTE ${fmtNum(rote, 1)}%`;
   } else if (model === "appraisal_value") {
     const vonbM = kpi.vonbMarginPct?.[lastIdx] ?? 58.5;
@@ -597,9 +735,15 @@ function computeCompanyVaultRow(company, data, fxRatesToUsd) {
   let cashConvDisplay = "—";
   let cashConvNum = 1.0;
   if (model === "residual_income") {
-    const cet1 = kpi.cet1RatioPct?.[lastIdx] ?? 14.9;
-    cashConvDisplay = `CET1 ${fmtNum(cet1, 1)}%`;
-    cashConvNum = cet1 / 13.0;
+    if (finite(kpi.pcCombinedRatioPct?.[lastIdx])) {
+      const crVal = kpi.pcCombinedRatioPct[lastIdx];
+      cashConvDisplay = `CR ${fmtNum(crVal, 1)}%`;
+      cashConvNum = (100 / Math.max(crVal, 50));
+    } else {
+      const cet1 = kpi.cet1StandardizedPct?.[lastIdx] ?? kpi.cet1RatioPct?.[lastIdx] ?? 14.9;
+      cashConvDisplay = `CET1 ${fmtNum(cet1, 1)}%`;
+      cashConvNum = cet1 / 13.0;
+    }
   } else if (model === "appraisal_value") {
     cashConvDisplay = "UFSG 0.95x";
     cashConvNum = 0.95;
@@ -659,7 +803,13 @@ function computeCompanyVaultRow(company, data, fxRatesToUsd) {
 
   let cushionLabel;
   if (model === "residual_income") {
-    cushionLabel = { zh: "CET1 14.9% · 存款底座厚实", en: "14.9% CET1 · Strong Deposits" };
+    if (finite(kpi.pcCombinedRatioPct?.[lastIdx])) {
+      cushionLabel = { zh: `综合成本率 ${fmtNum(kpi.pcCombinedRatioPct[lastIdx], 1)}% · 负成本浮存金`, en: `${fmtNum(kpi.pcCombinedRatioPct[lastIdx], 1)}% CR · Float Engine` };
+    } else if (finite(kpi.cet1StandardizedPct?.[lastIdx])) {
+      cushionLabel = { zh: `标准化 CET1 ${fmtNum(kpi.cet1StandardizedPct[lastIdx], 1)}% · 投行资本底座`, en: `${fmtNum(kpi.cet1StandardizedPct[lastIdx], 1)}% Std. CET1 · IB Capital` };
+    } else {
+      cushionLabel = { zh: "CET1 14.9% · 存款底座厚实", en: "14.9% CET1 · Strong Deposits" };
+    }
   } else if (model === "appraisal_value") {
     cushionLabel = { zh: "LCSM 233% · 6项排雷全绿", en: "233% LCSM · 6/6 Green" };
   } else {

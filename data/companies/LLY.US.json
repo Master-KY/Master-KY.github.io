@@ -1,0 +1,4138 @@
+{
+  "meta": {
+    "schemaVersion": "2.0",
+    "ticker": "LLY.US",
+    "name": {
+      "zh": "礼来公司",
+      "en": "Eli Lilly"
+    },
+    "sector": {
+      "zh": "医疗制药 · GLP-1 代谢与创新药龙头",
+      "en": "Pharmaceuticals · GLP-1 & Innovative Biopharma"
+    },
+    "tagline": {
+      "zh": "替尔泊肽双星推动 83.0% GAAP 毛利率，同时需审计 17,382 返利预提、常态化外购研发与 13,013 在建工程对现金和估值的约束。",
+      "en": "Tirzepatide brands support an 83.0% GAAP gross margin, while rebate accruals of 17,382, recurring acquired research and 13,013 of construction in progress constrain cash flow and valuation."
+    },
+    "gallerySummary": {
+      "heroMetric": "83.0%",
+      "heroMetricLabel": {
+        "zh": "FY25 毛利率",
+        "en": "FY25 GAAP gross margin"
+      },
+      "shortHook": {
+        "zh": "0绿2黄4红｜集中与现金承压",
+        "en": "0 green, 2 yellow, 4 red | concentration and cash pressure"
+      },
+      "specimenMetric": {
+        "zh": "26.7% 返利负债",
+        "en": "26.7% Rebate accrual"
+      },
+      "specimenSub": {
+        "zh": "单分子集中与扩产现金流审计",
+        "en": "Molecule concentration and capacity cash audit"
+      }
+    },
+    "moatSection": {
+      "nav": {
+        "zh": "创新药护城河审计",
+        "en": "Innovative-pharma moat audit"
+      },
+      "title": {
+        "zh": "高增长之外的返利、管线与产能现金流",
+        "en": "Rebates, pipelines and capacity cash flow beyond growth"
+      },
+      "note": {
+        "zh": "FY2025 收入增长 45% 与 83.0% GAAP 毛利率并不能独立完成投资审计：替尔泊肽占收入 56.0%，返利预提 17,382，外购在研研发 2,910，且在建工程占固定资产净额 52.7%。必须同步考察现金转化、杠杆与专利期限。",
+        "en": "FY2025 revenue growth of 45% and an 83.0% GAAP gross margin are insufficient alone: tirzepatide represents 56.0% of revenue, rebate accruals are 17,382, acquired IPR&D is 2,910 and construction in progress is 52.7% of net plant assets. Cash conversion, leverage and patent duration must be assessed together."
+      }
+    },
+    "accountingStandard": "US GAAP",
+    "reportingCurrency": "USD",
+    "tradingCurrency": "USD",
+    "fxRateRmbToHkd": 1.0,
+    "unit": "USD_Million",
+    "unitLabel": {
+      "zh": "百万美元",
+      "en": "USD Million"
+    },
+    "fiscalYears": [
+      "FY2023",
+      "FY2024",
+      "FY2025"
+    ],
+    "overviewKpis": [
+      {
+        "label": {
+          "zh": "FY2025 营业总收入",
+          "en": "FY2025 total revenue"
+        },
+        "displayValue": "US$65.2B",
+        "note": {
+          "zh": "同比增长 44.7%",
+          "en": "Up 44.7% year over year"
+        },
+        "source": {
+          "zh": "FY2025 Form 10-K Item 8 p.57",
+          "en": "FY2025 Form 10-K Item 8 p.57"
+        }
+      },
+      {
+        "label": {
+          "zh": "GAAP 毛利率",
+          "en": "GAAP gross margin"
+        },
+        "displayValue": "83.0%",
+        "note": {
+          "zh": "毛利 54,127",
+          "en": "Gross profit of 54,127"
+        },
+        "source": {
+          "zh": "FY2025 Form 10-K Item 8 p.57",
+          "en": "FY2025 Form 10-K Item 8 p.57"
+        }
+      },
+      {
+        "label": {
+          "zh": "替尔泊肽收入占比",
+          "en": "Tirzepatide revenue share"
+        },
+        "displayValue": "56.0%",
+        "note": {
+          "zh": "双品牌合计 36,508",
+          "en": "Combined brand revenue of 36,508"
+        },
+        "source": {
+          "zh": "FY2025 Form 10-K Note 2 p.65",
+          "en": "FY2025 Form 10-K Note 2 p.65"
+        }
+      },
+      {
+        "label": {
+          "zh": "FY2025 建厂资本开支",
+          "en": "FY2025 plant capital expenditure"
+        },
+        "displayValue": "US$7.84B",
+        "note": {
+          "zh": "在建工程 13,013",
+          "en": "Construction in progress of 13,013"
+        },
+        "source": {
+          "zh": "FY2025 Form 10-K Item 8 p.61、Note 9 p.75",
+          "en": "FY2025 Form 10-K Item 8 p.61 and Note 9 p.75"
+        }
+      }
+    ],
+    "latestMarketSnapshot": {
+      "dilutedSharesMillion": 899.3,
+      "referenceSharePriceHkd": 1314.47,
+      "source": {
+        "zh": "Yahoo Finance LLY 历史行情，2026-12-21 最近已完成交易日收盘价，实际为美元；referenceSharePriceHkd 为兼容键名。https://finance.yahoo.com/quote/LLY/history/",
+        "en": "Yahoo Finance LLY historical prices, latest completed close on 2026-12-21 in USD; referenceSharePriceHkd is a compatibility key. https://finance.yahoo.com/quote/LLY/history/"
+      }
+    },
+    "auditTrail": {
+      "reportPath": "../research/raw-notes/lilly_pharma_and_audit_report.md",
+      "jsonPath": "../data/companies/LLY.US.json",
+      "validatorPath": "../research/scripts/validate_lly.py"
+    }
+  },
+  "historicalFinancials": {
+    "incomeStatement": {
+      "revenueTotal": [
+        34124,
+        45043,
+        65179
+      ],
+      "revenueMounjaro": [
+        5163,
+        11540,
+        22966
+      ],
+      "revenueZepbound": [
+        176,
+        4926,
+        13542
+      ],
+      "revenueTirzepatideTotal": [
+        5339,
+        16466,
+        36508
+      ],
+      "revenueVerzenio": [
+        3863,
+        5307,
+        5723
+      ],
+      "revenueJardiance": [
+        2744,
+        3341,
+        3431
+      ],
+      "revenueTaltz": [
+        2760,
+        3260,
+        3563
+      ],
+      "revenueTrulicity": [
+        7132,
+        5254,
+        4276
+      ],
+      "revenueOtherProducts": [
+        12286,
+        11415,
+        11678
+      ],
+      "revenueCardiometabolic": [
+        19668,
+        29521,
+        48221
+      ],
+      "revenueOncology": [
+        6658,
+        8753,
+        9376
+      ],
+      "revenueImmunology": [
+        3798,
+        4393,
+        5247
+      ],
+      "revenueNeuroscience": [
+        2879,
+        1474,
+        1391
+      ],
+      "revenueOtherTherapeutic": [
+        1122,
+        903,
+        943
+      ],
+      "costOfSales": [
+        7082,
+        8418,
+        11052
+      ],
+      "grossProfit": [
+        27042,
+        36625,
+        54127
+      ],
+      "grossMarginPct": [
+        79.2,
+        81.3,
+        83.0
+      ],
+      "researchAndDevelopmentExp": [
+        9313,
+        10991,
+        13337
+      ],
+      "sgaExp": [
+        7404,
+        8594,
+        11094
+      ],
+      "operatingProfitBeforeIprd": [
+        10325,
+        17040,
+        29696
+      ],
+      "acquiredIprdExp": [
+        3800,
+        3280,
+        2910
+      ],
+      "assetImpairmentAndSpecialCharges": [
+        68,
+        861,
+        484
+      ],
+      "operatingProfitEBIT": [
+        6525,
+        13760,
+        26786
+      ],
+      "operatingMarginPct": [
+        19.1,
+        30.5,
+        41.1
+      ],
+      "otherIncomeExpenseNet": [
+        -97,
+        219,
+        571
+      ],
+      "profitBeforeTax": [
+        6554,
+        12680,
+        25731
+      ],
+      "incomeTaxExpense": [
+        1314,
+        2090,
+        5091
+      ],
+      "netProfitIFRS": [
+        5240,
+        10590,
+        20640
+      ],
+      "netProfitNonIFRS": [
+        5712.5,
+        11746.5,
+        21768
+      ],
+      "shareBasedCompensation": [
+        629,
+        646,
+        626
+      ],
+      "depreciationAndAmortization": [
+        1527,
+        1767,
+        1997
+      ]
+    },
+    "balanceSheet": {
+      "cashAndEquivalents": [
+        2818.6,
+        3268,
+        7268
+      ],
+      "termDepositsAndShortTermInvestments": [
+        109.1,
+        155,
+        105
+      ],
+      "tradeReceivables": [
+        9090.5,
+        11006,
+        17760
+      ],
+      "inventoryNet": [
+        5772.8,
+        7589,
+        13744
+      ],
+      "inventoryWorkInProcess": [
+        3248.6,
+        3979,
+        8183
+      ],
+      "prepaidExpensesAndOtherCurrentAssets": [
+        5540.8,
+        8341,
+        14315
+      ],
+      "propertyAndEquipmentNet": [
+        12913.6,
+        17102,
+        24675
+      ],
+      "constructionInProgress": [
+        5084.1,
+        8245,
+        13013
+      ],
+      "goodwill": [
+        4939.7,
+        5770,
+        5898
+      ],
+      "otherIntangiblesNet": [
+        6906.6,
+        6166,
+        6521
+      ],
+      "longTermInvestments": [
+        3052.2,
+        3216,
+        2802
+      ],
+      "totalAssets": [
+        64006.3,
+        78715,
+        112476
+      ],
+      "tradePayables": [
+        2598.8,
+        3229,
+        5379
+      ],
+      "salesRebatesAndDiscountsAccrual": [
+        11689,
+        11539,
+        17382
+      ],
+      "shortTermDebt": [
+        6904.5,
+        5117,
+        1635
+      ],
+      "longTermDebt": [
+        18320.8,
+        28527,
+        40868
+      ],
+      "bankBorrowingsTotal": [
+        25225.3,
+        33644,
+        42503
+      ],
+      "operatingLeaseLiabilitiesCurrent": [
+        156.3,
+        176,
+        222
+      ],
+      "operatingLeaseLiabilitiesNoncurrent": [
+        948.5,
+        971,
+        1140
+      ],
+      "leaseLiabilitiesTotal_IFRS16": [
+        1104.8,
+        1147,
+        1362
+      ],
+      "totalLiabilities": [
+        53142.6,
+        64443,
+        85941
+      ],
+      "totalEquity": [
+        10863.7,
+        14272,
+        26535
+      ]
+    },
+    "cashFlow": {
+      "operatingCashFlow_IFRS": [
+        4240,
+        8818,
+        16813
+      ],
+      "capexPPE": [
+        3448,
+        5058,
+        7841
+      ],
+      "acquiredIprdAndIntangiblesCashOutflow": [
+        3944,
+        3346,
+        3008
+      ],
+      "freeCashFlow": [
+        792,
+        3760,
+        8972
+      ],
+      "allInFreeCashFlow": [
+        -3152,
+        414,
+        5964
+      ],
+      "dividendsPaid": [
+        4069,
+        4680,
+        5384
+      ],
+      "shareBuybacks": [
+        750,
+        2500,
+        4108
+      ],
+      "netDebtIssuance": [
+        8650,
+        8901,
+        8051
+      ]
+    },
+    "operationalKPIs": {
+      "tirzepatideRevenueSharePct": [
+        15.6,
+        36.6,
+        56.0
+      ],
+      "topThreeWholesalersSharePct": [
+        null,
+        null,
+        null
+      ],
+      "rebateAccrualToRevenuePct": [
+        34.3,
+        25.6,
+        26.7
+      ],
+      "rdAndIprdToRevenuePct": [
+        38.4,
+        31.7,
+        24.9
+      ],
+      "cipToNetPpePct": [
+        39.4,
+        48.2,
+        52.7
+      ],
+      "dioDays": [
+        259.8,
+        289.7,
+        352.3
+      ],
+      "dsoDays": [
+        85.5,
+        81.4,
+        80.5
+      ],
+      "dpoDays": [
+        116.7,
+        126.3,
+        142.1
+      ],
+      "cashConversionCycleDays": [
+        228.6,
+        244.8,
+        290.7
+      ],
+      "netDebtUsdMillion": [
+        22297.6,
+        30221,
+        35130
+      ],
+      "netDebtToEbitdaX": [
+        2.77,
+        1.95,
+        1.22
+      ],
+      "periodEndSharesMillion": [
+        949.8,
+        947.9,
+        944.8
+      ],
+      "dilutedSharesMillion": [
+        903.3,
+        904.1,
+        899.3
+      ],
+      "epsDilutedGaapUsd": [
+        5.8,
+        11.71,
+        22.95
+      ],
+      "epsDilutedNonGaapUsd": [
+        6.32,
+        12.99,
+        24.21
+      ],
+      "dpsUsd": [
+        4.69,
+        5.4,
+        6.23
+      ],
+      "roePct": [
+        48.4,
+        84.3,
+        101.2
+      ]
+    },
+    "revenueMix": [
+      {
+        "name": {
+          "zh": "Mounjaro",
+          "en": "Mounjaro"
+        },
+        "value": 22966
+      },
+      {
+        "name": {
+          "zh": "Zepbound",
+          "en": "Zepbound"
+        },
+        "value": 13542
+      },
+      {
+        "name": {
+          "zh": "Verzenio",
+          "en": "Verzenio"
+        },
+        "value": 5723
+      },
+      {
+        "name": {
+          "zh": "Jardiance",
+          "en": "Jardiance"
+        },
+        "value": 3431
+      },
+      {
+        "name": {
+          "zh": "Taltz",
+          "en": "Taltz"
+        },
+        "value": 3563
+      },
+      {
+        "name": {
+          "zh": "Trulicity",
+          "en": "Trulicity"
+        },
+        "value": 4276
+      },
+      {
+        "name": {
+          "zh": "其他产品及合作收入",
+          "en": "Other products and collaboration revenue"
+        },
+        "value": 11678
+      }
+    ],
+    "revenueMixTitle": {
+      "zh": "FY2025 核心药品及其他收入结构",
+      "en": "FY2025 core products and other revenue mix"
+    },
+    "tabLabels": {
+      "incomeStatement": {
+        "zh": "利润表",
+        "en": "Income statement"
+      },
+      "balanceSheet": {
+        "zh": "资产负债表",
+        "en": "Balance sheet"
+      },
+      "cashFlow": {
+        "zh": "现金流量表",
+        "en": "Cash flow statement"
+      },
+      "operationalKPIs": {
+        "zh": "运营指标",
+        "en": "Operating KPIs"
+      }
+    },
+    "customFieldLabels": {
+      "revenueTotal": {
+        "zh": "营业总收入",
+        "en": "Total revenue"
+      },
+      "revenueMounjaro": {
+        "zh": "Mounjaro 收入",
+        "en": "Mounjaro revenue"
+      },
+      "revenueZepbound": {
+        "zh": "Zepbound 收入",
+        "en": "Zepbound revenue"
+      },
+      "revenueTirzepatideTotal": {
+        "zh": "替尔泊肽双品牌收入合计",
+        "en": "Combined tirzepatide-brand revenue"
+      },
+      "revenueVerzenio": {
+        "zh": "Verzenio 收入",
+        "en": "Verzenio revenue"
+      },
+      "revenueJardiance": {
+        "zh": "Jardiance 收入",
+        "en": "Jardiance revenue"
+      },
+      "revenueTaltz": {
+        "zh": "Taltz 收入",
+        "en": "Taltz revenue"
+      },
+      "revenueTrulicity": {
+        "zh": "Trulicity 收入",
+        "en": "Trulicity revenue"
+      },
+      "revenueOtherProducts": {
+        "zh": "其他产品及合作收入（剩余项）",
+        "en": "Other products and collaboration revenue (residual)"
+      },
+      "revenueCardiometabolic": {
+        "zh": "心脏代谢健康收入",
+        "en": "Cardiometabolic Health revenue"
+      },
+      "revenueOncology": {
+        "zh": "肿瘤收入",
+        "en": "Oncology revenue"
+      },
+      "revenueImmunology": {
+        "zh": "免疫收入",
+        "en": "Immunology revenue"
+      },
+      "revenueNeuroscience": {
+        "zh": "神经科学收入",
+        "en": "Neuroscience revenue"
+      },
+      "revenueOtherTherapeutic": {
+        "zh": "其他治疗领域收入",
+        "en": "Other therapeutic-area revenue"
+      },
+      "costOfSales": {
+        "zh": "销售成本",
+        "en": "Cost of sales"
+      },
+      "grossProfit": {
+        "zh": "GAAP 毛利",
+        "en": "GAAP gross profit"
+      },
+      "grossMarginPct": {
+        "zh": "GAAP 毛利率",
+        "en": "GAAP gross margin"
+      },
+      "researchAndDevelopmentExp": {
+        "zh": "研发费用",
+        "en": "Research and development expense"
+      },
+      "sgaExp": {
+        "zh": "营销、销售及行政费用",
+        "en": "Marketing, selling and administrative expense"
+      },
+      "operatingProfitBeforeIprd": {
+        "zh": "外购在研研发前经营利润",
+        "en": "Operating profit before acquired IPR&D"
+      },
+      "acquiredIprdExp": {
+        "zh": "外购在研研发费用",
+        "en": "Acquired in-process research and development expense"
+      },
+      "assetImpairmentAndSpecialCharges": {
+        "zh": "资产减值、重组及其他特别费用",
+        "en": "Asset impairment, restructuring and other special charges"
+      },
+      "operatingProfitEBIT": {
+        "zh": "核心经营利润（扣除外购在研研发）",
+        "en": "Core EBIT after acquired IPR&D"
+      },
+      "operatingMarginPct": {
+        "zh": "核心经营利润率",
+        "en": "Core EBIT margin"
+      },
+      "otherIncomeExpenseNet": {
+        "zh": "其他净费用（正数为费用）",
+        "en": "Other-net expense (positive = expense)"
+      },
+      "profitBeforeTax": {
+        "zh": "税前利润",
+        "en": "Income before income taxes"
+      },
+      "incomeTaxExpense": {
+        "zh": "所得税费用",
+        "en": "Income tax expense"
+      },
+      "netProfitIFRS": {
+        "zh": "US GAAP 净利润",
+        "en": "US GAAP net income"
+      },
+      "netProfitNonIFRS": {
+        "zh": "Non-GAAP 净利润",
+        "en": "Non-GAAP net income"
+      },
+      "shareBasedCompensation": {
+        "zh": "股份支付薪酬",
+        "en": "Share-based compensation"
+      },
+      "depreciationAndAmortization": {
+        "zh": "折旧及摊销",
+        "en": "Depreciation and amortization"
+      },
+      "cashAndEquivalents": {
+        "zh": "现金及现金等价物",
+        "en": "Cash and cash equivalents"
+      },
+      "termDepositsAndShortTermInvestments": {
+        "zh": "短期投资",
+        "en": "Short-term investments"
+      },
+      "tradeReceivables": {
+        "zh": "应收账款净额",
+        "en": "Trade receivables, net"
+      },
+      "inventoryNet": {
+        "zh": "存货净额",
+        "en": "Inventory, net"
+      },
+      "inventoryWorkInProcess": {
+        "zh": "在产品存货",
+        "en": "Work-in-process inventory"
+      },
+      "prepaidExpensesAndOtherCurrentAssets": {
+        "zh": "预付费用（不含单列其他流动资产）",
+        "en": "Prepaid expenses excluding separately presented other current assets"
+      },
+      "propertyAndEquipmentNet": {
+        "zh": "物业及设备净额",
+        "en": "Property and equipment, net"
+      },
+      "constructionInProgress": {
+        "zh": "在建工程",
+        "en": "Construction in progress"
+      },
+      "goodwill": {
+        "zh": "商誉",
+        "en": "Goodwill"
+      },
+      "otherIntangiblesNet": {
+        "zh": "其他无形资产净额",
+        "en": "Other intangibles, net"
+      },
+      "longTermInvestments": {
+        "zh": "长期投资",
+        "en": "Long-term investments"
+      },
+      "totalAssets": {
+        "zh": "总资产",
+        "en": "Total assets"
+      },
+      "tradePayables": {
+        "zh": "应付账款",
+        "en": "Trade payables"
+      },
+      "salesRebatesAndDiscountsAccrual": {
+        "zh": "销售返利及折扣预提",
+        "en": "Sales rebates and discounts accrual"
+      },
+      "shortTermDebt": {
+        "zh": "短期借款及长期债务流动部分",
+        "en": "Short-term borrowings and current maturities"
+      },
+      "longTermDebt": {
+        "zh": "长期债务",
+        "en": "Long-term debt"
+      },
+      "bankBorrowingsTotal": {
+        "zh": "债务合计",
+        "en": "Total debt"
+      },
+      "operatingLeaseLiabilitiesCurrent": {
+        "zh": "流动经营租赁负债",
+        "en": "Current operating lease liabilities"
+      },
+      "operatingLeaseLiabilitiesNoncurrent": {
+        "zh": "非流动经营租赁负债",
+        "en": "Non-current operating lease liabilities"
+      },
+      "leaseLiabilitiesTotal_IFRS16": {
+        "zh": "ASC 842 经营租赁负债合计",
+        "en": "Total ASC 842 operating lease liabilities"
+      },
+      "totalLiabilities": {
+        "zh": "总负债",
+        "en": "Total liabilities"
+      },
+      "totalEquity": {
+        "zh": "股东权益合计",
+        "en": "Total shareholders' equity"
+      },
+      "operatingCashFlow_IFRS": {
+        "zh": "经营现金流（US GAAP）",
+        "en": "Operating cash flow (US GAAP)"
+      },
+      "capexPPE": {
+        "zh": "固定资产资本开支",
+        "en": "Purchases of property and equipment"
+      },
+      "acquiredIprdAndIntangiblesCashOutflow": {
+        "zh": "外购在研研发现金支出（正数）",
+        "en": "Cash purchases of in-process research and development (positive)"
+      },
+      "freeCashFlow": {
+        "zh": "自由现金流（扣固定资产资本开支）",
+        "en": "Free cash flow after property and equipment purchases"
+      },
+      "allInFreeCashFlow": {
+        "zh": "全口径自由现金流",
+        "en": "All-in free cash flow"
+      },
+      "dividendsPaid": {
+        "zh": "已付股息（正数）",
+        "en": "Dividends paid (positive)"
+      },
+      "shareBuybacks": {
+        "zh": "股票回购现金支出（正数）",
+        "en": "Share repurchase cash outflow (positive)"
+      },
+      "netDebtIssuance": {
+        "zh": "净债务发行（正数为净融入）",
+        "en": "Net debt issuance (positive = net proceeds)"
+      },
+      "tirzepatideRevenueSharePct": {
+        "zh": "替尔泊肽收入占比",
+        "en": "Tirzepatide revenue share"
+      },
+      "topThreeWholesalersSharePct": {
+        "zh": "三大美国批发商收入占比合计",
+        "en": "Combined revenue share of three US wholesalers"
+      },
+      "rebateAccrualToRevenuePct": {
+        "zh": "返利预提占净收入比",
+        "en": "Rebate accrual to net revenue"
+      },
+      "rdAndIprdToRevenuePct": {
+        "zh": "内部研发及外购在研研发占收入比",
+        "en": "Internal R&D and acquired IPR&D to revenue"
+      },
+      "cipToNetPpePct": {
+        "zh": "在建工程占固定资产净额比",
+        "en": "Construction in progress to net PPE"
+      },
+      "dioDays": {
+        "zh": "存货周转天数（平均余额）",
+        "en": "Days inventory outstanding (average balance)"
+      },
+      "dsoDays": {
+        "zh": "应收账款周转天数（平均余额）",
+        "en": "Days sales outstanding (average balance)"
+      },
+      "dpoDays": {
+        "zh": "应付账款周转天数（平均余额）",
+        "en": "Days payable outstanding (average balance)"
+      },
+      "cashConversionCycleDays": {
+        "zh": "现金转换周期",
+        "en": "Cash conversion cycle"
+      },
+      "netDebtUsdMillion": {
+        "zh": "净债务（不含经营租赁）",
+        "en": "Net debt excluding operating leases"
+      },
+      "netDebtToEbitdaX": {
+        "zh": "净债务/Core EBITDA",
+        "en": "Net debt to Core EBITDA"
+      },
+      "periodEndSharesMillion": {
+        "zh": "期末已发行普通股（非流通股数）",
+        "en": "Period-end issued common shares (not shares outstanding)"
+      },
+      "dilutedSharesMillion": {
+        "zh": "全年加权平均摊薄股数",
+        "en": "Weighted-average diluted shares"
+      },
+      "epsDilutedGaapUsd": {
+        "zh": "GAAP 摊薄每股收益",
+        "en": "GAAP diluted EPS"
+      },
+      "epsDilutedNonGaapUsd": {
+        "zh": "Non-GAAP 摊薄每股收益",
+        "en": "Non-GAAP diluted EPS"
+      },
+      "dpsUsd": {
+        "zh": "每股已宣派现金股息",
+        "en": "Cash dividends declared per share"
+      },
+      "roePct": {
+        "zh": "平均股东权益回报率",
+        "en": "Return on average shareholders' equity"
+      },
+      "gaapNetIncome": {
+        "zh": "GAAP 净利润（调节桥）",
+        "en": "GAAP net income (reconciliation)"
+      },
+      "adjAmortizationIntangibles": {
+        "zh": "无形资产摊销调整",
+        "en": "Amortization-of-intangibles adjustment"
+      },
+      "adjAcquiredIprd": {
+        "zh": "外购在研研发调整",
+        "en": "Acquired IPR&D adjustment"
+      },
+      "adjAssetImpairmentRestructuring": {
+        "zh": "减值、重组及特别费用调整",
+        "en": "Impairment, restructuring and special-charge adjustment"
+      },
+      "adjNetInvestmentGainsLosses": {
+        "zh": "投资净损益调整",
+        "en": "Net investment gains and losses adjustment"
+      },
+      "adjOtherItems": {
+        "zh": "其他调节项目",
+        "en": "Other reconciliation items"
+      },
+      "preTaxAdjustmentsTotal": {
+        "zh": "税前 Non-GAAP 调整合计",
+        "en": "Total pre-tax Non-GAAP adjustments"
+      },
+      "adjIncomeTaxEffects": {
+        "zh": "Non-GAAP 调整税务影响",
+        "en": "Tax effects of Non-GAAP adjustments"
+      },
+      "nonGaapNetIncome": {
+        "zh": "Non-GAAP 净利润（官方年度调节）",
+        "en": "Non-GAAP net income (official annual reconciliation)"
+      },
+      "workingCapitalCashOutflow": {
+        "zh": "营运资金现金流出（正数为流出）",
+        "en": "Working-capital cash outflow (positive = outflow)"
+      },
+      "shareholderReturnsTotal": {
+        "zh": "股息及回购合计",
+        "en": "Total dividends and share repurchases"
+      },
+      "statementConvention": {
+        "zh": "报表、符号与剩余项口径",
+        "en": "Statement, sign and residual conventions"
+      },
+      "coreEbitConvention": {
+        "zh": "Core EBIT 估值口径",
+        "en": "Core EBIT valuation convention"
+      },
+      "cashFlowConvention": {
+        "zh": "自由现金流与全口径现金流",
+        "en": "Free-cash-flow and all-in-cash-flow conventions"
+      },
+      "nonGaapConvention": {
+        "zh": "Non-GAAP 调节与口径演变",
+        "en": "Non-GAAP reconciliation and policy evolution"
+      },
+      "netCashAndLeaseConvention": {
+        "zh": "净现金桥与 ASC 842 租赁口径",
+        "en": "Net-cash bridge and ASC 842 lease convention"
+      },
+      "turnoverConvention": {
+        "zh": "周转天数与 ROE 复算基数",
+        "en": "Turnover-day and ROE calculation baselines"
+      },
+      "pharmaPricingConvention": {
+        "zh": "Gross-to-Net 与渠道集中度口径",
+        "en": "Gross-to-Net and distribution-concentration conventions"
+      },
+      "patentAndCapacityConvention": {
+        "zh": "专利期限与产能承诺边界",
+        "en": "Patent-duration and capacity-commitment boundaries"
+      },
+      "marketPulseCompatibility": {
+        "zh": "行情引擎兼容契约",
+        "en": "Market-engine compatibility contract"
+      },
+      "valuationConvention": {
+        "zh": "FCFF 情景与专利悬崖约束",
+        "en": "FCFF scenario and patent-cliff discipline"
+      },
+      "managementCredibilityConvention": {
+        "zh": "管理层承诺评分规则",
+        "en": "Management-commitment scoring rules"
+      },
+      "taxLawChangeIncludedInTaxEffects": {
+        "zh": "美国税法变更（含于税务影响）",
+        "en": "United States tax-law change included in tax effects"
+      }
+    },
+    "statementOrder": {
+      "incomeStatement": [
+        "revenueTotal",
+        "revenueMounjaro",
+        "revenueZepbound",
+        "revenueTirzepatideTotal",
+        "revenueVerzenio",
+        "revenueJardiance",
+        "revenueTaltz",
+        "revenueTrulicity",
+        "revenueOtherProducts",
+        "revenueCardiometabolic",
+        "revenueOncology",
+        "revenueImmunology",
+        "revenueNeuroscience",
+        "revenueOtherTherapeutic",
+        "costOfSales",
+        "grossProfit",
+        "grossMarginPct",
+        "researchAndDevelopmentExp",
+        "sgaExp",
+        "operatingProfitBeforeIprd",
+        "acquiredIprdExp",
+        "assetImpairmentAndSpecialCharges",
+        "operatingProfitEBIT",
+        "operatingMarginPct",
+        "otherIncomeExpenseNet",
+        "profitBeforeTax",
+        "incomeTaxExpense",
+        "netProfitIFRS",
+        "netProfitNonIFRS",
+        "shareBasedCompensation",
+        "depreciationAndAmortization"
+      ],
+      "balanceSheet": [
+        "cashAndEquivalents",
+        "termDepositsAndShortTermInvestments",
+        "tradeReceivables",
+        "inventoryNet",
+        "inventoryWorkInProcess",
+        "prepaidExpensesAndOtherCurrentAssets",
+        "propertyAndEquipmentNet",
+        "constructionInProgress",
+        "goodwill",
+        "otherIntangiblesNet",
+        "longTermInvestments",
+        "totalAssets",
+        "tradePayables",
+        "salesRebatesAndDiscountsAccrual",
+        "shortTermDebt",
+        "longTermDebt",
+        "bankBorrowingsTotal",
+        "operatingLeaseLiabilitiesCurrent",
+        "operatingLeaseLiabilitiesNoncurrent",
+        "leaseLiabilitiesTotal_IFRS16",
+        "totalLiabilities",
+        "totalEquity"
+      ],
+      "cashFlow": [
+        "operatingCashFlow_IFRS",
+        "capexPPE",
+        "acquiredIprdAndIntangiblesCashOutflow",
+        "freeCashFlow",
+        "allInFreeCashFlow",
+        "dividendsPaid",
+        "shareBuybacks",
+        "netDebtIssuance"
+      ],
+      "operationalKPIs": [
+        "tirzepatideRevenueSharePct",
+        "topThreeWholesalersSharePct",
+        "rebateAccrualToRevenuePct",
+        "rdAndIprdToRevenuePct",
+        "cipToNetPpePct",
+        "dioDays",
+        "dsoDays",
+        "dpoDays",
+        "cashConversionCycleDays",
+        "netDebtUsdMillion",
+        "netDebtToEbitdaX",
+        "periodEndSharesMillion",
+        "dilutedSharesMillion",
+        "epsDilutedGaapUsd",
+        "epsDilutedNonGaapUsd",
+        "dpsUsd",
+        "roePct"
+      ]
+    }
+  },
+  "pharmaPricingAndPipeline": {
+    "wholesalers": {
+      "mcKesson": {
+        "name": {
+          "zh": "麦克森",
+          "en": "McKesson Corporation"
+        },
+        "revenueSharePct": [
+          null,
+          null,
+          null
+        ],
+        "source": [
+          {
+            "zh": "FY2023 Form 10-K，Item 8，Note 2 Revenue，印刷 p.64；仅披露共同区间",
+            "en": "Eli Lilly FY2023 Form 10-K, Item 8, Note 2 Revenue, printed p.64; only a common range is disclosed"
+          },
+          {
+            "zh": "FY2024 Form 10-K，Item 8，Note 2 Revenue，印刷 p.65；仅披露共同区间",
+            "en": "Eli Lilly FY2024 Form 10-K, Item 8, Note 2 Revenue, printed p.65; only a common range is disclosed"
+          },
+          {
+            "zh": "FY2025 Form 10-K，Item 8，Note 2 Revenue，印刷 p.63；仅披露共同区间",
+            "en": "Eli Lilly FY2025 Form 10-K, Item 8, Note 2 Revenue, printed p.63; only a common range is disclosed"
+          }
+        ]
+      },
+      "cencora": {
+        "name": {
+          "zh": "Cencora（原 AmerisourceBergen）",
+          "en": "Cencora, Inc. (formerly AmerisourceBergen)"
+        },
+        "revenueSharePct": [
+          null,
+          null,
+          null
+        ],
+        "source": [
+          {
+            "zh": "FY2023 Form 10-K，Item 8，Note 2 Revenue，印刷 p.64；仅披露共同区间",
+            "en": "Eli Lilly FY2023 Form 10-K, Item 8, Note 2 Revenue, printed p.64; only a common range is disclosed"
+          },
+          {
+            "zh": "FY2024 Form 10-K，Item 8，Note 2 Revenue，印刷 p.65；仅披露共同区间",
+            "en": "Eli Lilly FY2024 Form 10-K, Item 8, Note 2 Revenue, printed p.65; only a common range is disclosed"
+          },
+          {
+            "zh": "FY2025 Form 10-K，Item 8，Note 2 Revenue，印刷 p.63；仅披露共同区间",
+            "en": "Eli Lilly FY2025 Form 10-K, Item 8, Note 2 Revenue, printed p.63; only a common range is disclosed"
+          }
+        ]
+      },
+      "cardinalHealth": {
+        "name": {
+          "zh": "嘉德诺健康",
+          "en": "Cardinal Health, Inc."
+        },
+        "revenueSharePct": [
+          null,
+          null,
+          null
+        ],
+        "source": [
+          {
+            "zh": "FY2023 Form 10-K，Item 8，Note 2 Revenue，印刷 p.64；仅披露共同区间",
+            "en": "Eli Lilly FY2023 Form 10-K, Item 8, Note 2 Revenue, printed p.64; only a common range is disclosed"
+          },
+          {
+            "zh": "FY2024 Form 10-K，Item 8，Note 2 Revenue，印刷 p.65；仅披露共同区间",
+            "en": "Eli Lilly FY2024 Form 10-K, Item 8, Note 2 Revenue, printed p.65; only a common range is disclosed"
+          },
+          {
+            "zh": "FY2025 Form 10-K，Item 8，Note 2 Revenue，印刷 p.63；仅披露共同区间",
+            "en": "Eli Lilly FY2025 Form 10-K, Item 8, Note 2 Revenue, printed p.63; only a common range is disclosed"
+          }
+        ]
+      }
+    },
+    "wholesalerDisclosure": {
+      "eachWholesalerMinimumPct": [
+        16,
+        16,
+        16
+      ],
+      "eachWholesalerMaximumPct": [
+        21,
+        24,
+        24
+      ],
+      "combinedImpliedMinimumPct": [
+        48,
+        48,
+        48
+      ],
+      "combinedImpliedMaximumPct": [
+        63,
+        72,
+        72
+      ],
+      "note": {
+        "zh": "逐公司及官方合计占比均未披露，保留 null；48%–63% 与 48%–72% 仅为共同区间的数学上下限，不是公司披露的点估计或官方合计。",
+        "en": "Individual and official combined shares are undisclosed and remain null. The 48%–63% and 48%–72% ranges are mathematical bounds from common disclosed ranges, not point estimates or official combined totals."
+      }
+    },
+    "rebateRollforward": {
+      "scope": {
+        "zh": "最主要美国销售退货、返利及折扣负债，含退货且不代表资产负债表返利科目的完整滚动表",
+        "en": "Most significant United States sales return, rebate and discount liabilities; includes returns and is not a complete roll-forward of the balance-sheet rebate caption"
+      },
+      "openingBalance": [
+        8214.1,
+        10667.5,
+        10313
+      ],
+      "reductionOfNetSales": [
+        37866.8,
+        41452.3,
+        62135
+      ],
+      "cashPayments": [
+        -35413.4,
+        -41807,
+        -57299
+      ],
+      "closingBalance": [
+        10667.5,
+        10312.8,
+        15148
+      ],
+      "fivePercentLiabilityChangeRevenueSensitivity": [
+        615,
+        600,
+        897
+      ],
+      "approximateUsShareOfLiabilityPct": [
+        90,
+        90,
+        87
+      ],
+      "source": [
+        {
+          "zh": "FY2023 Form 10-K，Item 7，关键会计估计，印刷 p.53",
+          "en": "Eli Lilly FY2023 Form 10-K, Item 7, Critical Accounting Estimates, printed p.53"
+        },
+        {
+          "zh": "FY2024 Form 10-K，Item 7，关键会计估计，印刷 p.54",
+          "en": "Eli Lilly FY2024 Form 10-K, Item 7, Critical Accounting Estimates, printed p.54"
+        },
+        {
+          "zh": "FY2025 Form 10-K，Item 7，关键会计估计，印刷 p.54；分项加总与期末数存在 1 的列报舍入差",
+          "en": "Eli Lilly FY2025 Form 10-K, Item 7, Critical Accounting Estimates, printed p.54; displayed components differ from the ending balance by 1 due to presentation rounding"
+        }
+      ]
+    },
+    "patentExpiries": [
+      {
+        "product": {
+          "zh": "Mounjaro / Zepbound（替尔泊肽）",
+          "en": "Mounjaro / Zepbound (tirzepatide)"
+        },
+        "usCompoundExpiry": "2036",
+        "europeCompoundExpiry": "2037",
+        "disclosureHistory": {
+          "zh": "FY2023–FY2025 均为美国 2036、主要欧洲国家 2037",
+          "en": "FY2023–FY2025 consistently disclose 2036 in the United States and 2037 in major European countries"
+        },
+        "source": {
+          "zh": "FY2025 Form 10-K，Item 1，Patents，印刷 pp.12–14；历史变化另核 FY2023 pp.11–12 与 FY2024 pp.11–13",
+          "en": "Eli Lilly FY2025 Form 10-K, Item 1, Patents, printed pp.12–14; historical changes cross-checked to FY2023 pp.11–12 and FY2024 pp.11–13"
+        }
+      },
+      {
+        "product": {
+          "zh": "Verzenio",
+          "en": "Verzenio"
+        },
+        "usCompoundExpiry": "2031",
+        "europeCompoundExpiry": "2033",
+        "disclosureHistory": {
+          "zh": "三年披露一致",
+          "en": "Consistent across all three annual filings"
+        },
+        "source": {
+          "zh": "FY2025 Form 10-K，Item 1，Patents，印刷 pp.12–14；历史变化另核 FY2023 pp.11–12 与 FY2024 pp.11–13",
+          "en": "Eli Lilly FY2025 Form 10-K, Item 1, Patents, printed pp.12–14; historical changes cross-checked to FY2023 pp.11–12 and FY2024 pp.11–13"
+        }
+      },
+      {
+        "product": {
+          "zh": "Jardiance",
+          "en": "Jardiance"
+        },
+        "usCompoundExpiry": "2029",
+        "europeCompoundExpiry": "2029",
+        "disclosureHistory": {
+          "zh": "FY2023 原披露美国 2028，FY2024–FY2025 改为 2029；主要欧洲国家均为 2029",
+          "en": "The FY2023 filing disclosed 2028 in the United States; FY2024–FY2025 disclose 2029. Major European countries remain 2029"
+        },
+        "source": {
+          "zh": "FY2025 Form 10-K，Item 1，Patents，印刷 pp.12–14；历史变化另核 FY2023 pp.11–12 与 FY2024 pp.11–13",
+          "en": "Eli Lilly FY2025 Form 10-K, Item 1, Patents, printed pp.12–14; historical changes cross-checked to FY2023 pp.11–12 and FY2024 pp.11–13"
+        }
+      },
+      {
+        "product": {
+          "zh": "Taltz",
+          "en": "Taltz"
+        },
+        "usCompoundExpiry": "2030",
+        "europeCompoundExpiry": "2031",
+        "disclosureHistory": {
+          "zh": "三年披露一致",
+          "en": "Consistent across all three annual filings"
+        },
+        "source": {
+          "zh": "FY2025 Form 10-K，Item 1，Patents，印刷 pp.12–14；历史变化另核 FY2023 pp.11–12 与 FY2024 pp.11–13",
+          "en": "Eli Lilly FY2025 Form 10-K, Item 1, Patents, printed pp.12–14; historical changes cross-checked to FY2023 pp.11–12 and FY2024 pp.11–13"
+        }
+      },
+      {
+        "product": {
+          "zh": "Kisunla",
+          "en": "Kisunla"
+        },
+        "usCompoundExpiry": "2036",
+        "europeCompoundExpiry": "2036",
+        "disclosureHistory": {
+          "zh": "FY2023 未披露年份；FY2024 仅披露美国 2036；FY2025 增加主要欧洲国家 2036",
+          "en": "No expiry year was disclosed in FY2023; FY2024 disclosed only 2036 in the United States; FY2025 added 2036 for major European countries"
+        },
+        "source": {
+          "zh": "FY2025 Form 10-K，Item 1，Patents，印刷 pp.12–14；历史变化另核 FY2023 pp.11–12 与 FY2024 pp.11–13",
+          "en": "Eli Lilly FY2025 Form 10-K, Item 1, Patents, printed pp.12–14; historical changes cross-checked to FY2023 pp.11–12 and FY2024 pp.11–13"
+        }
+      }
+    ],
+    "capacityProjects": [
+      {
+        "name": {
+          "zh": "印第安纳多基地扩建",
+          "en": "Indiana multi-site expansion"
+        },
+        "commitment": {
+          "zh": "FY2025 Item 1 将 Indiana 列入新增产能基地，但未披露逐基地投资承诺金额；不得把公司整体资本开支分配至该基地。",
+          "en": "The FY2025 Item 1 lists Indiana among new capacity sites but provides no site-level investment commitment; company-wide capital expenditure is not allocated to this site."
+        },
+        "source": {
+          "zh": "FY2025 Form 10-K，Item 1，Raw Materials and Product Supply，印刷 p.21",
+          "en": "Eli Lilly FY2025 Form 10-K, Item 1, Raw Materials and Product Supply, printed p.21"
+        }
+      },
+      {
+        "name": {
+          "zh": "北卡罗来纳注射剂与原料产能",
+          "en": "North Carolina injectable and active-ingredient capacity"
+        },
+        "commitment": {
+          "zh": "Research Triangle Park 已于 FY2023 开始商业生产，Concord 等基地继续列入扩产；官方未单列投资承诺金额。",
+          "en": "Research Triangle Park began commercial production in FY2023 and Concord remained in the expansion program; no separate investment commitment was disclosed."
+        },
+        "source": {
+          "zh": "FY2023 Form 10-K，Item 1，Raw Materials and Product Supply，印刷 p.19；FY2025 Item 1 p.21",
+          "en": "Eli Lilly FY2023 Form 10-K, Item 1, Raw Materials and Product Supply, printed p.19; FY2025 Item 1 p.21"
+        }
+      },
+      {
+        "name": {
+          "zh": "爱尔兰、德国及荷兰欧洲产能网络",
+          "en": "Ireland, Germany and Netherlands manufacturing network"
+        },
+        "commitment": {
+          "zh": "FY2025 将爱尔兰、德国与荷兰纳入新增基地网络，未披露逐基地金额；三地不能与公司整体资本开支直接等同。",
+          "en": "FY2025 lists Ireland, Germany and the Netherlands in the new-site network without site-level amounts; these projects cannot be equated with company-wide capital expenditure."
+        },
+        "source": {
+          "zh": "FY2025 Form 10-K，Item 1，Raw Materials and Product Supply，印刷 p.21",
+          "en": "Eli Lilly FY2025 Form 10-K, Item 1, Raw Materials and Product Supply, printed p.21"
+        }
+      },
+      {
+        "name": {
+          "zh": "威斯康星注射剂工厂收购",
+          "en": "Wisconsin injectable manufacturing acquisition"
+        },
+        "commitment": {
+          "zh": "2024 年 5 月实际收购价为 924.7 百万美元（扣除取得现金），用于扩展全球注射剂生产网络；这是历史收购价，不是未来资本承诺。",
+          "en": "The May 2024 acquisition price was USD 924.7 million net of cash acquired to expand the global parenteral manufacturing network; this is a historical purchase price, not a future capital commitment."
+        },
+        "source": {
+          "zh": "FY2024 Form 10-K，Item 8，Note 3 Acquisitions，印刷 p.69",
+          "en": "Eli Lilly FY2024 Form 10-K, Item 8, Note 3 Acquisitions, printed p.69"
+        }
+      }
+    ],
+    "siteLevelInvestmentCommitments": {
+      "zh": "三份 Form 10-K 均未披露逐基地投资承诺金额表",
+      "en": "No site-by-site investment commitment table is disclosed in the three Forms 10-K"
+    }
+  },
+  "nonGaapReconciliation": {
+    "gaapNetIncome": [
+      5240.4,
+      10590,
+      20640
+    ],
+    "adjAmortizationIntangibles": [
+      506.2,
+      553.2,
+      488
+    ],
+    "adjAcquiredIprd": [
+      0,
+      0,
+      0
+    ],
+    "adjAssetImpairmentRestructuring": [
+      67.7,
+      860.6,
+      484
+    ],
+    "adjNetInvestmentGainsLosses": [
+      24.8,
+      38.6,
+      -33
+    ],
+    "adjOtherItems": [
+      0,
+      0,
+      0
+    ],
+    "preTaxAdjustmentsTotal": [
+      598.7,
+      1452.4,
+      939
+    ],
+    "adjIncomeTaxEffects": [
+      -126.6,
+      -295.9,
+      189
+    ],
+    "taxLawChangeIncludedInTaxEffects": [
+      0,
+      0,
+      350
+    ],
+    "nonGaapNetIncome": [
+      5712.5,
+      11746.5,
+      21768
+    ],
+    "accountingPolicyNote": {
+      "zh": "FY2023–FY2025 历史 Non-GAAP 净利润与 EPS 均包含 Acquired IPR&D，不作加回，因此 adjAcquiredIprd 为零。FY2025 的 350 美国税法变更与 -161 对应税效合并列入税务影响 189，不计入税前调整。FY2023 Q4 公告的精确 GAAP 净利润为 5,240.4，FY2025 Form 10-K 比较栏以整数列示为 5,240；0.4 仅为跨文件列报精度差，不改变调节桥。全年 EPS 仅披露端点，不以净利润差额反推逐项 EPS。FY2026 指引排除特定日后 Acquired IPR&D 是前瞻呈报变化，不改写历史口径。",
+      "en": "Historical FY2023–FY2025 Non-GAAP net income and EPS include Acquired IPR&D, so no add-back is made and adjAcquiredIprd is zero. The FY2025 United States tax-law change of 350 is combined with corresponding tax effects of -161 within total tax effects of 189, not within pretax adjustments. The FY2023 earnings release reports precise GAAP net income of 5,240.4, while the FY2025 Form 10-K comparative statement rounds it to 5,240; the 0.4 difference is presentation precision only. Annual EPS disclosures provide endpoints without itemized annual EPS bridges, so none is inferred from net income. The FY2026 guidance treatment of Acquired IPR&D after a specified date is prospective and does not alter historical policy."
+    }
+  },
+  "forensicChecks": [
+    {
+      "id": "pharma_single_molecule_concentration",
+      "name": {
+        "zh": "单一分子营收集中度与专利悬崖",
+        "en": "Single-molecule concentration and patent-cliff exposure"
+      },
+      "formula": "(Mounjaro + Zepbound) / Total Revenue * 100",
+      "direction": "lower",
+      "unit": "pct",
+      "thresholds": {
+        "green": 30,
+        "yellow": 45
+      },
+      "metrics": {
+        "revenueTirzepatideTotal": [
+          5339,
+          16466,
+          36508
+        ],
+        "revenueTotal": [
+          34124,
+          45043,
+          65179
+        ]
+      },
+      "valuesByYear": [
+        15.65,
+        36.56,
+        56.01
+      ],
+      "latestValue": 56.01,
+      "status": "red",
+      "calculation": {
+        "zh": "FY2025＝36,508／65,179×100＝56.01%。",
+        "en": "FY2025 equals 36,508 / 65,179 × 100 = 56.01%."
+      },
+      "cpaCommentary": {
+        "zh": "替尔泊肽已贡献逾半收入，单品专利周期成为估值的首要约束。FY2023–FY2025 占比由 15.65% 升至 56.01%，美国与主要欧洲国家化合物专利年份为 2036 与 2037。",
+        "en": "Tirzepatide now generates over half of revenue, making its patent cycle the primary valuation constraint. Its share rose from 15.65% to 56.01%, with compound patent expiries of 2036 in the United States and 2037 in major European countries."
+      },
+      "source": {
+        "zh": "FY2025 Form 10-K，Item 8 Note 2 p.65；Item 1 Patents pp.12–14",
+        "en": "FY2025 Form 10-K, Item 8 Note 2 p.65; Item 1 Patents pp.12–14"
+      }
+    },
+    {
+      "id": "pharma_gtn_rebate_accrual_ratio",
+      "name": {
+        "zh": "医保返利与折扣预提负债敞口",
+        "en": "Gross-to-net rebate and discount accrual exposure"
+      },
+      "formula": "Sales Rebates and Discounts Accrual / Total Revenue * 100",
+      "direction": "lower",
+      "unit": "pct",
+      "thresholds": {
+        "green": 15,
+        "yellow": 22
+      },
+      "metrics": {
+        "salesRebatesAndDiscountsAccrual": [
+          11689,
+          11539,
+          17382
+        ],
+        "revenueTotal": [
+          34124,
+          45043,
+          65179
+        ]
+      },
+      "valuesByYear": [
+        34.25,
+        25.62,
+        26.67
+      ],
+      "latestValue": 26.67,
+      "status": "red",
+      "calculation": {
+        "zh": "FY2025＝17,382／65,179×100＝26.67%；5% 负债变化的收入敏感度为 897。",
+        "en": "FY2025 equals 17,382 / 65,179 × 100 = 26.67%; the disclosed revenue sensitivity to a 5% liability change is 897."
+      },
+      "cpaCommentary": {
+        "zh": "返利预提已超过全年净收入四分之一，估算变化足以显著影响收入确认。FY2025 负债为 17,382，官方估计负债变化 5% 将影响收入约 897；滚动表与资产负债表范围不同，不直接勾稽。",
+        "en": "Rebate accruals now exceed one quarter of annual revenue, making estimation changes material to reported results. The FY2025 balance is 17,382 and the disclosed 5% sensitivity is approximately 897; the roll-forward and balance-sheet scopes differ and are not directly reconciled."
+      },
+      "source": {
+        "zh": "FY2025 Form 10-K，Item 8 合并资产负债表 p.59；Item 7 p.54",
+        "en": "FY2025 Form 10-K, Item 8 Consolidated Balance Sheets p.59; Item 7 p.54"
+      }
+    },
+    {
+      "id": "pharma_acquired_iprd_drag",
+      "name": {
+        "zh": "外购在研研发对税前盈利的侵蚀",
+        "en": "Acquired IPR&D drag on pretax earnings"
+      },
+      "formula": "Acquired IPR&D / (Pre-Tax Income + Acquired IPR&D) * 100",
+      "direction": "lower",
+      "unit": "pct",
+      "thresholds": {
+        "green": 8,
+        "yellow": 15
+      },
+      "metrics": {
+        "acquiredIprdExp": [
+          3800,
+          3280,
+          2910
+        ],
+        "profitBeforeTax": [
+          6554,
+          12680,
+          25731
+        ]
+      },
+      "valuesByYear": [
+        36.7,
+        20.55,
+        10.16
+      ],
+      "latestValue": 10.16,
+      "status": "yellow",
+      "calculation": {
+        "zh": "FY2025＝2,910／(25,731＋2,910)×100＝10.16%。",
+        "en": "FY2025 equals 2,910 / (25,731 + 2,910) × 100 = 10.16%."
+      },
+      "cpaCommentary": {
+        "zh": "外购管线持续侵蚀税前盈利，不能在核心经营成本中被视为偶发项目。三年费用分别为 3,800、3,280 与 2,910，Core EBIT 始终扣除该项，Non-GAAP 加回不改变估值口径。",
+        "en": "Pipeline purchases repeatedly erode pretax earnings and should not be treated as incidental operating costs. Expense was 3,800, 3,280 and 2,910; Core EBIT always deducts it even when Non-GAAP earnings add it back."
+      },
+      "source": {
+        "zh": "FY2025 Form 10-K，Item 8 合并经营报表 p.57；官方 Non-GAAP 调节",
+        "en": "FY2025 Form 10-K, Item 8 Consolidated Statements of Operations p.57; official Non-GAAP reconciliations"
+      }
+    },
+    {
+      "id": "pharma_fcf_cash_conversion",
+      "name": {
+        "zh": "自由现金流含金量与营运资金占用",
+        "en": "Free-cash-flow conversion and working-capital absorption"
+      },
+      "formula": "(Operating Cash Flow - PPE Capex) / GAAP Net Income * 100",
+      "direction": "higher",
+      "unit": "pct",
+      "thresholds": {
+        "green": 80,
+        "yellow": 55
+      },
+      "metrics": {
+        "operatingCashFlow_IFRS": [
+          4240,
+          8818,
+          16813
+        ],
+        "capexPPE": [
+          3448,
+          5058,
+          7841
+        ],
+        "netProfitIFRS": [
+          5240,
+          10590,
+          20640
+        ],
+        "workingCapitalCashOutflow": [
+          3055,
+          5384,
+          8093
+        ],
+        "inventoryWorkInProcess": [
+          3248.6,
+          3979,
+          8183
+        ],
+        "acquiredIprdAndIntangiblesCashOutflow": [
+          3944,
+          3346,
+          3008
+        ],
+        "allInFreeCashFlow": [
+          -3152,
+          414,
+          5964
+        ]
+      },
+      "valuesByYear": [
+        15.11,
+        35.51,
+        43.47
+      ],
+      "latestValue": 43.47,
+      "status": "red",
+      "calculation": {
+        "zh": "FY2025＝(16,813－7,841)／20,640×100＝43.47%；全口径 FCF／净利润＝28.90%。",
+        "en": "FY2025 equals (16,813 - 7,841) / 20,640 × 100 = 43.47%; all-in FCF to net income is 28.90%."
+      },
+      "cpaCommentary": {
+        "zh": "扩产与营运资金显著压低现金转化，会计利润尚未充分变为自由现金。FY2025 营运资金流出 8,093，自由现金流转化 43.47%，再扣外购研发后仅为 28.90%。",
+        "en": "Capacity expansion and working capital materially suppress cash conversion, leaving accounting profits well ahead of free cash flow. FY2025 working-capital outflow was 8,093 and conversion was 43.47%, falling to 28.90% after acquired research purchases."
+      },
+      "source": {
+        "zh": "FY2025 Form 10-K，Item 8 合并现金流量表 p.61；Note 6 p.70",
+        "en": "FY2025 Form 10-K, Item 8 Consolidated Statements of Cash Flows p.61; Note 6 p.70"
+      }
+    },
+    {
+      "id": "pharma_cip_manufacturing_overhang",
+      "name": {
+        "zh": "在建工程与未来转固折旧预警",
+        "en": "Construction-in-progress and future depreciation warning"
+      },
+      "formula": "Construction in Progress / Net Property and Equipment * 100",
+      "direction": "lower",
+      "unit": "pct",
+      "thresholds": {
+        "green": 30,
+        "yellow": 45
+      },
+      "metrics": {
+        "constructionInProgress": [
+          5084.1,
+          8245,
+          13013
+        ],
+        "propertyAndEquipmentNet": [
+          12913.6,
+          17102,
+          24675
+        ]
+      },
+      "valuesByYear": [
+        39.37,
+        48.21,
+        52.74
+      ],
+      "latestValue": 52.74,
+      "status": "red",
+      "calculation": {
+        "zh": "FY2025＝13,013／24,675×100＝52.74%。",
+        "en": "FY2025 equals 13,013 / 24,675 × 100 = 52.74%."
+      },
+      "cpaCommentary": {
+        "zh": "在建工程已超过固定资产净额一半，未来转固将考验利润率与产能利用。CIP 占比由 39.36% 升至 52.74%，13,013 的在建规模意味着折旧压力具有滞后性。",
+        "en": "Construction in progress exceeds half of net plant assets, creating future depreciation and utilization challenges. The ratio rose from 39.36% to 52.74%, and the 13,013 balance implies a lagged depreciation burden."
+      },
+      "source": {
+        "zh": "FY2023 Form 10-K，Note 9 p.84；FY2025 Form 10-K，Note 9 p.75",
+        "en": "FY2023 Form 10-K, Note 9 p.84; FY2025 Form 10-K, Note 9 p.75"
+      }
+    },
+    {
+      "id": "pharma_wholesaler_and_leverage_check",
+      "name": {
+        "zh": "批发商渠道与净债务杠杆安全垫",
+        "en": "Wholesaler concentration and net-debt leverage headroom"
+      },
+      "formula": "Net Debt / (Core EBIT + D&A)",
+      "direction": "lower",
+      "unit": "x",
+      "thresholds": {
+        "green": 1.2,
+        "yellow": 2.0
+      },
+      "metrics": {
+        "netDebtUsdMillion": [
+          22297.6,
+          30221,
+          35130
+        ],
+        "operatingProfitEBIT": [
+          6525,
+          13760,
+          26786
+        ],
+        "depreciationAndAmortization": [
+          1527,
+          1767,
+          1997
+        ],
+        "topThreeWholesalersSharePct": [
+          null,
+          null,
+          null
+        ],
+        "dividendsPaid": [
+          4069,
+          4680,
+          5384
+        ],
+        "shareBuybacks": [
+          750,
+          2500,
+          4108
+        ],
+        "shareholderReturnsTotal": [
+          4819,
+          7180,
+          9492
+        ]
+      },
+      "valuesByYear": [
+        2.77,
+        1.95,
+        1.22
+      ],
+      "latestValue": 1.22,
+      "status": "yellow",
+      "calculation": {
+        "zh": "FY2025＝35,130／(26,786＋1,997)＝1.22x；股息及回购合计 9,492。",
+        "en": "FY2025 equals 35,130 / (26,786 + 1,997) = 1.22x; dividends and repurchases total 9,492."
+      },
+      "cpaCommentary": {
+        "zh": "杠杆已降至接近绿灯阈值，但债务融资仍在支撑扩产与股东回报。FY2025 净债务为 35,130，杠杆 1.22x；批发商精确合计未披露，不以共同区间冒充点估计。",
+        "en": "Leverage now approaches the green threshold, although debt still supports capacity expansion and shareholder distributions. FY2025 net debt is 35,130 and leverage is 1.22x; precise wholesaler concentration is undisclosed and no common range is presented as a point estimate."
+      },
+      "source": {
+        "zh": "FY2025 Form 10-K，Note 7 p.71、Note 11 p.76、Note 2 p.63；Item 8 p.61",
+        "en": "FY2025 Form 10-K, Note 7 p.71, Note 11 p.76 and Note 2 p.63; Item 8 p.61"
+      }
+    }
+  ],
+  "behavioralMoat": [
+    {
+      "title": {
+        "zh": "双靶点疗效与专利期高毛利",
+        "en": "Dual-receptor efficacy and patent-period margins"
+      },
+      "psychologyLogic": {
+        "zh": "双靶点疗效与给药便利性强化患者持续治疗意愿，也提高医生转换处方的门槛。替尔泊肽的临床价值通过双品牌适应症覆盖转化为复购与处方黏性，但支付方仍控制可及性。",
+        "en": "Dual-receptor efficacy and convenient dosing reinforce persistence while raising the clinical barrier to switching therapies. Clinical value supports repeat prescribing across two brands and indications, although payers still control access."
+      },
+      "financialImpact": {
+        "zh": "高毛利增长仍依赖替尔泊肽放量，价格让步与替代疗法会压缩超额回报。FY2025 双品牌收入为 36,508，GAAP 毛利率为 83.0%，但单分子占比已达 56.0%。",
+        "en": "High-margin growth remains tied to tirzepatide uptake, while pricing concessions and substitutes can compress excess returns. FY2025 brand revenue was 36,508 with an 83.0% GAAP gross margin and a 56.0% molecule share."
+      },
+      "source": {
+        "zh": "FY2025 Form 10-K，Item 1 产品与专利、Item 8 Note 2 p.65、合并经营报表 p.57",
+        "en": "FY2025 Form 10-K, Item 1 products and patents, Item 8 Note 2 p.65 and Statements of Operations p.57"
+      }
+    },
+    {
+      "title": {
+        "zh": "内部研发、外购管线与无菌产能",
+        "en": "Internal research, acquired pipelines and sterile capacity"
+      },
+      "psychologyLogic": {
+        "zh": "复杂工艺与长期产能学习曲线，使可靠供应本身成为竞争壁垒。分子专利之外，多肽合成、无菌灌装与注射装置放大的执行经验决定可交付规模。",
+        "en": "Complex sterile manufacturing and lengthy capacity learning curves make reliable supply a competitive barrier in itself. Beyond molecule patents, execution in peptide synthesis, sterile filling and device scale-up determines deliverable supply."
+      },
+      "financialImpact": {
+        "zh": "建厂与外购研发同步消耗现金，规模壁垒因此伴随折旧和杠杆成本。FY2025 在建工程 13,013、外购研发 2,910、固定资产资本开支 7,841，全口径自由现金流仅 5,964。",
+        "en": "Plant construction and pipeline purchases consume cash together, attaching depreciation and leverage costs to the scale barrier. FY2025 construction in progress was 13,013, acquired research 2,910 and capital expenditure 7,841, leaving all-in free cash flow of 5,964."
+      },
+      "source": {
+        "zh": "FY2025 Form 10-K，Item 1 p.21、Note 9 p.75、Item 8 pp.57 与 61",
+        "en": "FY2025 Form 10-K, Item 1 p.21, Note 9 p.75 and Item 8 pp.57 and 61"
+      }
+    },
+    {
+      "title": {
+        "zh": "医保返利、渠道集中与专利边界",
+        "en": "Rebates, channel concentration and patent limits"
+      },
+      "psychologyLogic": {
+        "zh": "医保谈判与渠道集中削弱单方面定价能力，使账面品牌实力受制于支付方规则。三大批发商只披露共同区间，精确敞口不可从公开资料进一步拆解。",
+        "en": "Payer negotiation and concentrated distribution constrain unilateral pricing, making brand strength dependent on reimbursement rules. Only common ranges are disclosed for the three wholesalers, preventing a precise decomposition of channel exposure."
+      },
+      "financialImpact": {
+        "zh": "返利与专利期限限制现金流外推空间，估值必须采用审慎增长假设。FY2025 返利预提为 17,382，占收入 26.7%；估值采用 14.0% 五年收入增速与 3.25% 永续增速。",
+        "en": "Rebates and finite patent lives limit cash-flow extrapolation, requiring disciplined growth assumptions in valuation models. FY2025 rebate accruals were 17,382 or 26.7% of revenue; the scenario uses 14.0% five-year growth and 3.25% terminal growth."
+      },
+      "source": {
+        "zh": "FY2025 Form 10-K，Item 8 p.59、Item 7 p.54、Note 2 p.63、Item 1 Patents pp.12–14",
+        "en": "FY2025 Form 10-K, Item 8 p.59, Item 7 p.54, Note 2 p.63 and Item 1 Patents pp.12–14"
+      }
+    }
+  ],
+  "dcfAssumptionsBase": {
+    "valuationModel": "fcff",
+    "projectionYears": 5,
+    "revenueCagr5YrBasePct": 14.0,
+    "grossMarginTargetPct": 81.0,
+    "ebitMarginTargetPct": 42.0,
+    "effectiveTaxRatePct": 19.0,
+    "capexPctOfRevenue": 10.0,
+    "daPctOfRevenue": 4.25,
+    "nwcChangePctOfRevenueDelta": 11.0,
+    "waccBasePct": 9.0,
+    "terminalGrowthPct": 3.25,
+    "comparableMultiples": {
+      "peers": [
+        "Novo Nordisk (NVO.US)",
+        "Johnson & Johnson (JNJ.US)",
+        "AbbVie (ABBV.US)",
+        "Merck & Co. (MRK.US)"
+      ],
+      "targetPERange": [
+        22.0,
+        32.0
+      ],
+      "targetEvEbitdaRange": [
+        17.0,
+        25.0
+      ]
+    },
+    "rationale": {
+      "zh": "基准情景以 FY2025 收入 65,179 与 Core EBIT 率 41.1% 为起点，五年收入复合增速 14.0%，第五年 Core EBIT 率 42.0%，并保留外购管线成本。显性期 FCFF 现值 99,524.5，终值现值 394,259.9，企业价值 493,784.3；净现金 -36,492.0 已包含 ASC 842 经营租赁负债，股权价值 457,292.3，每股价值 US$508.50。相对 2026-12-21 已完成交易日收盘价 US$1314.47，情景差为 -61.3%。3.25% 永续增速受到专利悬崖约束，本结果仅为假设复算。",
+      "en": "The base scenario starts from FY2025 revenue of 65,179 and a 41.1% Core EBIT margin, uses 14.0% five-year revenue growth and reaches a 42.0% margin while retaining acquired pipeline costs. Explicit-period FCFF present value is 99,524.5, terminal present value is 394,259.9, and enterprise value is 493,784.3. Net cash of -36,492.0 includes ASC 842 operating leases, producing equity value of 457,292.3 and US$508.50 per share. Against the completed 2026-12-21 close of US$1314.47, the scenario difference is -61.3%. Terminal growth of 3.25% is constrained by patent expiry; this is a scenario recomputation only."
+    }
+  },
+  "managementCredibility": {
+    "overallScorePct": 75.0,
+    "verdict": {
+      "zh": "共核验 14 项承诺，其中 10 项已届满并计分，管理层兑现评分为 75.0%；FY2026 未届满事项一律不计分。",
+      "en": "Of 14 commitments reviewed, 10 have matured and are scored, producing a management credibility score of 75.0%. Open FY2026 commitments are excluded from scoring."
+    },
+    "promises": [
+      {
+        "id": "P01",
+        "dateOrReportMade": {
+          "zh": "2023-11-02",
+          "en": "2023-11-02"
+        },
+        "executive": {
+          "zh": "礼来公司（公司指引）",
+          "en": "Eli Lilly and Company (company guidance)"
+        },
+        "category": {
+          "zh": "FY2023 最终指引",
+          "en": "FY2023 final guidance"
+        },
+        "promiseStatement": {
+          "zh": "FY2023 最终指引为收入 334–339 亿美元、Non-GAAP 摊薄 EPS 6.50–6.70 美元；仅包含截至第三季度已发生的 Acquired IPR&D。",
+          "en": "Final FY2023 guidance called for revenue of USD 33.4–33.9 billion and Non-GAAP diluted EPS of USD 6.50–6.70, including only Acquired IPR&D incurred through the third quarter."
+        },
+        "targetPeriod": {
+          "zh": "FY2023",
+          "en": "FY2023"
+        },
+        "targetMetric": {
+          "zh": "收入 334–339 亿美元；Non-GAAP EPS 6.50–6.70 美元",
+          "en": "Revenue of USD 33.4–33.9 billion; Non-GAAP EPS of USD 6.50–6.70"
+        },
+        "actualResult": {
+          "zh": "收入 341.241 亿美元，超过上限；Non-GAAP EPS 6.32 美元，低于下限。实绩包含第四季度 Acquired IPR&D 的 EPS 影响 0.62 美元，与指引范围存在口径差异。",
+          "en": "Revenue was USD 34.1241 billion, above the upper bound, while Non-GAAP EPS was USD 6.32, below the lower bound. Results include a USD 0.62 fourth-quarter Acquired IPR&D EPS effect, creating a scope difference from guidance."
+        },
+        "status": "partial",
+        "evidenceTier": "T1",
+        "sourcePromise": {
+          "zh": "官方一手来源：S04 2023 Financial Guidance；開頭 guidance bullet；acquired IPR&D guidance paragraph",
+          "en": "Tier-1 official sources: S04 2023 Financial Guidance； guidance bullet；acquired IPR&D guidance paragraph"
+        },
+        "sourceActual": {
+          "zh": "官方一手来源：S01 Operating Results (Unaudited) – REPORTED；Reconciliation table；Fourth-Quarter Non-GAAP Measures",
+          "en": "Tier-1 official sources: S01 Operating Results (Unaudited) – REPORTED；Reconciliation table；Fourth-Quarter Non-GAAP Measures"
+        },
+        "verificationNote": {
+          "zh": "收入超额但 EPS 未达，按部分兑现处理并保留费用口径差异。",
+          "en": "Revenue exceeded guidance but EPS missed; score as partial while retaining the expense-scope distinction."
+        },
+        "scoringMethod": {
+          "zh": "收入超越、EPS 未达，按部分兑现计 50 分。",
+          "en": "Revenue exceeded guidance but EPS missed; partial achievement scores 50."
+        }
+      },
+      {
+        "id": "P02",
+        "dateOrReportMade": {
+          "zh": "2024-02-06",
+          "en": "2024-02-06"
+        },
+        "executive": {
+          "zh": "礼来公司（公司指引）",
+          "en": "Eli Lilly and Company (company guidance)"
+        },
+        "category": {
+          "zh": "FY2024 初始指引",
+          "en": "FY2024 initial guidance"
+        },
+        "promiseStatement": {
+          "zh": "FY2024 初始指引为收入 404–416 亿美元、Non-GAAP 摊薄 EPS 12.20–12.70 美元。",
+          "en": "Initial FY2024 guidance called for revenue of USD 40.4–41.6 billion and Non-GAAP diluted EPS of USD 12.20–12.70."
+        },
+        "targetPeriod": {
+          "zh": "FY2024",
+          "en": "FY2024"
+        },
+        "targetMetric": {
+          "zh": "收入 404–416 亿美元；Non-GAAP EPS 12.20–12.70 美元",
+          "en": "Revenue of USD 40.4–41.6 billion; Non-GAAP EPS of USD 12.20–12.70"
+        },
+        "actualResult": {
+          "zh": "收入 450.427 亿美元、Non-GAAP EPS 12.99 美元，均超过上限；全年 Acquired IPR&D 3,280.4 百万美元未加回。",
+          "en": "Revenue was USD 45.0427 billion and Non-GAAP EPS was USD 12.99, both above the upper bounds; full-year Acquired IPR&D of 3,280.4 was not added back."
+        },
+        "status": "exceeded",
+        "evidenceTier": "T1",
+        "sourcePromise": {
+          "zh": "官方一手来源：S01 2024 Financial Guidance；guidance summary table",
+          "en": "Tier-1 official sources: S01 2024 Financial Guidance；guidance summary table"
+        },
+        "sourceActual": {
+          "zh": "官方一手来源：S02 Operating Results (Unaudited) – REPORTED；Reconciliation table",
+          "en": "Tier-1 official sources: S02 Operating Results (Unaudited) – REPORTED；Reconciliation table"
+        },
+        "verificationNote": {
+          "zh": "两项指标均超越初始指引上限。",
+          "en": "Both measures exceeded their initial guidance upper bounds."
+        },
+        "scoringMethod": {
+          "zh": "已届满且超过指引上限，计 100 分。",
+          "en": "Matured and exceeded the guidance upper bound; score 100."
+        }
+      },
+      {
+        "id": "P03",
+        "dateOrReportMade": {
+          "zh": "2024-10-30",
+          "en": "2024-10-30"
+        },
+        "executive": {
+          "zh": "礼来公司；David A. Ricks（后续说明）",
+          "en": "Eli Lilly and Company; David A. Ricks (subsequent explanation)"
+        },
+        "category": {
+          "zh": "FY2024 更新指引",
+          "en": "FY2024 updated guidance"
+        },
+        "promiseStatement": {
+          "zh": "FY2024 第三季度更新指引为收入 454–460 亿美元、Non-GAAP EPS 13.02–13.52 美元；仅包含截至第三季度的 Acquired IPR&D。",
+          "en": "Updated third-quarter FY2024 guidance called for revenue of USD 45.4–46.0 billion and Non-GAAP EPS of USD 13.02–13.52, including Acquired IPR&D only through the third quarter."
+        },
+        "targetPeriod": {
+          "zh": "FY2024；2025-01-14 管理层说明",
+          "en": "FY2024; management explanation on 2025-01-14"
+        },
+        "targetMetric": {
+          "zh": "收入 454–460 亿美元；Non-GAAP EPS 13.02–13.52 美元",
+          "en": "Revenue of USD 45.4–46.0 billion; Non-GAAP EPS of USD 13.02–13.52"
+        },
+        "actualResult": {
+          "zh": "收入 450.427 亿美元、Non-GAAP EPS 12.99 美元，均低于下限。Ricks 将收入偏离归因于美国 incretin 市场加速假设及年末渠道库存低于预期。",
+          "en": "Revenue was USD 45.0427 billion and Non-GAAP EPS was USD 12.99, both below the lower bounds. Ricks cited the assumed acceleration of the United States incretin market and lower-than-expected year-end channel inventory."
+        },
+        "status": "missed",
+        "evidenceTier": "T1",
+        "sourcePromise": {
+          "zh": "官方一手来源：S05 2024 Financial Guidance；開頭 guidance bullets",
+          "en": "Tier-1 official sources: S05 2024 Financial Guidance； guidance bullets"
+        },
+        "sourceActual": {
+          "zh": "官方一手来源：S02 Operating Results；Reconciliation table; S06 David A. Ricks quotation，含 or about 3% 及 channel inventory 原句",
+          "en": "Tier-1 official sources: S02 Operating Results；Reconciliation table; S06 David A. Ricks quotation， or about 3% channel inventory"
+        },
+        "verificationNote": {
+          "zh": "两项均未达到更新指引，保留渠道库存导致的偏离，不计分宽免。",
+          "en": "Both measures missed updated guidance; the channel-inventory shortfall is retained without scoring leniency."
+        },
+        "scoringMethod": {
+          "zh": "已届满但未达到指引，计 0 分。",
+          "en": "Matured but missed guidance; score zero."
+        }
+      },
+      {
+        "id": "P04",
+        "dateOrReportMade": {
+          "zh": "2025-02-06",
+          "en": "2025-02-06"
+        },
+        "executive": {
+          "zh": "礼来公司（公司指引）",
+          "en": "Eli Lilly and Company (company guidance)"
+        },
+        "category": {
+          "zh": "FY2025 收入指引",
+          "en": "FY2025 revenue guidance"
+        },
+        "promiseStatement": {
+          "zh": "FY2025 初始收入指引为 580–610 亿美元。",
+          "en": "Initial FY2025 revenue guidance was USD 58.0–61.0 billion."
+        },
+        "targetPeriod": {
+          "zh": "FY2025",
+          "en": "FY2025"
+        },
+        "targetMetric": {
+          "zh": "收入 580–610 亿美元",
+          "en": "Revenue of USD 58.0–61.0 billion"
+        },
+        "actualResult": {
+          "zh": "收入 651.79 亿美元，超过指引上限。",
+          "en": "Revenue was USD 65.179 billion, above the guidance upper bound."
+        },
+        "status": "exceeded",
+        "evidenceTier": "T1",
+        "sourcePromise": {
+          "zh": "官方一手来源：S02 2025 Financial Guidance；guidance summary table",
+          "en": "Tier-1 official sources: S02 2025 Financial Guidance；guidance summary table"
+        },
+        "sourceActual": {
+          "zh": "官方一手来源：S03 Operating Results (Unaudited) – REPORTED；Selected Revenue Highlights",
+          "en": "Tier-1 official sources: S03 Operating Results (Unaudited) – REPORTED；Selected Revenue Highlights"
+        },
+        "verificationNote": {
+          "zh": "实际收入超过初始指引上限。",
+          "en": "Actual revenue exceeded the initial guidance upper bound."
+        },
+        "scoringMethod": {
+          "zh": "已届满且超过指引上限，计 100 分。",
+          "en": "Matured and exceeded the guidance upper bound; score 100."
+        }
+      },
+      {
+        "id": "P05",
+        "dateOrReportMade": {
+          "zh": "2025-02-06",
+          "en": "2025-02-06"
+        },
+        "executive": {
+          "zh": "礼来公司（公司指引）",
+          "en": "Eli Lilly and Company (company guidance)"
+        },
+        "category": {
+          "zh": "FY2025 EPS 指引",
+          "en": "FY2025 EPS guidance"
+        },
+        "promiseStatement": {
+          "zh": "FY2025 初始 Non-GAAP 摊薄 EPS 指引为 22.50–24.00 美元。",
+          "en": "Initial FY2025 Non-GAAP diluted EPS guidance was USD 22.50–24.00."
+        },
+        "targetPeriod": {
+          "zh": "FY2025",
+          "en": "FY2025"
+        },
+        "targetMetric": {
+          "zh": "Non-GAAP EPS 22.50–24.00 美元",
+          "en": "Non-GAAP EPS of USD 22.50–24.00"
+        },
+        "actualResult": {
+          "zh": "Non-GAAP 摊薄 EPS 24.21 美元，超过上限；Acquired IPR&D 未加回后再比较。",
+          "en": "Non-GAAP diluted EPS was USD 24.21, above the upper bound; Acquired IPR&D was not added back for the comparison."
+        },
+        "status": "exceeded",
+        "evidenceTier": "T1",
+        "sourcePromise": {
+          "zh": "官方一手来源：S02 2025 Financial Guidance；EPS reconciliation and guidance summary table",
+          "en": "Tier-1 official sources: S02 2025 Financial Guidance；EPS reconciliation and guidance summary table"
+        },
+        "sourceActual": {
+          "zh": "官方一手来源：S03 Reconciliation of GAAP Reported to Selected Non-GAAP Adjusted Information；Operating Results",
+          "en": "Tier-1 official sources: S03 Reconciliation of GAAP Reported to Selected Non-GAAP Adjusted Information；Operating Results"
+        },
+        "verificationNote": {
+          "zh": "按公告原口径超过 EPS 指引上限。",
+          "en": "Reported EPS exceeded the guidance upper bound on the issuer's stated basis."
+        },
+        "scoringMethod": {
+          "zh": "已届满且超过指引上限，计 100 分。",
+          "en": "Matured and exceeded the guidance upper bound; score 100."
+        }
+      },
+      {
+        "id": "P06",
+        "dateOrReportMade": {
+          "zh": "2025-02-06",
+          "en": "2025-02-06"
+        },
+        "executive": {
+          "zh": "礼来公司（公司指引）",
+          "en": "Eli Lilly and Company (company guidance)"
+        },
+        "category": {
+          "zh": "Incretin 可销售剂量",
+          "en": "Saleable incretin doses"
+        },
+        "promiseStatement": {
+          "zh": "预计 2025 上半年可销售 incretin 剂量至少达到 2024 上半年的 1.6 倍。",
+          "en": "Expected saleable incretin doses in the first half of 2025 to be at least 1.6 times the first-half 2024 level."
+        },
+        "targetPeriod": {
+          "zh": "2025 上半年对 2024 上半年",
+          "en": "First half 2025 versus first half 2024"
+        },
+        "targetMetric": {
+          "zh": "可销售剂量至少 1.6 倍",
+          "en": "At least 1.6 times saleable doses"
+        },
+        "actualResult": {
+          "zh": "2025 年第二季度官方简报第 5 页确认，2025 上半年产量达到 2024 上半年的 1.6 倍，达到目标。",
+          "en": "The official second-quarter 2025 presentation, slide 5, confirmed 1.6 times more saleable incretin doses in the first half of 2025 than in the first half of 2024."
+        },
+        "status": "met",
+        "evidenceTier": "T1",
+        "sourcePromise": {
+          "zh": "官方一手来源：S02 2025 Financial Guidance，含 at least 1.6 times 的段落",
+          "en": "Tier-1 official sources: S02 2025 Financial Guidance， at least 1.6 times"
+        },
+        "sourceActual": {
+          "zh": "官方一手来源：S07 Slide 5, Q2 2025 Summary, Invest in Future Innovation",
+          "en": "Tier-1 official sources: S07 Slide 5, Q2 2025 Summary, Invest in Future Innovation"
+        },
+        "verificationNote": {
+          "zh": "官方简报直接确认达到至少 1.6 倍目标。",
+          "en": "The official presentation directly confirms achievement of the at-least-1.6-times target."
+        },
+        "scoringMethod": {
+          "zh": "已届满且达到承诺，计 100 分。",
+          "en": "Matured and achieved the commitment; score 100."
+        }
+      },
+      {
+        "id": "P07",
+        "dateOrReportMade": {
+          "zh": "2024-04-30",
+          "en": "2024-04-30"
+        },
+        "executive": {
+          "zh": "David A. Ricks，董事长兼首席执行官",
+          "en": "David A. Ricks, chair and chief executive officer"
+        },
+        "category": {
+          "zh": "Incretin 供应扩充",
+          "en": "Incretin supply expansion"
+        },
+        "promiseStatement": {
+          "zh": "快速扩大生产能力，使更多患者获得 incretin 药物；未承诺特定 FDA 短缺名单解除日期。",
+          "en": "Rapidly expand manufacturing capacity to make incretin medicines available to more patients; no specific FDA shortage-removal date was promised."
+        },
+        "targetPeriod": {
+          "zh": "持续供应目标；FDA 2024 年监管结果",
+          "en": "Continuing supply objective; 2024 FDA regulatory outcome"
+        },
+        "targetMetric": {
+          "zh": "定性供应扩充结果",
+          "en": "Qualitative supply-expansion outcome"
+        },
+        "actualResult": {
+          "zh": "FDA 于 2024-10-02 首次解除 tirzepatide 注射产品短缺，并于 2024-12-19 重审后再次确认短缺解除，认为供应符合或超过当前及预计需求。",
+          "en": "The FDA first resolved the tirzepatide injection shortage on 2024-10-02 and confirmed resolution after reconsideration on 2024-12-19, finding supply met or exceeded current and projected demand."
+        },
+        "status": "met",
+        "evidenceTier": "T1",
+        "sourcePromise": {
+          "zh": "官方一手来源：S08 David A. Ricks opening quotation",
+          "en": "Tier-1 official sources: S08 David A. Ricks opening quotation"
+        },
+        "sourceActual": {
+          "zh": "官方一手来源：S09 PDF pp. 1–2：時間線、I. Determination; S10 PDF pp. 1–2 及 p. 32：IV. Conclusion",
+          "en": "Tier-1 official sources: S09 PDF pp. 1–2：、I. Determination; S10 PDF pp. 1–2 p. 32：IV. Conclusion"
+        },
+        "verificationNote": {
+          "zh": "以 FDA 结果验证定性供应目标，不虚构日期承诺或作单独因果归因。",
+          "en": "The FDA outcome verifies the qualitative supply objective without inventing a date commitment or sole-cause attribution."
+        },
+        "scoringMethod": {
+          "zh": "已届满且达到承诺，计 100 分。",
+          "en": "Matured and achieved the commitment; score 100."
+        }
+      },
+      {
+        "id": "P08",
+        "dateOrReportMade": {
+          "zh": "2023-11-02",
+          "en": "2023-11-02"
+        },
+        "executive": {
+          "zh": "礼来公司",
+          "en": "Eli Lilly and Company"
+        },
+        "category": {
+          "zh": "Kisunla 审批时点",
+          "en": "Kisunla approval timing"
+        },
+        "promiseStatement": {
+          "zh": "将 donanemab 治疗早期症状性阿尔茨海默病的预期 FDA 行动时点更新为 2024 年第一季度。",
+          "en": "Updated the expected FDA action timing for donanemab in early symptomatic Alzheimer's disease to the first quarter of 2024."
+        },
+        "targetPeriod": {
+          "zh": "2024 年第一季度",
+          "en": "First quarter 2024"
+        },
+        "targetMetric": {
+          "zh": "2024 年第一季度前完成 FDA 行动",
+          "en": "FDA action by the first quarter of 2024"
+        },
+        "actualResult": {
+          "zh": "FDA 于 2024-07-02 批准 Kisunla；原第一季度时点未达，延迟后于 2024 年内完成。",
+          "en": "The FDA approved Kisunla on 2024-07-02. The original first-quarter timing was missed, although approval occurred later in 2024."
+        },
+        "status": "delayed",
+        "evidenceTier": "T1",
+        "sourcePromise": {
+          "zh": "官方一手来源：S04 Pipeline/regulatory bullet：Updated timing of expected FDA action ... to Q1 2024",
+          "en": "Tier-1 official sources: S04 Pipeline/regulatory bullet：Updated timing of expected FDA action ... to Q1 2024"
+        },
+        "sourceActual": {
+          "zh": "官方一手来源：S11 Action：FDA has approved Kisunla；頁面發布日 2024-07-02",
+          "en": "Tier-1 official sources: S11 Action：FDA has approved Kisunla； 2024-07-02"
+        },
+        "verificationNote": {
+          "zh": "后续获批不能抵消原时点延迟，按 delayed 计零分。",
+          "en": "Later approval does not offset the original timing delay; score delayed at zero."
+        },
+        "scoringMethod": {
+          "zh": "原时点未达，虽后续完成仍按 delayed 计 0 分。",
+          "en": "The original timing was missed; later completion still scores zero as delayed."
+        }
+      },
+      {
+        "id": "P09",
+        "dateOrReportMade": {
+          "zh": "2025-04-17",
+          "en": "2025-04-17"
+        },
+        "executive": {
+          "zh": "礼来公司",
+          "en": "Eli Lilly and Company"
+        },
+        "category": {
+          "zh": "Orforglipron 注册申报",
+          "en": "Orforglipron regulatory submissions"
+        },
+        "promiseStatement": {
+          "zh": "预计 2025 年底前提交 orforglipron 体重管理适应症申请，并于 2026 年提交 2 型糖尿病申请。",
+          "en": "Expected to submit orforglipron for weight management by year-end 2025 and for type 2 diabetes in 2026."
+        },
+        "targetPeriod": {
+          "zh": "体重管理：2025 年底；2 型糖尿病：2026 年",
+          "en": "Weight management by year-end 2025; type 2 diabetes in 2026"
+        },
+        "targetMetric": {
+          "zh": "完成两项适应症的监管申报",
+          "en": "Complete regulatory submissions for both indications"
+        },
+        "actualResult": {
+          "zh": "FY2025 Q4 公告确认已向美国和日本提交肥胖申请，并向欧盟提交肥胖及 2 型糖尿病申请；FDA 于 2026-04-01 批准 Foundayo 属于后续里程碑。",
+          "en": "The FY2025 Q4 release confirmed obesity submissions in the United States and Japan and obesity and type-2-diabetes submissions in the European Union. FDA approval of Foundayo on 2026-04-01 is a subsequent milestone."
+        },
+        "status": "met",
+        "evidenceTier": "T1",
+        "sourcePromise": {
+          "zh": "官方一手来源：S12 ACHIEVE-1 discussion 後段：Lilly expects to submit ... by the end of this year ... type 2 diabetes ... in 2026",
+          "en": "Tier-1 official sources: S12 ACHIEVE-1 discussion ：Lilly expects to submit ... by the end of this year ... type 2 diabetes ... in 2026"
+        },
+        "sourceActual": {
+          "zh": "官方一手来源：S03 開頭 Regulatory progress bullet：submissions for orforglipron; S13 Opening paragraph：FDA approval and shipping beginning April 6",
+          "en": "Tier-1 official sources: S03 Regulatory progress bullet：submissions for orforglipron; S13 Opening paragraph：FDA approval and shipping beginning April 6"
+        },
+        "verificationNote": {
+          "zh": "两项申报均已由官方公告确认，后续批准不混入原承诺评分。",
+          "en": "Both submissions were confirmed officially; subsequent approval is excluded from scoring the original commitment."
+        },
+        "scoringMethod": {
+          "zh": "已届满且达到承诺，计 100 分。",
+          "en": "Matured and achieved the commitment; score 100."
+        }
+      },
+      {
+        "id": "P10",
+        "dateOrReportMade": {
+          "zh": "2025-12-11",
+          "en": "2025-12-11"
+        },
+        "executive": {
+          "zh": "Kenneth Custer，心脏代谢健康总裁",
+          "en": "Kenneth Custer, president of Lilly Cardiometabolic Health"
+        },
+        "category": {
+          "zh": "Retatrutide 临床读出",
+          "en": "Retatrutide clinical readouts"
+        },
+        "promiseStatement": {
+          "zh": "预计 2026 年另有七项第三期临床读出。",
+          "en": "Expected seven additional Phase 3 readouts in 2026."
+        },
+        "targetPeriod": {
+          "zh": "2026 年",
+          "en": "2026"
+        },
+        "targetMetric": {
+          "zh": "七项额外第三期临床读出",
+          "en": "Seven additional Phase 3 readouts"
+        },
+        "actualResult": {
+          "zh": "已核实 TRANSCEND-T2D-1、TRIUMPH-2、TRIUMPH-3 及对 Ozempic 2 毫克的头对头第三期结果，但尚无官方逐项清单证明七项全部完成。",
+          "en": "TRANSCEND-T2D-1, TRIUMPH-2, TRIUMPH-3 and a head-to-head Phase 3 result against Ozempic 2 mg are verified, but no official itemized list establishes completion of all seven."
+        },
+        "status": "ongoing",
+        "evidenceTier": "T1",
+        "sourcePromise": {
+          "zh": "官方一手来源：S14 Kenneth Custer quotation；release subheading",
+          "en": "Tier-1 official sources: S14 Kenneth Custer quotation；release subheading"
+        },
+        "sourceActual": {
+          "zh": "官方一手来源：S15 Opening paragraph：TRANSCEND-T2D-1; S16 Opening paragraph：TRIUMPH-2 and TRIUMPH-3; S17 開頭 Pipeline highlights：head-to-head Phase 3 versus Ozempic 2 mg",
+          "en": "Tier-1 official sources: S15 Opening paragraph：TRANSCEND-T2D-1; S16 Opening paragraph：TRIUMPH-2 and TRIUMPH-3; S17 Pipeline highlights：head-to-head Phase 3 versus Ozempic 2 mg"
+        },
+        "verificationNote": {
+          "zh": "进展已披露但七项未完整核实，保持 ongoing 且不计分。",
+          "en": "Progress is disclosed but all seven are not fully verified; retain ongoing status without scoring."
+        },
+        "scoringMethod": {
+          "zh": "未届满或尚未完整核实，不计入评分分母。",
+          "en": "Open or not fully verified; excluded from the scoring denominator."
+        }
+      },
+      {
+        "id": "P11",
+        "dateOrReportMade": {
+          "zh": "2024-12-09",
+          "en": "2024-12-09"
+        },
+        "executive": {
+          "zh": "礼来公司董事会",
+          "en": "Eli Lilly and Company Board of Directors"
+        },
+        "category": {
+          "zh": "股息增长",
+          "en": "Dividend growth"
+        },
+        "promiseStatement": {
+          "zh": "连续第七年将季度股息提高 15%，宣派 2025 年第一季度每股 1.50 美元股息。",
+          "en": "Increased the quarterly dividend by 15% for a seventh consecutive year and declared a first-quarter 2025 dividend of USD 1.50 per share."
+        },
+        "targetPeriod": {
+          "zh": "2025 年第一季度／FY2025",
+          "en": "First quarter 2025 / FY2025"
+        },
+        "targetMetric": {
+          "zh": "季度股息提高 15%；每股 1.50 美元",
+          "en": "15% quarterly-dividend increase; USD 1.50 per share"
+        },
+        "actualResult": {
+          "zh": "FY2025 Q4 公告列示第四季度每股已付股息 1.50 美元对 1.30 美元、全年 6.00 美元对 5.20 美元，公告增幅均为 15%。",
+          "en": "The FY2025 Q4 release reports fourth-quarter dividends paid per share of USD 1.50 versus USD 1.30 and full-year dividends of USD 6.00 versus USD 5.20, both stated as 15% growth."
+        },
+        "status": "met",
+        "evidenceTier": "T1",
+        "sourcePromise": {
+          "zh": "官方一手来源：S18 First two paragraphs：15% increase、$1.50、March 10, 2025",
+          "en": "Tier-1 official sources: S18 First two paragraphs：15% increase、$1.50、March 10, 2025"
+        },
+        "sourceActual": {
+          "zh": "官方一手来源：S03 Operating Results：Dividends paid per share",
+          "en": "Tier-1 official sources: S03 Operating Results：Dividends paid per share"
+        },
+        "verificationNote": {
+          "zh": "15% 股息增长目标已由官方实际支付数据确认。",
+          "en": "The 15% dividend-growth target is confirmed by official payment data."
+        },
+        "scoringMethod": {
+          "zh": "已届满且达到承诺，计 100 分。",
+          "en": "Matured and achieved the commitment; score 100."
+        }
+      },
+      {
+        "id": "P12",
+        "dateOrReportMade": {
+          "zh": "2024-12-09",
+          "en": "2024-12-09"
+        },
+        "executive": {
+          "zh": "Lucas Montarce，执行副总裁兼首席财务官",
+          "en": "Lucas Montarce, executive vice president and chief financial officer"
+        },
+        "category": {
+          "zh": "股票回购执行",
+          "en": "Share-repurchase execution"
+        },
+        "promiseStatement": {
+          "zh": "新 150 亿美元股票回购计划预计在未来三年执行；计划无固定期限且可暂停或终止。",
+          "en": "Expected to execute a new USD 15 billion repurchase program over three years; the program has no fixed expiration and may be suspended or discontinued."
+        },
+        "targetPeriod": {
+          "zh": "约 2025–2027；截至 2026 年第一季度为后续里程碑",
+          "en": "Approximately 2025–2027; first-quarter 2026 is a subsequent milestone"
+        },
+        "targetMetric": {
+          "zh": "三年执行 150 亿美元回购计划",
+          "en": "Execute a USD 15 billion repurchase program over three years"
+        },
+        "actualResult": {
+          "zh": "FY2025 回购 41 亿美元、年末剩余授权 109 亿美元；2026 年第一季度回购 23 亿美元、期末剩余 86 亿美元，计划仍在执行。",
+          "en": "FY2025 repurchases were USD 4.1 billion with USD 10.9 billion remaining; first-quarter 2026 repurchases were USD 2.3 billion with USD 8.6 billion remaining. Execution continues."
+        },
+        "status": "ongoing",
+        "evidenceTier": "T1",
+        "sourcePromise": {
+          "zh": "官方一手来源：S18 Lucas Montarce quotation；repurchase-program terms",
+          "en": "Tier-1 official sources: S18 Lucas Montarce quotation；repurchase-program terms"
+        },
+        "sourceActual": {
+          "zh": "官方一手来源：S19 Item 7, Financial Condition and Liquidity：2025 repurchases and remaining authorization; S20 Note 9: Equity：Q1 2026 repurchases and remaining authorization",
+          "en": "Tier-1 official sources: S19 Item 7, Financial Condition and Liquidity：2025 repurchases and remaining authorization; S20 Note 9: Equity：Q1 2026 repurchases and remaining authorization"
+        },
+        "verificationNote": {
+          "zh": "三年执行期未届满且计划条款允许调整，保持 ongoing 不计分。",
+          "en": "The three-year execution period remains open and program terms permit changes; retain ongoing status without scoring."
+        },
+        "scoringMethod": {
+          "zh": "未届满或尚未完整核实，不计入评分分母。",
+          "en": "Open or not fully verified; excluded from the scoring denominator."
+        }
+      },
+      {
+        "id": "P13",
+        "dateOrReportMade": {
+          "zh": "2026-02-04",
+          "en": "2026-02-04"
+        },
+        "executive": {
+          "zh": "礼来公司（公司指引）",
+          "en": "Eli Lilly and Company (company guidance)"
+        },
+        "category": {
+          "zh": "FY2026 收入指引",
+          "en": "FY2026 revenue guidance"
+        },
+        "promiseStatement": {
+          "zh": "FY2026 初始收入指引为 800–830 亿美元。",
+          "en": "Initial FY2026 revenue guidance was USD 80.0–83.0 billion."
+        },
+        "targetPeriod": {
+          "zh": "FY2026",
+          "en": "FY2026"
+        },
+        "targetMetric": {
+          "zh": "收入 800–830 亿美元",
+          "en": "Revenue of USD 80.0–83.0 billion"
+        },
+        "actualResult": {
+          "zh": "年度尚未结束，无全年实绩；2026 年第三季度将收入指引更新为 910–920 亿美元。",
+          "en": "The year is incomplete and no full-year result exists; third-quarter 2026 guidance was updated to USD 91.0–92.0 billion."
+        },
+        "status": "ongoing",
+        "evidenceTier": "T1",
+        "sourcePromise": {
+          "zh": "官方一手来源：S03 2026 Financial Guidance table",
+          "en": "Tier-1 official sources: S03 2026 Financial Guidance table"
+        },
+        "sourceActual": {
+          "zh": "官方一手来源：S17 2026 Financial Guidance table：Updated Revenue",
+          "en": "Tier-1 official sources: S17 2026 Financial Guidance table：Updated Revenue"
+        },
+        "verificationNote": {
+          "zh": "FY2026 未届满，更新指引仅作后续里程碑，不计分。",
+          "en": "FY2026 remains open; updated guidance is a subsequent milestone and is not scored."
+        },
+        "scoringMethod": {
+          "zh": "未届满或尚未完整核实，不计入评分分母。",
+          "en": "Open or not fully verified; excluded from the scoring denominator."
+        }
+      },
+      {
+        "id": "P14",
+        "dateOrReportMade": {
+          "zh": "2026-02-04",
+          "en": "2026-02-04"
+        },
+        "executive": {
+          "zh": "礼来公司（公司指引）",
+          "en": "Eli Lilly and Company (company guidance)"
+        },
+        "category": {
+          "zh": "FY2026 EPS 指引",
+          "en": "FY2026 EPS guidance"
+        },
+        "promiseStatement": {
+          "zh": "FY2026 初始 Non-GAAP EPS 指引为 33.50–35.00 美元，不包含 2025-12-31 后发生或预期发生的 Acquired IPR&D。",
+          "en": "Initial FY2026 Non-GAAP EPS guidance was USD 33.50–35.00, excluding Acquired IPR&D incurred or expected after 2025-12-31."
+        },
+        "targetPeriod": {
+          "zh": "FY2026",
+          "en": "FY2026"
+        },
+        "targetMetric": {
+          "zh": "Non-GAAP EPS 33.50–35.00 美元",
+          "en": "Non-GAAP EPS of USD 33.50–35.00"
+        },
+        "actualResult": {
+          "zh": "年度尚未结束，无全年实绩；2026 年第三季度更新为 35.00–36.00 美元，最新指引不包含 2026-09-30 后 Acquired IPR&D。",
+          "en": "The year is incomplete and no full-year result exists; third-quarter 2026 guidance was updated to USD 35.00–36.00 and excludes Acquired IPR&D after 2026-09-30."
+        },
+        "status": "ongoing",
+        "evidenceTier": "T1",
+        "sourcePromise": {
+          "zh": "官方一手来源：S03 2026 Financial Guidance table and notes (2)–(4)",
+          "en": "Tier-1 official sources: S03 2026 Financial Guidance table and notes (2)–(4)"
+        },
+        "sourceActual": {
+          "zh": "官方一手来源：S17 2026 Financial Guidance table and notes (1)–(4)",
+          "en": "Tier-1 official sources: S17 2026 Financial Guidance table and notes (1)–(4)"
+        },
+        "verificationNote": {
+          "zh": "FY2026 未届满，且前瞻 IPR&D 口径与历史调节分开，不计分。",
+          "en": "FY2026 remains open and its prospective IPR&D basis is kept separate from historical reconciliations; no score is assigned."
+        },
+        "scoringMethod": {
+          "zh": "未届满或尚未完整核实，不计入评分分母。",
+          "en": "Open or not fully verified; excluded from the scoring denominator."
+        }
+      }
+    ]
+  },
+  "fieldSources": {
+    "incomeStatement": {
+      "revenueTotal": [
+        {
+          "zh": "FY2023 Form 10-K，Item 8，合并经营报表，印刷 p.57",
+          "en": "Eli Lilly FY2023 Form 10-K, Item 8, Consolidated Statements of Operations, printed p.57"
+        },
+        {
+          "zh": "FY2024 Form 10-K，Item 8，合并经营报表，印刷 p.57",
+          "en": "Eli Lilly FY2024 Form 10-K, Item 8, Consolidated Statements of Operations, printed p.57"
+        },
+        {
+          "zh": "FY2025 Form 10-K，Item 8，合并经营报表，印刷 p.57",
+          "en": "Eli Lilly FY2025 Form 10-K, Item 8, Consolidated Statements of Operations, printed p.57"
+        }
+      ],
+      "revenueMounjaro": [
+        {
+          "zh": "FY2023 Form 10-K，Item 8，Note 2 Revenue，印刷 p.65；美国与海外栏相加",
+          "en": "Eli Lilly FY2023 Form 10-K, Item 8, Note 2 Revenue, printed p.65; sum of United States and outside-United States columns"
+        },
+        {
+          "zh": "FY2024 Form 10-K，Item 8，Note 2 Revenue，印刷 p.65；美国与海外栏相加",
+          "en": "Eli Lilly FY2024 Form 10-K, Item 8, Note 2 Revenue, printed p.65; sum of United States and outside-United States columns"
+        },
+        {
+          "zh": "FY2025 Form 10-K，Item 8，Note 2 Revenue，印刷 p.65；美国与海外栏相加",
+          "en": "Eli Lilly FY2025 Form 10-K, Item 8, Note 2 Revenue, printed p.65; sum of United States and outside-United States columns"
+        }
+      ],
+      "revenueZepbound": [
+        {
+          "zh": "FY2023 Form 10-K，Item 8，Note 2 Revenue，印刷 p.65；美国与海外栏相加",
+          "en": "Eli Lilly FY2023 Form 10-K, Item 8, Note 2 Revenue, printed p.65; sum of United States and outside-United States columns"
+        },
+        {
+          "zh": "FY2024 Form 10-K，Item 8，Note 2 Revenue，印刷 p.65；美国与海外栏相加",
+          "en": "Eli Lilly FY2024 Form 10-K, Item 8, Note 2 Revenue, printed p.65; sum of United States and outside-United States columns"
+        },
+        {
+          "zh": "FY2025 Form 10-K，Item 8，Note 2 Revenue，印刷 p.65；美国与海外栏相加",
+          "en": "Eli Lilly FY2025 Form 10-K, Item 8, Note 2 Revenue, printed p.65; sum of United States and outside-United States columns"
+        }
+      ],
+      "revenueTirzepatideTotal": [
+        {
+          "zh": "FY2023 Form 10-K，Item 8，Note 2 Revenue，印刷 p.65；美国与海外栏相加",
+          "en": "Eli Lilly FY2023 Form 10-K, Item 8, Note 2 Revenue, printed p.65; sum of United States and outside-United States columns"
+        },
+        {
+          "zh": "FY2024 Form 10-K，Item 8，Note 2 Revenue，印刷 p.65；美国与海外栏相加",
+          "en": "Eli Lilly FY2024 Form 10-K, Item 8, Note 2 Revenue, printed p.65; sum of United States and outside-United States columns"
+        },
+        {
+          "zh": "FY2025 Form 10-K，Item 8，Note 2 Revenue，印刷 p.65；美国与海外栏相加",
+          "en": "Eli Lilly FY2025 Form 10-K, Item 8, Note 2 Revenue, printed p.65; sum of United States and outside-United States columns"
+        }
+      ],
+      "revenueVerzenio": [
+        {
+          "zh": "FY2023 Form 10-K，Item 8，Note 2 Revenue，印刷 p.65；美国与海外栏相加",
+          "en": "Eli Lilly FY2023 Form 10-K, Item 8, Note 2 Revenue, printed p.65; sum of United States and outside-United States columns"
+        },
+        {
+          "zh": "FY2024 Form 10-K，Item 8，Note 2 Revenue，印刷 p.65；美国与海外栏相加",
+          "en": "Eli Lilly FY2024 Form 10-K, Item 8, Note 2 Revenue, printed p.65; sum of United States and outside-United States columns"
+        },
+        {
+          "zh": "FY2025 Form 10-K，Item 8，Note 2 Revenue，印刷 p.65；美国与海外栏相加",
+          "en": "Eli Lilly FY2025 Form 10-K, Item 8, Note 2 Revenue, printed p.65; sum of United States and outside-United States columns"
+        }
+      ],
+      "revenueJardiance": [
+        {
+          "zh": "FY2023 Form 10-K，Item 8，Note 2 Revenue，印刷 p.65；美国与海外栏相加",
+          "en": "Eli Lilly FY2023 Form 10-K, Item 8, Note 2 Revenue, printed p.65; sum of United States and outside-United States columns"
+        },
+        {
+          "zh": "FY2024 Form 10-K，Item 8，Note 2 Revenue，印刷 p.65；美国与海外栏相加",
+          "en": "Eli Lilly FY2024 Form 10-K, Item 8, Note 2 Revenue, printed p.65; sum of United States and outside-United States columns"
+        },
+        {
+          "zh": "FY2025 Form 10-K，Item 8，Note 2 Revenue，印刷 p.65；美国与海外栏相加",
+          "en": "Eli Lilly FY2025 Form 10-K, Item 8, Note 2 Revenue, printed p.65; sum of United States and outside-United States columns"
+        }
+      ],
+      "revenueTaltz": [
+        {
+          "zh": "FY2023 Form 10-K，Item 8，Note 2 Revenue，印刷 p.65；美国与海外栏相加",
+          "en": "Eli Lilly FY2023 Form 10-K, Item 8, Note 2 Revenue, printed p.65; sum of United States and outside-United States columns"
+        },
+        {
+          "zh": "FY2024 Form 10-K，Item 8，Note 2 Revenue，印刷 p.65；美国与海外栏相加",
+          "en": "Eli Lilly FY2024 Form 10-K, Item 8, Note 2 Revenue, printed p.65; sum of United States and outside-United States columns"
+        },
+        {
+          "zh": "FY2025 Form 10-K，Item 8，Note 2 Revenue，印刷 p.65；美国与海外栏相加",
+          "en": "Eli Lilly FY2025 Form 10-K, Item 8, Note 2 Revenue, printed p.65; sum of United States and outside-United States columns"
+        }
+      ],
+      "revenueTrulicity": [
+        {
+          "zh": "FY2023 Form 10-K，Item 8，Note 2 Revenue，印刷 p.65；美国与海外栏相加",
+          "en": "Eli Lilly FY2023 Form 10-K, Item 8, Note 2 Revenue, printed p.65; sum of United States and outside-United States columns"
+        },
+        {
+          "zh": "FY2024 Form 10-K，Item 8，Note 2 Revenue，印刷 p.65；美国与海外栏相加",
+          "en": "Eli Lilly FY2024 Form 10-K, Item 8, Note 2 Revenue, printed p.65; sum of United States and outside-United States columns"
+        },
+        {
+          "zh": "FY2025 Form 10-K，Item 8，Note 2 Revenue，印刷 p.65；美国与海外栏相加",
+          "en": "Eli Lilly FY2025 Form 10-K, Item 8, Note 2 Revenue, printed p.65; sum of United States and outside-United States columns"
+        }
+      ],
+      "revenueOtherProducts": [
+        {
+          "zh": "FY2023 Form 10-K，Item 8，Note 2 Revenue，印刷 p.65；美国与海外栏相加",
+          "en": "Eli Lilly FY2023 Form 10-K, Item 8, Note 2 Revenue, printed p.65; sum of United States and outside-United States columns"
+        },
+        {
+          "zh": "FY2024 Form 10-K，Item 8，Note 2 Revenue，印刷 p.65；美国与海外栏相加",
+          "en": "Eli Lilly FY2024 Form 10-K, Item 8, Note 2 Revenue, printed p.65; sum of United States and outside-United States columns"
+        },
+        {
+          "zh": "FY2025 Form 10-K，Item 8，Note 2 Revenue，印刷 p.65；美国与海外栏相加",
+          "en": "Eli Lilly FY2025 Form 10-K, Item 8, Note 2 Revenue, printed p.65; sum of United States and outside-United States columns"
+        }
+      ],
+      "revenueCardiometabolic": [
+        {
+          "zh": "FY2023 Form 10-K，Item 8，Note 2 Revenue，印刷 p.65；美国与海外栏相加",
+          "en": "Eli Lilly FY2023 Form 10-K, Item 8, Note 2 Revenue, printed p.65; sum of United States and outside-United States columns"
+        },
+        {
+          "zh": "FY2024 Form 10-K，Item 8，Note 2 Revenue，印刷 p.65；美国与海外栏相加",
+          "en": "Eli Lilly FY2024 Form 10-K, Item 8, Note 2 Revenue, printed p.65; sum of United States and outside-United States columns"
+        },
+        {
+          "zh": "FY2025 Form 10-K，Item 8，Note 2 Revenue，印刷 p.65；美国与海外栏相加",
+          "en": "Eli Lilly FY2025 Form 10-K, Item 8, Note 2 Revenue, printed p.65; sum of United States and outside-United States columns"
+        }
+      ],
+      "revenueOncology": [
+        {
+          "zh": "FY2023 Form 10-K，Item 8，Note 2 Revenue，印刷 p.65；美国与海外栏相加",
+          "en": "Eli Lilly FY2023 Form 10-K, Item 8, Note 2 Revenue, printed p.65; sum of United States and outside-United States columns"
+        },
+        {
+          "zh": "FY2024 Form 10-K，Item 8，Note 2 Revenue，印刷 p.65；美国与海外栏相加",
+          "en": "Eli Lilly FY2024 Form 10-K, Item 8, Note 2 Revenue, printed p.65; sum of United States and outside-United States columns"
+        },
+        {
+          "zh": "FY2025 Form 10-K，Item 8，Note 2 Revenue，印刷 p.65；美国与海外栏相加",
+          "en": "Eli Lilly FY2025 Form 10-K, Item 8, Note 2 Revenue, printed p.65; sum of United States and outside-United States columns"
+        }
+      ],
+      "revenueImmunology": [
+        {
+          "zh": "FY2023 Form 10-K，Item 8，Note 2 Revenue，印刷 p.65；美国与海外栏相加",
+          "en": "Eli Lilly FY2023 Form 10-K, Item 8, Note 2 Revenue, printed p.65; sum of United States and outside-United States columns"
+        },
+        {
+          "zh": "FY2024 Form 10-K，Item 8，Note 2 Revenue，印刷 p.65；美国与海外栏相加",
+          "en": "Eli Lilly FY2024 Form 10-K, Item 8, Note 2 Revenue, printed p.65; sum of United States and outside-United States columns"
+        },
+        {
+          "zh": "FY2025 Form 10-K，Item 8，Note 2 Revenue，印刷 p.65；美国与海外栏相加",
+          "en": "Eli Lilly FY2025 Form 10-K, Item 8, Note 2 Revenue, printed p.65; sum of United States and outside-United States columns"
+        }
+      ],
+      "revenueNeuroscience": [
+        {
+          "zh": "FY2023 Form 10-K，Item 8，Note 2 Revenue，印刷 p.65；美国与海外栏相加",
+          "en": "Eli Lilly FY2023 Form 10-K, Item 8, Note 2 Revenue, printed p.65; sum of United States and outside-United States columns"
+        },
+        {
+          "zh": "FY2024 Form 10-K，Item 8，Note 2 Revenue，印刷 p.65；美国与海外栏相加",
+          "en": "Eli Lilly FY2024 Form 10-K, Item 8, Note 2 Revenue, printed p.65; sum of United States and outside-United States columns"
+        },
+        {
+          "zh": "FY2025 Form 10-K，Item 8，Note 2 Revenue，印刷 p.65；美国与海外栏相加",
+          "en": "Eli Lilly FY2025 Form 10-K, Item 8, Note 2 Revenue, printed p.65; sum of United States and outside-United States columns"
+        }
+      ],
+      "revenueOtherTherapeutic": [
+        {
+          "zh": "FY2023 Form 10-K，Item 8，Note 2 Revenue，印刷 p.65；美国与海外栏相加",
+          "en": "Eli Lilly FY2023 Form 10-K, Item 8, Note 2 Revenue, printed p.65; sum of United States and outside-United States columns"
+        },
+        {
+          "zh": "FY2024 Form 10-K，Item 8，Note 2 Revenue，印刷 p.65；美国与海外栏相加",
+          "en": "Eli Lilly FY2024 Form 10-K, Item 8, Note 2 Revenue, printed p.65; sum of United States and outside-United States columns"
+        },
+        {
+          "zh": "FY2025 Form 10-K，Item 8，Note 2 Revenue，印刷 p.65；美国与海外栏相加",
+          "en": "Eli Lilly FY2025 Form 10-K, Item 8, Note 2 Revenue, printed p.65; sum of United States and outside-United States columns"
+        }
+      ],
+      "costOfSales": [
+        {
+          "zh": "FY2023 Form 10-K，Item 8，合并经营报表，印刷 p.57",
+          "en": "Eli Lilly FY2023 Form 10-K, Item 8, Consolidated Statements of Operations, printed p.57"
+        },
+        {
+          "zh": "FY2024 Form 10-K，Item 8，合并经营报表，印刷 p.57",
+          "en": "Eli Lilly FY2024 Form 10-K, Item 8, Consolidated Statements of Operations, printed p.57"
+        },
+        {
+          "zh": "FY2025 Form 10-K，Item 8，合并经营报表，印刷 p.57",
+          "en": "Eli Lilly FY2025 Form 10-K, Item 8, Consolidated Statements of Operations, printed p.57"
+        }
+      ],
+      "grossProfit": [
+        {
+          "zh": "FY2023 Form 10-K，Item 8，合并经营报表，印刷 p.57；按所列官方科目相减",
+          "en": "Eli Lilly FY2023 Form 10-K, Item 8, Consolidated Statements of Operations, printed p.57; Arithmetic subtraction of the stated official captions"
+        },
+        {
+          "zh": "FY2024 Form 10-K，Item 8，合并经营报表，印刷 p.57；按所列官方科目相减",
+          "en": "Eli Lilly FY2024 Form 10-K, Item 8, Consolidated Statements of Operations, printed p.57; Arithmetic subtraction of the stated official captions"
+        },
+        {
+          "zh": "FY2025 Form 10-K，Item 8，合并经营报表，印刷 p.57；按所列官方科目相减",
+          "en": "Eli Lilly FY2025 Form 10-K, Item 8, Consolidated Statements of Operations, printed p.57; Arithmetic subtraction of the stated official captions"
+        }
+      ],
+      "grossMarginPct": [
+        {
+          "zh": "FY2023 Form 10-K，Item 8，合并经营报表，印刷 p.57；毛利除以营业总收入",
+          "en": "Eli Lilly FY2023 Form 10-K, Item 8, Consolidated Statements of Operations, printed p.57; Gross profit divided by total revenue"
+        },
+        {
+          "zh": "FY2024 Form 10-K，Item 8，合并经营报表，印刷 p.57；毛利除以营业总收入",
+          "en": "Eli Lilly FY2024 Form 10-K, Item 8, Consolidated Statements of Operations, printed p.57; Gross profit divided by total revenue"
+        },
+        {
+          "zh": "FY2025 Form 10-K，Item 8，合并经营报表，印刷 p.57；毛利除以营业总收入",
+          "en": "Eli Lilly FY2025 Form 10-K, Item 8, Consolidated Statements of Operations, printed p.57; Gross profit divided by total revenue"
+        }
+      ],
+      "researchAndDevelopmentExp": [
+        {
+          "zh": "FY2023 Form 10-K，Item 8，合并经营报表，印刷 p.57",
+          "en": "Eli Lilly FY2023 Form 10-K, Item 8, Consolidated Statements of Operations, printed p.57"
+        },
+        {
+          "zh": "FY2024 Form 10-K，Item 8，合并经营报表，印刷 p.57",
+          "en": "Eli Lilly FY2024 Form 10-K, Item 8, Consolidated Statements of Operations, printed p.57"
+        },
+        {
+          "zh": "FY2025 Form 10-K，Item 8，合并经营报表，印刷 p.57",
+          "en": "Eli Lilly FY2025 Form 10-K, Item 8, Consolidated Statements of Operations, printed p.57"
+        }
+      ],
+      "sgaExp": [
+        {
+          "zh": "FY2023 Form 10-K，Item 8，合并经营报表，印刷 p.57",
+          "en": "Eli Lilly FY2023 Form 10-K, Item 8, Consolidated Statements of Operations, printed p.57"
+        },
+        {
+          "zh": "FY2024 Form 10-K，Item 8，合并经营报表，印刷 p.57",
+          "en": "Eli Lilly FY2024 Form 10-K, Item 8, Consolidated Statements of Operations, printed p.57"
+        },
+        {
+          "zh": "FY2025 Form 10-K，Item 8，合并经营报表，印刷 p.57",
+          "en": "Eli Lilly FY2025 Form 10-K, Item 8, Consolidated Statements of Operations, printed p.57"
+        }
+      ],
+      "operatingProfitBeforeIprd": [
+        {
+          "zh": "FY2023 Form 10-K，Item 8，合并经营报表，印刷 p.57；按所列官方科目相减",
+          "en": "Eli Lilly FY2023 Form 10-K, Item 8, Consolidated Statements of Operations, printed p.57; Arithmetic subtraction of the stated official captions"
+        },
+        {
+          "zh": "FY2024 Form 10-K，Item 8，合并经营报表，印刷 p.57；按所列官方科目相减",
+          "en": "Eli Lilly FY2024 Form 10-K, Item 8, Consolidated Statements of Operations, printed p.57; Arithmetic subtraction of the stated official captions"
+        },
+        {
+          "zh": "FY2025 Form 10-K，Item 8，合并经营报表，印刷 p.57；按所列官方科目相减",
+          "en": "Eli Lilly FY2025 Form 10-K, Item 8, Consolidated Statements of Operations, printed p.57; Arithmetic subtraction of the stated official captions"
+        }
+      ],
+      "acquiredIprdExp": [
+        {
+          "zh": "FY2023 Form 10-K，Item 8，合并经营报表，印刷 p.57",
+          "en": "Eli Lilly FY2023 Form 10-K, Item 8, Consolidated Statements of Operations, printed p.57"
+        },
+        {
+          "zh": "FY2024 Form 10-K，Item 8，合并经营报表，印刷 p.57",
+          "en": "Eli Lilly FY2024 Form 10-K, Item 8, Consolidated Statements of Operations, printed p.57"
+        },
+        {
+          "zh": "FY2025 Form 10-K，Item 8，合并经营报表，印刷 p.57",
+          "en": "Eli Lilly FY2025 Form 10-K, Item 8, Consolidated Statements of Operations, printed p.57"
+        }
+      ],
+      "assetImpairmentAndSpecialCharges": [
+        {
+          "zh": "FY2023 Form 10-K，Item 8，合并经营报表，印刷 p.57",
+          "en": "Eli Lilly FY2023 Form 10-K, Item 8, Consolidated Statements of Operations, printed p.57"
+        },
+        {
+          "zh": "FY2024 Form 10-K，Item 8，合并经营报表，印刷 p.57",
+          "en": "Eli Lilly FY2024 Form 10-K, Item 8, Consolidated Statements of Operations, printed p.57"
+        },
+        {
+          "zh": "FY2025 Form 10-K，Item 8，合并经营报表，印刷 p.57",
+          "en": "Eli Lilly FY2025 Form 10-K, Item 8, Consolidated Statements of Operations, printed p.57"
+        }
+      ],
+      "operatingProfitEBIT": [
+        {
+          "zh": "FY2023 Form 10-K，Item 8，合并经营报表，印刷 p.57；按所列官方科目相减",
+          "en": "Eli Lilly FY2023 Form 10-K, Item 8, Consolidated Statements of Operations, printed p.57; Arithmetic subtraction of the stated official captions"
+        },
+        {
+          "zh": "FY2024 Form 10-K，Item 8，合并经营报表，印刷 p.57；按所列官方科目相减",
+          "en": "Eli Lilly FY2024 Form 10-K, Item 8, Consolidated Statements of Operations, printed p.57; Arithmetic subtraction of the stated official captions"
+        },
+        {
+          "zh": "FY2025 Form 10-K，Item 8，合并经营报表，印刷 p.57；按所列官方科目相减",
+          "en": "Eli Lilly FY2025 Form 10-K, Item 8, Consolidated Statements of Operations, printed p.57; Arithmetic subtraction of the stated official captions"
+        }
+      ],
+      "operatingMarginPct": [
+        {
+          "zh": "FY2023 Form 10-K，Item 8，合并经营报表，印刷 p.57；核心经营利润除以营业总收入",
+          "en": "Eli Lilly FY2023 Form 10-K, Item 8, Consolidated Statements of Operations, printed p.57; Core EBIT divided by total revenue"
+        },
+        {
+          "zh": "FY2024 Form 10-K，Item 8，合并经营报表，印刷 p.57；核心经营利润除以营业总收入",
+          "en": "Eli Lilly FY2024 Form 10-K, Item 8, Consolidated Statements of Operations, printed p.57; Core EBIT divided by total revenue"
+        },
+        {
+          "zh": "FY2025 Form 10-K，Item 8，合并经营报表，印刷 p.57；核心经营利润除以营业总收入",
+          "en": "Eli Lilly FY2025 Form 10-K, Item 8, Consolidated Statements of Operations, printed p.57; Core EBIT divided by total revenue"
+        }
+      ],
+      "otherIncomeExpenseNet": [
+        {
+          "zh": "FY2023 Form 10-K，Item 8，合并经营报表，印刷 p.57",
+          "en": "Eli Lilly FY2023 Form 10-K, Item 8, Consolidated Statements of Operations, printed p.57"
+        },
+        {
+          "zh": "FY2024 Form 10-K，Item 8，合并经营报表，印刷 p.57",
+          "en": "Eli Lilly FY2024 Form 10-K, Item 8, Consolidated Statements of Operations, printed p.57"
+        },
+        {
+          "zh": "FY2025 Form 10-K，Item 8，合并经营报表，印刷 p.57",
+          "en": "Eli Lilly FY2025 Form 10-K, Item 8, Consolidated Statements of Operations, printed p.57"
+        }
+      ],
+      "profitBeforeTax": [
+        {
+          "zh": "FY2023 Form 10-K，Item 8，合并经营报表，印刷 p.57",
+          "en": "Eli Lilly FY2023 Form 10-K, Item 8, Consolidated Statements of Operations, printed p.57"
+        },
+        {
+          "zh": "FY2024 Form 10-K，Item 8，合并经营报表，印刷 p.57",
+          "en": "Eli Lilly FY2024 Form 10-K, Item 8, Consolidated Statements of Operations, printed p.57"
+        },
+        {
+          "zh": "FY2025 Form 10-K，Item 8，合并经营报表，印刷 p.57",
+          "en": "Eli Lilly FY2025 Form 10-K, Item 8, Consolidated Statements of Operations, printed p.57"
+        }
+      ],
+      "incomeTaxExpense": [
+        {
+          "zh": "FY2023 Form 10-K，Item 8，合并经营报表，印刷 p.57",
+          "en": "Eli Lilly FY2023 Form 10-K, Item 8, Consolidated Statements of Operations, printed p.57"
+        },
+        {
+          "zh": "FY2024 Form 10-K，Item 8，合并经营报表，印刷 p.57",
+          "en": "Eli Lilly FY2024 Form 10-K, Item 8, Consolidated Statements of Operations, printed p.57"
+        },
+        {
+          "zh": "FY2025 Form 10-K，Item 8，合并经营报表，印刷 p.57",
+          "en": "Eli Lilly FY2025 Form 10-K, Item 8, Consolidated Statements of Operations, printed p.57"
+        }
+      ],
+      "netProfitIFRS": [
+        {
+          "zh": "FY2023 Form 10-K，Item 8，合并经营报表，印刷 p.57",
+          "en": "Eli Lilly FY2023 Form 10-K, Item 8, Consolidated Statements of Operations, printed p.57"
+        },
+        {
+          "zh": "FY2024 Form 10-K，Item 8，合并经营报表，印刷 p.57",
+          "en": "Eli Lilly FY2024 Form 10-K, Item 8, Consolidated Statements of Operations, printed p.57"
+        },
+        {
+          "zh": "FY2025 Form 10-K，Item 8，合并经营报表，印刷 p.57",
+          "en": "Eli Lilly FY2025 Form 10-K, Item 8, Consolidated Statements of Operations, printed p.57"
+        }
+      ],
+      "netProfitNonIFRS": [
+        {
+          "zh": "礼来 FY2023 Q4 及全年业绩公告，官方 HTML 无印刷页码；Reconciliation of GAAP Reported to Selected Non-GAAP Adjusted Information",
+          "en": "Lilly Q4 and FY2023 earnings release, official HTML with no printed page number; Reconciliation of GAAP Reported to Selected Non-GAAP Adjusted Information"
+        },
+        {
+          "zh": "礼来 FY2024 Q4 及全年业绩公告，官方 HTML 无印刷页码；Reconciliation of GAAP Reported to Selected Non-GAAP Adjusted Information",
+          "en": "Lilly Q4 and FY2024 earnings release, official HTML with no printed page number; Reconciliation of GAAP Reported to Selected Non-GAAP Adjusted Information"
+        },
+        {
+          "zh": "礼来 FY2025 Q4 及全年业绩公告，官方 HTML 无印刷页码；Reconciliation of GAAP Reported to Selected Non-GAAP Adjusted Information",
+          "en": "Lilly Q4 and FY2025 earnings release, official HTML with no printed page number; Reconciliation of GAAP Reported to Selected Non-GAAP Adjusted Information"
+        }
+      ],
+      "shareBasedCompensation": [
+        {
+          "zh": "FY2023 Form 10-K，Item 8，合并现金流量表，印刷 p.61",
+          "en": "Eli Lilly FY2023 Form 10-K, Item 8, Consolidated Statements of Cash Flows, printed p.61"
+        },
+        {
+          "zh": "FY2024 Form 10-K，Item 8，合并现金流量表，印刷 p.61",
+          "en": "Eli Lilly FY2024 Form 10-K, Item 8, Consolidated Statements of Cash Flows, printed p.61"
+        },
+        {
+          "zh": "FY2025 Form 10-K，Item 8，合并现金流量表，印刷 p.61",
+          "en": "Eli Lilly FY2025 Form 10-K, Item 8, Consolidated Statements of Cash Flows, printed p.61"
+        }
+      ],
+      "depreciationAndAmortization": [
+        {
+          "zh": "FY2023 Form 10-K，Item 8，合并现金流量表，印刷 p.61",
+          "en": "Eli Lilly FY2023 Form 10-K, Item 8, Consolidated Statements of Cash Flows, printed p.61"
+        },
+        {
+          "zh": "FY2024 Form 10-K，Item 8，合并现金流量表，印刷 p.61",
+          "en": "Eli Lilly FY2024 Form 10-K, Item 8, Consolidated Statements of Cash Flows, printed p.61"
+        },
+        {
+          "zh": "FY2025 Form 10-K，Item 8，合并现金流量表，印刷 p.61",
+          "en": "Eli Lilly FY2025 Form 10-K, Item 8, Consolidated Statements of Cash Flows, printed p.61"
+        }
+      ]
+    },
+    "balanceSheet": {
+      "cashAndEquivalents": [
+        {
+          "zh": "FY2023 Form 10-K，Item 8，合并资产负债表，印刷 p.59",
+          "en": "Eli Lilly FY2023 Form 10-K, Item 8, Consolidated Balance Sheets, printed p.59"
+        },
+        {
+          "zh": "FY2025 Form 10-K，Item 8，合并资产负债表比较栏，印刷 p.59",
+          "en": "Eli Lilly FY2025 Form 10-K, Item 8, comparative Consolidated Balance Sheets, printed p.59"
+        },
+        {
+          "zh": "FY2025 Form 10-K，Item 8，合并资产负债表比较栏，印刷 p.59",
+          "en": "Eli Lilly FY2025 Form 10-K, Item 8, comparative Consolidated Balance Sheets, printed p.59"
+        }
+      ],
+      "termDepositsAndShortTermInvestments": [
+        {
+          "zh": "FY2023 Form 10-K，Item 8，合并资产负债表及 Note 7，印刷 p.59",
+          "en": "Eli Lilly FY2023 Form 10-K, Item 8, Consolidated Balance Sheets and Note 7 reference, printed p.59"
+        },
+        {
+          "zh": "FY2025 Form 10-K，Item 8，Note 7 Financial Instruments，2024 比较栏，印刷 p.71",
+          "en": "Eli Lilly FY2025 Form 10-K, Item 8, Note 7 Financial Instruments, 2024 comparative column, printed p.71"
+        },
+        {
+          "zh": "FY2025 Form 10-K，Item 8，Note 7 Financial Instruments，2025 栏，印刷 p.71",
+          "en": "Eli Lilly FY2025 Form 10-K, Item 8, Note 7 Financial Instruments, 2025 column, printed p.71"
+        }
+      ],
+      "tradeReceivables": [
+        {
+          "zh": "FY2023 Form 10-K，Item 8，合并资产负债表，印刷 p.59",
+          "en": "Eli Lilly FY2023 Form 10-K, Item 8, Consolidated Balance Sheets, printed p.59"
+        },
+        {
+          "zh": "FY2025 Form 10-K，Item 8，合并资产负债表比较栏，印刷 p.59",
+          "en": "Eli Lilly FY2025 Form 10-K, Item 8, comparative Consolidated Balance Sheets, printed p.59"
+        },
+        {
+          "zh": "FY2025 Form 10-K，Item 8，合并资产负债表比较栏，印刷 p.59",
+          "en": "Eli Lilly FY2025 Form 10-K, Item 8, comparative Consolidated Balance Sheets, printed p.59"
+        }
+      ],
+      "inventoryNet": [
+        {
+          "zh": "FY2023 Form 10-K，Item 8，合并资产负债表，印刷 p.59",
+          "en": "Eli Lilly FY2023 Form 10-K, Item 8, Consolidated Balance Sheets, printed p.59"
+        },
+        {
+          "zh": "FY2025 Form 10-K，Item 8，合并资产负债表比较栏，印刷 p.59",
+          "en": "Eli Lilly FY2025 Form 10-K, Item 8, comparative Consolidated Balance Sheets, printed p.59"
+        },
+        {
+          "zh": "FY2025 Form 10-K，Item 8，合并资产负债表比较栏，印刷 p.59",
+          "en": "Eli Lilly FY2025 Form 10-K, Item 8, comparative Consolidated Balance Sheets, printed p.59"
+        }
+      ],
+      "inventoryWorkInProcess": [
+        {
+          "zh": "FY2023 Form 10-K，Item 8，Note 6 Inventories，印刷 p.75",
+          "en": "Eli Lilly FY2023 Form 10-K, Item 8, Note 6 Inventories, printed p.75"
+        },
+        {
+          "zh": "FY2025 Form 10-K，Item 8，Note 6 Inventories，2024 比较栏，印刷 p.70",
+          "en": "Eli Lilly FY2025 Form 10-K, Item 8, Note 6 Inventories, 2024 comparative column, printed p.70"
+        },
+        {
+          "zh": "FY2025 Form 10-K，Item 8，Note 6 Inventories，2025 栏，印刷 p.70",
+          "en": "Eli Lilly FY2025 Form 10-K, Item 8, Note 6 Inventories, 2025 column, printed p.70"
+        }
+      ],
+      "prepaidExpensesAndOtherCurrentAssets": [
+        {
+          "zh": "FY2023 Form 10-K，Item 8，合并资产负债表，印刷 p.59",
+          "en": "Eli Lilly FY2023 Form 10-K, Item 8, Consolidated Balance Sheets, printed p.59"
+        },
+        {
+          "zh": "FY2025 Form 10-K，Item 8，合并资产负债表比较栏，印刷 p.59",
+          "en": "Eli Lilly FY2025 Form 10-K, Item 8, comparative Consolidated Balance Sheets, printed p.59"
+        },
+        {
+          "zh": "FY2025 Form 10-K，Item 8，合并资产负债表比较栏，印刷 p.59",
+          "en": "Eli Lilly FY2025 Form 10-K, Item 8, comparative Consolidated Balance Sheets, printed p.59"
+        }
+      ],
+      "propertyAndEquipmentNet": [
+        {
+          "zh": "FY2023 Form 10-K，Item 8，合并资产负债表，印刷 p.59",
+          "en": "Eli Lilly FY2023 Form 10-K, Item 8, Consolidated Balance Sheets, printed p.59"
+        },
+        {
+          "zh": "FY2025 Form 10-K，Item 8，合并资产负债表比较栏，印刷 p.59",
+          "en": "Eli Lilly FY2025 Form 10-K, Item 8, comparative Consolidated Balance Sheets, printed p.59"
+        },
+        {
+          "zh": "FY2025 Form 10-K，Item 8，合并资产负债表比较栏，印刷 p.59",
+          "en": "Eli Lilly FY2025 Form 10-K, Item 8, comparative Consolidated Balance Sheets, printed p.59"
+        }
+      ],
+      "constructionInProgress": [
+        {
+          "zh": "FY2023 Form 10-K，Item 8，Note 9 Property and Equipment，印刷 p.84",
+          "en": "Eli Lilly FY2023 Form 10-K, Item 8, Note 9 Property and Equipment, printed p.84"
+        },
+        {
+          "zh": "FY2025 Form 10-K，Item 8，Note 9 Property and Equipment，2024 比较栏，印刷 p.75",
+          "en": "Eli Lilly FY2025 Form 10-K, Item 8, Note 9 Property and Equipment, 2024 comparative column, printed p.75"
+        },
+        {
+          "zh": "FY2025 Form 10-K，Item 8，Note 9 Property and Equipment，2025 栏，印刷 p.75",
+          "en": "Eli Lilly FY2025 Form 10-K, Item 8, Note 9 Property and Equipment, 2025 column, printed p.75"
+        }
+      ],
+      "goodwill": [
+        {
+          "zh": "FY2023 Form 10-K，Item 8，合并资产负债表，印刷 p.59",
+          "en": "Eli Lilly FY2023 Form 10-K, Item 8, Consolidated Balance Sheets, printed p.59"
+        },
+        {
+          "zh": "FY2025 Form 10-K，Item 8，合并资产负债表比较栏，印刷 p.59",
+          "en": "Eli Lilly FY2025 Form 10-K, Item 8, comparative Consolidated Balance Sheets, printed p.59"
+        },
+        {
+          "zh": "FY2025 Form 10-K，Item 8，合并资产负债表比较栏，印刷 p.59",
+          "en": "Eli Lilly FY2025 Form 10-K, Item 8, comparative Consolidated Balance Sheets, printed p.59"
+        }
+      ],
+      "otherIntangiblesNet": [
+        {
+          "zh": "FY2023 Form 10-K，Item 8，合并资产负债表，印刷 p.59",
+          "en": "Eli Lilly FY2023 Form 10-K, Item 8, Consolidated Balance Sheets, printed p.59"
+        },
+        {
+          "zh": "FY2025 Form 10-K，Item 8，合并资产负债表比较栏，印刷 p.59",
+          "en": "Eli Lilly FY2025 Form 10-K, Item 8, comparative Consolidated Balance Sheets, printed p.59"
+        },
+        {
+          "zh": "FY2025 Form 10-K，Item 8，合并资产负债表比较栏，印刷 p.59",
+          "en": "Eli Lilly FY2025 Form 10-K, Item 8, comparative Consolidated Balance Sheets, printed p.59"
+        }
+      ],
+      "longTermInvestments": [
+        {
+          "zh": "FY2023 Form 10-K，Item 8，合并资产负债表，印刷 p.59",
+          "en": "Eli Lilly FY2023 Form 10-K, Item 8, Consolidated Balance Sheets, printed p.59"
+        },
+        {
+          "zh": "FY2025 Form 10-K，Item 8，合并资产负债表比较栏，印刷 p.59",
+          "en": "Eli Lilly FY2025 Form 10-K, Item 8, comparative Consolidated Balance Sheets, printed p.59"
+        },
+        {
+          "zh": "FY2025 Form 10-K，Item 8，合并资产负债表比较栏，印刷 p.59",
+          "en": "Eli Lilly FY2025 Form 10-K, Item 8, comparative Consolidated Balance Sheets, printed p.59"
+        }
+      ],
+      "totalAssets": [
+        {
+          "zh": "FY2023 Form 10-K，Item 8，合并资产负债表，印刷 p.59",
+          "en": "Eli Lilly FY2023 Form 10-K, Item 8, Consolidated Balance Sheets, printed p.59"
+        },
+        {
+          "zh": "FY2025 Form 10-K，Item 8，合并资产负债表比较栏，印刷 p.59",
+          "en": "Eli Lilly FY2025 Form 10-K, Item 8, comparative Consolidated Balance Sheets, printed p.59"
+        },
+        {
+          "zh": "FY2025 Form 10-K，Item 8，合并资产负债表比较栏，印刷 p.59",
+          "en": "Eli Lilly FY2025 Form 10-K, Item 8, comparative Consolidated Balance Sheets, printed p.59"
+        }
+      ],
+      "tradePayables": [
+        {
+          "zh": "FY2023 Form 10-K，Item 8，合并资产负债表，印刷 p.59",
+          "en": "Eli Lilly FY2023 Form 10-K, Item 8, Consolidated Balance Sheets, printed p.59"
+        },
+        {
+          "zh": "FY2025 Form 10-K，Item 8，合并资产负债表比较栏，印刷 p.59",
+          "en": "Eli Lilly FY2025 Form 10-K, Item 8, comparative Consolidated Balance Sheets, printed p.59"
+        },
+        {
+          "zh": "FY2025 Form 10-K，Item 8，合并资产负债表比较栏，印刷 p.59",
+          "en": "Eli Lilly FY2025 Form 10-K, Item 8, comparative Consolidated Balance Sheets, printed p.59"
+        }
+      ],
+      "salesRebatesAndDiscountsAccrual": [
+        {
+          "zh": "FY2023 Form 10-K，Item 8，合并资产负债表，印刷 p.59",
+          "en": "Eli Lilly FY2023 Form 10-K, Item 8, Consolidated Balance Sheets, printed p.59"
+        },
+        {
+          "zh": "FY2025 Form 10-K，Item 8，合并资产负债表比较栏，印刷 p.59",
+          "en": "Eli Lilly FY2025 Form 10-K, Item 8, comparative Consolidated Balance Sheets, printed p.59"
+        },
+        {
+          "zh": "FY2025 Form 10-K，Item 8，合并资产负债表比较栏，印刷 p.59",
+          "en": "Eli Lilly FY2025 Form 10-K, Item 8, comparative Consolidated Balance Sheets, printed p.59"
+        }
+      ],
+      "shortTermDebt": [
+        {
+          "zh": "FY2023 Form 10-K，Item 8，合并资产负债表，印刷 p.59",
+          "en": "Eli Lilly FY2023 Form 10-K, Item 8, Consolidated Balance Sheets, printed p.59"
+        },
+        {
+          "zh": "FY2025 Form 10-K，Item 8，合并资产负债表比较栏，印刷 p.59",
+          "en": "Eli Lilly FY2025 Form 10-K, Item 8, comparative Consolidated Balance Sheets, printed p.59"
+        },
+        {
+          "zh": "FY2025 Form 10-K，Item 8，合并资产负债表比较栏，印刷 p.59",
+          "en": "Eli Lilly FY2025 Form 10-K, Item 8, comparative Consolidated Balance Sheets, printed p.59"
+        }
+      ],
+      "longTermDebt": [
+        {
+          "zh": "FY2023 Form 10-K，Item 8，合并资产负债表，印刷 p.59",
+          "en": "Eli Lilly FY2023 Form 10-K, Item 8, Consolidated Balance Sheets, printed p.59"
+        },
+        {
+          "zh": "FY2025 Form 10-K，Item 8，合并资产负债表比较栏，印刷 p.59",
+          "en": "Eli Lilly FY2025 Form 10-K, Item 8, comparative Consolidated Balance Sheets, printed p.59"
+        },
+        {
+          "zh": "FY2025 Form 10-K，Item 8，合并资产负债表比较栏，印刷 p.59",
+          "en": "Eli Lilly FY2025 Form 10-K, Item 8, comparative Consolidated Balance Sheets, printed p.59"
+        }
+      ],
+      "bankBorrowingsTotal": [
+        {
+          "zh": "FY2023 Form 10-K，Item 8，合并资产负债表，印刷 p.59；官方分项相加",
+          "en": "Eli Lilly FY2023 Form 10-K, Item 8, Consolidated Balance Sheets, printed p.59; Sum of the official components"
+        },
+        {
+          "zh": "FY2025 Form 10-K，Item 8，合并资产负债表比较栏，印刷 p.59；官方分项相加",
+          "en": "Eli Lilly FY2025 Form 10-K, Item 8, comparative Consolidated Balance Sheets, printed p.59; Sum of the official components"
+        },
+        {
+          "zh": "FY2025 Form 10-K，Item 8，合并资产负债表比较栏，印刷 p.59；官方分项相加",
+          "en": "Eli Lilly FY2025 Form 10-K, Item 8, comparative Consolidated Balance Sheets, printed p.59; Sum of the official components"
+        }
+      ],
+      "operatingLeaseLiabilitiesCurrent": [
+        {
+          "zh": "FY2024 Form 10-K，Item 8，Note 10 Leases，2023 比较栏，印刷 p.86；FY2023 原年报未单列",
+          "en": "Eli Lilly FY2024 Form 10-K, Item 8, Note 10 Leases, 2023 comparative column, printed p.86; not separately presented in the original FY2023 filing"
+        },
+        {
+          "zh": "FY2025 Form 10-K，Item 8，Note 10 Leases，2024 比较栏，印刷 p.76",
+          "en": "Eli Lilly FY2025 Form 10-K, Item 8, Note 10 Leases, 2024 comparative column, printed p.76"
+        },
+        {
+          "zh": "FY2025 Form 10-K，Item 8，Note 10 Leases，2025 栏，印刷 p.76",
+          "en": "Eli Lilly FY2025 Form 10-K, Item 8, Note 10 Leases, 2025 column, printed p.76"
+        }
+      ],
+      "operatingLeaseLiabilitiesNoncurrent": [
+        {
+          "zh": "FY2024 Form 10-K，Item 8，Note 10 Leases，2023 比较栏，印刷 p.86；FY2023 原年报未单列",
+          "en": "Eli Lilly FY2024 Form 10-K, Item 8, Note 10 Leases, 2023 comparative column, printed p.86; not separately presented in the original FY2023 filing"
+        },
+        {
+          "zh": "FY2025 Form 10-K，Item 8，Note 10 Leases，2024 比较栏，印刷 p.76",
+          "en": "Eli Lilly FY2025 Form 10-K, Item 8, Note 10 Leases, 2024 comparative column, printed p.76"
+        },
+        {
+          "zh": "FY2025 Form 10-K，Item 8，Note 10 Leases，2025 栏，印刷 p.76",
+          "en": "Eli Lilly FY2025 Form 10-K, Item 8, Note 10 Leases, 2025 column, printed p.76"
+        }
+      ],
+      "leaseLiabilitiesTotal_IFRS16": [
+        {
+          "zh": "FY2024 Form 10-K，Item 8，Note 10 Leases，2023 比较栏，印刷 p.86；FY2023 原年报未单列",
+          "en": "Eli Lilly FY2024 Form 10-K, Item 8, Note 10 Leases, 2023 comparative column, printed p.86; not separately presented in the original FY2023 filing"
+        },
+        {
+          "zh": "FY2025 Form 10-K，Item 8，Note 10 Leases，2024 比较栏，印刷 p.76",
+          "en": "Eli Lilly FY2025 Form 10-K, Item 8, Note 10 Leases, 2024 comparative column, printed p.76"
+        },
+        {
+          "zh": "FY2025 Form 10-K，Item 8，Note 10 Leases，2025 栏，印刷 p.76",
+          "en": "Eli Lilly FY2025 Form 10-K, Item 8, Note 10 Leases, 2025 column, printed p.76"
+        }
+      ],
+      "totalLiabilities": [
+        {
+          "zh": "FY2023 Form 10-K，Item 8，合并资产负债表，印刷 p.59",
+          "en": "Eli Lilly FY2023 Form 10-K, Item 8, Consolidated Balance Sheets, printed p.59"
+        },
+        {
+          "zh": "FY2025 Form 10-K，Item 8，合并资产负债表比较栏，印刷 p.59",
+          "en": "Eli Lilly FY2025 Form 10-K, Item 8, comparative Consolidated Balance Sheets, printed p.59"
+        },
+        {
+          "zh": "FY2025 Form 10-K，Item 8，合并资产负债表比较栏，印刷 p.59",
+          "en": "Eli Lilly FY2025 Form 10-K, Item 8, comparative Consolidated Balance Sheets, printed p.59"
+        }
+      ],
+      "totalEquity": [
+        {
+          "zh": "FY2023 Form 10-K，Item 8，合并资产负债表，印刷 p.59",
+          "en": "Eli Lilly FY2023 Form 10-K, Item 8, Consolidated Balance Sheets, printed p.59"
+        },
+        {
+          "zh": "FY2025 Form 10-K，Item 8，合并资产负债表比较栏，印刷 p.59",
+          "en": "Eli Lilly FY2025 Form 10-K, Item 8, comparative Consolidated Balance Sheets, printed p.59"
+        },
+        {
+          "zh": "FY2025 Form 10-K，Item 8，合并资产负债表比较栏，印刷 p.59",
+          "en": "Eli Lilly FY2025 Form 10-K, Item 8, comparative Consolidated Balance Sheets, printed p.59"
+        }
+      ]
+    },
+    "cashFlow": {
+      "operatingCashFlow_IFRS": [
+        {
+          "zh": "FY2023 Form 10-K，Item 8，合并现金流量表，印刷 p.61",
+          "en": "Eli Lilly FY2023 Form 10-K, Item 8, Consolidated Statements of Cash Flows, printed p.61"
+        },
+        {
+          "zh": "FY2024 Form 10-K，Item 8，合并现金流量表，印刷 p.61",
+          "en": "Eli Lilly FY2024 Form 10-K, Item 8, Consolidated Statements of Cash Flows, printed p.61"
+        },
+        {
+          "zh": "FY2025 Form 10-K，Item 8，合并现金流量表，印刷 p.61",
+          "en": "Eli Lilly FY2025 Form 10-K, Item 8, Consolidated Statements of Cash Flows, printed p.61"
+        }
+      ],
+      "capexPPE": [
+        {
+          "zh": "FY2023 Form 10-K，Item 8，合并现金流量表，印刷 p.61",
+          "en": "Eli Lilly FY2023 Form 10-K, Item 8, Consolidated Statements of Cash Flows, printed p.61"
+        },
+        {
+          "zh": "FY2024 Form 10-K，Item 8，合并现金流量表，印刷 p.61",
+          "en": "Eli Lilly FY2024 Form 10-K, Item 8, Consolidated Statements of Cash Flows, printed p.61"
+        },
+        {
+          "zh": "FY2025 Form 10-K，Item 8，合并现金流量表，印刷 p.61",
+          "en": "Eli Lilly FY2025 Form 10-K, Item 8, Consolidated Statements of Cash Flows, printed p.61"
+        }
+      ],
+      "acquiredIprdAndIntangiblesCashOutflow": [
+        {
+          "zh": "FY2023 Form 10-K，Item 8，合并现金流量表，印刷 p.61",
+          "en": "Eli Lilly FY2023 Form 10-K, Item 8, Consolidated Statements of Cash Flows, printed p.61"
+        },
+        {
+          "zh": "FY2024 Form 10-K，Item 8，合并现金流量表，印刷 p.61",
+          "en": "Eli Lilly FY2024 Form 10-K, Item 8, Consolidated Statements of Cash Flows, printed p.61"
+        },
+        {
+          "zh": "FY2025 Form 10-K，Item 8，合并现金流量表，印刷 p.61",
+          "en": "Eli Lilly FY2025 Form 10-K, Item 8, Consolidated Statements of Cash Flows, printed p.61"
+        }
+      ],
+      "freeCashFlow": [
+        {
+          "zh": "FY2023 Form 10-K，Item 8，合并现金流量表，印刷 p.61；经营现金流减固定资产购买；现金支出以正数存储",
+          "en": "Eli Lilly FY2023 Form 10-K, Item 8, Consolidated Statements of Cash Flows, printed p.61; Operating cash flow less property and equipment purchases; outflow stored as positive"
+        },
+        {
+          "zh": "FY2024 Form 10-K，Item 8，合并现金流量表，印刷 p.61；经营现金流减固定资产购买；现金支出以正数存储",
+          "en": "Eli Lilly FY2024 Form 10-K, Item 8, Consolidated Statements of Cash Flows, printed p.61; Operating cash flow less property and equipment purchases; outflow stored as positive"
+        },
+        {
+          "zh": "FY2025 Form 10-K，Item 8，合并现金流量表，印刷 p.61；经营现金流减固定资产购买；现金支出以正数存储",
+          "en": "Eli Lilly FY2025 Form 10-K, Item 8, Consolidated Statements of Cash Flows, printed p.61; Operating cash flow less property and equipment purchases; outflow stored as positive"
+        }
+      ],
+      "allInFreeCashFlow": [
+        {
+          "zh": "FY2023 Form 10-K，Item 8，合并现金流量表，印刷 p.61；自由现金流再减外购在研研发购买",
+          "en": "Eli Lilly FY2023 Form 10-K, Item 8, Consolidated Statements of Cash Flows, printed p.61; Free cash flow less purchases of in-process research and development"
+        },
+        {
+          "zh": "FY2024 Form 10-K，Item 8，合并现金流量表，印刷 p.61；自由现金流再减外购在研研发购买",
+          "en": "Eli Lilly FY2024 Form 10-K, Item 8, Consolidated Statements of Cash Flows, printed p.61; Free cash flow less purchases of in-process research and development"
+        },
+        {
+          "zh": "FY2025 Form 10-K，Item 8，合并现金流量表，印刷 p.61；自由现金流再减外购在研研发购买",
+          "en": "Eli Lilly FY2025 Form 10-K, Item 8, Consolidated Statements of Cash Flows, printed p.61; Free cash flow less purchases of in-process research and development"
+        }
+      ],
+      "dividendsPaid": [
+        {
+          "zh": "FY2023 Form 10-K，Item 8，合并现金流量表，印刷 p.61",
+          "en": "Eli Lilly FY2023 Form 10-K, Item 8, Consolidated Statements of Cash Flows, printed p.61"
+        },
+        {
+          "zh": "FY2024 Form 10-K，Item 8，合并现金流量表，印刷 p.61",
+          "en": "Eli Lilly FY2024 Form 10-K, Item 8, Consolidated Statements of Cash Flows, printed p.61"
+        },
+        {
+          "zh": "FY2025 Form 10-K，Item 8，合并现金流量表，印刷 p.61",
+          "en": "Eli Lilly FY2025 Form 10-K, Item 8, Consolidated Statements of Cash Flows, printed p.61"
+        }
+      ],
+      "shareBuybacks": [
+        {
+          "zh": "FY2023 Form 10-K，Item 8，合并现金流量表，印刷 p.61",
+          "en": "Eli Lilly FY2023 Form 10-K, Item 8, Consolidated Statements of Cash Flows, printed p.61"
+        },
+        {
+          "zh": "FY2024 Form 10-K，Item 8，合并现金流量表，印刷 p.61",
+          "en": "Eli Lilly FY2024 Form 10-K, Item 8, Consolidated Statements of Cash Flows, printed p.61"
+        },
+        {
+          "zh": "FY2025 Form 10-K，Item 8，合并现金流量表，印刷 p.61",
+          "en": "Eli Lilly FY2025 Form 10-K, Item 8, Consolidated Statements of Cash Flows, printed p.61"
+        }
+      ],
+      "netDebtIssuance": [
+        {
+          "zh": "FY2023 Form 10-K，Item 8，合并现金流量表，印刷 p.61；短期借款净变动加长期债务发行及偿还",
+          "en": "Eli Lilly FY2023 Form 10-K, Item 8, Consolidated Statements of Cash Flows, printed p.61; Net change in short-term borrowings plus long-term debt issuance and repayments"
+        },
+        {
+          "zh": "FY2024 Form 10-K，Item 8，合并现金流量表，印刷 p.61；短期借款净变动加长期债务发行及偿还",
+          "en": "Eli Lilly FY2024 Form 10-K, Item 8, Consolidated Statements of Cash Flows, printed p.61; Net change in short-term borrowings plus long-term debt issuance and repayments"
+        },
+        {
+          "zh": "FY2025 Form 10-K，Item 8，合并现金流量表，印刷 p.61；短期借款净变动加长期债务发行及偿还",
+          "en": "Eli Lilly FY2025 Form 10-K, Item 8, Consolidated Statements of Cash Flows, printed p.61; Net change in short-term borrowings plus long-term debt issuance and repayments"
+        }
+      ]
+    },
+    "operationalKPIs": {
+      "tirzepatideRevenueSharePct": [
+        {
+          "zh": "FY2023 Form 10-K，Item 8，合并经营报表，印刷 p.57；结合对应资产负债表科目复算",
+          "en": "Eli Lilly FY2023 Form 10-K, Item 8, Consolidated Statements of Operations, printed p.57; Recomputed from the corresponding balance-sheet captions"
+        },
+        {
+          "zh": "FY2024 Form 10-K，Item 8，合并经营报表，印刷 p.57；结合对应资产负债表科目复算",
+          "en": "Eli Lilly FY2024 Form 10-K, Item 8, Consolidated Statements of Operations, printed p.57; Recomputed from the corresponding balance-sheet captions"
+        },
+        {
+          "zh": "FY2025 Form 10-K，Item 8，合并经营报表，印刷 p.57；结合对应资产负债表科目复算",
+          "en": "Eli Lilly FY2025 Form 10-K, Item 8, Consolidated Statements of Operations, printed p.57; Recomputed from the corresponding balance-sheet captions"
+        }
+      ],
+      "topThreeWholesalersSharePct": [
+        {
+          "zh": "FY2023 Form 10-K，Item 8，Note 2 Revenue，印刷 p.64；仅披露共同区间",
+          "en": "Eli Lilly FY2023 Form 10-K, Item 8, Note 2 Revenue, printed p.64; only a common range is disclosed"
+        },
+        {
+          "zh": "FY2024 Form 10-K，Item 8，Note 2 Revenue，印刷 p.65；仅披露共同区间",
+          "en": "Eli Lilly FY2024 Form 10-K, Item 8, Note 2 Revenue, printed p.65; only a common range is disclosed"
+        },
+        {
+          "zh": "FY2025 Form 10-K，Item 8，Note 2 Revenue，印刷 p.63；仅披露共同区间",
+          "en": "Eli Lilly FY2025 Form 10-K, Item 8, Note 2 Revenue, printed p.63; only a common range is disclosed"
+        }
+      ],
+      "rebateAccrualToRevenuePct": [
+        {
+          "zh": "FY2023 Form 10-K，Item 8，合并经营报表，印刷 p.57；结合对应资产负债表科目复算",
+          "en": "Eli Lilly FY2023 Form 10-K, Item 8, Consolidated Statements of Operations, printed p.57; Recomputed from the corresponding balance-sheet captions"
+        },
+        {
+          "zh": "FY2024 Form 10-K，Item 8，合并经营报表，印刷 p.57；结合对应资产负债表科目复算",
+          "en": "Eli Lilly FY2024 Form 10-K, Item 8, Consolidated Statements of Operations, printed p.57; Recomputed from the corresponding balance-sheet captions"
+        },
+        {
+          "zh": "FY2025 Form 10-K，Item 8，合并经营报表，印刷 p.57；结合对应资产负债表科目复算",
+          "en": "Eli Lilly FY2025 Form 10-K, Item 8, Consolidated Statements of Operations, printed p.57; Recomputed from the corresponding balance-sheet captions"
+        }
+      ],
+      "rdAndIprdToRevenuePct": [
+        {
+          "zh": "FY2023 Form 10-K，Item 8，合并经营报表，印刷 p.57；结合对应资产负债表科目复算",
+          "en": "Eli Lilly FY2023 Form 10-K, Item 8, Consolidated Statements of Operations, printed p.57; Recomputed from the corresponding balance-sheet captions"
+        },
+        {
+          "zh": "FY2024 Form 10-K，Item 8，合并经营报表，印刷 p.57；结合对应资产负债表科目复算",
+          "en": "Eli Lilly FY2024 Form 10-K, Item 8, Consolidated Statements of Operations, printed p.57; Recomputed from the corresponding balance-sheet captions"
+        },
+        {
+          "zh": "FY2025 Form 10-K，Item 8，合并经营报表，印刷 p.57；结合对应资产负债表科目复算",
+          "en": "Eli Lilly FY2025 Form 10-K, Item 8, Consolidated Statements of Operations, printed p.57; Recomputed from the corresponding balance-sheet captions"
+        }
+      ],
+      "cipToNetPpePct": [
+        {
+          "zh": "FY2023 Form 10-K，Item 8，合并经营报表，印刷 p.57；结合对应资产负债表科目复算",
+          "en": "Eli Lilly FY2023 Form 10-K, Item 8, Consolidated Statements of Operations, printed p.57; Recomputed from the corresponding balance-sheet captions"
+        },
+        {
+          "zh": "FY2024 Form 10-K，Item 8，合并经营报表，印刷 p.57；结合对应资产负债表科目复算",
+          "en": "Eli Lilly FY2024 Form 10-K, Item 8, Consolidated Statements of Operations, printed p.57; Recomputed from the corresponding balance-sheet captions"
+        },
+        {
+          "zh": "FY2025 Form 10-K，Item 8，合并经营报表，印刷 p.57；结合对应资产负债表科目复算",
+          "en": "Eli Lilly FY2025 Form 10-K, Item 8, Consolidated Statements of Operations, printed p.57; Recomputed from the corresponding balance-sheet captions"
+        }
+      ],
+      "dioDays": [
+        {
+          "zh": "FY2023 Form 10-K，Item 8，合并资产负债表，印刷 p.59；结合 FY2022 或上年期末基数及本期利润表复算",
+          "en": "Eli Lilly FY2023 Form 10-K, Item 8, Consolidated Balance Sheets, printed p.59; Recomputed using FY2022 or prior year-end balances and current-year income statement amounts"
+        },
+        {
+          "zh": "FY2025 Form 10-K，Item 8，合并资产负债表比较栏，印刷 p.59；结合 FY2022 或上年期末基数及本期利润表复算",
+          "en": "Eli Lilly FY2025 Form 10-K, Item 8, comparative Consolidated Balance Sheets, printed p.59; Recomputed using FY2022 or prior year-end balances and current-year income statement amounts"
+        },
+        {
+          "zh": "FY2025 Form 10-K，Item 8，合并资产负债表比较栏，印刷 p.59；结合 FY2022 或上年期末基数及本期利润表复算",
+          "en": "Eli Lilly FY2025 Form 10-K, Item 8, comparative Consolidated Balance Sheets, printed p.59; Recomputed using FY2022 or prior year-end balances and current-year income statement amounts"
+        }
+      ],
+      "dsoDays": [
+        {
+          "zh": "FY2023 Form 10-K，Item 8，合并资产负债表，印刷 p.59；结合 FY2022 或上年期末基数及本期利润表复算",
+          "en": "Eli Lilly FY2023 Form 10-K, Item 8, Consolidated Balance Sheets, printed p.59; Recomputed using FY2022 or prior year-end balances and current-year income statement amounts"
+        },
+        {
+          "zh": "FY2025 Form 10-K，Item 8，合并资产负债表比较栏，印刷 p.59；结合 FY2022 或上年期末基数及本期利润表复算",
+          "en": "Eli Lilly FY2025 Form 10-K, Item 8, comparative Consolidated Balance Sheets, printed p.59; Recomputed using FY2022 or prior year-end balances and current-year income statement amounts"
+        },
+        {
+          "zh": "FY2025 Form 10-K，Item 8，合并资产负债表比较栏，印刷 p.59；结合 FY2022 或上年期末基数及本期利润表复算",
+          "en": "Eli Lilly FY2025 Form 10-K, Item 8, comparative Consolidated Balance Sheets, printed p.59; Recomputed using FY2022 or prior year-end balances and current-year income statement amounts"
+        }
+      ],
+      "dpoDays": [
+        {
+          "zh": "FY2023 Form 10-K，Item 8，合并资产负债表，印刷 p.59；结合 FY2022 或上年期末基数及本期利润表复算",
+          "en": "Eli Lilly FY2023 Form 10-K, Item 8, Consolidated Balance Sheets, printed p.59; Recomputed using FY2022 or prior year-end balances and current-year income statement amounts"
+        },
+        {
+          "zh": "FY2025 Form 10-K，Item 8，合并资产负债表比较栏，印刷 p.59；结合 FY2022 或上年期末基数及本期利润表复算",
+          "en": "Eli Lilly FY2025 Form 10-K, Item 8, comparative Consolidated Balance Sheets, printed p.59; Recomputed using FY2022 or prior year-end balances and current-year income statement amounts"
+        },
+        {
+          "zh": "FY2025 Form 10-K，Item 8，合并资产负债表比较栏，印刷 p.59；结合 FY2022 或上年期末基数及本期利润表复算",
+          "en": "Eli Lilly FY2025 Form 10-K, Item 8, comparative Consolidated Balance Sheets, printed p.59; Recomputed using FY2022 or prior year-end balances and current-year income statement amounts"
+        }
+      ],
+      "cashConversionCycleDays": [
+        {
+          "zh": "FY2023 Form 10-K，Item 8，合并资产负债表，印刷 p.59；结合 FY2022 或上年期末基数及本期利润表复算",
+          "en": "Eli Lilly FY2023 Form 10-K, Item 8, Consolidated Balance Sheets, printed p.59; Recomputed using FY2022 or prior year-end balances and current-year income statement amounts"
+        },
+        {
+          "zh": "FY2025 Form 10-K，Item 8，合并资产负债表比较栏，印刷 p.59；结合 FY2022 或上年期末基数及本期利润表复算",
+          "en": "Eli Lilly FY2025 Form 10-K, Item 8, comparative Consolidated Balance Sheets, printed p.59; Recomputed using FY2022 or prior year-end balances and current-year income statement amounts"
+        },
+        {
+          "zh": "FY2025 Form 10-K，Item 8，合并资产负债表比较栏，印刷 p.59；结合 FY2022 或上年期末基数及本期利润表复算",
+          "en": "Eli Lilly FY2025 Form 10-K, Item 8, comparative Consolidated Balance Sheets, printed p.59; Recomputed using FY2022 or prior year-end balances and current-year income statement amounts"
+        }
+      ],
+      "netDebtUsdMillion": [
+        {
+          "zh": "FY2023 Form 10-K，Item 8，合并经营报表，印刷 p.57；结合对应资产负债表科目复算",
+          "en": "Eli Lilly FY2023 Form 10-K, Item 8, Consolidated Statements of Operations, printed p.57; Recomputed from the corresponding balance-sheet captions"
+        },
+        {
+          "zh": "FY2024 Form 10-K，Item 8，合并经营报表，印刷 p.57；结合对应资产负债表科目复算",
+          "en": "Eli Lilly FY2024 Form 10-K, Item 8, Consolidated Statements of Operations, printed p.57; Recomputed from the corresponding balance-sheet captions"
+        },
+        {
+          "zh": "FY2025 Form 10-K，Item 8，合并经营报表，印刷 p.57；结合对应资产负债表科目复算",
+          "en": "Eli Lilly FY2025 Form 10-K, Item 8, Consolidated Statements of Operations, printed p.57; Recomputed from the corresponding balance-sheet captions"
+        }
+      ],
+      "netDebtToEbitdaX": [
+        {
+          "zh": "FY2023 Form 10-K，Item 8，合并经营报表，印刷 p.57；结合对应资产负债表科目复算",
+          "en": "Eli Lilly FY2023 Form 10-K, Item 8, Consolidated Statements of Operations, printed p.57; Recomputed from the corresponding balance-sheet captions"
+        },
+        {
+          "zh": "FY2024 Form 10-K，Item 8，合并经营报表，印刷 p.57；结合对应资产负债表科目复算",
+          "en": "Eli Lilly FY2024 Form 10-K, Item 8, Consolidated Statements of Operations, printed p.57; Recomputed from the corresponding balance-sheet captions"
+        },
+        {
+          "zh": "FY2025 Form 10-K，Item 8，合并经营报表，印刷 p.57；结合对应资产负债表科目复算",
+          "en": "Eli Lilly FY2025 Form 10-K, Item 8, Consolidated Statements of Operations, printed p.57; Recomputed from the corresponding balance-sheet captions"
+        }
+      ],
+      "periodEndSharesMillion": [
+        {
+          "zh": "FY2023 Form 10-K，Item 8，合并资产负债表或股东权益表，印刷 pp.59–60",
+          "en": "Eli Lilly FY2023 Form 10-K, Item 8, Consolidated Balance Sheets or Statements of Shareholders' Equity, printed pp.59–60"
+        },
+        {
+          "zh": "FY2025 Form 10-K，Item 8，合并资产负债表及股东权益表比较栏，印刷 pp.59–60",
+          "en": "Eli Lilly FY2025 Form 10-K, Item 8, comparative Balance Sheets and Statements of Shareholders' Equity, printed pp.59–60"
+        },
+        {
+          "zh": "FY2025 Form 10-K，Item 8，合并资产负债表及股东权益表，印刷 pp.59–60",
+          "en": "Eli Lilly FY2025 Form 10-K, Item 8, Consolidated Balance Sheets and Statements of Shareholders' Equity, printed pp.59–60"
+        }
+      ],
+      "dilutedSharesMillion": [
+        {
+          "zh": "FY2023 Form 10-K，Item 8，合并经营报表，印刷 p.57",
+          "en": "Eli Lilly FY2023 Form 10-K, Item 8, Consolidated Statements of Operations, printed p.57"
+        },
+        {
+          "zh": "FY2024 Form 10-K，Item 8，合并经营报表，印刷 p.57",
+          "en": "Eli Lilly FY2024 Form 10-K, Item 8, Consolidated Statements of Operations, printed p.57"
+        },
+        {
+          "zh": "FY2025 Form 10-K，Item 8，合并经营报表，印刷 p.57",
+          "en": "Eli Lilly FY2025 Form 10-K, Item 8, Consolidated Statements of Operations, printed p.57"
+        }
+      ],
+      "epsDilutedGaapUsd": [
+        {
+          "zh": "FY2023 Form 10-K，Item 8，合并经营报表，印刷 p.57",
+          "en": "Eli Lilly FY2023 Form 10-K, Item 8, Consolidated Statements of Operations, printed p.57"
+        },
+        {
+          "zh": "FY2024 Form 10-K，Item 8，合并经营报表，印刷 p.57",
+          "en": "Eli Lilly FY2024 Form 10-K, Item 8, Consolidated Statements of Operations, printed p.57"
+        },
+        {
+          "zh": "FY2025 Form 10-K，Item 8，合并经营报表，印刷 p.57",
+          "en": "Eli Lilly FY2025 Form 10-K, Item 8, Consolidated Statements of Operations, printed p.57"
+        }
+      ],
+      "epsDilutedNonGaapUsd": [
+        {
+          "zh": "礼来 FY2023 Q4 及全年业绩公告，官方 HTML 无印刷页码；Reconciliation of GAAP Reported to Selected Non-GAAP Adjusted Information；全年 GAAP 与 Non-GAAP 摊薄 EPS 端点",
+          "en": "Lilly Q4 and FY2023 earnings release, official HTML with no printed page number; Reconciliation of GAAP Reported to Selected Non-GAAP Adjusted Information; Annual GAAP and Non-GAAP diluted EPS endpoints"
+        },
+        {
+          "zh": "礼来 FY2024 Q4 及全年业绩公告，官方 HTML 无印刷页码；Reconciliation of GAAP Reported to Selected Non-GAAP Adjusted Information；全年 GAAP 与 Non-GAAP 摊薄 EPS 端点",
+          "en": "Lilly Q4 and FY2024 earnings release, official HTML with no printed page number; Reconciliation of GAAP Reported to Selected Non-GAAP Adjusted Information; Annual GAAP and Non-GAAP diluted EPS endpoints"
+        },
+        {
+          "zh": "礼来 FY2025 Q4 及全年业绩公告，官方 HTML 无印刷页码；Reconciliation of GAAP Reported to Selected Non-GAAP Adjusted Information；全年 GAAP 与 Non-GAAP 摊薄 EPS 端点",
+          "en": "Lilly Q4 and FY2025 earnings release, official HTML with no printed page number; Reconciliation of GAAP Reported to Selected Non-GAAP Adjusted Information; Annual GAAP and Non-GAAP diluted EPS endpoints"
+        }
+      ],
+      "dpsUsd": [
+        {
+          "zh": "FY2023 Form 10-K，Item 8，合并资产负债表或股东权益表，印刷 pp.59–60",
+          "en": "Eli Lilly FY2023 Form 10-K, Item 8, Consolidated Balance Sheets or Statements of Shareholders' Equity, printed pp.59–60"
+        },
+        {
+          "zh": "FY2025 Form 10-K，Item 8，合并资产负债表及股东权益表比较栏，印刷 pp.59–60",
+          "en": "Eli Lilly FY2025 Form 10-K, Item 8, comparative Balance Sheets and Statements of Shareholders' Equity, printed pp.59–60"
+        },
+        {
+          "zh": "FY2025 Form 10-K，Item 8，合并资产负债表及股东权益表，印刷 pp.59–60",
+          "en": "Eli Lilly FY2025 Form 10-K, Item 8, Consolidated Balance Sheets and Statements of Shareholders' Equity, printed pp.59–60"
+        }
+      ],
+      "roePct": [
+        {
+          "zh": "FY2023 Form 10-K，Item 8，合并资产负债表，印刷 p.59；结合 FY2022 或上年期末基数及本期利润表复算",
+          "en": "Eli Lilly FY2023 Form 10-K, Item 8, Consolidated Balance Sheets, printed p.59; Recomputed using FY2022 or prior year-end balances and current-year income statement amounts"
+        },
+        {
+          "zh": "FY2025 Form 10-K，Item 8，合并资产负债表比较栏，印刷 p.59；结合 FY2022 或上年期末基数及本期利润表复算",
+          "en": "Eli Lilly FY2025 Form 10-K, Item 8, comparative Consolidated Balance Sheets, printed p.59; Recomputed using FY2022 or prior year-end balances and current-year income statement amounts"
+        },
+        {
+          "zh": "FY2025 Form 10-K，Item 8，合并资产负债表比较栏，印刷 p.59；结合 FY2022 或上年期末基数及本期利润表复算",
+          "en": "Eli Lilly FY2025 Form 10-K, Item 8, comparative Consolidated Balance Sheets, printed p.59; Recomputed using FY2022 or prior year-end balances and current-year income statement amounts"
+        }
+      ]
+    },
+    "nonGaapReconciliation": {
+      "gaapNetIncome": [
+        {
+          "zh": "礼来 FY2023 Q4 及全年业绩公告，官方 HTML 无印刷页码；Reconciliation of GAAP Reported to Selected Non-GAAP Adjusted Information",
+          "en": "Lilly Q4 and FY2023 earnings release, official HTML with no printed page number; Reconciliation of GAAP Reported to Selected Non-GAAP Adjusted Information"
+        },
+        {
+          "zh": "礼来 FY2024 Q4 及全年业绩公告，官方 HTML 无印刷页码；Reconciliation of GAAP Reported to Selected Non-GAAP Adjusted Information",
+          "en": "Lilly Q4 and FY2024 earnings release, official HTML with no printed page number; Reconciliation of GAAP Reported to Selected Non-GAAP Adjusted Information"
+        },
+        {
+          "zh": "礼来 FY2025 Q4 及全年业绩公告，官方 HTML 无印刷页码；Reconciliation of GAAP Reported to Selected Non-GAAP Adjusted Information",
+          "en": "Lilly Q4 and FY2025 earnings release, official HTML with no printed page number; Reconciliation of GAAP Reported to Selected Non-GAAP Adjusted Information"
+        }
+      ],
+      "adjAmortizationIntangibles": [
+        {
+          "zh": "礼来 FY2023 Q4 及全年业绩公告，官方 HTML 无印刷页码；Reconciliation of GAAP Reported to Selected Non-GAAP Adjusted Information",
+          "en": "Lilly Q4 and FY2023 earnings release, official HTML with no printed page number; Reconciliation of GAAP Reported to Selected Non-GAAP Adjusted Information"
+        },
+        {
+          "zh": "礼来 FY2024 Q4 及全年业绩公告，官方 HTML 无印刷页码；Reconciliation of GAAP Reported to Selected Non-GAAP Adjusted Information",
+          "en": "Lilly Q4 and FY2024 earnings release, official HTML with no printed page number; Reconciliation of GAAP Reported to Selected Non-GAAP Adjusted Information"
+        },
+        {
+          "zh": "礼来 FY2025 Q4 及全年业绩公告，官方 HTML 无印刷页码；Reconciliation of GAAP Reported to Selected Non-GAAP Adjusted Information",
+          "en": "Lilly Q4 and FY2025 earnings release, official HTML with no printed page number; Reconciliation of GAAP Reported to Selected Non-GAAP Adjusted Information"
+        }
+      ],
+      "adjAcquiredIprd": [
+        {
+          "zh": "礼来 FY2023 Q4 及全年业绩公告，官方 HTML 无印刷页码；Reconciliation of GAAP Reported to Selected Non-GAAP Adjusted Information；Acquired IPR&D 在 GAAP 与 Non-GAAP 中均保留",
+          "en": "Lilly Q4 and FY2023 earnings release, official HTML with no printed page number; Reconciliation of GAAP Reported to Selected Non-GAAP Adjusted Information; Acquired IPR&D remains in both GAAP and Non-GAAP"
+        },
+        {
+          "zh": "礼来 FY2024 Q4 及全年业绩公告，官方 HTML 无印刷页码；Reconciliation of GAAP Reported to Selected Non-GAAP Adjusted Information；Acquired IPR&D 在 GAAP 与 Non-GAAP 中均保留",
+          "en": "Lilly Q4 and FY2024 earnings release, official HTML with no printed page number; Reconciliation of GAAP Reported to Selected Non-GAAP Adjusted Information; Acquired IPR&D remains in both GAAP and Non-GAAP"
+        },
+        {
+          "zh": "礼来 FY2025 Q4 及全年业绩公告，官方 HTML 无印刷页码；Reconciliation of GAAP Reported to Selected Non-GAAP Adjusted Information；Acquired IPR&D 在 GAAP 与 Non-GAAP 中均保留",
+          "en": "Lilly Q4 and FY2025 earnings release, official HTML with no printed page number; Reconciliation of GAAP Reported to Selected Non-GAAP Adjusted Information; Acquired IPR&D remains in both GAAP and Non-GAAP"
+        }
+      ],
+      "adjAssetImpairmentRestructuring": [
+        {
+          "zh": "礼来 FY2023 Q4 及全年业绩公告，官方 HTML 无印刷页码；Reconciliation of GAAP Reported to Selected Non-GAAP Adjusted Information",
+          "en": "Lilly Q4 and FY2023 earnings release, official HTML with no printed page number; Reconciliation of GAAP Reported to Selected Non-GAAP Adjusted Information"
+        },
+        {
+          "zh": "礼来 FY2024 Q4 及全年业绩公告，官方 HTML 无印刷页码；Reconciliation of GAAP Reported to Selected Non-GAAP Adjusted Information",
+          "en": "Lilly Q4 and FY2024 earnings release, official HTML with no printed page number; Reconciliation of GAAP Reported to Selected Non-GAAP Adjusted Information"
+        },
+        {
+          "zh": "礼来 FY2025 Q4 及全年业绩公告，官方 HTML 无印刷页码；Reconciliation of GAAP Reported to Selected Non-GAAP Adjusted Information",
+          "en": "Lilly Q4 and FY2025 earnings release, official HTML with no printed page number; Reconciliation of GAAP Reported to Selected Non-GAAP Adjusted Information"
+        }
+      ],
+      "adjNetInvestmentGainsLosses": [
+        {
+          "zh": "礼来 FY2023 Q4 及全年业绩公告，官方 HTML 无印刷页码；Reconciliation of GAAP Reported to Selected Non-GAAP Adjusted Information",
+          "en": "Lilly Q4 and FY2023 earnings release, official HTML with no printed page number; Reconciliation of GAAP Reported to Selected Non-GAAP Adjusted Information"
+        },
+        {
+          "zh": "礼来 FY2024 Q4 及全年业绩公告，官方 HTML 无印刷页码；Reconciliation of GAAP Reported to Selected Non-GAAP Adjusted Information",
+          "en": "Lilly Q4 and FY2024 earnings release, official HTML with no printed page number; Reconciliation of GAAP Reported to Selected Non-GAAP Adjusted Information"
+        },
+        {
+          "zh": "礼来 FY2025 Q4 及全年业绩公告，官方 HTML 无印刷页码；Reconciliation of GAAP Reported to Selected Non-GAAP Adjusted Information",
+          "en": "Lilly Q4 and FY2025 earnings release, official HTML with no printed page number; Reconciliation of GAAP Reported to Selected Non-GAAP Adjusted Information"
+        }
+      ],
+      "adjOtherItems": [
+        {
+          "zh": "礼来 FY2023 Q4 及全年业绩公告，官方 HTML 无印刷页码；Reconciliation of GAAP Reported to Selected Non-GAAP Adjusted Information；无其他调节项目，不以推测值补桥",
+          "en": "Lilly Q4 and FY2023 earnings release, official HTML with no printed page number; Reconciliation of GAAP Reported to Selected Non-GAAP Adjusted Information; No other reconciling item; no speculative bridge entries"
+        },
+        {
+          "zh": "礼来 FY2024 Q4 及全年业绩公告，官方 HTML 无印刷页码；Reconciliation of GAAP Reported to Selected Non-GAAP Adjusted Information；无其他调节项目，不以推测值补桥",
+          "en": "Lilly Q4 and FY2024 earnings release, official HTML with no printed page number; Reconciliation of GAAP Reported to Selected Non-GAAP Adjusted Information; No other reconciling item; no speculative bridge entries"
+        },
+        {
+          "zh": "礼来 FY2025 Q4 及全年业绩公告，官方 HTML 无印刷页码；Reconciliation of GAAP Reported to Selected Non-GAAP Adjusted Information；无其他调节项目，不以推测值补桥",
+          "en": "Lilly Q4 and FY2025 earnings release, official HTML with no printed page number; Reconciliation of GAAP Reported to Selected Non-GAAP Adjusted Information; No other reconciling item; no speculative bridge entries"
+        }
+      ],
+      "preTaxAdjustmentsTotal": [
+        {
+          "zh": "礼来 FY2023 Q4 及全年业绩公告，官方 HTML 无印刷页码；Reconciliation of GAAP Reported to Selected Non-GAAP Adjusted Information",
+          "en": "Lilly Q4 and FY2023 earnings release, official HTML with no printed page number; Reconciliation of GAAP Reported to Selected Non-GAAP Adjusted Information"
+        },
+        {
+          "zh": "礼来 FY2024 Q4 及全年业绩公告，官方 HTML 无印刷页码；Reconciliation of GAAP Reported to Selected Non-GAAP Adjusted Information",
+          "en": "Lilly Q4 and FY2024 earnings release, official HTML with no printed page number; Reconciliation of GAAP Reported to Selected Non-GAAP Adjusted Information"
+        },
+        {
+          "zh": "礼来 FY2025 Q4 及全年业绩公告，官方 HTML 无印刷页码；Reconciliation of GAAP Reported to Selected Non-GAAP Adjusted Information",
+          "en": "Lilly Q4 and FY2025 earnings release, official HTML with no printed page number; Reconciliation of GAAP Reported to Selected Non-GAAP Adjusted Information"
+        }
+      ],
+      "adjIncomeTaxEffects": [
+        {
+          "zh": "礼来 FY2023 Q4 及全年业绩公告，官方 HTML 无印刷页码；Reconciliation of GAAP Reported to Selected Non-GAAP Adjusted Information",
+          "en": "Lilly Q4 and FY2023 earnings release, official HTML with no printed page number; Reconciliation of GAAP Reported to Selected Non-GAAP Adjusted Information"
+        },
+        {
+          "zh": "礼来 FY2024 Q4 及全年业绩公告，官方 HTML 无印刷页码；Reconciliation of GAAP Reported to Selected Non-GAAP Adjusted Information",
+          "en": "Lilly Q4 and FY2024 earnings release, official HTML with no printed page number; Reconciliation of GAAP Reported to Selected Non-GAAP Adjusted Information"
+        },
+        {
+          "zh": "礼来 FY2025 Q4 及全年业绩公告，官方 HTML 无印刷页码；Reconciliation of GAAP Reported to Selected Non-GAAP Adjusted Information",
+          "en": "Lilly Q4 and FY2025 earnings release, official HTML with no printed page number; Reconciliation of GAAP Reported to Selected Non-GAAP Adjusted Information"
+        }
+      ],
+      "taxLawChangeIncludedInTaxEffects": [
+        {
+          "zh": "礼来 FY2023 Q4 及全年业绩公告，官方 HTML 无印刷页码；Reconciliation of GAAP Reported to Selected Non-GAAP Adjusted Information；U.S. Tax Law Change 与对应税效分列；此处合并呈报",
+          "en": "Lilly Q4 and FY2023 earnings release, official HTML with no printed page number; Reconciliation of GAAP Reported to Selected Non-GAAP Adjusted Information; U.S. Tax Law Change and corresponding tax effects are combined here"
+        },
+        {
+          "zh": "礼来 FY2024 Q4 及全年业绩公告，官方 HTML 无印刷页码；Reconciliation of GAAP Reported to Selected Non-GAAP Adjusted Information；U.S. Tax Law Change 与对应税效分列；此处合并呈报",
+          "en": "Lilly Q4 and FY2024 earnings release, official HTML with no printed page number; Reconciliation of GAAP Reported to Selected Non-GAAP Adjusted Information; U.S. Tax Law Change and corresponding tax effects are combined here"
+        },
+        {
+          "zh": "礼来 FY2025 Q4 及全年业绩公告，官方 HTML 无印刷页码；Reconciliation of GAAP Reported to Selected Non-GAAP Adjusted Information；U.S. Tax Law Change 与对应税效分列；此处合并呈报",
+          "en": "Lilly Q4 and FY2025 earnings release, official HTML with no printed page number; Reconciliation of GAAP Reported to Selected Non-GAAP Adjusted Information; U.S. Tax Law Change and corresponding tax effects are combined here"
+        }
+      ],
+      "nonGaapNetIncome": [
+        {
+          "zh": "礼来 FY2023 Q4 及全年业绩公告，官方 HTML 无印刷页码；Reconciliation of GAAP Reported to Selected Non-GAAP Adjusted Information",
+          "en": "Lilly Q4 and FY2023 earnings release, official HTML with no printed page number; Reconciliation of GAAP Reported to Selected Non-GAAP Adjusted Information"
+        },
+        {
+          "zh": "礼来 FY2024 Q4 及全年业绩公告，官方 HTML 无印刷页码；Reconciliation of GAAP Reported to Selected Non-GAAP Adjusted Information",
+          "en": "Lilly Q4 and FY2024 earnings release, official HTML with no printed page number; Reconciliation of GAAP Reported to Selected Non-GAAP Adjusted Information"
+        },
+        {
+          "zh": "礼来 FY2025 Q4 及全年业绩公告，官方 HTML 无印刷页码；Reconciliation of GAAP Reported to Selected Non-GAAP Adjusted Information",
+          "en": "Lilly Q4 and FY2025 earnings release, official HTML with no printed page number; Reconciliation of GAAP Reported to Selected Non-GAAP Adjusted Information"
+        }
+      ]
+    }
+  },
+  "calculationBaselines": {
+    "FY2022": {
+      "revenueTotal": 28541.4,
+      "tradeReceivables": 6896,
+      "inventoryNet": 4309.7,
+      "tradePayables": 1930.6,
+      "totalEquity": 10775.4,
+      "source": {
+        "zh": "FY2023 Form 10-K，Item 8 合并经营报表 p.57 与合并资产负债表 p.59；用于 FY2023 平均余额与 ROE 复算",
+        "en": "FY2023 Form 10-K, Item 8 Statements of Operations p.57 and Balance Sheets p.59; used for FY2023 average-balance and ROE calculations"
+      }
+    },
+    "leaseConvention": {
+      "zh": "短期投资为 FY2023 109.1、FY2024 155、FY2025 105；Note 7 p.71 的年度顺序是 2025 在前、2024 在后，未将两者对调。净债务＝短期债务＋长期债务－现金－短期投资，不含长期股权投资。工作台净现金再扣 ASC 842 经营租赁负债。FY2023 流动及非流动租赁拆分 156.3／948.5 来自 FY2024 Note 10 p.86 比较栏；FY2024 采用 FY2025 Note 10 p.76 的 176／971，FY2025 为 222／1,140。",
+      "en": "Short-term investments are 109.1, 155 and 105 for FY2023, FY2024 and FY2025. Note 7 p.71 presents 2025 before 2024, and the values are not reversed. Net debt equals short-term and long-term debt less cash and short-term investments, excluding long-term equity investments. Workbench net cash also deducts ASC 842 operating leases. The FY2023 split of 156.3/948.5 comes from the FY2024 Note 10 p.86 comparative column; FY2024 uses 176/971 from FY2025 Note 10 p.76 and FY2025 uses 222/1,140."
+    },
+    "cashFlowConvention": {
+      "zh": "资本开支、股息、回购与外购在研研发购买以正数绝对值存储。FCF＝OCF－固定资产购买；全口径 FCF 再减投资活动中的 Purchases of in-process research and development。官方主表没有另列合并的无形资产购买行，因此不自行添加。净债务发行＝短期借款净变动＋长期债务发行＋长期债务偿还。",
+      "en": "Capital expenditure, dividends, repurchases and acquired research purchases are stored as positive absolute values. FCF equals operating cash flow less property purchases; all-in FCF also deducts investing cash flows captioned Purchases of in-process research and development. No separate combined intangible-purchase line is printed, so none is invented. Net debt issuance equals net short-term borrowing change plus long-term debt issuance and repayments."
+    },
+    "netDebtConvention": {
+      "zh": "fxRateRmbToHkd 与 referenceSharePriceHkd 仅为工作台兼容键名，实际币种均为美元且换算乘数为 1.0。参考价为 Yahoo Finance 2026-12-21 最近已完成交易日收盘 US$1,314.47；2026-12-22 查询时尚未收盘的盘中值不采用。periodEndSharesMillion 保留官方期末已发行普通股，不冒充流通股数。",
+      "en": "The fxRateRmbToHkd and referenceSharePriceHkd names are workbench compatibility keys; both actual currencies are USD and the multiplier is 1.0. The reference is Yahoo Finance's latest completed close of US$1,314.47 on 2026-12-21; the still-forming 2026-12-22 intraday value is excluded. periodEndSharesMillion retains official issued common shares and is not represented as shares outstanding."
+    }
+  },
+  "citations": {
+    "statementConvention": {
+      "zh": "金额除百分比、天数、每股指标及股数外均为百万美元，顺序为 FY2023/FY2024/FY2025。产品全球收入为 Note 2 美国与海外栏之和；其他产品为剩余项。治疗领域加总与总收入存在 ±1 的官方列报舍入差。其他净费用以正数代表费用，税前利润等于 Core EBIT 减特别费用及其他净费用。",
+      "en": "Amounts are USD millions except percentages, days, per-share metrics and share counts, ordered FY2023/FY2024/FY2025. Worldwide product revenue sums the Note 2 United States and outside-United States columns; other products are residual. Therapeutic-area sums differ from revenue by plus or minus 1 due to presentation rounding. Positive other-net denotes expense, so pretax income equals Core EBIT less special charges and other-net expense."
+    },
+    "coreEbitConvention": {
+      "zh": "Core EBIT＝GAAP 毛利－研发－营销销售及行政－外购在研研发。FY2025＝54,127－13,337－11,094－2,910＝26,786，利润率 41.1%；该口径不从估值中剔除常态化管线采购成本。",
+      "en": "Core EBIT equals GAAP gross profit less research, marketing, selling and administrative expense and acquired IPR&D. FY2025 equals 54,127 - 13,337 - 11,094 - 2,910 = 26,786, a 41.1% margin; recurring pipeline acquisition costs remain in the valuation base."
+    },
+    "cashFlowConvention": {
+      "zh": "资本开支、股息、回购与外购在研研发购买以正数绝对值存储。FCF＝OCF－固定资产购买；全口径 FCF 再减投资活动中的 Purchases of in-process research and development。官方主表没有另列合并的无形资产购买行，因此不自行添加。净债务发行＝短期借款净变动＋长期债务发行＋长期债务偿还。",
+      "en": "Capital expenditure, dividends, repurchases and acquired research purchases are stored as positive absolute values. FCF equals operating cash flow less property purchases; all-in FCF also deducts investing cash flows captioned Purchases of in-process research and development. No separate combined intangible-purchase line is printed, so none is invented. Net debt issuance equals net short-term borrowing change plus long-term debt issuance and repayments."
+    },
+    "nonGaapConvention": {
+      "zh": "FY2023–FY2025 历史 Non-GAAP 净利润与 EPS 均包含 Acquired IPR&D，不作加回，因此 adjAcquiredIprd 为零。FY2025 的 350 美国税法变更与 -161 对应税效合并列入税务影响 189，不计入税前调整。FY2023 Q4 公告的精确 GAAP 净利润为 5,240.4，FY2025 Form 10-K 比较栏以整数列示为 5,240；0.4 仅为跨文件列报精度差，不改变调节桥。全年 EPS 仅披露端点，不以净利润差额反推逐项 EPS。FY2026 指引排除特定日后 Acquired IPR&D 是前瞻呈报变化，不改写历史口径。",
+      "en": "Historical FY2023–FY2025 Non-GAAP net income and EPS include Acquired IPR&D, so no add-back is made and adjAcquiredIprd is zero. The FY2025 United States tax-law change of 350 is combined with corresponding tax effects of -161 within total tax effects of 189, not within pretax adjustments. The FY2023 earnings release reports precise GAAP net income of 5,240.4, while the FY2025 Form 10-K comparative statement rounds it to 5,240; the 0.4 difference is presentation precision only. Annual EPS disclosures provide endpoints without itemized annual EPS bridges, so none is inferred from net income. The FY2026 guidance treatment of Acquired IPR&D after a specified date is prospective and does not alter historical policy."
+    },
+    "netCashAndLeaseConvention": {
+      "zh": "短期投资为 FY2023 109.1、FY2024 155、FY2025 105；Note 7 p.71 的年度顺序是 2025 在前、2024 在后，未将两者对调。净债务＝短期债务＋长期债务－现金－短期投资，不含长期股权投资。工作台净现金再扣 ASC 842 经营租赁负债。FY2023 流动及非流动租赁拆分 156.3／948.5 来自 FY2024 Note 10 p.86 比较栏；FY2024 采用 FY2025 Note 10 p.76 的 176／971，FY2025 为 222／1,140。",
+      "en": "Short-term investments are 109.1, 155 and 105 for FY2023, FY2024 and FY2025. Note 7 p.71 presents 2025 before 2024, and the values are not reversed. Net debt equals short-term and long-term debt less cash and short-term investments, excluding long-term equity investments. Workbench net cash also deducts ASC 842 operating leases. The FY2023 split of 156.3/948.5 comes from the FY2024 Note 10 p.86 comparative column; FY2024 uses 176/971 from FY2025 Note 10 p.76 and FY2025 uses 222/1,140."
+    },
+    "turnoverConvention": {
+      "zh": "DIO、DSO、DPO 均以期初期末平均余额计算；FY2023 使用 FY2022 应收账款 6,896、存货 4,309.7、应付账款 1,930.6 与总权益 10,775.4，来自 FY2023 Form 10-K Item 8 p.59。ROE 使用含非控制权益的总权益平均值，与资产负债表的 Total equity 保持一致。",
+      "en": "DIO, DSO and DPO use average opening and closing balances. FY2023 uses FY2022 receivables of 6,896, inventory of 4,309.7, payables of 1,930.6 and total equity of 10,775.4 from FY2023 Form 10-K Item 8 p.59. ROE uses average total equity including noncontrolling interests, consistent with the balance-sheet Total equity caption."
+    },
+    "pharmaPricingConvention": {
+      "zh": "资产负债表 Sales rebates and discounts 与 Item 7 美国主要退货、返利及折扣滚动表的范围不同，后者含退货且只覆盖指定美国项目，不能直接勾稽。批发商逐公司及官方合计占比未披露，相关字段保留 null；数学上下限不冒充点估计。",
+      "en": "The balance-sheet Sales rebates and discounts caption and the Item 7 roll-forward of significant United States returns, rebates and discounts have different scopes; the latter includes returns and specified United States programs only, so they are not directly reconciled. Individual wholesaler shares and the official combined share are undisclosed and remain null; mathematical bounds are not presented as point estimates."
+    },
+    "patentAndCapacityConvention": {
+      "zh": "专利表仅取化合物专利，欧洲指官方 major European countries 栏。Jardiance 美国年份由 FY2023 的 2028 变为后续 2029；Kisunla 年份仅在后续披露逐步补充。三份年报没有逐基地投资承诺表，Wisconsin 924.7 为实际收购价，合约制造最高付款与整体资本开支均不分摊到基地。",
+      "en": "The patent table covers compound patents only, and Europe means the official major European countries column. Jardiance changed from 2028 in FY2023 to 2029 thereafter in the United States; Kisunla disclosure expanded in later filings. No site-level investment commitment table exists. Wisconsin's 924.7 is an actual acquisition price; contract-manufacturing maxima and company-wide capital expenditure are not allocated to sites."
+    },
+    "marketPulseCompatibility": {
+      "zh": "fxRateRmbToHkd 与 referenceSharePriceHkd 仅为工作台兼容键名，实际币种均为美元且换算乘数为 1.0。参考价为 Yahoo Finance 2026-12-21 最近已完成交易日收盘 US$1,314.47；2026-12-22 查询时尚未收盘的盘中值不采用。periodEndSharesMillion 保留官方期末已发行普通股，不冒充流通股数。",
+      "en": "The fxRateRmbToHkd and referenceSharePriceHkd names are workbench compatibility keys; both actual currencies are USD and the multiplier is 1.0. The reference is Yahoo Finance's latest completed close of US$1,314.47 on 2026-12-21; the still-forming 2026-12-22 intraday value is excluded. periodEndSharesMillion retains official issued common shares and is not represented as shares outstanding."
+    },
+    "valuationConvention": {
+      "zh": "DCF 采用五年年末折现 FCFF，Core EBIT 率由 41.1% 线性过渡至 42.0%，收入增速 14.0%、税率 19.0%、资本开支占收入 10.0%、折旧摊销占收入 4.25%、营运资金占收入增量 11.0%、WACC 9.0%、永续增速 3.25%。该情景不是目标价或投资建议。",
+      "en": "The DCF uses five-year year-end FCFF discounting, with Core EBIT margin moving linearly from 41.1% to 42.0%, 14.0% revenue growth, a 19.0% tax rate, 10.0% capital expenditure to revenue, 4.25% depreciation and amortization to revenue, 11.0% working capital to revenue delta, 9.0% WACC and 3.25% terminal growth. This scenario is not a target price or investment advice."
+    },
+    "managementCredibilityConvention": {
+      "zh": "已届满承诺按 exceeded/met＝100、partial＝50、missed/delayed＝0 计分；ongoing/pending 不纳入分母。所有承诺及实际结果均要求 Tier-1 官方来源，FY2026 事项一律保持未届满状态。",
+      "en": "Matured commitments score 100 for exceeded or met, 50 for partial and zero for missed or delayed; ongoing or pending items are excluded from the denominator. Every commitment and outcome requires a Tier-1 official source, and FY2026 items remain open."
+    }
+  },
+  "evidenceSources": [
+    {
+      "title": {
+        "zh": "礼来 FY2025 Form 10-K",
+        "en": "Eli Lilly FY2025 Form 10-K"
+      },
+      "scope": {
+        "zh": "FY2023–FY2025 主表、FY2024–FY2025 资产负债表及关键附注",
+        "en": "FY2023–FY2025 statements, FY2024–FY2025 balance sheets and key notes"
+      },
+      "url": "https://www.sec.gov/Archives/edgar/data/59478/000005947826000013/lly-20251231.htm"
+    },
+    {
+      "title": {
+        "zh": "礼来 FY2024 Form 10-K",
+        "en": "Eli Lilly FY2024 Form 10-K"
+      },
+      "scope": {
+        "zh": "FY2023 租赁比较数、历史承诺与收购",
+        "en": "FY2023 comparative leases, historical commitments and acquisitions"
+      },
+      "url": "https://www.sec.gov/Archives/edgar/data/59478/000005947825000067/lly-20241231.htm"
+    },
+    {
+      "title": {
+        "zh": "礼来 FY2023 Form 10-K",
+        "en": "Eli Lilly FY2023 Form 10-K"
+      },
+      "scope": {
+        "zh": "FY2022 计算基数、FY2023 原始披露",
+        "en": "FY2022 calculation baselines and original FY2023 disclosures"
+      },
+      "url": "https://www.sec.gov/Archives/edgar/data/59478/000005947824000065/lly-20231231.htm"
+    },
+    {
+      "title": {
+        "zh": "Yahoo Finance LLY 历史行情",
+        "en": "Yahoo Finance LLY historical prices"
+      },
+      "scope": {
+        "zh": "2026-12-21 最近已完成交易日美元收盘价",
+        "en": "Latest completed USD close on 2026-12-21"
+      },
+      "url": "https://finance.yahoo.com/quote/LLY/history/"
+    },
+    {
+      "title": {
+        "zh": "官方来源 S01：Lilly Q4 and FY2023 results; 2024 guidance",
+        "en": "Lilly Q4 and FY2023 results; 2024 guidance"
+      },
+      "scope": {
+        "zh": "用于 Non-GAAP 调节或管理层承诺核验的 SEC、礼来 IR 或 FDA 一手证据",
+        "en": "Tier-1 SEC, Lilly IR or FDA evidence for Non-GAAP reconciliation or management commitments"
+      },
+      "url": "https://www.sec.gov/Archives/edgar/data/59478/000005947824000032/q423lillysalesandearningsp.htm"
+    },
+    {
+      "title": {
+        "zh": "官方来源 S02：Lilly Q4 and FY2024 results; 2025 guidance",
+        "en": "Lilly Q4 and FY2024 results; 2025 guidance"
+      },
+      "scope": {
+        "zh": "用于 Non-GAAP 调节或管理层承诺核验的 SEC、礼来 IR 或 FDA 一手证据",
+        "en": "Tier-1 SEC, Lilly IR or FDA evidence for Non-GAAP reconciliation or management commitments"
+      },
+      "url": "https://www.sec.gov/Archives/edgar/data/59478/000005947825000037/q424lillysalesandearningsp.htm"
+    },
+    {
+      "title": {
+        "zh": "官方来源 S03：Lilly Q4 and FY2025 results; 2026 guidance",
+        "en": "Lilly Q4 and FY2025 results; 2026 guidance"
+      },
+      "scope": {
+        "zh": "用于 Non-GAAP 调节或管理层承诺核验的 SEC、礼来 IR 或 FDA 一手证据",
+        "en": "Tier-1 SEC, Lilly IR or FDA evidence for Non-GAAP reconciliation or management commitments"
+      },
+      "url": "https://www.sec.gov/Archives/edgar/data/59478/000005947826000008/q425lillysalesandearningsp.htm"
+    },
+    {
+      "title": {
+        "zh": "官方来源 S04：Lilly Q3 2023 results and updated guidance",
+        "en": "Lilly Q3 2023 results and updated guidance"
+      },
+      "scope": {
+        "zh": "用于 Non-GAAP 调节或管理层承诺核验的 SEC、礼来 IR 或 FDA 一手证据",
+        "en": "Tier-1 SEC, Lilly IR or FDA evidence for Non-GAAP reconciliation or management commitments"
+      },
+      "url": "https://www.sec.gov/Archives/edgar/data/59478/000005947823000282/q323lillysalesandearningsp.htm"
+    },
+    {
+      "title": {
+        "zh": "官方来源 S05：Lilly Q3 2024 results and updated guidance",
+        "en": "Lilly Q3 2024 results and updated guidance"
+      },
+      "scope": {
+        "zh": "用于 Non-GAAP 调节或管理层承诺核验的 SEC、礼来 IR 或 FDA 一手证据",
+        "en": "Tier-1 SEC, Lilly IR or FDA evidence for Non-GAAP reconciliation or management commitments"
+      },
+      "url": "https://www.sec.gov/Archives/edgar/data/59478/000005947824000242/q324lillysalesandearningsp.htm"
+    },
+    {
+      "title": {
+        "zh": "官方来源 S06：Lilly 2024 revenue update and 2025 revenue guidance",
+        "en": "Lilly 2024 revenue update and 2025 revenue guidance"
+      },
+      "scope": {
+        "zh": "用于 Non-GAAP 调节或管理层承诺核验的 SEC、礼来 IR 或 FDA 一手证据",
+        "en": "Tier-1 SEC, Lilly IR or FDA evidence for Non-GAAP reconciliation or management commitments"
+      },
+      "url": "https://www.sec.gov/Archives/edgar/data/59478/000005947825000005/jpm_2025guidancexpressrele.htm"
+    },
+    {
+      "title": {
+        "zh": "官方来源 S07：Lilly Q2 2025 earnings presentation",
+        "en": "Lilly Q2 2025 earnings presentation"
+      },
+      "scope": {
+        "zh": "用于 Non-GAAP 调节或管理层承诺核验的 SEC、礼来 IR 或 FDA 一手证据",
+        "en": "Tier-1 SEC, Lilly IR or FDA evidence for Non-GAAP reconciliation or management commitments"
+      },
+      "url": "https://investor.lilly.com/static-files/b7c7e82b-e667-42ba-827c-1faecba3e4c8"
+    },
+    {
+      "title": {
+        "zh": "官方来源 S08：Lilly Q1 2024 results",
+        "en": "Lilly Q1 2024 results"
+      },
+      "scope": {
+        "zh": "用于 Non-GAAP 调节或管理层承诺核验的 SEC、礼来 IR 或 FDA 一手证据",
+        "en": "Tier-1 SEC, Lilly IR or FDA evidence for Non-GAAP reconciliation or management commitments"
+      },
+      "url": "https://www.sec.gov/Archives/edgar/data/59478/000005947824000116/q124lillysalesandearningsp.htm"
+    },
+    {
+      "title": {
+        "zh": "官方来源 S09：FDA Declaratory Order: Resolution of Shortages of Tirzepatide Injection Products",
+        "en": "FDA Declaratory Order: Resolution of Shortages of Tirzepatide Injection Products"
+      },
+      "scope": {
+        "zh": "用于 Non-GAAP 调节或管理层承诺核验的 SEC、礼来 IR 或 FDA 一手证据",
+        "en": "Tier-1 SEC, Lilly IR or FDA evidence for Non-GAAP reconciliation or management commitments"
+      },
+      "url": "https://www.fda.gov/media/184606/download"
+    },
+    {
+      "title": {
+        "zh": "官方来源 S10：FDA Decision Memorandum: Resolution of Tirzepatide Injection Product Shortage and Supply Status",
+        "en": "FDA Decision Memorandum: Resolution of Tirzepatide Injection Product Shortage and Supply Status"
+      },
+      "scope": {
+        "zh": "用于 Non-GAAP 调节或管理层承诺核验的 SEC、礼来 IR 或 FDA 一手证据",
+        "en": "Tier-1 SEC, Lilly IR or FDA evidence for Non-GAAP reconciliation or management commitments"
+      },
+      "url": "https://www.fda.gov/media/185577/download"
+    },
+    {
+      "title": {
+        "zh": "官方来源 S11：FDA approves Kisunla (donanemab-azbt)",
+        "en": "FDA approves Kisunla (donanemab-azbt)"
+      },
+      "scope": {
+        "zh": "用于 Non-GAAP 调节或管理层承诺核验的 SEC、礼来 IR 或 FDA 一手证据",
+        "en": "Tier-1 SEC, Lilly IR or FDA evidence for Non-GAAP reconciliation or management commitments"
+      },
+      "url": "https://www.fda.gov/drugs/news-events-human-drugs/fda-approves-treatment-adults-alzheimers-disease"
+    },
+    {
+      "title": {
+        "zh": "官方来源 S12：Lilly orforglipron ACHIEVE-1 Phase 3 release",
+        "en": "Lilly orforglipron ACHIEVE-1 Phase 3 release"
+      },
+      "scope": {
+        "zh": "用于 Non-GAAP 调节或管理层承诺核验的 SEC、礼来 IR 或 FDA 一手证据",
+        "en": "Tier-1 SEC, Lilly IR or FDA evidence for Non-GAAP reconciliation or management commitments"
+      },
+      "url": "https://investor.lilly.com/news-releases/news-release-details/lillys-oral-glp-1-orforglipron-demonstrated-statistically"
+    },
+    {
+      "title": {
+        "zh": "官方来源 S13：Lilly Foundayo FDA approval release",
+        "en": "Lilly Foundayo FDA approval release"
+      },
+      "scope": {
+        "zh": "用于 Non-GAAP 调节或管理层承诺核验的 SEC、礼来 IR 或 FDA 一手证据",
+        "en": "Tier-1 SEC, Lilly IR or FDA evidence for Non-GAAP reconciliation or management commitments"
+      },
+      "url": "https://investor.lilly.com/news-releases/news-release-details/fda-approves-lillys-foundayotm-orforglipron-only-glp-1-pill"
+    },
+    {
+      "title": {
+        "zh": "官方来源 S14：Lilly retatrutide TRIUMPH-4 Phase 3 release",
+        "en": "Lilly retatrutide TRIUMPH-4 Phase 3 release"
+      },
+      "scope": {
+        "zh": "用于 Non-GAAP 调节或管理层承诺核验的 SEC、礼来 IR 或 FDA 一手证据",
+        "en": "Tier-1 SEC, Lilly IR or FDA evidence for Non-GAAP reconciliation or management commitments"
+      },
+      "url": "https://investor.lilly.com/news-releases/news-release-details/lillys-triple-agonist-retatrutide-delivered-weight-loss-average"
+    },
+    {
+      "title": {
+        "zh": "官方来源 S15：Lilly retatrutide TRANSCEND-T2D-1 Phase 3 release",
+        "en": "Lilly retatrutide TRANSCEND-T2D-1 Phase 3 release"
+      },
+      "scope": {
+        "zh": "用于 Non-GAAP 调节或管理层承诺核验的 SEC、礼来 IR 或 FDA 一手证据",
+        "en": "Tier-1 SEC, Lilly IR or FDA evidence for Non-GAAP reconciliation or management commitments"
+      },
+      "url": "https://investor.lilly.com/news-releases/news-release-details/lillys-triple-agonist-retatrutide-demonstrated-significant"
+    },
+    {
+      "title": {
+        "zh": "官方来源 S16：Lilly retatrutide TRIUMPH-2 and TRIUMPH-3 Phase 3 release",
+        "en": "Lilly retatrutide TRIUMPH-2 and TRIUMPH-3 Phase 3 release"
+      },
+      "scope": {
+        "zh": "用于 Non-GAAP 调节或管理层承诺核验的 SEC、礼来 IR 或 FDA 一手证据",
+        "en": "Tier-1 SEC, Lilly IR or FDA evidence for Non-GAAP reconciliation or management commitments"
+      },
+      "url": "https://investor.lilly.com/news-releases/news-release-details/lillys-triple-agonist-retatrutide-successful-two-additional"
+    },
+    {
+      "title": {
+        "zh": "官方来源 S17：Lilly Q3 2026 results and updated guidance",
+        "en": "Lilly Q3 2026 results and updated guidance"
+      },
+      "scope": {
+        "zh": "用于 Non-GAAP 调节或管理层承诺核验的 SEC、礼来 IR 或 FDA 一手证据",
+        "en": "Tier-1 SEC, Lilly IR or FDA evidence for Non-GAAP reconciliation or management commitments"
+      },
+      "url": "https://www.sec.gov/Archives/edgar/data/59478/000005947826000104/q326lillysalesandearningsp.htm"
+    },
+    {
+      "title": {
+        "zh": "官方来源 S18：Lilly $15 billion repurchase program and 15% dividend increase",
+        "en": "Lilly $15 billion repurchase program and 15% dividend increase"
+      },
+      "scope": {
+        "zh": "用于 Non-GAAP 调节或管理层承诺核验的 SEC、礼来 IR 或 FDA 一手证据",
+        "en": "Tier-1 SEC, Lilly IR or FDA evidence for Non-GAAP reconciliation or management commitments"
+      },
+      "url": "https://investor.lilly.com/news-releases/news-release-details/lilly-announces-new-15-billion-share-repurchase-program-and"
+    },
+    {
+      "title": {
+        "zh": "官方来源 S20：Lilly Q1 2026 Form 10-Q",
+        "en": "Lilly Q1 2026 Form 10-Q"
+      },
+      "scope": {
+        "zh": "用于 Non-GAAP 调节或管理层承诺核验的 SEC、礼来 IR 或 FDA 一手证据",
+        "en": "Tier-1 SEC, Lilly IR or FDA evidence for Non-GAAP reconciliation or management commitments"
+      },
+      "url": "https://www.sec.gov/Archives/edgar/data/59478/000005947826000045/lly-20260331.htm"
+    }
+  ]
+}

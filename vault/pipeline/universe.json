@@ -53,7 +53,7 @@
     "total": 120,
     "US": 70,
     "HKEX": 50,
-    "auditedDeepDiveFlagships": 7
+    "auditedDeepDiveFlagships": 14
   },
   "companies": [
     {
@@ -161,10 +161,10 @@
       "reportingCurrency": "TWD",
       "tradingCurrency": "USD",
       "accountingRegime": "NON_FIN",
-      "hasDeepDive": false,
-      "deepDiveUrl": null,
+      "hasDeepDive": true,
+      "deepDiveUrl": "../workbench/?ticker=TSM.US",
       "batchTier": 1,
-      "preferredSource": "SEC_EDGAR_OR_YFINANCE"
+      "preferredSource": "AUDITED_WORKBENCH"
     },
     {
       "ticker": "ASML.US",
@@ -997,10 +997,10 @@
       "reportingCurrency": "USD",
       "tradingCurrency": "USD",
       "accountingRegime": "NON_FIN",
-      "hasDeepDive": false,
-      "deepDiveUrl": null,
+      "hasDeepDive": true,
+      "deepDiveUrl": "../workbench/?ticker=COST.US",
       "batchTier": 1,
-      "preferredSource": "SEC_EDGAR_OR_YFINANCE"
+      "preferredSource": "AUDITED_WORKBENCH"
     },
     {
       "ticker": "WMT.US",
@@ -1569,10 +1569,10 @@
       "reportingCurrency": "USD",
       "tradingCurrency": "USD",
       "accountingRegime": "NON_FIN",
-      "hasDeepDive": false,
-      "deepDiveUrl": null,
+      "hasDeepDive": true,
+      "deepDiveUrl": "../workbench/?ticker=LLY.US",
       "batchTier": 1,
-      "preferredSource": "SEC_EDGAR_OR_YFINANCE"
+      "preferredSource": "AUDITED_WORKBENCH"
     },
     {
       "ticker": "UNH.US",
@@ -2119,10 +2119,10 @@
       "reportingCurrency": "HKD",
       "tradingCurrency": "HKD",
       "accountingRegime": "NON_FIN",
-      "hasDeepDive": false,
-      "deepDiveUrl": null,
+      "hasDeepDive": true,
+      "deepDiveUrl": "../workbench/?ticker=0066.HK",
       "batchTier": 1,
-      "preferredSource": "YFINANCE"
+      "preferredSource": "AUDITED_WORKBENCH"
     },
     {
       "ticker": "0002.HK",
@@ -2361,10 +2361,10 @@
       "reportingCurrency": "USD",
       "tradingCurrency": "USD",
       "accountingRegime": "BANK",
-      "hasDeepDive": false,
-      "deepDiveUrl": null,
+      "hasDeepDive": true,
+      "deepDiveUrl": "../workbench/?ticker=GS.US",
       "batchTier": 1,
-      "preferredSource": "SEC_EDGAR_OR_YFINANCE"
+      "preferredSource": "AUDITED_WORKBENCH"
     },
     {
       "ticker": "MS.US",
@@ -2493,10 +2493,10 @@
       "reportingCurrency": "USD",
       "tradingCurrency": "USD",
       "accountingRegime": "INSURER",
-      "hasDeepDive": false,
-      "deepDiveUrl": null,
+      "hasDeepDive": true,
+      "deepDiveUrl": "../workbench/?ticker=CB.US",
       "batchTier": 1,
-      "preferredSource": "SEC_EDGAR_OR_YFINANCE"
+      "preferredSource": "AUDITED_WORKBENCH"
     },
     {
       "ticker": "0005.HK",
@@ -2559,10 +2559,10 @@
       "reportingCurrency": "HKD",
       "tradingCurrency": "HKD",
       "accountingRegime": "NON_FIN",
-      "hasDeepDive": false,
-      "deepDiveUrl": null,
+      "hasDeepDive": true,
+      "deepDiveUrl": "../workbench/?ticker=0388.HK",
       "batchTier": 1,
-      "preferredSource": "YFINANCE"
+      "preferredSource": "AUDITED_WORKBENCH"
     },
     {
       "ticker": "2388.HK",

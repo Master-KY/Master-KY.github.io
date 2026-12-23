@@ -128,7 +128,7 @@ const STORYBOARDS = {
         },
         bars: [
           { label: "入库跨市场标的", val: "118 家", pct: 92, tone: "cobalt" },
-          { label: "经核验年度记录", val: "465 份年报", pct: 96, tone: "teal" },
+          { label: "经核验年度记录", val: "458 份年报", pct: 96, tone: "teal" },
           { label: "长期复利候选", val: "32 家入选", pct: 56, tone: "crimson" }
         ]
       }

@@ -1,0 +1,360 @@
+# Vault v2 管線審計報告
+
+產生時間（UTC）：2026-12-23T16:03:37Z
+
+## 全局覆蓋與體積看板
+
+- 請求總數：604；成功入庫：599；年度記錄：2376。
+- Tier 1 精審：14 家；失敗隊列：5 家。
+- 資料來源：{"YFINANCE": 92, "AUDITED_WORKBENCH": 14, "YFINANCE_FALLBACK": 299, "SEC_EDGAR_HYBRID": 138, "SEC_EDGAR_XBRL": 56}。
+- `index.json`：299,544 bytes；`quantime_catalog.json`：145,892 bytes。
+- `vault_clean_v2.csv`：1,883,696 bytes；`details/`：2,625,841 bytes。
+
+| 標的池 | 入庫 | 請求 | 覆蓋率 |
+|---|---|---|---|
+| SP500 | 497 | 500 | 99.40% |
+| HSI | 94 | 95 | 98.95% |
+| CURATED | 118 | 120 | 98.33% |
+
+## 🔴 異常清單 1：抓取失敗、缺年或缺少最新財年
+
+### 抓取失敗
+
+| Ticker | 精確原因 |
+|---|---|
+| 0011.HK | RuntimeError: Yahoo fallback failed after retries: yfinance returned no annual statements |
+| 0016.HK | DataQualityError: 0016.HK: fiscal years are not consecutive: [2023, 2024, 2026] |
+| HONA.US | DataQualityError: HONA.US: fewer than three unique annual records |
+| ROIV.US | DataQualityError: ROIV.US FY2026: revenue_usd_mn fails magnitude guard |
+| VYLR.US | DataQualityError: VYLR.US: fewer than three unique annual records |
+
+### 不足三個完整財年
+
+| Ticker | 年數 | 最新財年 | 來源 |
+|---|---|---|---|
+| 無 |  |  |  |
+
+### 最新財年停留於 2023 或更早
+
+| Ticker | 最新財年 | 來源 |
+|---|---|---|
+| 無 |  |  |
+
+## 🔴 異常清單 2：核心指標同比跳變超過 ±50%
+
+| Ticker | 軌道 | 來源 | 指標 | 同比 |
+|---|---|---|---|---|
+| 0005.HK | FINANCIAL | AUDITED_WORKBENCH | OCF | -54.4% |
+| 0267.HK | GENERAL | YFINANCE | OCF | -188.3% |
+| 0285.HK | GENERAL | YFINANCE | OCF | +179.6% |
+| 0388.HK | FINANCIAL | AUDITED_WORKBENCH | OCF | +100.6% |
+| 0688.HK | GENERAL | YFINANCE | OCF | -64.0% |
+| 0939.HK | FINANCIAL | YFINANCE | OCF | +521.6% |
+| 0960.HK | GENERAL | YFINANCE | Net income | -90.2% |
+| 0968.HK | GENERAL | YFINANCE | OCF | +358.0% |
+| 0992.HK | GENERAL | YFINANCE | OCF | +265.9% |
+| 1113.HK | GENERAL | YFINANCE | OCF | +57.4% |
+| 1211.HK | GENERAL | YFINANCE | OCF | -55.7% |
+| 1299.HK | FINANCIAL | AUDITED_WORKBENCH | OCF | +113.6% |
+| 1398.HK | FINANCIAL | YFINANCE | OCF | +226.4% |
+| 1519.HK | GENERAL | YFINANCE | Net income | +97.3% |
+| 1801.HK | GENERAL | YFINANCE | Net income | +959.7% |
+| 1801.HK | GENERAL | YFINANCE | OCF | +677.1% |
+| 1810.HK | GENERAL | YFINANCE | Net income | +76.0% |
+| 1929.HK | GENERAL | YFINANCE | Net income | +52.2% |
+| 1929.HK | GENERAL | YFINANCE | OCF | -87.2% |
+| 1997.HK | GENERAL | YFINANCE | Net income | -577.8% |
+| 2015.HK | GENERAL | YFINANCE | Net income | -86.0% |
+| 2015.HK | GENERAL | YFINANCE | OCF | -154.0% |
+| 2318.HK | FINANCIAL | YFINANCE | OCF | +72.2% |
+| 2319.HK | GENERAL | YFINANCE | Net income | +1378.7% |
+| 2359.HK | GENERAL | YFINANCE | Net income | +102.6% |
+| 2382.HK | GENERAL | YFINANCE | Net income | +71.9% |
+| 2382.HK | GENERAL | YFINANCE | OCF | +75.9% |
+| 2388.HK | FINANCIAL | YFINANCE | OCF | -4744.4% |
+| 2423.HK | GENERAL | YFINANCE | OCF | -104.0% |
+| 2899.HK | GENERAL | YFINANCE | Net income | +61.5% |
+| 2899.HK | GENERAL | YFINANCE | OCF | +54.4% |
+| 3690.HK | GENERAL | YFINANCE | Net income | -165.2% |
+| 3690.HK | GENERAL | YFINANCE | OCF | -124.2% |
+| 3692.HK | GENERAL | YFINANCE | OCF | +74.5% |
+| 3888.HK | GENERAL | YFINANCE | OCF | -50.0% |
+| 3993.HK | GENERAL | YFINANCE | Net income | +50.3% |
+| 6160.HK | GENERAL | YFINANCE | Net income | +144.5% |
+| 6160.HK | GENERAL | YFINANCE | OCF | +901.8% |
+| 6181.HK | GENERAL | YFINANCE | Revenue | +221.0% |
+| 6181.HK | GENERAL | YFINANCE | Net income | +230.5% |
+| 6181.HK | GENERAL | YFINANCE | OCF | -457.5% |
+| 6618.HK | GENERAL | YFINANCE | OCF | +134.8% |
+| 9618.HK | GENERAL | YFINANCE | Net income | -52.5% |
+| 9618.HK | GENERAL | YFINANCE | OCF | -67.3% |
+| 9626.HK | GENERAL | YFINANCE | Net income | +188.6% |
+| 9633.HK | GENERAL | YFINANCE | OCF | +91.8% |
+| 9888.HK | GENERAL | YFINANCE | Net income | -76.5% |
+| 9888.HK | GENERAL | YFINANCE | OCF | -114.2% |
+| 9961.HK | GENERAL | YFINANCE | Net income | +95.1% |
+| 9988.HK | GENERAL | YFINANCE | OCF | -53.4% |
+| 9992.HK | GENERAL | AUDITED_WORKBENCH | Revenue | +106.9% |
+| 9992.HK | GENERAL | AUDITED_WORKBENCH | Net income | +203.8% |
+| 9992.HK | GENERAL | AUDITED_WORKBENCH | OCF | +148.9% |
+| ABT.US | GENERAL | SEC_EDGAR_XBRL | Net income | -51.3% |
+| ADM.US | GENERAL | SEC_EDGAR_XBRL | OCF | +95.4% |
+| ADSK.US | GENERAL | SEC_EDGAR_HYBRID | OCF | +52.6% |
+| AIG.US | FINANCIAL | YFINANCE_FALLBACK | Net income | +320.5% |
+| ALB.US | GENERAL | SEC_EDGAR_XBRL | Net income | +56.7% |
+| ALB.US | GENERAL | SEC_EDGAR_XBRL | OCF | +86.4% |
+| ALL.US | FINANCIAL | SEC_EDGAR_HYBRID | Net income | +120.3% |
+| AMCR.US | GENERAL | SEC_EDGAR_HYBRID | Revenue | +56.6% |
+| AMCR.US | GENERAL | SEC_EDGAR_HYBRID | Net income | +116.4% |
+| AMCR.US | GENERAL | SEC_EDGAR_HYBRID | OCF | +54.7% |
+| AMD.US | GENERAL | SEC_EDGAR_XBRL | Net income | +164.2% |
+| AMD.US | GENERAL | SEC_EDGAR_XBRL | OCF | +153.5% |
+| AMGN.US | GENERAL | SEC_EDGAR_XBRL | Net income | +88.5% |
+| APA.US | GENERAL | YFINANCE_FALLBACK | Net income | +78.4% |
+| APD.US | GENERAL | SEC_EDGAR_HYBRID | Net income | +234.9% |
+| APH.US | GENERAL | YFINANCE_FALLBACK | Revenue | +51.7% |
+| APH.US | GENERAL | YFINANCE_FALLBACK | Net income | +76.2% |
+| APH.US | GENERAL | YFINANCE_FALLBACK | OCF | +91.0% |
+| APO.US | FINANCIAL | SEC_EDGAR_XBRL | OCF | +122.7% |
+| APP.US | GENERAL | SEC_EDGAR_HYBRID | Revenue | +70.0% |
+| APP.US | GENERAL | SEC_EDGAR_HYBRID | Net income | +111.0% |
+| APP.US | GENERAL | SEC_EDGAR_HYBRID | OCF | +89.2% |
+| APTV.US | GENERAL | SEC_EDGAR_XBRL | Net income | -90.8% |
+| AVGO.US | GENERAL | YFINANCE_FALLBACK | Net income | +292.3% |
+| AXON.US | GENERAL | YFINANCE_FALLBACK | Net income | -66.9% |
+| BA.US | GENERAL | SEC_EDGAR_HYBRID | Net income | +118.9% |
+| BA.US | GENERAL | SEC_EDGAR_HYBRID | OCF | +108.8% |
+| BAC.US | FINANCIAL | SEC_EDGAR_XBRL | OCF | +243.2% |
+| BALL.US | GENERAL | YFINANCE_FALLBACK | Net income | -77.2% |
+| BALL.US | GENERAL | YFINANCE_FALLBACK | OCF | +997.4% |
+| BE.US | GENERAL | SEC_EDGAR_HYBRID | Net income | -220.3% |
+| BEN.US | FINANCIAL | YFINANCE_FALLBACK | Net income | +104.9% |
+| BF-B.US | GENERAL | YFINANCE_FALLBACK | OCF | +67.2% |
+| BG.US | GENERAL | SEC_EDGAR_HYBRID | OCF | -55.6% |
+| BMY.US | GENERAL | SEC_EDGAR_HYBRID | Net income | +178.8% |
+| BNY.US | FINANCIAL | SEC_EDGAR_HYBRID | OCF | +879.6% |
+| BRK-B.US | FINANCIAL | YFINANCE_FALLBACK | OCF | +50.3% |
+| BSX.US | GENERAL | SEC_EDGAR_HYBRID | Net income | +56.7% |
+| BXP.US | REIT | SEC_EDGAR_HYBRID | Net income | +1839.5% |
+| C.US | FINANCIAL | SEC_EDGAR_HYBRID | OCF | -243.9% |
+| CAH.US | GENERAL | SEC_EDGAR_HYBRID | OCF | +115.9% |
+| CARR.US | GENERAL | SEC_EDGAR_HYBRID | Net income | -73.5% |
+| CARR.US | GENERAL | SEC_EDGAR_HYBRID | OCF | +346.4% |
+| CBOE.US | FINANCIAL | YFINANCE_FALLBACK | OCF | +59.2% |
+| CCI.US | REIT | SEC_EDGAR_HYBRID | Net income | +111.4% |
+| CEG.US | UTILITY | YFINANCE_FALLBACK | OCF | +272.0% |
+| CHRW.US | GENERAL | SEC_EDGAR_XBRL | OCF | +79.6% |
+| CI.US | GENERAL | SEC_EDGAR_HYBRID | Net income | +73.5% |
+| CIEN.US | GENERAL | YFINANCE_FALLBACK | OCF | +56.7% |
+| CMI.US | GENERAL | SEC_EDGAR_HYBRID | OCF | +143.5% |
+| CNC.US | GENERAL | SEC_EDGAR_XBRL | Net income | -301.9% |
+| CNC.US | GENERAL | SEC_EDGAR_XBRL | OCF | +3203.9% |
+| COF.US | FINANCIAL | SEC_EDGAR_HYBRID | OCF | +52.6% |
+| COHR.US | GENERAL | SEC_EDGAR_HYBRID | Net income | +1530.7% |
+| COHR.US | GENERAL | SEC_EDGAR_HYBRID | OCF | -87.5% |
+| COIN.US | FINANCIAL | YFINANCE_FALLBACK | Net income | -51.1% |
+| CPT.US | REIT | SEC_EDGAR_HYBRID | Net income | +135.4% |
+| CRL.US | GENERAL | SEC_EDGAR_HYBRID | Net income | -750.1% |
+| CRWD.US | GENERAL | YFINANCE_FALLBACK | Net income | -966.2% |
+| CSGP.US | GENERAL | SEC_EDGAR_HYBRID | Net income | -95.0% |
+| CVNA.US | GENERAL | SEC_EDGAR_HYBRID | Net income | +570.0% |
+| CVS.US | GENERAL | SEC_EDGAR_HYBRID | Net income | -61.7% |
+| DASH.US | GENERAL | SEC_EDGAR_HYBRID | Net income | +660.2% |
+| DD.US | GENERAL | SEC_EDGAR_HYBRID | Net income | -210.8% |
+| DELL.US | GENERAL | SEC_EDGAR_HYBRID | OCF | +147.4% |
+| DLR.US | REIT | YFINANCE_FALLBACK | Net income | +117.2% |
+| DLTR.US | GENERAL | YFINANCE_FALLBACK | Net income | +142.3% |
+| DOC.US | REIT | SEC_EDGAR_HYBRID | Net income | -70.7% |
+| DOV.US | GENERAL | SEC_EDGAR_XBRL | Net income | -59.4% |
+| DOW.US | GENERAL | YFINANCE_FALLBACK | Net income | -335.0% |
+| DOW.US | GENERAL | YFINANCE_FALLBACK | OCF | -64.6% |
+| ECHO.US | GENERAL | YFINANCE_FALLBACK | Net income | -12026.9% |
+| ECHO.US | GENERAL | YFINANCE_FALLBACK | OCF | -107.9% |
+| EIX.US | UTILITY | YFINANCE_FALLBACK | Net income | +204.1% |
+| EL.US | GENERAL | SEC_EDGAR_HYBRID | Net income | +116.1% |
+| EQIX.US | REIT | SEC_EDGAR_HYBRID | Net income | +65.6% |
+| EQT.US | GENERAL | YFINANCE_FALLBACK | Revenue | +60.0% |
+| EQT.US | GENERAL | YFINANCE_FALLBACK | Net income | +784.4% |
+| EQT.US | GENERAL | YFINANCE_FALLBACK | OCF | +81.3% |
+| ES.US | UTILITY | YFINANCE_FALLBACK | Net income | +108.5% |
+| ES.US | UTILITY | YFINANCE_FALLBACK | OCF | +90.5% |
+| ETR.US | UTILITY | YFINANCE_FALLBACK | Net income | +67.1% |
+| EW.US | GENERAL | SEC_EDGAR_HYBRID | Net income | -74.3% |
+| EW.US | GENERAL | SEC_EDGAR_HYBRID | OCF | +194.2% |
+| EXE.US | GENERAL | SEC_EDGAR_HYBRID | Revenue | +186.3% |
+| EXE.US | GENERAL | SEC_EDGAR_HYBRID | Net income | +354.8% |
+| EXE.US | GENERAL | SEC_EDGAR_HYBRID | OCF | +192.3% |
+| F.US | GENERAL | SEC_EDGAR_HYBRID | Net income | -238.5% |
+| FANG.US | GENERAL | SEC_EDGAR_HYBRID | Net income | -50.1% |
+| FDXF.US | GENERAL | YFINANCE_FALLBACK | Net income | -51.3% |
+| FDXF.US | GENERAL | YFINANCE_FALLBACK | OCF | -89.1% |
+| FIS.US | FINANCIAL | YFINANCE_FALLBACK | Net income | -73.7% |
+| FITB.US | FINANCIAL | SEC_EDGAR_XBRL | OCF | +59.8% |
+| FIX.US | GENERAL | YFINANCE_FALLBACK | Net income | +95.7% |
+| FSLR.US | GENERAL | SEC_EDGAR_XBRL | OCF | +68.9% |
+| GE.US | GENERAL | YFINANCE_FALLBACK | OCF | +81.3% |
+| GEN.US | GENERAL | SEC_EDGAR_XBRL | Net income | +51.3% |
+| GEV.US | GENERAL | YFINANCE_FALLBACK | Net income | +214.7% |
+| GEV.US | GENERAL | YFINANCE_FALLBACK | OCF | +93.1% |
+| GILD.US | GENERAL | SEC_EDGAR_XBRL | Net income | +1672.9% |
+| GIS.US | GENERAL | SEC_EDGAR_HYBRID | Net income | -103.8% |
+| GLW.US | GENERAL | SEC_EDGAR_HYBRID | Net income | +215.4% |
+| GM.US | GENERAL | SEC_EDGAR_HYBRID | Net income | -55.1% |
+| GPC.US | GENERAL | SEC_EDGAR_HYBRID | Net income | -92.7% |
+| GS.US | FINANCIAL | AUDITED_WORKBENCH | OCF | -241.8% |
+| HAS.US | GENERAL | SEC_EDGAR_HYBRID | Net income | -183.6% |
+| HII.US | GENERAL | SEC_EDGAR_HYBRID | OCF | +204.3% |
+| HOOD.US | FINANCIAL | YFINANCE_FALLBACK | Revenue | +50.3% |
+| HOOD.US | FINANCIAL | YFINANCE_FALLBACK | OCF | +1143.3% |
+| HPE.US | GENERAL | YFINANCE_FALLBACK | Net income | -97.8% |
+| HSY.US | GENERAL | SEC_EDGAR_HYBRID | Net income | -60.2% |
+| HUM.US | GENERAL | SEC_EDGAR_HYBRID | OCF | -68.9% |
+| IBKR.US | FINANCIAL | YFINANCE_FALLBACK | OCF | +81.2% |
+| IBM.US | GENERAL | SEC_EDGAR_XBRL | Net income | +75.9% |
+| IFF.US | GENERAL | SEC_EDGAR_XBRL | Net income | -234.5% |
+| ILMN.US | GENERAL | YFINANCE_FALLBACK | Net income | +169.5% |
+| INCY.US | GENERAL | SEC_EDGAR_HYBRID | Net income | +3845.0% |
+| INCY.US | GENERAL | SEC_EDGAR_HYBRID | OCF | +321.5% |
+| INTC.US | GENERAL | SEC_EDGAR_XBRL | Net income | +98.6% |
+| IP.US | GENERAL | SEC_EDGAR_HYBRID | Net income | -731.2% |
+| IVZ.US | FINANCIAL | YFINANCE_FALLBACK | Net income | -136.4% |
+| J.US | GENERAL | YFINANCE_FALLBACK | Net income | -64.1% |
+| JBL.US | GENERAL | SEC_EDGAR_XBRL | Net income | +58.6% |
+| JCI.US | GENERAL | SEC_EDGAR_HYBRID | OCF | +51.6% |
+| JNJ.US | GENERAL | SEC_EDGAR_XBRL | Net income | +90.6% |
+| JPM.US | FINANCIAL | SEC_EDGAR_HYBRID | OCF | -251.8% |
+| KEY.US | FINANCIAL | SEC_EDGAR_HYBRID | Revenue | +63.5% |
+| KEY.US | FINANCIAL | SEC_EDGAR_HYBRID | Net income | +1236.0% |
+| KEY.US | FINANCIAL | SEC_EDGAR_HYBRID | OCF | +232.5% |
+| KHC.US | GENERAL | YFINANCE_FALLBACK | Net income | -313.0% |
+| KKR.US | FINANCIAL | SEC_EDGAR_XBRL | OCF | -92.8% |
+| KR.US | GENERAL | YFINANCE_FALLBACK | Net income | -61.9% |
+| LEN.US | GENERAL | SEC_EDGAR_HYBRID | OCF | -91.0% |
+| LITE.US | GENERAL | YFINANCE_FALLBACK | Revenue | +83.2% |
+| LITE.US | GENERAL | YFINANCE_FALLBACK | Net income | -26876.4% |
+| LITE.US | GENERAL | YFINANCE_FALLBACK | OCF | +494.9% |
+| LLY.US | GENERAL | AUDITED_WORKBENCH | Net income | +94.9% |
+| LLY.US | GENERAL | AUDITED_WORKBENCH | OCF | +90.7% |
+| LNG.US | GENERAL | YFINANCE_FALLBACK | Net income | +63.9% |
+| LUV.US | GENERAL | YFINANCE_FALLBACK | OCF | +298.7% |
+| LYB.US | GENERAL | YFINANCE_FALLBACK | Net income | -154.8% |
+| MCHP.US | GENERAL | YFINANCE_FALLBACK | Net income | +46100.0% |
+| MGM.US | GENERAL | YFINANCE_FALLBACK | Net income | -72.4% |
+| MPWR.US | GENERAL | YFINANCE_FALLBACK | Net income | -61.0% |
+| MRVL.US | GENERAL | YFINANCE_FALLBACK | Net income | +401.7% |
+| MS.US | FINANCIAL | YFINANCE_FALLBACK | OCF | -1413.4% |
+| MU.US | GENERAL | YFINANCE_FALLBACK | Revenue | +256.3% |
+| MU.US | GENERAL | YFINANCE_FALLBACK | Net income | +895.1% |
+| MU.US | GENERAL | YFINANCE_FALLBACK | OCF | +411.7% |
+| NCLH.US | GENERAL | YFINANCE_FALLBACK | Net income | -53.5% |
+| NDAQ.US | FINANCIAL | YFINANCE_FALLBACK | Net income | +60.1% |
+| NEM.US | GENERAL | YFINANCE_FALLBACK | Net income | +111.6% |
+| NEM.US | GENERAL | YFINANCE_FALLBACK | OCF | +62.4% |
+| NTRS.US | FINANCIAL | YFINANCE_FALLBACK | OCF | +1238.6% |
+| NVDA.US | GENERAL | AUDITED_WORKBENCH | Revenue | +65.5% |
+| NVDA.US | GENERAL | AUDITED_WORKBENCH | Net income | +64.7% |
+| NVDA.US | GENERAL | AUDITED_WORKBENCH | OCF | +60.3% |
+| NWSA.US | GENERAL | YFINANCE_FALLBACK | Net income | -51.4% |
+| OKE.US | GENERAL | YFINANCE_FALLBACK | Revenue | +55.0% |
+| OKTA.US | GENERAL | YFINANCE_FALLBACK | Net income | +739.3% |
+| OMC.US | GENERAL | YFINANCE_FALLBACK | Net income | -103.7% |
+| OMC.US | GENERAL | YFINANCE_FALLBACK | OCF | +69.5% |
+| ON.US | GENERAL | YFINANCE_FALLBACK | Net income | -92.3% |
+| ORCL.US | GENERAL | YFINANCE_FALLBACK | OCF | +53.6% |
+| P.US | GENERAL | YFINANCE_FALLBACK | Net income | +76.3% |
+| PANW.US | GENERAL | YFINANCE_FALLBACK | Net income | -72.9% |
+| PEG.US | UTILITY | YFINANCE_FALLBACK | OCF | +54.6% |
+| PLTR.US | GENERAL | YFINANCE_FALLBACK | Revenue | +56.2% |
+| PLTR.US | GENERAL | YFINANCE_FALLBACK | Net income | +251.6% |
+| PLTR.US | GENERAL | YFINANCE_FALLBACK | OCF | +85.0% |
+| PM.US | GENERAL | YFINANCE_FALLBACK | Net income | +60.8% |
+| PSX.US | GENERAL | YFINANCE_FALLBACK | Net income | +108.0% |
+| QCOM.US | GENERAL | YFINANCE_FALLBACK | Net income | +145.9% |
+| RDDT.US | GENERAL | YFINANCE_FALLBACK | Revenue | +74.0% |
+| RDDT.US | GENERAL | YFINANCE_FALLBACK | Net income | +209.4% |
+| RDDT.US | GENERAL | YFINANCE_FALLBACK | OCF | +211.1% |
+| RKT.US | FINANCIAL | YFINANCE_FALLBACK | Net income | -334.5% |
+| ROK.US | GENERAL | YFINANCE_FALLBACK | Net income | +62.1% |
+| SCHW.US | FINANCIAL | YFINANCE_FALLBACK | OCF | +248.7% |
+| SJM.US | GENERAL | YFINANCE_FALLBACK | Net income | +88.7% |
+| SKYD.US | GENERAL | YFINANCE_FALLBACK | Net income | -918.1% |
+| SKYD.US | GENERAL | YFINANCE_FALLBACK | OCF | +58.3% |
+| SMCI.US | GENERAL | YFINANCE_FALLBACK | Revenue | +77.8% |
+| SMCI.US | GENERAL | YFINANCE_FALLBACK | Net income | +112.7% |
+| SMCI.US | GENERAL | YFINANCE_FALLBACK | OCF | -510.4% |
+| SN.US | GENERAL | YFINANCE_FALLBACK | Net income | +59.9% |
+| SNDK.US | GENERAL | YFINANCE_FALLBACK | Revenue | +175.3% |
+| SNDK.US | GENERAL | YFINANCE_FALLBACK | Net income | +796.7% |
+| SNDK.US | GENERAL | YFINANCE_FALLBACK | OCF | +13794.0% |
+| SOLV.US | GENERAL | YFINANCE_FALLBACK | Net income | +224.8% |
+| SOLV.US | GENERAL | YFINANCE_FALLBACK | OCF | -68.9% |
+| SPG.US | REIT | YFINANCE_FALLBACK | Net income | +95.2% |
+| SPOT.US | GENERAL | YFINANCE_FALLBACK | Net income | +94.4% |
+| STT.US | FINANCIAL | YFINANCE_FALLBACK | OCF | +190.1% |
+| STX.US | GENERAL | YFINANCE_FALLBACK | Net income | +116.7% |
+| STX.US | GENERAL | YFINANCE_FALLBACK | OCF | +239.2% |
+| STZ.US | GENERAL | YFINANCE_FALLBACK | Net income | +2172.1% |
+| SW.US | GENERAL | YFINANCE_FALLBACK | Net income | +119.1% |
+| SW.US | GENERAL | YFINANCE_FALLBACK | OCF | +128.7% |
+| SWKS.US | GENERAL | YFINANCE_FALLBACK | Net income | -63.9% |
+| SWKS.US | GENERAL | YFINANCE_FALLBACK | OCF | -57.7% |
+| T.US | GENERAL | YFINANCE_FALLBACK | Net income | +100.5% |
+| TEL.US | GENERAL | YFINANCE_FALLBACK | Net income | +76.6% |
+| TFC.US | FINANCIAL | YFINANCE_FALLBACK | Revenue | +53.0% |
+| TFC.US | FINANCIAL | YFINANCE_FALLBACK | OCF | +165.2% |
+| TKO.US | GENERAL | YFINANCE_FALLBACK | Net income | +1977.0% |
+| TKO.US | GENERAL | YFINANCE_FALLBACK | OCF | +119.4% |
+| TPR.US | GENERAL | YFINANCE_FALLBACK | Net income | +733.9% |
+| TPR.US | GENERAL | YFINANCE_FALLBACK | OCF | +62.6% |
+| TRMB.US | GENERAL | YFINANCE_FALLBACK | Net income | -71.8% |
+| TTWO.US | GENERAL | YFINANCE_FALLBACK | Net income | +93.3% |
+| TTWO.US | GENERAL | YFINANCE_FALLBACK | OCF | +1481.2% |
+| TWLO.US | GENERAL | YFINANCE_FALLBACK | Net income | +130.9% |
+| UDR.US | REIT | YFINANCE_FALLBACK | Net income | +321.6% |
+| VRT.US | GENERAL | YFINANCE_FALLBACK | Net income | +168.8% |
+| VRT.US | GENERAL | YFINANCE_FALLBACK | OCF | +60.2% |
+| VRTX.US | GENERAL | YFINANCE_FALLBACK | Net income | +838.1% |
+| VRTX.US | GENERAL | YFINANCE_FALLBACK | OCF | +837.2% |
+| VST.US | UTILITY | YFINANCE_FALLBACK | Net income | -64.5% |
+| VTR.US | REIT | YFINANCE_FALLBACK | Net income | +209.8% |
+| VTRS.US | GENERAL | YFINANCE_FALLBACK | Net income | -454.2% |
+| WDC.US | GENERAL | YFINANCE_FALLBACK | Net income | +399.6% |
+| WDC.US | GENERAL | YFINANCE_FALLBACK | OCF | +132.3% |
+| WFC.US | FINANCIAL | YFINANCE_FALLBACK | OCF | -726.1% |
+| WTW.US | FINANCIAL | YFINANCE_FALLBACK | Net income | +1737.8% |
+| XYZ.US | FINANCIAL | YFINANCE_FALLBACK | Net income | -54.9% |
+| XYZ.US | FINANCIAL | YFINANCE_FALLBACK | OCF | +51.1% |
+
+## 🔴 異常清單 3：極端倍數、負收入或健康分跨版本驟變
+
+### 極端倍數與非正收入
+
+| Ticker | 軌道 | 原因 |
+|---|---|---|
+| PANW.US | GENERAL | PE=864.7 |
+
+### 健康分跨版本變化至少 20 分
+
+| Ticker | 上一版 | 本版 | 變化 |
+|---|---|---|---|
+| 無 |  |  |  |
+
+## 跨幣種重點抽檢
+
+原幣與美元金額均為百萬單位；市值採交易幣種匯率折算。
+
+| Ticker | 財報幣 | 交易幣 | 原幣營收 | 美元營收 | 美元市值 |
+|---|---|---|---|---|---|
+| TSM.US | TWD | USD | 3809054.3 | 115052.8 | 1829813.6 |
+| ASML.US | EUR | USD | 32667.3 | 34878.6 | 537592.2 |
+| 0700.HK | RMB | HKD | 751766 | 112131.9 | 414319.3 |
+| 9988.HK | RMB | HKD | 987243 | 147255.2 | 208383.9 |
+| 0005.HK | USD | HKD | 68274 | 68274 | 267861.3 |
+| 1299.HK | USD | HKD | 21618 | 21618 | 96037.6 |
+| 0981.HK | USD | HKD | 9326.8 | 9326.8 | 54737.3 |
+| 0823.HK | HKD | HKD | 13938 | 1778.5 | 12996.7 |
+| 0002.HK | HKD | HKD | 88018 | 11230.9 | 24306.7 |
+
+## 人工抽查邊界
+
+Tier 2 為自動化財報數據初篩，未逐頁核對附註。同比跳讀、極端倍數及健康分驟讀必須回到官方申報與公司行動核實，不應僅憑初篩分數形成投資結論。

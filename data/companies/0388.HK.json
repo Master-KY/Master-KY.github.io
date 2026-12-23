@@ -1,0 +1,4010 @@
+{
+  "meta": {
+    "schemaVersion": "2.0",
+    "ticker": "0388.HK",
+    "name": {
+      "zh": "香港交易所",
+      "en": "HKEX"
+    },
+    "sector": {
+      "zh": "金融基礎設施 · 證券與衍生品交易所",
+      "en": "Financial Infrastructure · Multi-Asset Exchange"
+    },
+    "tagline": {
+      "zh": "香港金融市場核心交易、結算及互聯互通基礎設施。",
+      "en": "Hong Kong's core trading, clearing and Stock Connect infrastructure."
+    },
+    "gallerySummary": {
+      "heroMetric": "79%",
+      "heroMetricLabel": {
+        "zh": "EBITDA 利潤率",
+        "en": "EBITDA margin"
+      },
+      "shortHook": {
+        "zh": "成交壟斷高槓桿，客戶資金須隔離",
+        "en": "Trading monopoly; client funds strictly isolated"
+      },
+      "specimenMetric": {
+        "zh": "2 綠・3 黃・1 紅",
+        "en": "2G / 3Y / 1R"
+      },
+      "specimenSub": {
+        "zh": "六項排雷：2 綠、3 黃、1 紅",
+        "en": "Six checks: 2 green, 3 yellow, 1 red"
+      }
+    },
+    "moatSection": {
+      "nav": {
+        "zh": "交易所護城河",
+        "en": "Exchange moat"
+      },
+      "title": {
+        "zh": "成交網絡、利率互補與現金回報",
+        "en": "Trading network, rate complementarity and cash returns"
+      },
+      "note": {
+        "zh": "護城河分析與客戶資金隔離及六項排雷共同閱讀。",
+        "en": "Read the moat analysis together with client-funds isolation and the six forensic checks."
+      }
+    },
+    "accountingStandard": "HKFRS",
+    "reportingCurrency": "HKD",
+    "tradingCurrency": "HKD",
+    "fxRateRmbToHkd": 1.0,
+    "unit": "HKD_Million",
+    "unitLabel": {
+      "zh": "百萬元港元",
+      "en": "HKD Million"
+    },
+    "fiscalYears": [
+      "FY2023",
+      "FY2024",
+      "FY2025"
+    ],
+    "overviewKpis": [
+      {
+        "label": {
+          "zh": "FY2025 收入及其他收益",
+          "en": "FY2025 revenue and other income"
+        },
+        "displayValue": "HK$29,161M",
+        "note": {
+          "zh": "按年增長 30%。",
+          "en": "Up 30% year on year."
+        },
+        "source": {
+          "zh": "《HKEX_Annual_Report_2025.pdf》，合併利潤表，官方印刷第 141 頁。",
+          "en": "HKEX Annual Report 2025.pdf, Consolidated Income Statement, official printed p.141."
+        }
+      },
+      {
+        "label": {
+          "zh": "官方 EBITDA 利潤率",
+          "en": "Official EBITDA margin"
+        },
+        "displayValue": "79%",
+        "note": {
+          "zh": "分母扣除交易相關支出。",
+          "en": "Denominator deducts transaction-related expenses."
+        },
+        "source": {
+          "zh": "《HKEX_Annual_Report_2025.pdf》，財務摘要／主要財務數據，官方印刷第 8–9 頁。",
+          "en": "HKEX Annual Report 2025.pdf, Financial Highlights / Key Financials, official printed pp.8–9."
+        }
+      },
+      {
+        "label": {
+          "zh": "現貨標題 ADT",
+          "en": "Headline ADT"
+        },
+        "displayValue": "HK$249.8B",
+        "note": {
+          "zh": "按年增長 90%。",
+          "en": "Up 90% year on year."
+        },
+        "source": {
+          "zh": "《HKEX Annual Report 2025》，戰略及財務摘要—主要財務數據及市場統計，官方印刷第 9 頁。",
+          "en": "HKEX Annual Report 2025, Strategic and Financial Highlights — Key Financials; Key Market Statistics, official printed p.9."
+        }
+      },
+      {
+        "label": {
+          "zh": "保證金及結算基金均模",
+          "en": "Average margin and clearing funds"
+        },
+        "displayValue": "HK$245.2B",
+        "note": {
+          "zh": "四類資金池合計，非公司資金。",
+          "en": "Four pools combined; not Corporate Funds."
+        },
+        "source": {
+          "zh": "《HKEX Annual Report 2025》，財務回顧（A）保證金及結算所基金淨投資收益，官方印刷第 74–75 頁。",
+          "en": "HKEX Annual Report 2025, Financial Review — (A) Net Investment Income of Margin Funds and Clearing House Funds, official printed pp.74–75."
+        }
+      }
+    ],
+    "latestMarketSnapshot": {
+      "dilutedSharesMillion": 1264.044,
+      "referenceSharePriceHkd": 353.4,
+      "source": {
+        "zh": "股數為 FY2025 期末已發行 1,267.837 百萬股減股份獎勵信託 3.793 百萬股，得 1,264.044 百萬股；加權平均攤薄股數另為 1,267.564 百萬股。股價為 Yahoo Finance Chart API 的 2026-12-22 最近完整交易日收盤 HK$353.40。",
+        "en": "Shares equal FY2025 period-end issued shares of 1,267.837 million less 3.793 million held by the Share Award Scheme trust, giving 1,264.044 million; weighted average diluted shares were separately 1,267.564 million. Price is the latest completed-session close of HK$353.40 on 2026-12-22 from Yahoo Finance Chart API."
+      }
+    },
+    "auditTrail": {
+      "reportPath": "../research/raw-notes/hkex_exchange_and_audit_report.md",
+      "jsonPath": "../data/companies/0388.HK.json",
+      "validatorPath": "../research/scripts/validate_hkex.py"
+    }
+  },
+  "historicalFinancials": {
+    "incomeStatement": {
+      "revenueTotal": [
+        20516,
+        22374,
+        29161
+      ],
+      "coreBusinessRevenue": [
+        18941,
+        20559,
+        27103
+      ],
+      "feeBasedCoreRevenue": [
+        15469,
+        17380,
+        23862
+      ],
+      "marginAndClearingFundsNii": [
+        3472,
+        3179,
+        3241
+      ],
+      "corporateFundsNii": [
+        1487,
+        1748,
+        1870
+      ],
+      "donationIncomeHKEXFoundation": [
+        88,
+        67,
+        188
+      ],
+      "revenueCashSegment": [
+        8164,
+        9422,
+        14704
+      ],
+      "revenueDerivativesSegment": [
+        6502,
+        6204,
+        6863
+      ],
+      "revenueCommoditiesSegment": [
+        2188,
+        2788,
+        3171
+      ],
+      "revenueDataAndConnectivitySegment": [
+        2073,
+        2126,
+        2270
+      ],
+      "revenueCorporateItems": [
+        1589,
+        1834,
+        2153
+      ],
+      "transactionRelatedExpenses": [
+        247,
+        332,
+        297
+      ],
+      "operatingExpensesExDa": [
+        5441,
+        5761,
+        6068
+      ],
+      "ebitda": [
+        14828,
+        16281,
+        22796
+      ],
+      "ebitdaMarginPct": [
+        73,
+        74,
+        79
+      ],
+      "depreciationAndAmortization": [
+        1443,
+        1402,
+        1568
+      ],
+      "operatingProfitEBIT": [
+        13385,
+        14879,
+        21228
+      ],
+      "operatingMarginPct": [
+        65.241763,
+        66.501296,
+        72.795857
+      ],
+      "financeCosts": [
+        135,
+        114,
+        96
+      ],
+      "shareOfProfitsJVs": [
+        82,
+        88,
+        26
+      ],
+      "profitBeforeTax": [
+        13332,
+        14853,
+        21158
+      ],
+      "incomeTaxExpense": [
+        1351,
+        1698,
+        3321
+      ],
+      "netProfitConsolidated": [
+        11981,
+        13155,
+        17837
+      ],
+      "nonControllingInterestsProfit": [
+        119,
+        105,
+        83
+      ],
+      "netProfitIFRS": [
+        11862,
+        13050,
+        17754
+      ],
+      "shareBasedCompensation": [
+        399,
+        390,
+        361
+      ],
+      "ebitdaCashSegment": [
+        7027,
+        8169,
+        13398
+      ],
+      "ebitdaDerivativesSegment": [
+        5403,
+        4990,
+        5597
+      ],
+      "ebitdaCommoditiesSegment": [
+        980,
+        1574,
+        1822
+      ],
+      "ebitdaDataAndConnectivitySegment": [
+        1635,
+        1692,
+        1834
+      ],
+      "ebitdaCorporateItems": [
+        -217,
+        -144,
+        145
+      ]
+    },
+    "balanceSheet": {
+      "cashAndEquivalents": [
+        10286,
+        15045,
+        20676
+      ],
+      "termDepositsAndShortTermInvestments": [
+        17565,
+        14277,
+        16845
+      ],
+      "externalPortfolio": [
+        6568,
+        7229,
+        1376
+      ],
+      "unlistedEquitySecurities": [
+        393,
+        329,
+        496
+      ],
+      "corporateFundsTotal": [
+        34812,
+        36880,
+        39393
+      ],
+      "marginAndClearingHouseFundsAssets": [
+        189422,
+        197182,
+        283363
+      ],
+      "cashAndDepositsTotalConsolidated": [
+        125107,
+        134365,
+        182724
+      ],
+      "derivativeFinancialAssets": [
+        58127,
+        67747,
+        160608
+      ],
+      "cashPrepaymentsAndCollateralForAShares": [
+        2733,
+        2175,
+        2549
+      ],
+      "goodwill": [
+        13371,
+        13297,
+        13274
+      ],
+      "otherIntangiblesNet": [
+        5908,
+        6308,
+        6664
+      ],
+      "propertyAndEquipmentNet": [
+        1553,
+        1504,
+        1822
+      ],
+      "rightOfUseAssets": [
+        1484,
+        1174,
+        3134
+      ],
+      "totalAssets": [
+        341179,
+        381629,
+        580775
+      ],
+      "marginDepositsAndClearingParticipantsLiabilities": [
+        198120,
+        215981,
+        303234
+      ],
+      "bankBorrowingsTotal": [
+        0,
+        0,
+        0
+      ],
+      "borrowingsWrittenPutOptionsToNci": [
+        447,
+        452,
+        398
+      ],
+      "leaseLiabilitiesTotal_IFRS16": [
+        1604,
+        1294,
+        851
+      ],
+      "totalLiabilities": [
+        289383,
+        327222,
+        522046
+      ],
+      "attributableEquity": [
+        51344,
+        53852,
+        58147
+      ],
+      "totalEquity": [
+        51796,
+        54407,
+        58729
+      ]
+    },
+    "cashFlow": {
+      "operatingCashFlow_IFRS": [
+        11500,
+        12774,
+        25627
+      ],
+      "capexPPE": [
+        1386,
+        1604,
+        1733
+      ],
+      "hqPropertyPurchaseOutflow": [
+        0,
+        0,
+        3148
+      ],
+      "freeCashFlow": [
+        10114,
+        11170,
+        23894
+      ],
+      "freeCashFlowAfterTotalCashCapex": [
+        10114,
+        11170,
+        20746
+      ],
+      "dividendsPaid": [
+        10316,
+        10416,
+        13722
+      ],
+      "shareAwardsPurchases": [
+        448,
+        481,
+        512
+      ],
+      "dividendsDeclaredToShareholders": [
+        10662,
+        11740,
+        15873
+      ]
+    },
+    "operationalKPIs": {
+      "headlineAdtHkdBillion": [
+        105.0,
+        131.8,
+        249.8
+      ],
+      "southboundAdtHkdBillion": [
+        31.1,
+        48.2,
+        121.1
+      ],
+      "northboundAdtRmbBillion": [
+        108.3,
+        150.1,
+        212.4
+      ],
+      "derivativesAdvThousandContracts": [
+        1354,
+        1551,
+        1663
+      ],
+      "lmeAdvThousandLots": [
+        562,
+        664,
+        717
+      ],
+      "ipoFundsRaisedHkdBillion": [
+        46.3,
+        88.0,
+        286.9
+      ],
+      "avgMarginAndClearingFundsHkdBillion": [
+        211.2,
+        204.2,
+        245.2
+      ],
+      "totalNiiShareOfRevenuePct": [
+        24.171378436342366,
+        22.021095914901228,
+        17.52683378484963
+      ],
+      "clientFundsToTotalAssetsPct": [
+        73.35797338054218,
+        69.99048814424481,
+        76.88347466747018
+      ],
+      "goodwillToEquityPct": [
+        26.041991274540354,
+        24.691747753101094,
+        22.828348840008942
+      ],
+      "dividendPayoutRatioPct": [
+        90,
+        90,
+        90
+      ],
+      "corporateNetCashHkdMillion": [
+        26247,
+        28028,
+        36670
+      ],
+      "periodEndSharesMillion": [
+        1264.545,
+        1263.898,
+        1264.044
+      ],
+      "dilutedSharesMillion": [
+        1267.809,
+        1267.7,
+        1267.564
+      ],
+      "epsDilutedHkd": [
+        9.36,
+        10.29,
+        14.01
+      ],
+      "dpsHkd": [
+        8.41,
+        9.26,
+        12.52
+      ],
+      "roePct": [
+        23.472376,
+        24.810829,
+        31.703854
+      ]
+    },
+    "revenueMix": [
+      {
+        "label": {
+          "zh": "現貨",
+          "en": "Cash"
+        },
+        "value": 14704
+      },
+      {
+        "label": {
+          "zh": "股本證券及金融衍生產品",
+          "en": "Equity and Financial Derivatives"
+        },
+        "value": 6863
+      },
+      {
+        "label": {
+          "zh": "商品",
+          "en": "Commodities"
+        },
+        "value": 3171
+      },
+      {
+        "label": {
+          "zh": "數據及連接",
+          "en": "Data and Connectivity"
+        },
+        "value": 2270
+      },
+      {
+        "label": {
+          "zh": "公司項目",
+          "en": "Corporate Items"
+        },
+        "value": 2153
+      }
+    ],
+    "revenueMixTitle": {
+      "zh": "FY2025 五大分部收入",
+      "en": "FY2025 revenue by five segments"
+    },
+    "tabLabels": {
+      "incomeStatement": {
+        "zh": "利潤表",
+        "en": "Income Statement"
+      },
+      "balanceSheet": {
+        "zh": "資產負債表",
+        "en": "Balance Sheet"
+      },
+      "cashFlow": {
+        "zh": "現金流量表",
+        "en": "Cash Flow"
+      },
+      "operationalKPIs": {
+        "zh": "營運指標",
+        "en": "Operational KPIs"
+      }
+    },
+    "customFieldLabels": {
+      "revenueTotal": {
+        "zh": "收入及其他收益",
+        "en": "Revenue and other income"
+      },
+      "coreBusinessRevenue": {
+        "zh": "核心業務收入",
+        "en": "Core business revenue"
+      },
+      "feeBasedCoreRevenue": {
+        "zh": "扣除保證金利息後核心收入",
+        "en": "Fee-based core revenue"
+      },
+      "marginAndClearingFundsNii": {
+        "zh": "保證金及結算所基金淨投資收益",
+        "en": "Margin and Clearing House Funds NII"
+      },
+      "corporateFundsNii": {
+        "zh": "公司資金淨投資收益",
+        "en": "Corporate Funds NII"
+      },
+      "donationIncomeHKEXFoundation": {
+        "zh": "港交所基金會捐款收入",
+        "en": "HKEX Foundation donation income"
+      },
+      "revenueCashSegment": {
+        "zh": "現貨分部收入",
+        "en": "Cash segment revenue"
+      },
+      "revenueDerivativesSegment": {
+        "zh": "股本證券及金融衍生產品分部收入",
+        "en": "Equity and Financial Derivatives revenue"
+      },
+      "revenueCommoditiesSegment": {
+        "zh": "商品分部收入",
+        "en": "Commodities segment revenue"
+      },
+      "revenueDataAndConnectivitySegment": {
+        "zh": "數據及連接分部收入",
+        "en": "Data and Connectivity revenue"
+      },
+      "revenueCorporateItems": {
+        "zh": "公司項目收入",
+        "en": "Corporate Items revenue"
+      },
+      "transactionRelatedExpenses": {
+        "zh": "交易相關支出",
+        "en": "Transaction-related expenses"
+      },
+      "operatingExpensesExDa": {
+        "zh": "營運開支（折舊攤銷前）",
+        "en": "Operating expenses before D&A"
+      },
+      "ebitda": {
+        "zh": "EBITDA",
+        "en": "EBITDA"
+      },
+      "ebitdaMarginPct": {
+        "zh": "官方 EBITDA 利潤率",
+        "en": "Official EBITDA margin"
+      },
+      "depreciationAndAmortization": {
+        "zh": "折舊、攤銷及減值",
+        "en": "Depreciation, amortisation and impairment"
+      },
+      "operatingProfitEBIT": {
+        "zh": "經營溢利（EBIT）",
+        "en": "Operating profit (EBIT)"
+      },
+      "operatingMarginPct": {
+        "zh": "經營溢利率",
+        "en": "Operating margin"
+      },
+      "financeCosts": {
+        "zh": "融資成本",
+        "en": "Finance costs"
+      },
+      "shareOfProfitsJVs": {
+        "zh": "合營及聯營公司業績",
+        "en": "Share of JV and associate results"
+      },
+      "profitBeforeTax": {
+        "zh": "稅前溢利",
+        "en": "Profit before taxation"
+      },
+      "incomeTaxExpense": {
+        "zh": "稅項",
+        "en": "Taxation"
+      },
+      "netProfitConsolidated": {
+        "zh": "合併年度溢利",
+        "en": "Consolidated profit for the year"
+      },
+      "nonControllingInterestsProfit": {
+        "zh": "非控股權益應佔溢利",
+        "en": "Profit attributable to NCI"
+      },
+      "netProfitIFRS": {
+        "zh": "股東應佔溢利",
+        "en": "Profit attributable to shareholders"
+      },
+      "shareBasedCompensation": {
+        "zh": "股份薪酬",
+        "en": "Share-based compensation"
+      },
+      "ebitdaCashSegment": {
+        "zh": "現貨分部 EBITDA",
+        "en": "Cash segment EBITDA"
+      },
+      "ebitdaDerivativesSegment": {
+        "zh": "衍生品分部 EBITDA",
+        "en": "Derivatives segment EBITDA"
+      },
+      "ebitdaCommoditiesSegment": {
+        "zh": "商品分部 EBITDA",
+        "en": "Commodities segment EBITDA"
+      },
+      "ebitdaDataAndConnectivitySegment": {
+        "zh": "數據及連接分部 EBITDA",
+        "en": "Data and Connectivity EBITDA"
+      },
+      "ebitdaCorporateItems": {
+        "zh": "公司項目 EBITDA",
+        "en": "Corporate Items EBITDA"
+      },
+      "cashAndEquivalents": {
+        "zh": "公司資金現金及等價物",
+        "en": "Corporate Funds cash and equivalents"
+      },
+      "termDepositsAndShortTermInvestments": {
+        "zh": "公司資金債務金融資產",
+        "en": "Corporate Funds debt financial assets"
+      },
+      "externalPortfolio": {
+        "zh": "外部投資組合",
+        "en": "External Portfolio"
+      },
+      "unlistedEquitySecurities": {
+        "zh": "非上市股本證券",
+        "en": "Unlisted equity securities"
+      },
+      "corporateFundsTotal": {
+        "zh": "公司資金總額",
+        "en": "Total Corporate Funds"
+      },
+      "marginAndClearingHouseFundsAssets": {
+        "zh": "保證金及結算所基金金融資產",
+        "en": "Margin and Clearing House Funds assets"
+      },
+      "cashAndDepositsTotalConsolidated": {
+        "zh": "合併現金及等價物",
+        "en": "Consolidated cash and equivalents"
+      },
+      "derivativeFinancialAssets": {
+        "zh": "衍生金融工具資產",
+        "en": "Derivative financial assets"
+      },
+      "cashPrepaymentsAndCollateralForAShares": {
+        "zh": "A 股預付款及抵押品",
+        "en": "A-share prepayments and collateral"
+      },
+      "goodwill": {
+        "zh": "商譽",
+        "en": "Goodwill"
+      },
+      "otherIntangiblesNet": {
+        "zh": "其他無形資產淨額",
+        "en": "Other intangible assets, net"
+      },
+      "propertyAndEquipmentNet": {
+        "zh": "固定資產淨額",
+        "en": "Fixed assets, net"
+      },
+      "rightOfUseAssets": {
+        "zh": "使用權資產",
+        "en": "Right-of-use assets"
+      },
+      "totalAssets": {
+        "zh": "合併總資產",
+        "en": "Consolidated total assets"
+      },
+      "marginDepositsAndClearingParticipantsLiabilities": {
+        "zh": "保證金及結算參與者負債",
+        "en": "Margin and clearing participant liabilities"
+      },
+      "bankBorrowingsTotal": {
+        "zh": "銀行借款總額",
+        "en": "Total bank borrowings"
+      },
+      "borrowingsWrittenPutOptionsToNci": {
+        "zh": "非控股權益書面認沽期權負債",
+        "en": "Written put options to NCI"
+      },
+      "leaseLiabilitiesTotal_IFRS16": {
+        "zh": "HKFRS 16 租賃負債總額",
+        "en": "Total HKFRS 16 lease liabilities"
+      },
+      "totalLiabilities": {
+        "zh": "合併總負債",
+        "en": "Consolidated total liabilities"
+      },
+      "attributableEquity": {
+        "zh": "股東應佔權益",
+        "en": "Equity attributable to shareholders"
+      },
+      "totalEquity": {
+        "zh": "總權益",
+        "en": "Total equity"
+      },
+      "operatingCashFlow_IFRS": {
+        "zh": "經營活動現金流入淨額",
+        "en": "Net operating cash inflow"
+      },
+      "capexPPE": {
+        "zh": "日常固定及無形資產現金購置",
+        "en": "Recurring fixed and intangible asset purchases"
+      },
+      "hqPropertyPurchaseOutflow": {
+        "zh": "總部物業購置現金流出",
+        "en": "Headquarters acquisition cash outflow"
+      },
+      "freeCashFlow": {
+        "zh": "日常自由現金流",
+        "en": "Recurring free cash flow"
+      },
+      "freeCashFlowAfterTotalCashCapex": {
+        "zh": "扣除總部後自由現金流",
+        "en": "FCF after headquarters outflow"
+      },
+      "dividendsPaid": {
+        "zh": "已付股東股息",
+        "en": "Dividends paid to shareholders"
+      },
+      "shareAwardsPurchases": {
+        "zh": "股份獎勵計劃購股支出",
+        "en": "Share Award Scheme purchases"
+      },
+      "dividendsDeclaredToShareholders": {
+        "zh": "宣派股息總額（未扣信託）",
+        "en": "Gross declared dividends"
+      },
+      "headlineAdtHkdBillion": {
+        "zh": "現貨標題日均成交額",
+        "en": "Headline ADT"
+      },
+      "southboundAdtHkdBillion": {
+        "zh": "南向港股通日均成交額",
+        "en": "Southbound ADT"
+      },
+      "northboundAdtRmbBillion": {
+        "zh": "北向滬深股通日均成交額",
+        "en": "Northbound ADT"
+      },
+      "derivativesAdvThousandContracts": {
+        "zh": "期貨及期權日均成交合約",
+        "en": "Futures and options ADV"
+      },
+      "lmeAdvThousandLots": {
+        "zh": "LME 收費日均成交手數",
+        "en": "LME chargeable ADV"
+      },
+      "ipoFundsRaisedHkdBillion": {
+        "zh": "新股集資額",
+        "en": "IPO funds raised"
+      },
+      "avgMarginAndClearingFundsHkdBillion": {
+        "zh": "保證金及結算所基金平均規模",
+        "en": "Average Margin and Clearing House Funds"
+      },
+      "totalNiiShareOfRevenuePct": {
+        "zh": "兩類淨投資收益佔收入比",
+        "en": "Total NII share of revenue"
+      },
+      "clientFundsToTotalAssetsPct": {
+        "zh": "客戶及結算相關資產佔總資產比",
+        "en": "Client and clearing assets to total assets"
+      },
+      "goodwillToEquityPct": {
+        "zh": "商譽佔股東權益比",
+        "en": "Goodwill to attributable equity"
+      },
+      "dividendPayoutRatioPct": {
+        "zh": "官方派息率",
+        "en": "Official dividend payout ratio"
+      },
+      "corporateNetCashHkdMillion": {
+        "zh": "公司資金淨現金",
+        "en": "Corporate Funds net cash"
+      },
+      "periodEndSharesMillion": {
+        "zh": "期末扣除信託持股後股數",
+        "en": "Period-end shares net of trust holdings"
+      },
+      "dilutedSharesMillion": {
+        "zh": "加權平均攤薄股數",
+        "en": "Weighted average diluted shares"
+      },
+      "epsDilutedHkd": {
+        "zh": "攤薄每股盈利",
+        "en": "Diluted EPS"
+      },
+      "dpsHkd": {
+        "zh": "每股全年股息",
+        "en": "Full-year DPS"
+      },
+      "roePct": {
+        "zh": "平均股東權益回報率",
+        "en": "ROE on average attributable equity"
+      },
+      "tradingAndClearingFees": {
+        "zh": "交易費及結算交收費",
+        "en": "Trading and clearing fees"
+      },
+      "annualisedMarginAndClearingFundsYieldPct": {
+        "zh": "保證金及結算所基金年化收益率",
+        "en": "Margin and Clearing House Funds yield"
+      },
+      "statementConvention": {
+        "zh": "財務報表口徑",
+        "en": "Statement convention"
+      },
+      "ebitdaMarginConvention": {
+        "zh": "EBITDA 利潤率口徑",
+        "en": "EBITDA margin convention"
+      },
+      "cashFlowConvention": {
+        "zh": "自由現金流口徑",
+        "en": "Free cash flow convention"
+      },
+      "corporateFundsIsolation": {
+        "zh": "公司資金隔離口徑",
+        "en": "Corporate Funds isolation convention"
+      },
+      "clientFundsGrossupConvention": {
+        "zh": "客戶資金雙邊虛增口徑",
+        "en": "Client-funds gross-up convention"
+      },
+      "dividendPayoutConvention": {
+        "zh": "派息率口徑",
+        "en": "Dividend payout convention"
+      },
+      "marketPulseCompatibility": {
+        "zh": "淨現金橋兼容口徑",
+        "en": "Net-cash bridge compatibility"
+      },
+      "shareCountConvention": {
+        "zh": "股數口徑",
+        "en": "Share-count convention"
+      },
+      "dcfDoubleCountingConvention": {
+        "zh": "DCF 利息重複計算口徑",
+        "en": "DCF interest double-counting convention"
+      }
+    },
+    "statementOrder": {
+      "incomeStatement": [
+        "revenueTotal",
+        "coreBusinessRevenue",
+        "feeBasedCoreRevenue",
+        "marginAndClearingFundsNii",
+        "corporateFundsNii",
+        "donationIncomeHKEXFoundation",
+        "revenueCashSegment",
+        "revenueDerivativesSegment",
+        "revenueCommoditiesSegment",
+        "revenueDataAndConnectivitySegment",
+        "revenueCorporateItems",
+        "transactionRelatedExpenses",
+        "operatingExpensesExDa",
+        "ebitda",
+        "ebitdaMarginPct",
+        "depreciationAndAmortization",
+        "operatingProfitEBIT",
+        "operatingMarginPct",
+        "financeCosts",
+        "shareOfProfitsJVs",
+        "profitBeforeTax",
+        "incomeTaxExpense",
+        "netProfitConsolidated",
+        "nonControllingInterestsProfit",
+        "netProfitIFRS",
+        "shareBasedCompensation",
+        "ebitdaCashSegment",
+        "ebitdaDerivativesSegment",
+        "ebitdaCommoditiesSegment",
+        "ebitdaDataAndConnectivitySegment",
+        "ebitdaCorporateItems"
+      ],
+      "balanceSheet": [
+        "cashAndEquivalents",
+        "termDepositsAndShortTermInvestments",
+        "externalPortfolio",
+        "unlistedEquitySecurities",
+        "corporateFundsTotal",
+        "marginAndClearingHouseFundsAssets",
+        "cashAndDepositsTotalConsolidated",
+        "derivativeFinancialAssets",
+        "cashPrepaymentsAndCollateralForAShares",
+        "goodwill",
+        "otherIntangiblesNet",
+        "propertyAndEquipmentNet",
+        "rightOfUseAssets",
+        "totalAssets",
+        "marginDepositsAndClearingParticipantsLiabilities",
+        "bankBorrowingsTotal",
+        "borrowingsWrittenPutOptionsToNci",
+        "leaseLiabilitiesTotal_IFRS16",
+        "totalLiabilities",
+        "attributableEquity",
+        "totalEquity"
+      ],
+      "cashFlow": [
+        "operatingCashFlow_IFRS",
+        "capexPPE",
+        "hqPropertyPurchaseOutflow",
+        "freeCashFlow",
+        "freeCashFlowAfterTotalCashCapex",
+        "dividendsPaid",
+        "shareAwardsPurchases",
+        "dividendsDeclaredToShareholders"
+      ],
+      "operationalKPIs": [
+        "headlineAdtHkdBillion",
+        "southboundAdtHkdBillion",
+        "northboundAdtRmbBillion",
+        "derivativesAdvThousandContracts",
+        "lmeAdvThousandLots",
+        "ipoFundsRaisedHkdBillion",
+        "avgMarginAndClearingFundsHkdBillion",
+        "totalNiiShareOfRevenuePct",
+        "clientFundsToTotalAssetsPct",
+        "goodwillToEquityPct",
+        "dividendPayoutRatioPct",
+        "corporateNetCashHkdMillion",
+        "periodEndSharesMillion",
+        "dilutedSharesMillion",
+        "epsDilutedHkd",
+        "dpsHkd",
+        "roePct"
+      ]
+    }
+  },
+  "exchangeFundsAndMargins": {
+    "fiscalYears": [
+      "FY2023",
+      "FY2024",
+      "FY2025"
+    ],
+    "pools": {
+      "hkMarginFunds": {
+        "label": {
+          "zh": "香港結算所保證金",
+          "en": "HK Clearing Houses Margin Funds"
+        },
+        "averageSizeHkdBillion": [
+          109.0,
+          109.1,
+          144.4
+        ],
+        "netInvestmentIncomeHkdMillion": [
+          2937,
+          2512,
+          2577
+        ],
+        "annualisedYieldPct": [
+          2.69,
+          2.3,
+          1.78
+        ],
+        "source": [
+          {
+            "zh": "《HKEX Annual Report 2023》，財務回顧（B）保證金及結算所基金淨投資收益，官方印刷第 72 頁。",
+            "en": "HKEX Annual Report 2023, Financial Review — (B) Net Investment Income of Margin Funds and Clearing House Funds, official printed p.72."
+          },
+          {
+            "zh": "《HKEX Annual Report 2024》，財務回顧（A）保證金及結算所基金淨投資收益，官方印刷第 73–74 頁。",
+            "en": "HKEX Annual Report 2024, Financial Review — (A) Net Investment Income of Margin Funds and Clearing House Funds, official printed pp.73–74."
+          },
+          {
+            "zh": "《HKEX Annual Report 2025》，財務回顧（A）保證金及結算所基金淨投資收益，官方印刷第 74–75 頁。",
+            "en": "HKEX Annual Report 2025, Financial Review — (A) Net Investment Income of Margin Funds and Clearing House Funds, official printed pp.74–75."
+          }
+        ]
+      },
+      "hkClearingHouseFunds": {
+        "label": {
+          "zh": "香港結算所基金",
+          "en": "HK Clearing House Funds"
+        },
+        "averageSizeHkdBillion": [
+          12.5,
+          15.8,
+          22.4
+        ],
+        "netInvestmentIncomeHkdMillion": [
+          345,
+          455,
+          415
+        ],
+        "annualisedYieldPct": [
+          2.77,
+          2.87,
+          1.86
+        ],
+        "source": [
+          {
+            "zh": "《HKEX Annual Report 2023》，財務回顧（B）保證金及結算所基金淨投資收益，官方印刷第 72 頁。",
+            "en": "HKEX Annual Report 2023, Financial Review — (B) Net Investment Income of Margin Funds and Clearing House Funds, official printed p.72."
+          },
+          {
+            "zh": "《HKEX Annual Report 2024》，財務回顧（A）保證金及結算所基金淨投資收益，官方印刷第 73–74 頁。",
+            "en": "HKEX Annual Report 2024, Financial Review — (A) Net Investment Income of Margin Funds and Clearing House Funds, official printed pp.73–74."
+          },
+          {
+            "zh": "《HKEX Annual Report 2025》，財務回顧（A）保證金及結算所基金淨投資收益，官方印刷第 74–75 頁。",
+            "en": "HKEX Annual Report 2025, Financial Review — (A) Net Investment Income of Margin Funds and Clearing House Funds, official printed pp.74–75."
+          }
+        ]
+      },
+      "lmeClearMarginFunds": {
+        "label": {
+          "zh": "LME Clear 保證金",
+          "en": "LME Clear Margin Funds"
+        },
+        "averageSizeHkdBillion": [
+          79.6,
+          69.1,
+          69.6
+        ],
+        "netInvestmentIncomeHkdMillion": [
+          168,
+          185,
+          224
+        ],
+        "annualisedYieldPct": [
+          0.21,
+          0.27,
+          0.32
+        ],
+        "source": [
+          {
+            "zh": "《HKEX Annual Report 2023》，財務回顧（B）保證金及結算所基金淨投資收益，官方印刷第 72 頁。",
+            "en": "HKEX Annual Report 2023, Financial Review — (B) Net Investment Income of Margin Funds and Clearing House Funds, official printed p.72."
+          },
+          {
+            "zh": "《HKEX Annual Report 2024》，財務回顧（A）保證金及結算所基金淨投資收益，官方印刷第 73–74 頁。",
+            "en": "HKEX Annual Report 2024, Financial Review — (A) Net Investment Income of Margin Funds and Clearing House Funds, official printed pp.73–74."
+          },
+          {
+            "zh": "《HKEX Annual Report 2025》，財務回顧（A）保證金及結算所基金淨投資收益，官方印刷第 74–75 頁。",
+            "en": "HKEX Annual Report 2025, Financial Review — (A) Net Investment Income of Margin Funds and Clearing House Funds, official printed pp.74–75."
+          }
+        ]
+      },
+      "lmeClearClearingHouseFunds": {
+        "label": {
+          "zh": "LME Clear 結算所基金",
+          "en": "LME Clear Clearing House Funds"
+        },
+        "averageSizeHkdBillion": [
+          10.1,
+          10.2,
+          8.8
+        ],
+        "netInvestmentIncomeHkdMillion": [
+          22,
+          27,
+          25
+        ],
+        "annualisedYieldPct": [
+          0.22,
+          0.27,
+          0.28
+        ],
+        "source": [
+          {
+            "zh": "《HKEX Annual Report 2023》，財務回顧（B）保證金及結算所基金淨投資收益，官方印刷第 72 頁。",
+            "en": "HKEX Annual Report 2023, Financial Review — (B) Net Investment Income of Margin Funds and Clearing House Funds, official printed p.72."
+          },
+          {
+            "zh": "《HKEX Annual Report 2024》，財務回顧（A）保證金及結算所基金淨投資收益，官方印刷第 73–74 頁。",
+            "en": "HKEX Annual Report 2024, Financial Review — (A) Net Investment Income of Margin Funds and Clearing House Funds, official printed pp.73–74."
+          },
+          {
+            "zh": "《HKEX Annual Report 2025》，財務回顧（A）保證金及結算所基金淨投資收益，官方印刷第 74–75 頁。",
+            "en": "HKEX Annual Report 2025, Financial Review — (A) Net Investment Income of Margin Funds and Clearing House Funds, official printed pp.74–75."
+          }
+        ]
+      },
+      "total": {
+        "label": {
+          "zh": "四類資金池合計",
+          "en": "Total four fund pools"
+        },
+        "averageSizeHkdBillion": [
+          211.2,
+          204.2,
+          245.2
+        ],
+        "netInvestmentIncomeHkdMillion": [
+          3472,
+          3179,
+          3241
+        ],
+        "annualisedYieldPct": [
+          1.64,
+          1.56,
+          1.32
+        ],
+        "source": [
+          {
+            "zh": "《HKEX Annual Report 2023》，財務回顧（B）保證金及結算所基金淨投資收益，官方印刷第 72 頁。",
+            "en": "HKEX Annual Report 2023, Financial Review — (B) Net Investment Income of Margin Funds and Clearing House Funds, official printed p.72."
+          },
+          {
+            "zh": "《HKEX Annual Report 2024》，財務回顧（A）保證金及結算所基金淨投資收益，官方印刷第 73–74 頁。",
+            "en": "HKEX Annual Report 2024, Financial Review — (A) Net Investment Income of Margin Funds and Clearing House Funds, official printed pp.73–74."
+          },
+          {
+            "zh": "《HKEX Annual Report 2025》，財務回顧（A）保證金及結算所基金淨投資收益，官方印刷第 74–75 頁。",
+            "en": "HKEX Annual Report 2025, Financial Review — (A) Net Investment Income of Margin Funds and Clearing House Funds, official printed pp.74–75."
+          }
+        ]
+      }
+    },
+    "corporateFunds": {
+      "averageSizeHkdBillion": [
+        34.2,
+        34.4,
+        37.0
+      ],
+      "netInvestmentIncomeHkdMillion": [
+        1487,
+        1748,
+        1870
+      ],
+      "annualisedYieldPct": [
+        4.35,
+        5.09,
+        5.06
+      ],
+      "components": {
+        "externalPortfolio": [
+          421,
+          447,
+          269
+        ],
+        "unlistedEquitySecurities": [
+          -253,
+          -62,
+          167
+        ],
+        "cashAndBankDeposits": [
+          1239,
+          1120,
+          800
+        ],
+        "debtSecurities": [
+          66,
+          256,
+          507
+        ],
+        "exchangeGainsLosses": [
+          14,
+          -13,
+          127
+        ]
+      },
+      "componentLabels": {
+        "externalPortfolio": {
+          "zh": "外部投資組合",
+          "en": "External Portfolio"
+        },
+        "unlistedEquitySecurities": {
+          "zh": "非上市股本證券",
+          "en": "Unlisted equity securities"
+        },
+        "cashAndBankDeposits": {
+          "zh": "現金及銀行存款收益",
+          "en": "Cash and bank deposit income"
+        },
+        "debtSecurities": {
+          "zh": "債務證券收益",
+          "en": "Debt securities income"
+        },
+        "exchangeGainsLosses": {
+          "zh": "匯兌收益或虧損",
+          "en": "Exchange gains or losses"
+        }
+      },
+      "source": [
+        {
+          "zh": "《HKEX Annual Report 2024》，業務回顧—公司項目—淨投資收益及平均資金規模，官方印刷第 68–69 頁。",
+          "en": "HKEX Annual Report 2024, Business Review — Corporate Items — Net Investment Income; Average Fund Size, official printed pp.68–69."
+        },
+        {
+          "zh": "《HKEX Annual Report 2024》，業務回顧—公司項目—淨投資收益及平均資金規模，官方印刷第 68–69 頁。",
+          "en": "HKEX Annual Report 2024, Business Review — Corporate Items — Net Investment Income; Average Fund Size, official printed pp.68–69."
+        },
+        {
+          "zh": "《HKEX Annual Report 2025》，業務回顧—公司項目—淨投資收益及平均資金規模，官方印刷第 68–69 頁。",
+          "en": "HKEX Annual Report 2025, Business Review — Corporate Items — Net Investment Income; Average Fund Size, official printed pp.68–69."
+        }
+      ],
+      "redemptionNote": {
+        "zh": "外部組合於 2025 年 5 月全數贖回；年內已收 HK$5.8B，年末另有 HK$0.3B 應收款及 HK$1.4B 尚列外部組合。",
+        "en": "The External Portfolio was fully redeemed in May 2025; HK$5.8B was received during the year, with HK$0.3B receivable and HK$1.4B still presented in the portfolio at year-end."
+      }
+    },
+    "interestRateSensitivity": [
+      {
+        "fiscalYear": "FY2023",
+        "shockBps": 75,
+        "profitAfterTaxIncreaseOnRateRiseHkdMillion": 242,
+        "otherEquityChangeOnRateRiseHkdMillion": -85,
+        "scope": {
+          "zh": "集團投資（投資基金除外）的稅後利潤及其他權益組成敏感度；不是四類資金池 NII 的獨立敏感度。利率下降時，稅後利潤影響符號相反，其他權益組成亦相反。",
+          "en": "Sensitivity of profit after tax and other equity components for Group investments other than investment funds; this is not standalone pool NII sensitivity. A rate decline reverses the sign of both effects."
+        },
+        "source": {
+          "zh": "《HKEX Annual Report 2023》，附注 53(a)(iv) 利率風險敏感度，官方印刷第 204 頁。",
+          "en": "HKEX Annual Report 2023, Notes to the Consolidated Financial Statements — Note 53(a)(iv) Sensitivity analysis — Investments other than investment funds — Interest rate risk, official printed p.204."
+        }
+      },
+      {
+        "fiscalYear": "FY2024",
+        "shockBps": 50,
+        "profitAfterTaxIncreaseOnRateRiseHkdMillion": 149,
+        "otherEquityChangeOnRateRiseHkdMillion": -111,
+        "scope": {
+          "zh": "集團投資（投資基金除外）的稅後利潤及其他權益組成敏感度；不是四類資金池 NII 的獨立敏感度。利率下降時，稅後利潤影響符號相反，其他權益組成亦相反。",
+          "en": "Sensitivity of profit after tax and other equity components for Group investments other than investment funds; this is not standalone pool NII sensitivity. A rate decline reverses the sign of both effects."
+        },
+        "source": {
+          "zh": "《HKEX Annual Report 2024》，附注 53(a)(iv) 利率風險敏感度，官方印刷第 214 頁。",
+          "en": "HKEX Annual Report 2024, Notes to the Consolidated Financial Statements — Note 53(a)(iv) Sensitivity analysis — Investments other than investment funds — Interest rate risk, official printed p.214."
+        }
+      },
+      {
+        "fiscalYear": "FY2025",
+        "shockBps": 25,
+        "profitAfterTaxIncreaseOnRateRiseHkdMillion": 15,
+        "otherEquityChangeOnRateRiseHkdMillion": -126,
+        "scope": {
+          "zh": "集團投資（投資基金除外）的稅後利潤及其他權益組成敏感度；不是四類資金池 NII 的獨立敏感度。利率下降時，稅後利潤影響符號相反，其他權益組成亦相反。",
+          "en": "Sensitivity of profit after tax and other equity components for Group investments other than investment funds; this is not standalone pool NII sensitivity. A rate decline reverses the sign of both effects."
+        },
+        "source": {
+          "zh": "《HKEX Annual Report 2025》，附注 53(a)(iv) 利率風險敏感度，官方印刷第 213 頁。",
+          "en": "HKEX Annual Report 2025, Notes to the Consolidated Financial Statements — Note 53(a)(iv) Sensitivity analysis — Investments other than investment funds — Interest rate risk, official printed p.213."
+        }
+      }
+    ],
+    "poolSpecificSensitivityNote": {
+      "zh": "年報未披露四類資金池各自或合計的獨立 ±25／±50 基點 NII 敏感度，因此不以平均資金規模作線性估算。",
+      "en": "The annual reports do not disclose standalone ±25/±50 basis-point NII sensitivity for the four pools individually or in aggregate; no linear estimate is substituted from average fund size."
+    },
+    "isolationBridge": {
+      "corporateCashAndDebtAssets": [
+        27851,
+        29322,
+        37521
+      ],
+      "externalPortfolio": [
+        6568,
+        7229,
+        1376
+      ],
+      "unlistedEquitySecurities": [
+        393,
+        329,
+        496
+      ],
+      "corporateFundsTotal": [
+        34812,
+        36880,
+        39393
+      ],
+      "clientAndClearingRelatedAssets": [
+        250282,
+        267104,
+        446520
+      ],
+      "consolidatedCashAndEquivalents": [
+        125107,
+        134365,
+        182724
+      ],
+      "bankBorrowingsTotal": [
+        0,
+        0,
+        0
+      ],
+      "leaseLiabilitiesTotal": [
+        1604,
+        1294,
+        851
+      ],
+      "corporateNetCash": [
+        26247,
+        28028,
+        36670
+      ],
+      "note": {
+        "zh": "公司淨現金只包括 Corporate Funds 現金、FVOCI 及攤餘成本債務金融資產，減零銀行借款及租賃負債；包括非流動債券，但排除外部組合、非上市股權及全部客戶資金。",
+        "en": "Corporate net cash includes only Corporate Funds cash, FVOCI and amortised-cost debt financial assets, less zero bank borrowings and lease liabilities; it includes non-current bonds but excludes the External Portfolio, unlisted equities and all client funds."
+      },
+      "source": [
+        {
+          "zh": "《HKEX_Annual_Report_2023.pdf》，附注 21–25（特別是附注 25 公司資金），官方印刷第 157–164 頁。",
+          "en": "HKEX Annual Report 2023.pdf, Notes 21–25 (especially Note 25 Corporate Funds), official printed pp.157–164."
+        },
+        {
+          "zh": "《HKEX_Annual_Report_2024.pdf》，附注 21–25（特別是附注 25 公司資金），官方印刷第 165–173 頁。",
+          "en": "HKEX Annual Report 2024.pdf, Notes 21–25 (especially Note 25 Corporate Funds), official printed pp.165–173."
+        },
+        {
+          "zh": "《HKEX_Annual_Report_2025.pdf》，附注 21–25（特別是附注 25 公司資金），官方印刷第 165–173 頁。",
+          "en": "HKEX Annual Report 2025.pdf, Notes 21–25 (especially Note 25 Corporate Funds), official printed pp.165–173."
+        }
+      ]
+    }
+  },
+  "forensicChecks": [
+    {
+      "id": "exch_balance_sheet_grossup_isolation",
+      "name": {
+        "zh": "資產負債表客戶資金雙邊虛增",
+        "en": "Client-funds balance-sheet gross-up"
+      },
+      "formula": {
+        "zh": "（保證金及結算所基金資產＋衍生金融工具資產＋A 股抵押）／總資產",
+        "en": "(Margin and Clearing House Funds assets + derivative assets + A-share collateral) / total assets"
+      },
+      "direction": "lower",
+      "unit": "pct",
+      "valuesByYear": [
+        73.35797338054218,
+        69.99048814424481,
+        76.88347466747018
+      ],
+      "latestValue": 76.88347466747018,
+      "thresholds": {
+        "green": 50,
+        "yellow": 75
+      },
+      "status": "red",
+      "metrics": {
+        "marginAndClearingHouseFundsAssets": [
+          189422,
+          197182,
+          283363
+        ],
+        "derivativeFinancialAssets": [
+          58127,
+          67747,
+          160608
+        ],
+        "cashPrepaymentsAndCollateralForAShares": [
+          2733,
+          2175,
+          2549
+        ],
+        "totalAssets": [
+          341179,
+          381629,
+          580775
+        ]
+      },
+      "calculation": {
+        "zh": "FY2025：（247,555＋35,808＋160,608＋2,549）／580,775＝76.88%。",
+        "en": "FY2025: (247,555 + 35,808 + 160,608 + 2,549) / 580,775 = 76.88%."
+      },
+      "cpaCommentary": {
+        "zh": "合併資產主要包含客戶與結算相關資產，絕不可視為股東可自由運用的公司資源。FY2025 紅燈為 76.88%；公司淨現金必須另由 Corporate Funds 構建。",
+        "en": "Consolidated assets mainly comprise client and clearing-related resources and must never be treated as freely deployable shareholder funds. FY2025 is red at 76.88%; corporate net cash requires a separate Corporate Funds bridge."
+      },
+      "source": {
+        "zh": "《HKEX Annual Report 2025》財務回顧（B）及附注 33、37，官方印刷第 76、188、191 頁。",
+        "en": "HKEX Annual Report 2025, Financial Review (B) and notes 33 and 37, official printed pp.76, 188 and 191."
+      }
+    },
+    {
+      "id": "exch_adt_cyclicality_dependence",
+      "name": {
+        "zh": "交易及結算費周期依賴",
+        "en": "Trading and clearing cycle dependence"
+      },
+      "formula": {
+        "zh": "（交易費及交易系統使用費＋結算及交收費）／收入及其他收益",
+        "en": "(Trading fees and trading tariffs + clearing and settlement fees) / revenue and other income"
+      },
+      "direction": "lower",
+      "unit": "pct",
+      "valuesByYear": [
+        48.57672060830571,
+        53.213551443639936,
+        59.58300469805562
+      ],
+      "latestValue": 59.58300469805562,
+      "thresholds": {
+        "green": 45,
+        "yellow": 60
+      },
+      "status": "yellow",
+      "metrics": {
+        "tradingAndClearingFees": [
+          9966,
+          11906,
+          17375
+        ],
+        "revenueTotal": [
+          20516,
+          22374,
+          29161
+        ]
+      },
+      "calculation": {
+        "zh": "FY2025：（10,333＋7,042）／29,161＝59.58%。",
+        "en": "FY2025: (10,333 + 7,042) / 29,161 = 59.58%."
+      },
+      "cpaCommentary": {
+        "zh": "交易與結算費仍佔收入近六成，成交量周期是盈利波動的首要驅動。FY2025 黃燈為 59.58%，已接近紅燈門檻，不能將創紀錄 ADT 永久外推。",
+        "en": "Trading and clearing fees still generate nearly sixty percent of income, making volume cycles the primary earnings driver. FY2025 is yellow at 59.58%, close to the red threshold; record ADT must not be extrapolated indefinitely."
+      },
+      "source": {
+        "zh": "《HKEX Annual Report 2023、2024、2025》合併利潤表，官方印刷第 133、140、141 頁。",
+        "en": "HKEX Annual Reports 2023, 2024 and 2025, Consolidated Income Statement, official printed pp.133, 140 and 141."
+      }
+    },
+    {
+      "id": "exch_nii_rate_cycle_exposure",
+      "name": {
+        "zh": "淨投資收益利率周期敞口",
+        "en": "NII interest-rate cycle exposure"
+      },
+      "formula": {
+        "zh": "（保證金及結算所基金 NII＋公司資金 NII）／收入及其他收益",
+        "en": "(Margin and Clearing House Funds NII + Corporate Funds NII) / revenue and other income"
+      },
+      "direction": "lower",
+      "unit": "pct",
+      "valuesByYear": [
+        24.171378436342366,
+        22.021095914901228,
+        17.52683378484963
+      ],
+      "latestValue": 17.52683378484963,
+      "thresholds": {
+        "green": 15,
+        "yellow": 25
+      },
+      "status": "yellow",
+      "metrics": {
+        "marginAndClearingFundsNii": [
+          3472,
+          3179,
+          3241
+        ],
+        "corporateFundsNii": [
+          1487,
+          1748,
+          1870
+        ],
+        "revenueTotal": [
+          20516,
+          22374,
+          29161
+        ],
+        "avgMarginAndClearingFundsHkdBillion": [
+          211.2,
+          204.2,
+          245.2
+        ],
+        "annualisedMarginAndClearingFundsYieldPct": [
+          1.64,
+          1.56,
+          1.32
+        ]
+      },
+      "calculation": {
+        "zh": "FY2025：（3,241＋1,870）／29,161＝17.53%；資金池平均規模 HK$245.2B，收益率 1.32%。",
+        "en": "FY2025: (3,241 + 1,870) / 29,161 = 17.53%; average pools were HK$245.2B at a 1.32% yield."
+      },
+      "cpaCommentary": {
+        "zh": "兩類投資收益仍提供可觀盈利緩衝，但收益率下降會削弱這項托底作用。FY2025 黃燈為 17.53%；四類資金池收益率由 1.64% 降至 1.32%。",
+        "en": "Both investment-income streams provide a meaningful earnings buffer, but falling yields can materially weaken that support. FY2025 is yellow at 17.53%, while the four-pool yield declined from 1.64% to 1.32%."
+      },
+      "source": {
+        "zh": "《HKEX Annual Report 2025》財務回顧（A）及公司項目，官方印刷第 68–69、74–75 頁。",
+        "en": "HKEX Annual Report 2025, Financial Review (A) and Corporate Items, official printed pp.68–69 and 74–75."
+      }
+    },
+    {
+      "id": "exch_goodwill_and_lme_overhang",
+      "name": {
+        "zh": "商譽及無形資產減值敞口",
+        "en": "Goodwill and intangible-asset overhang"
+      },
+      "formula": {
+        "zh": "（商譽＋其他無形資產）／股東應佔權益",
+        "en": "(Goodwill + other intangible assets) / equity attributable to shareholders"
+      },
+      "direction": "lower",
+      "unit": "pct",
+      "valuesByYear": [
+        37.54869118105329,
+        36.405333135259596,
+        34.28895729788295
+      ],
+      "latestValue": 34.28895729788295,
+      "thresholds": {
+        "green": 25,
+        "yellow": 40
+      },
+      "status": "yellow",
+      "metrics": {
+        "goodwill": [
+          13371,
+          13297,
+          13274
+        ],
+        "otherIntangiblesNet": [
+          5908,
+          6308,
+          6664
+        ],
+        "attributableEquity": [
+          51344,
+          53852,
+          58147
+        ]
+      },
+      "calculation": {
+        "zh": "FY2025：（13,274＋6,664）／58,147＝34.29%；商品分部商譽為 13,219。",
+        "en": "FY2025: (13,274 + 6,664) / 58,147 = 34.29%; Commodities segment goodwill was 13,219."
+      },
+      "cpaCommentary": {
+        "zh": "無形資產佔股東權益逾三分之一，商品分部估值假設仍需持續審視。FY2025 黃燈為 34.29%；商品分部採 8% 折現率及 3% 永續增長率，未確認商譽減值。",
+        "en": "Intangible assets exceed one-third of attributable equity, requiring continued and careful scrutiny of Commodities valuation assumptions. FY2025 is yellow at 34.29%; the segment used an 8% discount rate and 3% terminal growth, with no goodwill impairment."
+      },
+      "source": {
+        "zh": "《HKEX Annual Report 2025》附注 30，官方印刷第 183–185 頁。",
+        "en": "HKEX Annual Report 2025, note 30 Goodwill and Other Intangible Assets, official printed pp.183–185."
+      }
+    },
+    {
+      "id": "exch_ebitda_margin_operating_leverage",
+      "name": {
+        "zh": "EBITDA 利潤率與經營槓桿",
+        "en": "EBITDA margin and operating leverage"
+      },
+      "formula": {
+        "zh": "EBITDA／收入及其他收益",
+        "en": "EBITDA / revenue and other income"
+      },
+      "direction": "higher",
+      "unit": "pct",
+      "valuesByYear": [
+        72.27529732891402,
+        72.76749798873693,
+        78.17290216384897
+      ],
+      "latestValue": 78.17290216384897,
+      "thresholds": {
+        "green": 72,
+        "yellow": 65
+      },
+      "status": "green",
+      "metrics": {
+        "ebitda": [
+          14828,
+          16281,
+          22796
+        ],
+        "revenueTotal": [
+          20516,
+          22374,
+          29161
+        ]
+      },
+      "calculation": {
+        "zh": "FY2025：22,796／29,161＝78.15%；官方 79% 的分母另扣交易相關支出。",
+        "en": "FY2025: 22,796 / 29,161 = 78.15%; the official 79% additionally deducts transaction-related expenses from the denominator."
+      },
+      "cpaCommentary": {
+        "zh": "固定成本平台把成交增長高效轉化為利潤，但高基數亦會放大反向周期壓力。FY2025 綠燈為 78.15%，官方披露口徑則為 79%。",
+        "en": "The fixed-cost platform converts volume growth efficiently into profit, but a high base also amplifies downside cyclicality. FY2025 is green at 78.15%, compared with 79% under the official denominator."
+      },
+      "source": {
+        "zh": "《HKEX Annual Report 2025》合併利潤表及主要財務數據，官方印刷第 8–9、141 頁。",
+        "en": "HKEX Annual Report 2025, Consolidated Income Statement and Key Financials, official printed pp.8–9 and 141."
+      }
+    },
+    {
+      "id": "exch_fcf_dividend_coverage",
+      "name": {
+        "zh": "自由現金流對高派息覆蓋",
+        "en": "Free cash flow dividend coverage"
+      },
+      "formula": {
+        "zh": "（經營現金流－日常現金資本開支）／已付股東股息",
+        "en": "(Operating cash flow - recurring cash capital expenditure) / dividends paid to shareholders"
+      },
+      "direction": "higher",
+      "unit": "pct",
+      "valuesByYear": [
+        98.04187669639394,
+        107.23886328725038,
+        174.12913569450518
+      ],
+      "latestValue": 174.12913569450518,
+      "thresholds": {
+        "green": 100,
+        "yellow": 85
+      },
+      "status": "green",
+      "metrics": {
+        "freeCashFlow": [
+          10114,
+          11170,
+          23894
+        ],
+        "dividendsPaid": [
+          10316,
+          10416,
+          13722
+        ],
+        "operatingCashFlow_IFRS": [
+          11500,
+          12774,
+          25627
+        ],
+        "capexPPE": [
+          1386,
+          1604,
+          1733
+        ],
+        "hqPropertyPurchaseOutflow": [
+          0,
+          0,
+          3148
+        ]
+      },
+      "calculation": {
+        "zh": "FY2025：（25,627－1,733）／13,722＝174.13%；再扣總部 3,148 後為 151.19%。",
+        "en": "FY2025: (25,627 - 1,733) / 13,722 = 174.13%; coverage is 151.19% after also deducting the HK$3,148M headquarters outflow."
+      },
+      "cpaCommentary": {
+        "zh": "日常現金創造充分覆蓋高派息，總部購置後仍保有正向安全墊。FY2025 綠燈為 174.13%，但經營現金流包含外部組合贖回 HK$5,772M，審視經常性時須另行剔除。",
+        "en": "Recurring cash generation comfortably covers high distributions, with positive headroom remaining after the headquarters acquisition. FY2025 is green at 174.13%, but operating cash flow includes HK$5,772M of External Portfolio redemptions requiring separate normalisation."
+      },
+      "source": {
+        "zh": "《HKEX Annual Report 2025》合併現金流量表及附注 32，官方印刷第 145、186–187 頁。",
+        "en": "HKEX Annual Report 2025, Consolidated Statement of Cash Flows and note 32, official printed pp.145 and 186–187."
+      }
+    }
+  ],
+  "behavioralMoat": [
+    {
+      "id": "statutory_connect_operating_leverage",
+      "title": {
+        "zh": "法定市場樞紐與經營槓桿",
+        "en": "Statutory market hub and operating leverage"
+      },
+      "psychologyLogic": {
+        "zh": "法定交易與互聯互通樞紐形成高轉換成本，成交放大可直接推升邊際利潤。市場參與者依賴既有流動性、清算規則及網絡連接，新增成交無需等比例增加實體資產。",
+        "en": "Statutory trading and Connect infrastructure create high switching costs, allowing rising volumes to convert directly into incremental profit. Participants rely on established liquidity, clearing rules and network connections, so additional activity does not require proportionate physical assets."
+      },
+      "financialImpact": {
+        "zh": "現貨收入增長顯著快於營運開支，顯示固定成本平台具有強經營槓桿。FY2023–FY2025 標題 ADT 由 HK$105.0B 升至 HK$249.8B，官方 EBITDA 利潤率由 73% 升至 79%。",
+        "en": "Cash segment revenue grew substantially faster than operating expenses, demonstrating powerful operating leverage across the fixed-cost platform. From FY2023 to FY2025, Headline ADT rose from HK$105.0B to HK$249.8B and the official EBITDA margin increased from 73% to 79%."
+      },
+      "source": {
+        "zh": "《HKEX Annual Report 2025》主要市場統計及附注 4，官方印刷第 9、151–152 頁。",
+        "en": "HKEX Annual Report 2025, Key Market Statistics and note 4, official printed pp.9 and 151–152."
+      }
+    },
+    {
+      "id": "volume_rate_natural_hedge",
+      "title": {
+        "zh": "成交費與利率收益的周期互補",
+        "en": "Cyclical complementarity of fees and rates"
+      },
+      "psychologyLogic": {
+        "zh": "成交費與客戶資金利息的收益驅動不同，可緩和單一利率或成交量周期衝擊。這種互補並非完全對沖，因為資金規模、投資收益率及市場風險偏好不會同步變動。",
+        "en": "Trading fees and client-fund interest respond to different drivers, cushioning the group against isolated volume or interest-rate shocks. This complementarity is not a complete hedge because fund balances, investment yields and risk appetite do not move together."
+      },
+      "financialImpact": {
+        "zh": "保證金規模擴大未能抵銷收益率下行，利率回落仍會削弱盈利托底。四類資金池平均規模由 FY2023 的 HK$211.2B 升至 FY2025 的 HK$245.2B，但 NII 由 HK$3,472M 降至 HK$3,241M，收益率由 1.64% 降至 1.32%。",
+        "en": "Larger margin pools did not offset falling yields, so declining rates can still erode an important earnings buffer. Average pools grew from HK$211.2B in FY2023 to HK$245.2B in FY2025, but NII fell from HK$3,472M to HK$3,241M as yield declined from 1.64% to 1.32%."
+      },
+      "source": {
+        "zh": "《HKEX Annual Report 2023、2024、2025》保證金及結算所基金淨投資收益，官方印刷第 72、73–74、74–75 頁。",
+        "en": "HKEX Annual Reports 2023, 2024 and 2025, Net Investment Income of Margin Funds and Clearing House Funds, official printed pp.72, 73–74 and 74–75."
+      }
+    },
+    {
+      "id": "payout_intangible_boundary",
+      "title": {
+        "zh": "高派息、輕資產與估值邊界",
+        "en": "High payout, asset-light economics and valuation limits"
+      },
+      "psychologyLogic": {
+        "zh": "高派息限制留存資本用途，投資者因此更依賴持續成交與嚴格資產負債表隔離。資本回報的可持續性取決於日常現金創造，而非合併報表上的客戶現金或一次性資產處置。",
+        "en": "High payouts constrain retained capital, making investors more dependent on durable trading activity and rigorous balance-sheet isolation. Sustainable distributions depend on recurring cash generation rather than consolidated client cash or one-off asset disposals."
+      },
+      "financialImpact": {
+        "zh": "無形資產與一次性總部支出削弱賬面安全邊際，但不改變日常現金覆蓋。FY2025 商譽及其他無形資產佔股東權益 34.29%；日常 FCF 覆蓋已付股息 174.13%，再扣總部流出後仍為 151.19%。",
+        "en": "Intangible assets and the headquarters outflow reduce balance-sheet headroom, but recurring cash generation still covers shareholder distributions. FY2025 goodwill and other intangibles were 34.29% of attributable equity; recurring FCF covered dividends by 174.13%, or 151.19% after the headquarters outflow."
+      },
+      "source": {
+        "zh": "《HKEX Annual Report 2025》附注 30、32 及合併現金流量表，官方印刷第 145、183–187 頁。",
+        "en": "HKEX Annual Report 2025, notes 30 and 32 and the Consolidated Statement of Cash Flows, official printed pp.145 and 183–187."
+      }
+    }
+  ],
+  "dcfAssumptionsBase": {
+    "valuationModel": "fcff",
+    "projectionYears": 5,
+    "revenueCagr5YrBasePct": 5.0,
+    "grossMarginTargetPct": 76.0,
+    "ebitMarginTargetPct": 68.0,
+    "effectiveTaxRatePct": 15.7,
+    "capexPctOfRevenue": 6.5,
+    "daPctOfRevenue": 5.4,
+    "nwcChangePctOfRevenueDelta": 0.0,
+    "waccBasePct": 8.6,
+    "terminalGrowthPct": 3.0,
+    "comparableMultiples": {
+      "peers": [
+        "London Stock Exchange Group (LSEG.L)",
+        "CME Group (CME.US)",
+        "Intercontinental Exchange (ICE.US)",
+        "Singapore Exchange (S68.SI)"
+      ],
+      "targetPERange": [
+        22.0,
+        30.0
+      ],
+      "targetEvEbitdaRange": [
+        16.0,
+        22.0
+      ]
+    },
+    "rationale": {
+      "zh": "基期收入為 HK$29,161.0 百萬元，基期 EBIT 率 72.7959%，包含 Corporate Funds NII；官方情景為與前端引擎一致不作剔除。五年收入 CAGR 5.0%，目標 EBIT 率 68.0%，稅率 15.7%，CapEx／收入 6.5%，D&A／收入 5.4%，NWC 變動為零，WACC 8.6%，永續增長 3.0%，採年末折現。顯性期 FCFF 現值 HK$76,381.9 百萬元，終值 HK$384,875.1 百萬元，終值現值 HK$254,783.2 百萬元，企業價值 HK$331,165.0 百萬元。加回公司資金淨現金 HK$36,670.0 百萬元，股權價值 HK$367,835.0 百萬元；期末淨股數 1,264.044 百萬股，每股價值 HK$291.00。相對 2026-12-22 收盤 HK$353.40 的差異為 -17.7%。另設剔除公司資金 NII 的調整情景，基期 EBIT 率 66.3832%，每股 HK$288.67，差異 -18.3%。客戶保證金及結算所基金不進淨現金橋；本估值為研究情景，非投資建議。",
+      "en": "Base revenue is HK$29,161.0 million and base EBIT margin is 72.7959%, including Corporate Funds NII; the official scenario retains it to match the front-end engine. Assumptions are 5.0% five-year revenue CAGR, 68.0% target EBIT margin, 15.7% tax, 6.5% CapEx/revenue, 5.4% D&A/revenue, zero NWC change, 8.6% WACC and 3.0% terminal growth, using year-end discounting. Explicit-period FCFF PV is HK$76,381.9 million, terminal value HK$384,875.1 million, terminal-value PV HK$254,783.2 million and enterprise value HK$331,165.0 million. Adding corporate net cash of HK$36,670.0 million gives equity value of HK$367,835.0 million; 1,264.044 million period-end net shares imply HK$291.00 per share. The difference to the 2026-12-22 close of HK$353.40 is -17.7%. A separate adjusted scenario removes Corporate Funds NII, uses a 66.3832% base EBIT margin and produces HK$288.67 per share, a -18.3% difference. Client Margin and Clearing House Funds never enter the net-cash bridge. This is a research scenario, not investment advice."
+    }
+  },
+  "baseCaseValuation": {
+    "discountConvention": "year_end",
+    "yearlyProjection": [
+      {
+        "year": 1,
+        "revenue": 30619.050000000003,
+        "ebitMarginPct": 71.8366856,
+        "ebit": 21995.7106822068,
+        "nopat": 18542.384105100333,
+        "da": 1653.4287000000004,
+        "capex": 1990.2382500000003,
+        "nwcChange": 0.0,
+        "fcff": 18205.574555100335,
+        "discountFactor": 0.9208103130755064,
+        "pvFcff": 16763.88080580141
+      },
+      {
+        "year": 2,
+        "revenue": 32150.002500000002,
+        "ebitMarginPct": 70.8775142,
+        "ebit": 22787.122587237856,
+        "nopat": 19209.544341041514,
+        "da": 1736.1001350000004,
+        "capex": 2089.7501625000004,
+        "nwcChange": 0.0,
+        "fcff": 18855.894313541514,
+        "discountFactor": 0.8478916326662121,
+        "pvFcff": 15987.75501489026
+      },
+      {
+        "year": 3,
+        "revenue": 33757.502625,
+        "ebitMarginPct": 69.9183428,
+        "ebit": 23602.686406066503,
+        "nopat": 19897.06464031406,
+        "da": 1822.9051417500002,
+        "capex": 2194.237670625,
+        "nwcChange": 0.0,
+        "fcff": 19525.73211143906,
+        "discountFactor": 0.780747359729477,
+        "pvFcff": 15244.663792791112
+      },
+      {
+        "year": 4,
+        "revenue": 35445.37775625,
+        "ebitMarginPct": 68.9591714,
+        "ebit": 24442.838800309913,
+        "nopat": 20605.313108661256,
+        "da": 1914.0503988375003,
+        "capex": 2303.94955415625,
+        "nwcChange": 0.0,
+        "fcff": 20215.413953342504,
+        "discountFactor": 0.7189202207453748,
+        "pvFcff": 14533.269861796121
+      },
+      {
+        "year": 5,
+        "revenue": 37217.64664406251,
+        "ebitMarginPct": 68.0,
+        "ebit": 25307.999717962506,
+        "nopat": 21334.64376224239,
+        "da": 2009.7529187793757,
+        "capex": 2419.147031864063,
+        "nwcChange": 0.0,
+        "fcff": 20925.249649157704,
+        "discountFactor": 0.6619891535408606,
+        "pvFcff": 13852.2883028771
+      }
+    ],
+    "explicitPeriodPv": 76381.857778156,
+    "terminalValue": 384875.1274755792,
+    "pvTerminalValue": 254783.1598564895,
+    "enterpriseValue": 331165.0176346455,
+    "netCash": 36670,
+    "equityValue": 367835.0176346455,
+    "perShareHkd": 290.99858678546434,
+    "terminalValuePct": 76.93540872048764,
+    "sharesMillion": 1264.044,
+    "referenceSharePriceHkd": 353.4,
+    "adjustedBaseCaseMemo": {
+      "discountConvention": "year_end",
+      "yearlyProjection": [
+        {
+          "year": 1,
+          "revenue": 30619.050000000003,
+          "ebitMarginPct": 66.706546414732,
+          "ebit": 20424.9108,
+          "nopat": 17218.1998044,
+          "da": 1653.4287000000004,
+          "capex": 1990.2382500000003,
+          "nwcChange": 0.0,
+          "fcff": 16881.3902544,
+          "discountFactor": 0.9208103130755064,
+          "pvFcff": 15544.558245303868
+        },
+        {
+          "year": 2,
+          "revenue": 32150.002500000002,
+          "ebitMarginPct": 67.02990981104901,
+          "ebit": 21550.117680000003,
+          "nopat": 18166.74920424,
+          "da": 1736.1001350000004,
+          "capex": 2089.7501625000004,
+          "nwcChange": 0.0,
+          "fcff": 17813.09917674,
+          "discountFactor": 0.8478916326662121,
+          "pvFcff": 15103.577743811238
+        },
+        {
+          "year": 3,
+          "revenue": 33757.502625,
+          "ebitMarginPct": 67.353273207366,
+          "ebit": 22736.782971,
+          "nopat": 19167.108044553,
+          "da": 1822.9051417500002,
+          "capex": 2194.237670625,
+          "nwcChange": 0.0,
+          "fcff": 18795.775515678,
+          "discountFactor": 0.780747359729477,
+          "pvFcff": 14674.752107933547
+        },
+        {
+          "year": 4,
+          "revenue": 35445.37775625,
+          "ebitMarginPct": 67.67663660368301,
+          "ebit": 23988.239496900005,
+          "nopat": 20222.085895886703,
+          "da": 1914.0503988375003,
+          "capex": 2303.94955415625,
+          "nwcChange": 0.0,
+          "fcff": 19832.18674056795,
+          "discountFactor": 0.7189202207453748,
+          "pvFcff": 14257.760069392605
+        },
+        {
+          "year": 5,
+          "revenue": 37217.64664406251,
+          "ebitMarginPct": 68.0,
+          "ebit": 25307.999717962506,
+          "nopat": 21334.64376224239,
+          "da": 2009.7529187793757,
+          "capex": 2419.147031864063,
+          "nwcChange": 0.0,
+          "fcff": 20925.249649157704,
+          "discountFactor": 0.6619891535408606,
+          "pvFcff": 13852.2883028771
+        }
+      ],
+      "explicitPeriodPv": 73432.93646931836,
+      "terminalValue": 384875.1274755792,
+      "pvTerminalValue": 254783.1598564895,
+      "enterpriseValue": 328216.09632580786,
+      "netCash": 36670,
+      "equityValue": 364886.09632580786,
+      "perShareHkd": 288.66566063033235,
+      "terminalValuePct": 77.62664985314302,
+      "sharesMillion": 1264.044,
+      "referenceSharePriceHkd": 353.4,
+      "baseEbitMarginPct": 66.38318301841501,
+      "description": {
+        "zh": "保守調整情景從基期 EBIT 剔除 Corporate Funds NII，避免與公司淨現金橋重複計息；目標 EBIT 率及其餘假設不變。",
+        "en": "The conservative adjusted scenario removes Corporate Funds NII from base EBIT to avoid counting interest twice alongside the corporate net-cash bridge; the target EBIT margin and all other assumptions remain unchanged."
+      }
+    }
+  },
+  "managementCredibility": {
+    "overallScorePct": 86.4,
+    "verdict": {
+      "zh": "九項按期完成、一項部分完成、一項延遲；三項未到期項目不計分。",
+      "en": "Nine commitments were met, one was partially met and one was delayed; three immature commitments are unscored."
+    },
+    "promises": [
+      {
+        "id": "P01",
+        "dateOrReportMade": {
+          "zh": "FY2023（2023 年報於 2024-03-18 刊發）",
+          "en": "FY2023 (2023 Annual Report published on 18 March 2024)"
+        },
+        "executive": {
+          "zh": "Nicolas Aguzin 及管理層",
+          "en": "Nicolas Aguzin and management"
+        },
+        "category": {
+          "zh": "互聯互通擴容與結算基建",
+          "en": "Stock Connect expansion and settlement infrastructure"
+        },
+        "promiseStatement": {
+          "zh": "於 2023 年落實互聯互通股票擴容、交易日曆優化及 HKEX Synapse，提升跨境市場准入與北向結算效率。",
+          "en": "Implement the Stock Connect eligible-stock expansion, trading-calendar enhancement and HKEX Synapse during 2023 to improve cross-border access and Northbound settlement efficiency."
+        },
+        "targetPeriod": {
+          "zh": "2023 年內",
+          "en": "During 2023"
+        },
+        "targetMetric": {
+          "zh": "三項措施均須在年內生效：國際公司納入南向及北向新增逾 1,000 隻股票、日曆優化、Synapse 上線。",
+          "en": "All three measures were to take effect during the year: international companies added to Southbound and more than 1,000 stocks to Northbound, the calendar enhancement, and Synapse launch."
+        },
+        "actualResult": {
+          "zh": "三項均完成：2023-03-13 擴容生效；2023-04-24 日曆優化上線，每年約增 10 個交易日；2023-10-09 Synapse 上線。",
+          "en": "All three were delivered: expansion on 13 March 2023; the calendar enhancement on 24 April 2023, adding around 10 trading days a year; and Synapse launch on 9 October 2023."
+        },
+        "status": "met",
+        "evidenceTier": "T1",
+        "sourcePromise": {
+          "zh": "《HKEX Annual Report 2023》Business Review—Stock Connect，印刷第 50 頁。",
+          "en": "HKEX Annual Report 2023, Business Review—Stock Connect, printed p.50."
+        },
+        "sourceActual": {
+          "zh": "《HKEX Annual Report 2023》Business Review—Stock Connect，官方印刷第 50 頁，列出三項措施的實際生效日期。",
+          "en": "HKEX Annual Report 2023, Business Review—Stock Connect, official printed p.50, records the actual effective dates of all three measures."
+        },
+        "verificationNote": {
+          "zh": "此項按年度交付承諾評核，不把其後其他互聯互通措施併入。",
+          "en": "This item assesses delivery during 2023 and does not fold in later Connect initiatives."
+        },
+        "scoringMethod": {
+          "zh": "exceeded/met=100，partial=50，missed/delayed=0；ongoing/pending 不計分並排除分母。僅按各承諾原始範圍評分，其後擴展不反向改寫原承諾。",
+          "en": "exceeded/met=100, partial=50, missed/delayed=0; ongoing/pending are unscored and excluded from the denominator. Each commitment is assessed on its original scope; later expansion does not rewrite the original commitment."
+        }
+      },
+      {
+        "id": "P02",
+        "dateOrReportMade": {
+          "zh": "FY2024（2024 年報於 2025-03-17 刊發）",
+          "en": "FY2024 (2024 Annual Report published on 17 March 2025)"
+        },
+        "executive": {
+          "zh": "Bonnie Y Chan（陳翊庭）及管理層",
+          "en": "Bonnie Y Chan and management"
+        },
+        "category": {
+          "zh": "互聯互通後續擴容",
+          "en": "Further Stock Connect expansion"
+        },
+        "promiseStatement": {
+          "zh": "推進房地產投資信託基金（REITs）納入互聯互通，以及南向交易增設人民幣櫃台。",
+          "en": "Advance the inclusion of real estate investment trusts (REITs) in Stock Connect and the introduction of RMB counters for Southbound Trading."
+        },
+        "targetPeriod": {
+          "zh": "後續推進；截至 2026 Q3",
+          "en": "Future implementation; assessed through 2026 Q3"
+        },
+        "targetMetric": {
+          "zh": "兩項措施均須有正式實施及生效確認；原文沒有指定完成日。",
+          "en": "Both measures require formal implementation and effective-date confirmation; the original statement specifies no completion date."
+        },
+        "actualResult": {
+          "zh": "截至所核官方資料，HKEX 於 2026-03-09 仍將兩項描述為與持份者推進的潛在優化，未確認正式實施，故維持進行中而非已完成或已取消。",
+          "en": "In the official materials reviewed, HKEX still described both on 9 March 2026 as potential enhancements being pursued with stakeholders, without confirming implementation; they therefore remain ongoing rather than completed or cancelled."
+        },
+        "status": "ongoing",
+        "evidenceTier": "T1",
+        "sourcePromise": {
+          "zh": "《HKEX Annual Report 2024》Chief Executive Officer’s Review—Expanding Connect，印刷第 22 頁。",
+          "en": "HKEX Annual Report 2024, Chief Executive Officer’s Review—Expanding Connect, printed p.22."
+        },
+        "sourceActual": {
+          "zh": "HKEX《Stock Connect 2025 Review》（2026-03-09）—The outlook for Stock Connect in 2026，HTML 不分頁。",
+          "en": "HKEX Stock Connect 2025 Review (9 March 2026), The outlook for Stock Connect in 2026, unpaginated HTML."
+        },
+        "verificationNote": {
+          "zh": "未指明日期的措施不列入評分分母；不以其他文件未再提及推定取消。",
+          "en": "Measures without a stated deadline are excluded from scoring; absence from later documents is not treated as cancellation."
+        },
+        "scoringMethod": {
+          "zh": "exceeded/met=100，partial=50，missed/delayed=0；ongoing/pending 不計分並排除分母。僅按各承諾原始範圍評分，其後擴展不反向改寫原承諾。",
+          "en": "exceeded/met=100, partial=50, missed/delayed=0; ongoing/pending are unscored and excluded from the denominator. Each commitment is assessed on its original scope; later expansion does not rewrite the original commitment."
+        }
+      },
+      {
+        "id": "P03",
+        "dateOrReportMade": {
+          "zh": "2024-12-16／FY2024",
+          "en": "2024-12-16／FY2024"
+        },
+        "executive": {
+          "zh": "Bonnie Y Chan（陳翊庭）、OTC Clear 及管理層",
+          "en": "Bonnie Y Chan, OTC Clear and management"
+        },
+        "category": {
+          "zh": "北向互換通抵押品安排",
+          "en": "Northbound Swap Connect collateral arrangements"
+        },
+        "promiseStatement": {
+          "zh": "OTC Clear 自 2025 年 1 月起接受國債及政策性銀行債作為北向互換通抵押品。",
+          "en": "OTC Clear would accept China Government Bonds and Policy Bank Bonds as collateral for Northbound Swap Connect from January 2025."
+        },
+        "targetPeriod": {
+          "zh": "2025 年 1 月",
+          "en": "January 2025"
+        },
+        "targetMetric": {
+          "zh": "在 2025 年 1 月內生效，適用範圍為北向互換通初始保證金。",
+          "en": "Take effect within January 2025 for initial-margin requirements of Northbound Swap Connect."
+        },
+        "actualResult": {
+          "zh": "安排於 2025-01-13 生效，符合原承諾；2025-03-21 再擴展至所有 OTC Clear 衍生產品交易，屬後續擴容而非原承諾延遲。",
+          "en": "The arrangement took effect on 13 January 2025, meeting the original commitment. Expansion to all OTC Clear derivatives transactions on 21 March 2025 was a later broadening, not a delay to the original commitment."
+        },
+        "status": "met",
+        "evidenceTier": "T1",
+        "sourcePromise": {
+          "zh": "HKEX 2024-12-16 新聞稿及《HKEX Annual Report 2024》CEO Review，印刷第 22 頁，均指定北向互換通及 2025 年 1 月。",
+          "en": "HKEX's 16 December 2024 release and Annual Report 2024 CEO Review, printed p.22, both specify Northbound Swap Connect and January 2025."
+        },
+        "sourceActual": {
+          "zh": "HKEX 2025-03-19 新聞稿確認有關債券自 2025 年 1 月起已可用於北向互換通；《HKEX Annual Report 2025》印刷第 63 頁另載 3 月擴展。",
+          "en": "HKEX's 19 March 2025 release confirms the bonds had been permitted for Northbound Swap Connect since January; Annual Report 2025, printed p.63, separately records the March expansion."
+        },
+        "verificationNote": {
+          "zh": "必須區分原承諾的北向互換通範圍與其後所有 OTC Clear 產品的擴展範圍。",
+          "en": "The original Northbound Swap Connect scope must be distinguished from the subsequent expansion to all OTC Clear products."
+        },
+        "scoringMethod": {
+          "zh": "exceeded/met=100，partial=50，missed/delayed=0；ongoing/pending 不計分並排除分母。僅按各承諾原始範圍評分，其後擴展不反向改寫原承諾。",
+          "en": "exceeded/met=100, partial=50, missed/delayed=0; ongoing/pending are unscored and excluded from the denominator. Each commitment is assessed on its original scope; later expansion does not rewrite the original commitment."
+        }
+      },
+      {
+        "id": "P04",
+        "dateOrReportMade": {
+          "zh": "2024-06-18",
+          "en": "2024-06-18"
+        },
+        "executive": {
+          "zh": "Bonnie Y Chan（陳翊庭）及管理層",
+          "en": "Bonnie Y Chan and management"
+        },
+        "category": {
+          "zh": "惡劣天氣交易安排",
+          "en": "Severe Weather Trading"
+        },
+        "promiseStatement": {
+          "zh": "在取得監管批准後，自 2024-09-23 起實施惡劣天氣交易，使證券及衍生產品市場（包括互聯互通）在惡劣天氣下維持交易、結算及交收。",
+          "en": "Subject to regulatory approval, implement Severe Weather Trading from 23 September 2024 so securities and derivatives markets, including Stock Connect, maintain trading, clearing and settlement during severe weather."
+        },
+        "targetPeriod": {
+          "zh": "2024-09-23 起",
+          "en": "From 23 September 2024"
+        },
+        "targetMetric": {
+          "zh": "制度按指定日期生效，並在實際惡劣天氣下維持正常市場運作。",
+          "en": "The arrangements were to take effect on the stated date and maintain normal market operations during actual severe weather."
+        },
+        "actualResult": {
+          "zh": "制度於 2024-09-23 實施；衍生產品市場於 11 月 13 日夜市、現貨市場（含互聯互通）於 11 月 14 日首次在安排下運作，交易、結算及交收正常。2025 年報另確認實施以來七次惡劣天氣均維持開市。",
+          "en": "The arrangements were implemented on 23 September 2024. The first sessions were the derivatives after-hours session on 13 November and the Cash Market, including Stock Connect, on 14 November, with trading, settlement and clearing functioning normally. The 2025 Annual Report also confirms markets remained open through seven severe-weather events."
+        },
+        "status": "met",
+        "evidenceTier": "T1",
+        "sourcePromise": {
+          "zh": "HKEX 2024-06-18《HKEX to Implement Severe Weather Trading…》新聞稿，HTML 不分頁。",
+          "en": "HKEX's 18 June 2024 release, HKEX to Implement Severe Weather Trading…, unpaginated HTML."
+        },
+        "sourceActual": {
+          "zh": "《HKEX Annual Report 2024》Market Structure Development，印刷第 52 頁；《HKEX Annual Report 2025》CEO Review，印刷第 22 頁。",
+          "en": "HKEX Annual Report 2024, Market Structure Development, printed p.52; HKEX Annual Report 2025, CEO Review, printed p.22."
+        },
+        "verificationNote": {
+          "zh": "以制度生效及實際惡劣天氣運作雙重證據驗證，不只依賴事前公告。",
+          "en": "Verification uses both implementation and actual operation during severe weather, rather than relying only on the advance announcement."
+        },
+        "scoringMethod": {
+          "zh": "exceeded/met=100，partial=50，missed/delayed=0；ongoing/pending 不計分並排除分母。僅按各承諾原始範圍評分，其後擴展不反向改寫原承諾。",
+          "en": "exceeded/met=100, partial=50, missed/delayed=0; ongoing/pending are unscored and excluded from the denominator. Each commitment is assessed on its original scope; later expansion does not rewrite the original commitment."
+        }
+      },
+      {
+        "id": "P05",
+        "dateOrReportMade": {
+          "zh": "2024-10-18",
+          "en": "2024-10-18"
+        },
+        "executive": {
+          "zh": "Katherine Ng（伍潔鏇）、聯交所及證監會",
+          "en": "Katherine Ng, the Exchange and the SFC"
+        },
+        "category": {
+          "zh": "新上市申請審批時限",
+          "en": "New Listing application processing timeframe"
+        },
+        "promiseStatement": {
+          "zh": "對完全符合規定的新上市申請，監管機構最多發出兩輪意見，各監管機構確認重大監管關注事項所用時間不超過 40 個營業日；合資格 A 股公司可走 30 營業日加速流程。",
+          "en": "For Applications Fully Meeting Requirements, regulators would issue at most two rounds of comments and each regulator would take no more than 40 business days to confirm material regulatory concerns; eligible A-share companies could use a 30-business-day accelerated process."
+        },
+        "targetPeriod": {
+          "zh": "2024-10-18 起；以 FY2024 披露作初步兌現檢驗",
+          "en": "From 18 October 2024; initial delivery check using FY2024 disclosure"
+        },
+        "targetMetric": {
+          "zh": "聯交所審批時間符合 40 營業日框架；以年報披露的交易所發出意見時間中位數作可觀察組合層面指標。",
+          "en": "Exchange vetting time should align with the 40-business-day framework, using the Annual Report's median time for the Exchange to issue comments as the observable portfolio-level indicator."
+        },
+        "actualResult": {
+          "zh": "2024 年交易所發出意見時間中位數由 2023 年的 45 降至 30 個營業日；申請至上市委員會聆訊總日數中位數由 150 降至 139 個營業日。",
+          "en": "In 2024, the median time taken by the Exchange to issue comments fell from 45 business days in 2023 to 30; the median total time from application to Listing Committee hearing fell from 150 to 139 business days."
+        },
+        "status": "met",
+        "evidenceTier": "T1",
+        "sourcePromise": {
+          "zh": "HKEX／SFC 2024-10-18《Joint Statement on Enhanced Timeframe for New Listing Application Process》，HTML 不分頁。",
+          "en": "HKEX/SFC Joint Statement on Enhanced Timeframe for New Listing Application Process, 18 October 2024, unpaginated HTML."
+        },
+        "sourceActual": {
+          "zh": "《HKEX Annual Report 2024》IPO Processing，印刷第 56 頁。",
+          "en": "HKEX Annual Report 2024, IPO Processing, printed p.56."
+        },
+        "verificationNote": {
+          "zh": "met 僅指已披露中位數達到框架水平；中位數不能證明每宗合資格申請均在 40 日內，且 2024 統計並非只涵蓋新框架下的完全符合規定申請。此限制列入證據缺口。",
+          "en": "met refers only to the disclosed median reaching the framework level; a median does not prove every eligible application stayed within 40 days, and the 2024 statistics are not limited to Applications Fully Meeting Requirements under the new framework. This limitation is recorded as an evidence gap."
+        },
+        "scoringMethod": {
+          "zh": "exceeded/met=100，partial=50，missed/delayed=0；ongoing/pending 不計分並排除分母。僅按各承諾原始範圍評分，其後擴展不反向改寫原承諾。",
+          "en": "exceeded/met=100, partial=50, missed/delayed=0; ongoing/pending are unscored and excluded from the denominator. Each commitment is assessed on its original scope; later expansion does not rewrite the original commitment."
+        }
+      },
+      {
+        "id": "P06",
+        "dateOrReportMade": {
+          "zh": "FY2023–FY2025",
+          "en": "FY2023–FY2025"
+        },
+        "executive": {
+          "zh": "董事會、Bonnie Y Chan（陳翊庭）及上市科",
+          "en": "The Board, Bonnie Y Chan and the Listing Division"
+        },
+        "category": {
+          "zh": "18A／18C 創新企業上市制度",
+          "en": "Chapter 18A/18C innovative-company listing regimes"
+        },
+        "promiseStatement": {
+          "zh": "建立並持續運作生物科技（18A）及特專科技（18C）上市渠道，支持相關企業在香港上市。",
+          "en": "Establish and maintain listing pathways for biotech companies under Chapter 18A and specialist technology companies under Chapter 18C."
+        },
+        "targetPeriod": {
+          "zh": "2023 年引入 18C，並於 2024–2025 年持續兌現",
+          "en": "Introduce Chapter 18C in 2023 and demonstrate continued operation in 2024–2025"
+        },
+        "targetMetric": {
+          "zh": "18C 制度生效並出現實際上市；18A／18C 系列須有持續公司上市，而非只有規則文本。",
+          "en": "Chapter 18C was to take effect and produce actual listings; the Chapter 18A/18C pathways were to support continuing company listings, not merely rule publication."
+        },
+        "actualResult": {
+          "zh": "18C 於 2023 年 3 月引入；首家 18C 公司於 2024-06-13 上市，2024 年共有三家，2025 年有五家。2025 年共有 21 家 Chapter 18 系列生物科技及特專科技公司上市。",
+          "en": "Chapter 18C was introduced in March 2023. Its first company listed on 13 June 2024; three listed in 2024 and five in 2025. In 2025, 21 biotech and specialist technology companies listed under the Chapter 18 series."
+        },
+        "status": "met",
+        "evidenceTier": "T1",
+        "sourcePromise": {
+          "zh": "《HKEX Annual Report 2023》Issuer Business，印刷第 51 頁，記錄 18C 引入及首批申請。",
+          "en": "HKEX Annual Report 2023, Issuer Business, printed p.51, records Chapter 18C's introduction and initial applications."
+        },
+        "sourceActual": {
+          "zh": "《HKEX Annual Report 2024》Issuer Business，印刷第 53 頁；《HKEX Annual Report 2025》Issuer Business，印刷第 53 頁及 CEO Review 印刷第 22 頁。",
+          "en": "HKEX Annual Report 2024, Issuer Business, printed p.53; HKEX Annual Report 2025, Issuer Business, printed p.53 and CEO Review, printed p.22."
+        },
+        "verificationNote": {
+          "zh": "21 家為 Chapter 18 系列合計披露，不自行拆分或推算 18A 家數。",
+          "en": "The 21 listings are disclosed for the Chapter 18 series in aggregate; no unsupported Chapter 18A split is inferred."
+        },
+        "scoringMethod": {
+          "zh": "exceeded/met=100，partial=50，missed/delayed=0；ongoing/pending 不計分並排除分母。僅按各承諾原始範圍評分，其後擴展不反向改寫原承諾。",
+          "en": "exceeded/met=100, partial=50, missed/delayed=0; ongoing/pending are unscored and excluded from the denominator. Each commitment is assessed on its original scope; later expansion does not rewrite the original commitment."
+        }
+      },
+      {
+        "id": "P07",
+        "dateOrReportMade": {
+          "zh": "2025-05-06",
+          "en": "2025-05-06"
+        },
+        "executive": {
+          "zh": "Katherine Ng（伍潔鏇）、聯交所及證監會",
+          "en": "Katherine Ng, the Exchange and the SFC"
+        },
+        "category": {
+          "zh": "TECH 與保密申請",
+          "en": "TECH and confidential filing"
+        },
+        "promiseStatement": {
+          "zh": "推出 Technology Enterprises Channel（TECH），為特專科技及生物科技公司提供專門上市申請支援，並允許 18A／18C 申請人保密提交申請版本。",
+          "en": "Launch the Technology Enterprises Channel (TECH) to support listing applications from specialist technology and biotech companies and permit Chapter 18A/18C applicants to file Application Proofs confidentially."
+        },
+        "targetPeriod": {
+          "zh": "2025-05-06",
+          "en": "6 May 2025"
+        },
+        "targetMetric": {
+          "zh": "TECH 專門團隊及指引渠道正式推出，18A／18C 保密申請選項同步生效。",
+          "en": "Launch the dedicated TECH team and guidance channel, with the confidential filing option for Chapters 18A/18C effective at the same time."
+        },
+        "actualResult": {
+          "zh": "TECH 及保密申請選項於 2025-05-06 正式推出。2026-07-24 保密申請再擴展至所有新申請人，2026-08-21 合資格申請有效期由六個月延至 12 個月，屬後續優化。",
+          "en": "TECH and the confidential filing option launched on 6 May 2025. Confidential filing was extended to all new applicants on 24 July 2026, and the validity period for eligible applications was extended from six to 12 months on 21 August 2026; these were subsequent enhancements."
+        },
+        "status": "met",
+        "evidenceTier": "T1",
+        "sourcePromise": {
+          "zh": "HKEX／SFC 2025-05-06《Joint Announcement on Launch of Technology Enterprises Channel》，HTML 不分頁。",
+          "en": "HKEX/SFC Joint Announcement on Launch of Technology Enterprises Channel, 6 May 2025, unpaginated HTML."
+        },
+        "sourceActual": {
+          "zh": "《HKEX Annual Report 2025》Listing Regulation，印刷第 55 頁；《2026 Q3 Results》公告第 11 頁記錄後續擴展。",
+          "en": "HKEX Annual Report 2025, Listing Regulation, printed p.55; 2026 Q3 Results, announcement p.11, records subsequent expansion."
+        },
+        "verificationNote": {
+          "zh": "2026 年後續改革只作延伸證據，不是原始承諾完成的必要條件。",
+          "en": "The 2026 reforms are corroborating follow-up evidence, not prerequisites for completion of the original commitment."
+        },
+        "scoringMethod": {
+          "zh": "exceeded/met=100，partial=50，missed/delayed=0；ongoing/pending 不計分並排除分母。僅按各承諾原始範圍評分，其後擴展不反向改寫原承諾。",
+          "en": "exceeded/met=100, partial=50, missed/delayed=0; ongoing/pending are unscored and excluded from the denominator. Each commitment is assessed on its original scope; later expansion does not rewrite the original commitment."
+        }
+      },
+      {
+        "id": "P08",
+        "dateOrReportMade": {
+          "zh": "2024-12（諮詢文件）／FY2024",
+          "en": "2024-12（諮詢文件）／FY2024"
+        },
+        "executive": {
+          "zh": "聯交所及上市科",
+          "en": "The Exchange and the Listing Division"
+        },
+        "category": {
+          "zh": "IPO 價格發現與公開市場改革",
+          "en": "IPO price discovery and open-market reform"
+        },
+        "promiseStatement": {
+          "zh": "就優化 IPO 價格發現及公開市場規定完成諮詢總結，暫定目標為 2025 年上半年。",
+          "en": "Publish consultation conclusions on proposals to optimise IPO price discovery and open-market requirements, tentatively targeted for the first half of 2025."
+        },
+        "targetPeriod": {
+          "zh": "2025 年上半年（暫定）",
+          "en": "First half of 2025 (tentative)"
+        },
+        "targetMetric": {
+          "zh": "在 2025-06-30 或之前刊發諮詢總結。",
+          "en": "Publish the consultation conclusions on or before 30 June 2025."
+        },
+        "actualResult": {
+          "zh": "諮詢總結於 2025-08-01 公布，新規定於 2025-08-04 生效；最終落地但晚於暫定的 2025 上半年目標。",
+          "en": "The conclusions were published on 1 August 2025 and the new rules took effect on 4 August 2025: delivered, but later than the tentative first-half target."
+        },
+        "status": "delayed",
+        "evidenceTier": "T1",
+        "sourcePromise": {
+          "zh": "《HKEX Annual Report 2024》Listing Regulation 諮詢表，印刷第 55 頁，列明 1H 2025 (tentative)。",
+          "en": "HKEX Annual Report 2024, Listing Regulation consultation table, printed p.55, states 1H 2025 (tentative)."
+        },
+        "sourceActual": {
+          "zh": "HKEX 2025-08-01 新聞稿及《HKEX Annual Report 2025》Listing Regulation，印刷第 55 頁。",
+          "en": "HKEX's 1 August 2025 release and HKEX Annual Report 2025, Listing Regulation, printed p.55."
+        },
+        "verificationNote": {
+          "zh": "雖然目標標示暫定，仍有明確時間窗口；按實際公布月份判為 delayed，而非 met。",
+          "en": "Although the target was tentative, it specified a time window; the actual publication month therefore results in delayed rather than met."
+        },
+        "scoringMethod": {
+          "zh": "exceeded/met=100，partial=50，missed/delayed=0；ongoing/pending 不計分並排除分母。僅按各承諾原始範圍評分，其後擴展不反向改寫原承諾。",
+          "en": "exceeded/met=100, partial=50, missed/delayed=0; ongoing/pending are unscored and excluded from the denominator. Each commitment is assessed on its original scope; later expansion does not rewrite the original commitment."
+        }
+      },
+      {
+        "id": "P09",
+        "dateOrReportMade": {
+          "zh": "FY2023–FY2025",
+          "en": "FY2023–FY2025"
+        },
+        "executive": {
+          "zh": "香港交易所董事會",
+          "en": "HKEX Board of Directors"
+        },
+        "category": {
+          "zh": "90% 派息政策",
+          "en": "90% dividend payout policy"
+        },
+        "promiseStatement": {
+          "zh": "在 FY2023、FY2024 及 FY2025 維持相當於股東應佔溢利 90% 的全年派息率。",
+          "en": "Maintain a full-year dividend payout ratio of 90% of profit attributable to shareholders in FY2023, FY2024 and FY2025."
+        },
+        "targetPeriod": {
+          "zh": "FY2023、FY2024、FY2025",
+          "en": "FY2023, FY2024 and FY2025"
+        },
+        "targetMetric": {
+          "zh": "三個財政年度的派息率均為 90%；2025 年口徑剔除 HKEX Foundation 財務業績。",
+          "en": "The payout ratio should be 90% in each of the three financial years; the 2025 calculation excludes HKEX Foundation's financial results."
+        },
+        "actualResult": {
+          "zh": "FY2023、FY2024、FY2025 派息率均為 90%，每股全年股息分別為 8.41、9.26 及 12.52 港元。",
+          "en": "The payout ratio was 90% in FY2023, FY2024 and FY2025, with full-year dividends per share of HK$8.41, HK$9.26 and HK$12.52 respectively."
+        },
+        "status": "met",
+        "evidenceTier": "T1",
+        "sourcePromise": {
+          "zh": "三份年報 Strategic and Financial Highlights 均載列 90% 派息率，印刷第 9 頁。",
+          "en": "The Strategic and Financial Highlights of all three Annual Reports disclose the 90% payout ratio on printed p.9."
+        },
+        "sourceActual": {
+          "zh": "《HKEX Annual Report 2023》《2024》《2025》Key Financials，均為印刷第 9 頁；2024／2025 董事會報告印刷第 132／134 頁另作確認。",
+          "en": "HKEX Annual Reports 2023, 2024 and 2025, Key Financials, all printed p.9; the 2024/2025 Directors' Reports provide further confirmation on printed pp.132/134."
+        },
+        "verificationNote": {
+          "zh": "2026 全年尚未形成，Q3 不建議季度股息，故 2026 不納入此項評分，也不使用任何 2026 財務金額。",
+          "en": "FY2026 was not complete and no quarterly dividend was proposed at Q3; 2026 is therefore excluded from this assessment and no 2026 financial amounts are used."
+        },
+        "scoringMethod": {
+          "zh": "exceeded/met=100，partial=50，missed/delayed=0；ongoing/pending 不計分並排除分母。僅按各承諾原始範圍評分，其後擴展不反向改寫原承諾。",
+          "en": "exceeded/met=100, partial=50, missed/delayed=0; ongoing/pending are unscored and excluded from the denominator. Each commitment is assessed on its original scope; later expansion does not rewrite the original commitment."
+        }
+      },
+      {
+        "id": "P10",
+        "dateOrReportMade": {
+          "zh": "2024-12-20／FY2024",
+          "en": "2024-12-20／FY2024"
+        },
+        "executive": {
+          "zh": "Bonnie Y Chan（陳翊庭）、LME 及管理層",
+          "en": "Bonnie Y Chan, the LME and management"
+        },
+        "category": {
+          "zh": "LMEselect v10 交易平台",
+          "en": "LMEselect v10 trading platform"
+        },
+        "promiseStatement": {
+          "zh": "於 2025 年 3 月推出新的 LMEselect v10 交易平台；其後官方年度回顧明確日期為 2025-03-24。",
+          "en": "Launch the new LMEselect v10 trading platform in March 2025; HKEX's subsequent year-in-review specified 24 March 2025."
+        },
+        "targetPeriod": {
+          "zh": "2025-03-24",
+          "en": "24 March 2025"
+        },
+        "targetMetric": {
+          "zh": "LMEselect v10 在指定期限內正式上線。",
+          "en": "LMEselect v10 was to go live by the specified date."
+        },
+        "actualResult": {
+          "zh": "LMEselect v10 於 2025-03-24 正式上線，同時推出市場數據產品 LMEsource v4。",
+          "en": "LMEselect v10 went live on 24 March 2025, together with the LMEsource v4 market-data offering."
+        },
+        "status": "met",
+        "evidenceTier": "T1",
+        "sourcePromise": {
+          "zh": "《HKEX Annual Report 2024》CEO Review—Developing our Commodities Business，印刷第 24 頁；HKEX 2024 年度回顧明確 3 月 24 日。",
+          "en": "HKEX Annual Report 2024, CEO Review—Developing our Commodities Business, printed p.24; HKEX in 2024: Year in Review specifies 24 March."
+        },
+        "sourceActual": {
+          "zh": "《HKEX Annual Report 2025》Trading and Clearing Systems，印刷第 68 頁。",
+          "en": "HKEX Annual Report 2025, Trading and Clearing Systems, printed p.68."
+        },
+        "verificationNote": {
+          "zh": "以正式上線日期核驗，而非以技術文件發布或測試日期替代。",
+          "en": "Verification uses the production launch date, not publication of technical documents or testing dates."
+        },
+        "scoringMethod": {
+          "zh": "exceeded/met=100，partial=50，missed/delayed=0；ongoing/pending 不計分並排除分母。僅按各承諾原始範圍評分，其後擴展不反向改寫原承諾。",
+          "en": "exceeded/met=100, partial=50, missed/delayed=0; ongoing/pending are unscored and excluded from the denominator. Each commitment is assessed on its original scope; later expansion does not rewrite the original commitment."
+        }
+      },
+      {
+        "id": "P11",
+        "dateOrReportMade": {
+          "zh": "2025-08-15／FY2025",
+          "en": "2025-08-15／FY2025"
+        },
+        "executive": {
+          "zh": "LME 管理層",
+          "en": "LME management"
+        },
+        "category": {
+          "zh": "LME 市場結構改革",
+          "en": "LME market-structure reform"
+        },
+        "promiseStatement": {
+          "zh": "在 2026 年第一季度引入最低成交量／大宗交易門檻及自動化交叉盤解決方案；官方時間表另列 2 月引入交叉盤規則，自動化方案須在門檻前提供。",
+          "en": "Introduce minimum-volume/block-trade thresholds and an automated crossing solution in Q1 2026; the official timetable also specified crossing rules in February and availability of the automated solution before the thresholds."
+        },
+        "targetPeriod": {
+          "zh": "2026 Q1",
+          "en": "Q1 2026"
+        },
+        "targetMetric": {
+          "zh": "兩項組件均須在 2026 Q1 內提供：最低成交量門檻及自動化交叉盤解決方案。",
+          "en": "Both components were to be available within Q1 2026: minimum-volume thresholds and an automated crossing solution."
+        },
+        "actualResult": {
+          "zh": "最低成交量門檻於 2026-03-30 生效，屬按期；截至 2026 Q3 公告，沒有直接確認自動化交叉盤解決方案的上線日期，故只能確認其中一項兌現。Liquidity on Orderbook 不作等同處理。",
+          "en": "The minimum-volume threshold took effect on 30 March 2026, on time. The 2026 Q3 announcement does not directly confirm the launch date of the automated crossing solution, so only one component is verified. Liquidity on Orderbook is not treated as equivalent."
+        },
+        "status": "partial",
+        "evidenceTier": "T1",
+        "sourcePromise": {
+          "zh": "LME 2025-08-15《LME progresses plans for market structure modernisation》及《HKEX Annual Report 2025》LME Business Update，印刷第 66 頁。",
+          "en": "LME's 15 August 2025 release, LME progresses plans for market structure modernisation, and HKEX Annual Report 2025, LME Business Update, printed p.66."
+        },
+        "sourceActual": {
+          "zh": "《2026 Q3 Results》LME Business Update，公告第 16 頁。",
+          "en": "2026 Q3 Results, LME Business Update, announcement p.16."
+        },
+        "verificationNote": {
+          "zh": "已到期且只有部分組件具截止日內官方兌現證據，評 partial=50；不把自動化期權到期流程或 Liquidity on Orderbook 錯配為自動化交叉盤。",
+          "en": "The deadline has passed and only one component has official delivery evidence within the cutoff, resulting in partial=50. Automated options expiry and Liquidity on Orderbook are not misclassified as automated crossing."
+        },
+        "scoringMethod": {
+          "zh": "exceeded/met=100，partial=50，missed/delayed=0；ongoing/pending 不計分並排除分母。僅按各承諾原始範圍評分，其後擴展不反向改寫原承諾。",
+          "en": "exceeded/met=100, partial=50, missed/delayed=0; ongoing/pending are unscored and excluded from the denominator. Each commitment is assessed on its original scope; later expansion does not rewrite the original commitment."
+        }
+      },
+      {
+        "id": "P12",
+        "dateOrReportMade": {
+          "zh": "FY2024",
+          "en": "FY2024"
+        },
+        "executive": {
+          "zh": "Bonnie Y Chan（陳翊庭）、LME 及管理層",
+          "en": "Bonnie Y Chan, the LME and management"
+        },
+        "category": {
+          "zh": "LME 香港倉庫交割點",
+          "en": "LME Hong Kong warehouse delivery point"
+        },
+        "promiseStatement": {
+          "zh": "推進香港成為 LME 新倉庫地點，建立實物交割能力並連接全球投資者與中國內地金屬市場。",
+          "en": "Progress Hong Kong as a new LME warehouse location, establishing physical-delivery capability and connecting global investors with Mainland China's metals markets."
+        },
+        "targetPeriod": {
+          "zh": "於 2025 年評估實際投入運作情況；原文未訂明上線日",
+          "en": "Assess operational delivery in 2025; no launch date was stated in the original commitment"
+        },
+        "targetMetric": {
+          "zh": "香港須正式成為營運中的 LME 倉庫交割點，而非只有監管批准。",
+          "en": "Hong Kong was to become an operational LME warehouse delivery point, not merely receive approval."
+        },
+        "actualResult": {
+          "zh": "香港於 2025 年 1 月獲批，並於 2025-07-15 正式投入運作；2025 年底有七家公司營運 14 個倉庫，2026-09-30 增至七家公司及 20 個 sheds。",
+          "en": "Hong Kong was approved in January 2025 and went live on 15 July 2025. Seven companies operated 14 warehouses at end-2025, expanding to seven companies and 20 sheds as at 30 September 2026."
+        },
+        "status": "met",
+        "evidenceTier": "T1",
+        "sourcePromise": {
+          "zh": "《HKEX Annual Report 2024》CEO Review—Developing our Commodities Business，印刷第 24 頁。",
+          "en": "HKEX Annual Report 2024, CEO Review—Developing our Commodities Business, printed p.24."
+        },
+        "sourceActual": {
+          "zh": "《HKEX Annual Report 2025》LME Business Update，印刷第 65 頁；《2026 Q3 Results》公告第 16 頁作後續擴展證據。",
+          "en": "HKEX Annual Report 2025, LME Business Update, printed p.65; 2026 Q3 Results, announcement p.16, provides subsequent expansion evidence."
+        },
+        "verificationNote": {
+          "zh": "以正式投入運作判定 met；2026 倉庫數目只屬後續營運里程碑，不涉及財務數組。",
+          "en": "met is based on the operational go-live; the 2026 warehouse count is only a subsequent operating milestone and involves no financial data array."
+        },
+        "scoringMethod": {
+          "zh": "exceeded/met=100，partial=50，missed/delayed=0；ongoing/pending 不計分並排除分母。僅按各承諾原始範圍評分，其後擴展不反向改寫原承諾。",
+          "en": "exceeded/met=100, partial=50, missed/delayed=0; ongoing/pending are unscored and excluded from the denominator. Each commitment is assessed on its original scope; later expansion does not rewrite the original commitment."
+        }
+      },
+      {
+        "id": "P13",
+        "dateOrReportMade": {
+          "zh": "2025-04-24",
+          "en": "2025-04-24"
+        },
+        "executive": {
+          "zh": "香港交易所董事會、Carlson Tong（唐家成）及 Bonnie Y Chan（陳翊庭）",
+          "en": "HKEX Board, Carlson Tong and Bonnie Y Chan"
+        },
+        "category": {
+          "zh": "交易廣場永久總部",
+          "en": "Permanent headquarters at Exchange Square"
+        },
+        "promiseStatement": {
+          "zh": "向置地購入交易廣場永久總部物業，以公司內部資源支付，並於 2025–2027 年分階段完成收購。",
+          "en": "Purchase permanent headquarters premises at Exchange Square from Hongkong Land, funded by internal resources, with acquisition completion in phases from 2025 to 2027."
+        },
+        "targetPeriod": {
+          "zh": "2025–2027 分階段",
+          "en": "In phases during 2025–2027"
+        },
+        "targetMetric": {
+          "zh": "完成全部九個全層及一、二樓相關單位的分階段收購；最終期限為 2027 年。",
+          "en": "Complete the phased acquisition of all nine whole floors and the relevant first- and second-floor units, with a final horizon of 2027."
+        },
+        "actualResult": {
+          "zh": "截至 2025 年底已完成三個全層及一、二樓單位；2026 Q3 公告仍列總部收購餘額付款承擔，顯示整體收購尚未完成，但最終期限亦尚未屆滿。",
+          "en": "Three whole floors and the first- and second-floor units had been completed by end-2025. The 2026 Q3 announcement still records a balance-payment commitment for the headquarters acquisition, showing the overall acquisition was unfinished while the final deadline remained open."
+        },
+        "status": "ongoing",
+        "evidenceTier": "T1",
+        "sourcePromise": {
+          "zh": "HKEX 2025-04-24《Purchase of Permanent Headquarters Premises》公告；《HKEX Annual Report 2025》同名章節，印刷第 70 頁。",
+          "en": "HKEX's 24 April 2025 Purchase of Permanent Headquarters Premises announcement; HKEX Annual Report 2025, section of the same name, printed p.70."
+        },
+        "sourceActual": {
+          "zh": "《HKEX Annual Report 2025》印刷第 70 頁列已完成部分；《2026 Q3 Results》Capital Expenditure and Commitments，公告第 21 頁。",
+          "en": "HKEX Annual Report 2025, printed p.70, lists completed portions; 2026 Q3 Results, Capital Expenditure and Commitments, announcement p.21."
+        },
+        "verificationNote": {
+          "zh": "目標未到期，部分樓層完成不等同整體 met；2026 只引用仍有承擔這一事實，不引用財務金額。",
+          "en": "The target is immature, and completion of some floors does not make the overall commitment met; for 2026 only the existence of remaining commitments is cited, without financial amounts."
+        },
+        "scoringMethod": {
+          "zh": "exceeded/met=100，partial=50，missed/delayed=0；ongoing/pending 不計分並排除分母。僅按各承諾原始範圍評分，其後擴展不反向改寫原承諾。",
+          "en": "exceeded/met=100, partial=50, missed/delayed=0; ongoing/pending are unscored and excluded from the denominator. Each commitment is assessed on its original scope; later expansion does not rewrite the original commitment."
+        }
+      },
+      {
+        "id": "P14",
+        "dateOrReportMade": {
+          "zh": "FY2025（2025 年報於 2026-03-16 刊發）",
+          "en": "FY2025 (2025 Annual Report published on 16 March 2026)"
+        },
+        "executive": {
+          "zh": "Bonnie Y Chan（陳翊庭）及技術團隊",
+          "en": "Bonnie Y Chan and the technology team"
+        },
+        "category": {
+          "zh": "Orion Derivatives Platform",
+          "en": "Orion Derivatives Platform"
+        },
+        "promiseStatement": {
+          "zh": "按計劃在 2028 年前推出內部開發的 Orion Derivatives Platform（ODP）。",
+          "en": "Launch the internally developed Orion Derivatives Platform (ODP) on target by 2028."
+        },
+        "targetPeriod": {
+          "zh": "最遲 2028 年",
+          "en": "By 2028"
+        },
+        "targetMetric": {
+          "zh": "在 2028 年底前正式推出 ODP；截至 2026 Q3 應持續有開發及市場準備進展。",
+          "en": "Formally launch ODP by end-2028, with continuing development and market-readiness progress through 2026 Q3."
+        },
+        "actualResult": {
+          "zh": "2025 年已舉行 ODP 市場簡介會並發布技術規格及離線測試工具；2026-07-31 再更新 ODP 技術文件，2026 Q3 資本承擔仍把 ODP 列為開發及升級項目，目標尚未到期。",
+          "en": "An ODP town hall was held and technical specifications and offline testing tools were released in 2025. ODP technical documents were updated on 31 July 2026, and Q3 capital commitments still identified ODP as a development and upgrade project; the target remains immature."
+        },
+        "status": "ongoing",
+        "evidenceTier": "T1",
+        "sourcePromise": {
+          "zh": "《HKEX Annual Report 2025》CEO Review—Owning Our Technology Destiny，印刷第 24 頁，明確 on target to launch by 2028。",
+          "en": "HKEX Annual Report 2025, CEO Review—Owning Our Technology Destiny, printed p.24, explicitly states on target to launch by 2028."
+        },
+        "sourceActual": {
+          "zh": "《HKEX Annual Report 2025》Trading and Clearing Systems，印刷第 68 頁；《2026 Q3 Results》公告第 14 及 21 頁。",
+          "en": "HKEX Annual Report 2025, Trading and Clearing Systems, printed p.68; 2026 Q3 Results, announcement pp.14 and 21."
+        },
+        "verificationNote": {
+          "zh": "未到期開發項目維持 ongoing 並排除分母；技術文件進展不等同平台已推出。",
+          "en": "The immature development project remains ongoing and is excluded from scoring; technical-document progress does not equal platform launch."
+        },
+        "scoringMethod": {
+          "zh": "exceeded/met=100，partial=50，missed/delayed=0；ongoing/pending 不計分並排除分母。僅按各承諾原始範圍評分，其後擴展不反向改寫原承諾。",
+          "en": "exceeded/met=100, partial=50, missed/delayed=0; ongoing/pending are unscored and excluded from the denominator. Each commitment is assessed on its original scope; later expansion does not rewrite the original commitment."
+        }
+      }
+    ]
+  },
+  "fieldSources": {
+    "incomeStatement": {
+      "revenueTotal": [
+        {
+          "zh": "《HKEX_Annual_Report_2023.pdf》，合併利潤表，官方印刷第 133 頁。",
+          "en": "HKEX Annual Report 2023.pdf, Consolidated Income Statement, official printed p.133."
+        },
+        {
+          "zh": "《HKEX_Annual_Report_2024.pdf》，合併利潤表，官方印刷第 140 頁。",
+          "en": "HKEX Annual Report 2024.pdf, Consolidated Income Statement, official printed p.140."
+        },
+        {
+          "zh": "《HKEX_Annual_Report_2025.pdf》，合併利潤表，官方印刷第 141 頁。",
+          "en": "HKEX Annual Report 2025.pdf, Consolidated Income Statement, official printed p.141."
+        }
+      ],
+      "coreBusinessRevenue": [
+        {
+          "zh": "《HKEX_Annual_Report_2023.pdf》，財務摘要／主要財務數據，官方印刷第 8–9 頁。",
+          "en": "HKEX Annual Report 2023.pdf, Financial Highlights / Key Financials, official printed pp.8–9."
+        },
+        {
+          "zh": "《HKEX_Annual_Report_2024.pdf》，財務摘要／主要財務數據，官方印刷第 8–9 頁。",
+          "en": "HKEX Annual Report 2024.pdf, Financial Highlights / Key Financials, official printed pp.8–9."
+        },
+        {
+          "zh": "《HKEX_Annual_Report_2025.pdf》，財務摘要／主要財務數據，官方印刷第 8–9 頁。",
+          "en": "HKEX Annual Report 2025.pdf, Financial Highlights / Key Financials, official printed pp.8–9."
+        }
+      ],
+      "feeBasedCoreRevenue": [
+        {
+          "zh": "《HKEX_Annual_Report_2023.pdf》，財務摘要／主要財務數據，官方印刷第 8–9 頁。",
+          "en": "HKEX Annual Report 2023.pdf, Financial Highlights / Key Financials, official printed pp.8–9."
+        },
+        {
+          "zh": "《HKEX_Annual_Report_2024.pdf》，財務摘要／主要財務數據，官方印刷第 8–9 頁。",
+          "en": "HKEX Annual Report 2024.pdf, Financial Highlights / Key Financials, official printed pp.8–9."
+        },
+        {
+          "zh": "《HKEX_Annual_Report_2025.pdf》，財務摘要／主要財務數據，官方印刷第 8–9 頁。",
+          "en": "HKEX Annual Report 2025.pdf, Financial Highlights / Key Financials, official printed pp.8–9."
+        }
+      ],
+      "marginAndClearingFundsNii": [
+        {
+          "zh": "《HKEX_Annual_Report_2023.pdf》，財務回顧（B）保證金及結算所基金淨投資收益，官方印刷第 72 頁。",
+          "en": "HKEX Annual Report 2023.pdf, Financial Review (B) Net Investment Income of Margin Funds and Clearing House Funds, official printed p.72."
+        },
+        {
+          "zh": "《HKEX_Annual_Report_2024.pdf》，財務回顧（A）保證金及結算所基金淨投資收益，官方印刷第 73 頁。",
+          "en": "HKEX Annual Report 2024.pdf, Financial Review (A) Net Investment Income of Margin Funds and Clearing House Funds, official printed p.73."
+        },
+        {
+          "zh": "《HKEX_Annual_Report_2025.pdf》，財務回顧（A）保證金及結算所基金淨投資收益，官方印刷第 74–75 頁。",
+          "en": "HKEX Annual Report 2025.pdf, Financial Review (A) Net Investment Income of Margin Funds and Clearing House Funds, official printed pp.74–75."
+        }
+      ],
+      "corporateFundsNii": [
+        {
+          "zh": "《HKEX_Annual_Report_2023.pdf》，財務摘要／主要財務數據，官方印刷第 8–9 頁。",
+          "en": "HKEX Annual Report 2023.pdf, Financial Highlights / Key Financials, official printed pp.8–9."
+        },
+        {
+          "zh": "《HKEX_Annual_Report_2024.pdf》，財務摘要／主要財務數據，官方印刷第 8–9 頁。",
+          "en": "HKEX Annual Report 2024.pdf, Financial Highlights / Key Financials, official printed pp.8–9."
+        },
+        {
+          "zh": "《HKEX_Annual_Report_2025.pdf》，財務摘要／主要財務數據，官方印刷第 8–9 頁。",
+          "en": "HKEX Annual Report 2025.pdf, Financial Highlights / Key Financials, official printed pp.8–9."
+        }
+      ],
+      "donationIncomeHKEXFoundation": [
+        {
+          "zh": "《HKEX_Annual_Report_2023.pdf》，財務摘要／主要財務數據，官方印刷第 8–9 頁。",
+          "en": "HKEX Annual Report 2023.pdf, Financial Highlights / Key Financials, official printed pp.8–9."
+        },
+        {
+          "zh": "《HKEX_Annual_Report_2024.pdf》，財務摘要／主要財務數據，官方印刷第 8–9 頁。",
+          "en": "HKEX Annual Report 2024.pdf, Financial Highlights / Key Financials, official printed pp.8–9."
+        },
+        {
+          "zh": "《HKEX_Annual_Report_2025.pdf》，財務摘要／主要財務數據，官方印刷第 8–9 頁。",
+          "en": "HKEX Annual Report 2025.pdf, Financial Highlights / Key Financials, official printed pp.8–9."
+        }
+      ],
+      "revenueCashSegment": [
+        {
+          "zh": "《HKEX_Annual_Report_2023.pdf》，附注 4 經營分部，官方印刷第 143 頁。",
+          "en": "HKEX Annual Report 2023.pdf, Note 4 Operating Segments, official printed p.143."
+        },
+        {
+          "zh": "《HKEX_Annual_Report_2024.pdf》，附注 4 經營分部，官方印刷第 150 頁。",
+          "en": "HKEX Annual Report 2024.pdf, Note 4 Operating Segments, official printed p.150."
+        },
+        {
+          "zh": "《HKEX_Annual_Report_2025.pdf》，附注 4 經營分部，官方印刷第 151–152 頁。",
+          "en": "HKEX Annual Report 2025.pdf, Note 4 Operating Segments, official printed pp.151–152."
+        }
+      ],
+      "revenueDerivativesSegment": [
+        {
+          "zh": "《HKEX_Annual_Report_2023.pdf》，附注 4 經營分部，官方印刷第 143 頁。",
+          "en": "HKEX Annual Report 2023.pdf, Note 4 Operating Segments, official printed p.143."
+        },
+        {
+          "zh": "《HKEX_Annual_Report_2024.pdf》，附注 4 經營分部，官方印刷第 150 頁。",
+          "en": "HKEX Annual Report 2024.pdf, Note 4 Operating Segments, official printed p.150."
+        },
+        {
+          "zh": "《HKEX_Annual_Report_2025.pdf》，附注 4 經營分部，官方印刷第 151–152 頁。",
+          "en": "HKEX Annual Report 2025.pdf, Note 4 Operating Segments, official printed pp.151–152."
+        }
+      ],
+      "revenueCommoditiesSegment": [
+        {
+          "zh": "《HKEX_Annual_Report_2023.pdf》，附注 4 經營分部，官方印刷第 143 頁。",
+          "en": "HKEX Annual Report 2023.pdf, Note 4 Operating Segments, official printed p.143."
+        },
+        {
+          "zh": "《HKEX_Annual_Report_2024.pdf》，附注 4 經營分部，官方印刷第 150 頁。",
+          "en": "HKEX Annual Report 2024.pdf, Note 4 Operating Segments, official printed p.150."
+        },
+        {
+          "zh": "《HKEX_Annual_Report_2025.pdf》，附注 4 經營分部，官方印刷第 151–152 頁。",
+          "en": "HKEX Annual Report 2025.pdf, Note 4 Operating Segments, official printed pp.151–152."
+        }
+      ],
+      "revenueDataAndConnectivitySegment": [
+        {
+          "zh": "《HKEX_Annual_Report_2023.pdf》，附注 4 經營分部，官方印刷第 143 頁。",
+          "en": "HKEX Annual Report 2023.pdf, Note 4 Operating Segments, official printed p.143."
+        },
+        {
+          "zh": "《HKEX_Annual_Report_2024.pdf》，附注 4 經營分部，官方印刷第 150 頁。",
+          "en": "HKEX Annual Report 2024.pdf, Note 4 Operating Segments, official printed p.150."
+        },
+        {
+          "zh": "《HKEX_Annual_Report_2025.pdf》，附注 4 經營分部，官方印刷第 151–152 頁。",
+          "en": "HKEX Annual Report 2025.pdf, Note 4 Operating Segments, official printed pp.151–152."
+        }
+      ],
+      "revenueCorporateItems": [
+        {
+          "zh": "《HKEX_Annual_Report_2023.pdf》，附注 4 經營分部，官方印刷第 143 頁。",
+          "en": "HKEX Annual Report 2023.pdf, Note 4 Operating Segments, official printed p.143."
+        },
+        {
+          "zh": "《HKEX_Annual_Report_2024.pdf》，附注 4 經營分部，官方印刷第 150 頁。",
+          "en": "HKEX Annual Report 2024.pdf, Note 4 Operating Segments, official printed p.150."
+        },
+        {
+          "zh": "《HKEX_Annual_Report_2025.pdf》，附注 4 經營分部，官方印刷第 151–152 頁。",
+          "en": "HKEX Annual Report 2025.pdf, Note 4 Operating Segments, official printed pp.151–152."
+        }
+      ],
+      "transactionRelatedExpenses": [
+        {
+          "zh": "《HKEX_Annual_Report_2023.pdf》，合併利潤表，官方印刷第 133 頁。",
+          "en": "HKEX Annual Report 2023.pdf, Consolidated Income Statement, official printed p.133."
+        },
+        {
+          "zh": "《HKEX_Annual_Report_2024.pdf》，合併利潤表，官方印刷第 140 頁。",
+          "en": "HKEX Annual Report 2024.pdf, Consolidated Income Statement, official printed p.140."
+        },
+        {
+          "zh": "《HKEX_Annual_Report_2025.pdf》，合併利潤表，官方印刷第 141 頁。",
+          "en": "HKEX Annual Report 2025.pdf, Consolidated Income Statement, official printed p.141."
+        }
+      ],
+      "operatingExpensesExDa": [
+        {
+          "zh": "《HKEX_Annual_Report_2023.pdf》，合併利潤表，官方印刷第 133 頁。",
+          "en": "HKEX Annual Report 2023.pdf, Consolidated Income Statement, official printed p.133."
+        },
+        {
+          "zh": "《HKEX_Annual_Report_2024.pdf》，合併利潤表，官方印刷第 140 頁。",
+          "en": "HKEX Annual Report 2024.pdf, Consolidated Income Statement, official printed p.140."
+        },
+        {
+          "zh": "《HKEX_Annual_Report_2025.pdf》，合併利潤表，官方印刷第 141 頁。",
+          "en": "HKEX Annual Report 2025.pdf, Consolidated Income Statement, official printed p.141."
+        }
+      ],
+      "ebitda": [
+        {
+          "zh": "《HKEX_Annual_Report_2023.pdf》，合併利潤表，官方印刷第 133 頁。",
+          "en": "HKEX Annual Report 2023.pdf, Consolidated Income Statement, official printed p.133."
+        },
+        {
+          "zh": "《HKEX_Annual_Report_2024.pdf》，合併利潤表，官方印刷第 140 頁。",
+          "en": "HKEX Annual Report 2024.pdf, Consolidated Income Statement, official printed p.140."
+        },
+        {
+          "zh": "《HKEX_Annual_Report_2025.pdf》，合併利潤表，官方印刷第 141 頁。",
+          "en": "HKEX Annual Report 2025.pdf, Consolidated Income Statement, official printed p.141."
+        }
+      ],
+      "ebitdaMarginPct": [
+        {
+          "zh": "《HKEX_Annual_Report_2023.pdf》，財務摘要／主要財務數據，官方印刷第 8–9 頁。",
+          "en": "HKEX Annual Report 2023.pdf, Financial Highlights / Key Financials, official printed pp.8–9."
+        },
+        {
+          "zh": "《HKEX_Annual_Report_2024.pdf》，財務摘要／主要財務數據，官方印刷第 8–9 頁。",
+          "en": "HKEX Annual Report 2024.pdf, Financial Highlights / Key Financials, official printed pp.8–9."
+        },
+        {
+          "zh": "《HKEX_Annual_Report_2025.pdf》，財務摘要／主要財務數據，官方印刷第 8–9 頁。",
+          "en": "HKEX Annual Report 2025.pdf, Financial Highlights / Key Financials, official printed pp.8–9."
+        }
+      ],
+      "depreciationAndAmortization": [
+        {
+          "zh": "《HKEX_Annual_Report_2023.pdf》，合併利潤表，官方印刷第 133 頁。",
+          "en": "HKEX Annual Report 2023.pdf, Consolidated Income Statement, official printed p.133."
+        },
+        {
+          "zh": "《HKEX_Annual_Report_2024.pdf》，合併利潤表，官方印刷第 140 頁。",
+          "en": "HKEX Annual Report 2024.pdf, Consolidated Income Statement, official printed p.140."
+        },
+        {
+          "zh": "《HKEX_Annual_Report_2025.pdf》，合併利潤表，官方印刷第 141 頁。",
+          "en": "HKEX Annual Report 2025.pdf, Consolidated Income Statement, official printed p.141."
+        }
+      ],
+      "operatingProfitEBIT": [
+        {
+          "zh": "《HKEX_Annual_Report_2023.pdf》，合併利潤表，官方印刷第 133 頁。",
+          "en": "HKEX Annual Report 2023.pdf, Consolidated Income Statement, official printed p.133."
+        },
+        {
+          "zh": "《HKEX_Annual_Report_2024.pdf》，合併利潤表，官方印刷第 140 頁。",
+          "en": "HKEX Annual Report 2024.pdf, Consolidated Income Statement, official printed p.140."
+        },
+        {
+          "zh": "《HKEX_Annual_Report_2025.pdf》，合併利潤表，官方印刷第 141 頁。",
+          "en": "HKEX Annual Report 2025.pdf, Consolidated Income Statement, official printed p.141."
+        }
+      ],
+      "operatingMarginPct": [
+        {
+          "zh": "《HKEX_Annual_Report_2023.pdf》，合併利潤表，官方印刷第 133 頁。",
+          "en": "HKEX Annual Report 2023.pdf, Consolidated Income Statement, official printed p.133."
+        },
+        {
+          "zh": "《HKEX_Annual_Report_2024.pdf》，合併利潤表，官方印刷第 140 頁。",
+          "en": "HKEX Annual Report 2024.pdf, Consolidated Income Statement, official printed p.140."
+        },
+        {
+          "zh": "《HKEX_Annual_Report_2025.pdf》，合併利潤表，官方印刷第 141 頁。",
+          "en": "HKEX Annual Report 2025.pdf, Consolidated Income Statement, official printed p.141."
+        }
+      ],
+      "financeCosts": [
+        {
+          "zh": "《HKEX_Annual_Report_2023.pdf》，合併利潤表，官方印刷第 133 頁。",
+          "en": "HKEX Annual Report 2023.pdf, Consolidated Income Statement, official printed p.133."
+        },
+        {
+          "zh": "《HKEX_Annual_Report_2024.pdf》，合併利潤表，官方印刷第 140 頁。",
+          "en": "HKEX Annual Report 2024.pdf, Consolidated Income Statement, official printed p.140."
+        },
+        {
+          "zh": "《HKEX_Annual_Report_2025.pdf》，合併利潤表，官方印刷第 141 頁。",
+          "en": "HKEX Annual Report 2025.pdf, Consolidated Income Statement, official printed p.141."
+        }
+      ],
+      "shareOfProfitsJVs": [
+        {
+          "zh": "《HKEX_Annual_Report_2023.pdf》，合併利潤表，官方印刷第 133 頁。",
+          "en": "HKEX Annual Report 2023.pdf, Consolidated Income Statement, official printed p.133."
+        },
+        {
+          "zh": "《HKEX_Annual_Report_2024.pdf》，合併利潤表，官方印刷第 140 頁。",
+          "en": "HKEX Annual Report 2024.pdf, Consolidated Income Statement, official printed p.140."
+        },
+        {
+          "zh": "《HKEX_Annual_Report_2025.pdf》，合併利潤表，官方印刷第 141 頁。",
+          "en": "HKEX Annual Report 2025.pdf, Consolidated Income Statement, official printed p.141."
+        }
+      ],
+      "profitBeforeTax": [
+        {
+          "zh": "《HKEX_Annual_Report_2023.pdf》，合併利潤表，官方印刷第 133 頁。",
+          "en": "HKEX Annual Report 2023.pdf, Consolidated Income Statement, official printed p.133."
+        },
+        {
+          "zh": "《HKEX_Annual_Report_2024.pdf》，合併利潤表，官方印刷第 140 頁。",
+          "en": "HKEX Annual Report 2024.pdf, Consolidated Income Statement, official printed p.140."
+        },
+        {
+          "zh": "《HKEX_Annual_Report_2025.pdf》，合併利潤表，官方印刷第 141 頁。",
+          "en": "HKEX Annual Report 2025.pdf, Consolidated Income Statement, official printed p.141."
+        }
+      ],
+      "incomeTaxExpense": [
+        {
+          "zh": "《HKEX_Annual_Report_2023.pdf》，合併利潤表，官方印刷第 133 頁。",
+          "en": "HKEX Annual Report 2023.pdf, Consolidated Income Statement, official printed p.133."
+        },
+        {
+          "zh": "《HKEX_Annual_Report_2024.pdf》，合併利潤表，官方印刷第 140 頁。",
+          "en": "HKEX Annual Report 2024.pdf, Consolidated Income Statement, official printed p.140."
+        },
+        {
+          "zh": "《HKEX_Annual_Report_2025.pdf》，合併利潤表，官方印刷第 141 頁。",
+          "en": "HKEX Annual Report 2025.pdf, Consolidated Income Statement, official printed p.141."
+        }
+      ],
+      "netProfitConsolidated": [
+        {
+          "zh": "《HKEX_Annual_Report_2023.pdf》，合併利潤表，官方印刷第 133 頁。",
+          "en": "HKEX Annual Report 2023.pdf, Consolidated Income Statement, official printed p.133."
+        },
+        {
+          "zh": "《HKEX_Annual_Report_2024.pdf》，合併利潤表，官方印刷第 140 頁。",
+          "en": "HKEX Annual Report 2024.pdf, Consolidated Income Statement, official printed p.140."
+        },
+        {
+          "zh": "《HKEX_Annual_Report_2025.pdf》，合併利潤表，官方印刷第 141 頁。",
+          "en": "HKEX Annual Report 2025.pdf, Consolidated Income Statement, official printed p.141."
+        }
+      ],
+      "nonControllingInterestsProfit": [
+        {
+          "zh": "《HKEX_Annual_Report_2023.pdf》，合併利潤表，官方印刷第 133 頁。",
+          "en": "HKEX Annual Report 2023.pdf, Consolidated Income Statement, official printed p.133."
+        },
+        {
+          "zh": "《HKEX_Annual_Report_2024.pdf》，合併利潤表，官方印刷第 140 頁。",
+          "en": "HKEX Annual Report 2024.pdf, Consolidated Income Statement, official printed p.140."
+        },
+        {
+          "zh": "《HKEX_Annual_Report_2025.pdf》，合併利潤表，官方印刷第 141 頁。",
+          "en": "HKEX Annual Report 2025.pdf, Consolidated Income Statement, official printed p.141."
+        }
+      ],
+      "netProfitIFRS": [
+        {
+          "zh": "《HKEX_Annual_Report_2023.pdf》，合併利潤表，官方印刷第 133 頁。",
+          "en": "HKEX Annual Report 2023.pdf, Consolidated Income Statement, official printed p.133."
+        },
+        {
+          "zh": "《HKEX_Annual_Report_2024.pdf》，合併利潤表，官方印刷第 140 頁。",
+          "en": "HKEX Annual Report 2024.pdf, Consolidated Income Statement, official printed p.140."
+        },
+        {
+          "zh": "《HKEX_Annual_Report_2025.pdf》，合併利潤表，官方印刷第 141 頁。",
+          "en": "HKEX Annual Report 2025.pdf, Consolidated Income Statement, official printed p.141."
+        }
+      ],
+      "shareBasedCompensation": [
+        {
+          "zh": "《HKEX_Annual_Report_2023.pdf》，附注 4 經營分部，官方印刷第 143 頁。",
+          "en": "HKEX Annual Report 2023.pdf, Note 4 Operating Segments, official printed p.143."
+        },
+        {
+          "zh": "《HKEX_Annual_Report_2024.pdf》，附注 4 經營分部，官方印刷第 150 頁。",
+          "en": "HKEX Annual Report 2024.pdf, Note 4 Operating Segments, official printed p.150."
+        },
+        {
+          "zh": "《HKEX_Annual_Report_2025.pdf》，附注 4 經營分部，官方印刷第 151–152 頁。",
+          "en": "HKEX Annual Report 2025.pdf, Note 4 Operating Segments, official printed pp.151–152."
+        }
+      ],
+      "ebitdaCashSegment": [
+        {
+          "zh": "《HKEX_Annual_Report_2023.pdf》，附注 4 經營分部，官方印刷第 143 頁。",
+          "en": "HKEX Annual Report 2023.pdf, Note 4 Operating Segments, official printed p.143."
+        },
+        {
+          "zh": "《HKEX_Annual_Report_2024.pdf》，附注 4 經營分部，官方印刷第 150 頁。",
+          "en": "HKEX Annual Report 2024.pdf, Note 4 Operating Segments, official printed p.150."
+        },
+        {
+          "zh": "《HKEX_Annual_Report_2025.pdf》，附注 4 經營分部，官方印刷第 151–152 頁。",
+          "en": "HKEX Annual Report 2025.pdf, Note 4 Operating Segments, official printed pp.151–152."
+        }
+      ],
+      "ebitdaDerivativesSegment": [
+        {
+          "zh": "《HKEX_Annual_Report_2023.pdf》，附注 4 經營分部，官方印刷第 143 頁。",
+          "en": "HKEX Annual Report 2023.pdf, Note 4 Operating Segments, official printed p.143."
+        },
+        {
+          "zh": "《HKEX_Annual_Report_2024.pdf》，附注 4 經營分部，官方印刷第 150 頁。",
+          "en": "HKEX Annual Report 2024.pdf, Note 4 Operating Segments, official printed p.150."
+        },
+        {
+          "zh": "《HKEX_Annual_Report_2025.pdf》，附注 4 經營分部，官方印刷第 151–152 頁。",
+          "en": "HKEX Annual Report 2025.pdf, Note 4 Operating Segments, official printed pp.151–152."
+        }
+      ],
+      "ebitdaCommoditiesSegment": [
+        {
+          "zh": "《HKEX_Annual_Report_2023.pdf》，附注 4 經營分部，官方印刷第 143 頁。",
+          "en": "HKEX Annual Report 2023.pdf, Note 4 Operating Segments, official printed p.143."
+        },
+        {
+          "zh": "《HKEX_Annual_Report_2024.pdf》，附注 4 經營分部，官方印刷第 150 頁。",
+          "en": "HKEX Annual Report 2024.pdf, Note 4 Operating Segments, official printed p.150."
+        },
+        {
+          "zh": "《HKEX_Annual_Report_2025.pdf》，附注 4 經營分部，官方印刷第 151–152 頁。",
+          "en": "HKEX Annual Report 2025.pdf, Note 4 Operating Segments, official printed pp.151–152."
+        }
+      ],
+      "ebitdaDataAndConnectivitySegment": [
+        {
+          "zh": "《HKEX_Annual_Report_2023.pdf》，附注 4 經營分部，官方印刷第 143 頁。",
+          "en": "HKEX Annual Report 2023.pdf, Note 4 Operating Segments, official printed p.143."
+        },
+        {
+          "zh": "《HKEX_Annual_Report_2024.pdf》，附注 4 經營分部，官方印刷第 150 頁。",
+          "en": "HKEX Annual Report 2024.pdf, Note 4 Operating Segments, official printed p.150."
+        },
+        {
+          "zh": "《HKEX_Annual_Report_2025.pdf》，附注 4 經營分部，官方印刷第 151–152 頁。",
+          "en": "HKEX Annual Report 2025.pdf, Note 4 Operating Segments, official printed pp.151–152."
+        }
+      ],
+      "ebitdaCorporateItems": [
+        {
+          "zh": "《HKEX_Annual_Report_2023.pdf》，附注 4 經營分部，官方印刷第 143 頁。",
+          "en": "HKEX Annual Report 2023.pdf, Note 4 Operating Segments, official printed p.143."
+        },
+        {
+          "zh": "《HKEX_Annual_Report_2024.pdf》，附注 4 經營分部，官方印刷第 150 頁。",
+          "en": "HKEX Annual Report 2024.pdf, Note 4 Operating Segments, official printed p.150."
+        },
+        {
+          "zh": "《HKEX_Annual_Report_2025.pdf》，附注 4 經營分部，官方印刷第 151–152 頁。",
+          "en": "HKEX Annual Report 2025.pdf, Note 4 Operating Segments, official printed pp.151–152."
+        }
+      ]
+    },
+    "balanceSheet": {
+      "cashAndEquivalents": [
+        {
+          "zh": "《HKEX_Annual_Report_2023.pdf》，附注 21–25（特別是附注 25 公司資金），官方印刷第 157–164 頁。",
+          "en": "HKEX Annual Report 2023.pdf, Notes 21–25 (especially Note 25 Corporate Funds), official printed pp.157–164."
+        },
+        {
+          "zh": "《HKEX_Annual_Report_2024.pdf》，附注 21–25（特別是附注 25 公司資金），官方印刷第 165–173 頁。",
+          "en": "HKEX Annual Report 2024.pdf, Notes 21–25 (especially Note 25 Corporate Funds), official printed pp.165–173."
+        },
+        {
+          "zh": "《HKEX_Annual_Report_2025.pdf》，附注 21–25（特別是附注 25 公司資金），官方印刷第 165–173 頁。",
+          "en": "HKEX Annual Report 2025.pdf, Notes 21–25 (especially Note 25 Corporate Funds), official printed pp.165–173."
+        }
+      ],
+      "termDepositsAndShortTermInvestments": [
+        {
+          "zh": "《HKEX_Annual_Report_2023.pdf》，附注 21–25（特別是附注 25 公司資金），官方印刷第 157–164 頁。",
+          "en": "HKEX Annual Report 2023.pdf, Notes 21–25 (especially Note 25 Corporate Funds), official printed pp.157–164."
+        },
+        {
+          "zh": "《HKEX_Annual_Report_2024.pdf》，附注 21–25（特別是附注 25 公司資金），官方印刷第 165–173 頁。",
+          "en": "HKEX Annual Report 2024.pdf, Notes 21–25 (especially Note 25 Corporate Funds), official printed pp.165–173."
+        },
+        {
+          "zh": "《HKEX_Annual_Report_2025.pdf》，附注 21–25（特別是附注 25 公司資金），官方印刷第 165–173 頁。",
+          "en": "HKEX Annual Report 2025.pdf, Notes 21–25 (especially Note 25 Corporate Funds), official printed pp.165–173."
+        }
+      ],
+      "externalPortfolio": [
+        {
+          "zh": "《HKEX_Annual_Report_2023.pdf》，附注 22 按公平值計入損益的金融資產，官方印刷第 158 頁。",
+          "en": "HKEX Annual Report 2023.pdf, Note 22 Financial Assets Measured at Fair Value through Profit or Loss, official printed p.158."
+        },
+        {
+          "zh": "《HKEX_Annual_Report_2024.pdf》，附注 22 按公平值計入損益的金融資產，官方印刷第 167 頁。",
+          "en": "HKEX Annual Report 2024.pdf, Note 22 Financial Assets Measured at Fair Value through Profit or Loss, official printed p.167."
+        },
+        {
+          "zh": "《HKEX_Annual_Report_2025.pdf》，附注 22 按公平值計入損益的金融資產，官方印刷第 167 頁。",
+          "en": "HKEX Annual Report 2025.pdf, Note 22 Financial Assets Measured at Fair Value through Profit or Loss, official printed p.167."
+        }
+      ],
+      "unlistedEquitySecurities": [
+        {
+          "zh": "《HKEX_Annual_Report_2023.pdf》，附注 22 按公平值計入損益的金融資產，官方印刷第 158 頁。",
+          "en": "HKEX Annual Report 2023.pdf, Note 22 Financial Assets Measured at Fair Value through Profit or Loss, official printed p.158."
+        },
+        {
+          "zh": "《HKEX_Annual_Report_2024.pdf》，附注 22 按公平值計入損益的金融資產，官方印刷第 167 頁。",
+          "en": "HKEX Annual Report 2024.pdf, Note 22 Financial Assets Measured at Fair Value through Profit or Loss, official printed p.167."
+        },
+        {
+          "zh": "《HKEX_Annual_Report_2025.pdf》，附注 22 按公平值計入損益的金融資產，官方印刷第 167 頁。",
+          "en": "HKEX Annual Report 2025.pdf, Note 22 Financial Assets Measured at Fair Value through Profit or Loss, official printed p.167."
+        }
+      ],
+      "corporateFundsTotal": [
+        {
+          "zh": "《HKEX_Annual_Report_2023.pdf》，附注 21–25（特別是附注 25 公司資金），官方印刷第 157–164 頁。",
+          "en": "HKEX Annual Report 2023.pdf, Notes 21–25 (especially Note 25 Corporate Funds), official printed pp.157–164."
+        },
+        {
+          "zh": "《HKEX_Annual_Report_2024.pdf》，附注 21–25（特別是附注 25 公司資金），官方印刷第 165–173 頁。",
+          "en": "HKEX Annual Report 2024.pdf, Notes 21–25 (especially Note 25 Corporate Funds), official printed pp.165–173."
+        },
+        {
+          "zh": "《HKEX_Annual_Report_2025.pdf》，附注 21–25（特別是附注 25 公司資金），官方印刷第 165–173 頁。",
+          "en": "HKEX Annual Report 2025.pdf, Notes 21–25 (especially Note 25 Corporate Funds), official printed pp.165–173."
+        }
+      ],
+      "marginAndClearingHouseFundsAssets": [
+        {
+          "zh": "《HKEX_Annual_Report_2023.pdf》，財務回顧（A）按資金劃分的重大金融資產及負債；附注 33 及 37，官方印刷第 71, 178, 181 頁。",
+          "en": "HKEX Annual Report 2023.pdf, Financial Review (A) Significant Financial Assets and Financial Liabilities by Funds; Notes 33 and 37, official printed p.71, 178, 181."
+        },
+        {
+          "zh": "《HKEX_Annual_Report_2024.pdf》，財務回顧：按資金劃分的重大金融資產及負債；附注 33 及 37，官方印刷第 75, 188, 191 頁。",
+          "en": "HKEX Annual Report 2024.pdf, Financial Review Significant Financial Assets and Financial Liabilities by Funds; Notes 33 and 37, official printed p.75, 188, 191."
+        },
+        {
+          "zh": "《HKEX_Annual_Report_2025.pdf》，財務回顧（B）按資金劃分的重大金融資產及負債；附注 33 及 37，官方印刷第 76, 188, 191 頁。",
+          "en": "HKEX Annual Report 2025.pdf, Financial Review (B) Significant Financial Assets and Financial Liabilities by Funds; Notes 33 and 37, official printed p.76, 188, 191."
+        }
+      ],
+      "cashAndDepositsTotalConsolidated": [
+        {
+          "zh": "《HKEX_Annual_Report_2023.pdf》，合併財務狀況表，官方印刷第 135 頁。",
+          "en": "HKEX Annual Report 2023.pdf, Consolidated Statement of Financial Position, official printed p.135."
+        },
+        {
+          "zh": "《HKEX_Annual_Report_2024.pdf》，合併財務狀況表，官方印刷第 142 頁。",
+          "en": "HKEX Annual Report 2024.pdf, Consolidated Statement of Financial Position, official printed p.142."
+        },
+        {
+          "zh": "《HKEX_Annual_Report_2025.pdf》，合併財務狀況表，官方印刷第 143 頁。",
+          "en": "HKEX Annual Report 2025.pdf, Consolidated Statement of Financial Position, official printed p.143."
+        }
+      ],
+      "derivativeFinancialAssets": [
+        {
+          "zh": "《HKEX_Annual_Report_2023.pdf》，財務回顧（A）按資金劃分的重大金融資產及負債；附注 33 及 37，官方印刷第 71, 178, 181 頁。",
+          "en": "HKEX Annual Report 2023.pdf, Financial Review (A) Significant Financial Assets and Financial Liabilities by Funds; Notes 33 and 37, official printed p.71, 178, 181."
+        },
+        {
+          "zh": "《HKEX_Annual_Report_2024.pdf》，財務回顧：按資金劃分的重大金融資產及負債；附注 33 及 37，官方印刷第 75, 188, 191 頁。",
+          "en": "HKEX Annual Report 2024.pdf, Financial Review Significant Financial Assets and Financial Liabilities by Funds; Notes 33 and 37, official printed p.75, 188, 191."
+        },
+        {
+          "zh": "《HKEX_Annual_Report_2025.pdf》，財務回顧（B）按資金劃分的重大金融資產及負債；附注 33 及 37，官方印刷第 76, 188, 191 頁。",
+          "en": "HKEX Annual Report 2025.pdf, Financial Review (B) Significant Financial Assets and Financial Liabilities by Funds; Notes 33 and 37, official printed p.76, 188, 191."
+        }
+      ],
+      "cashPrepaymentsAndCollateralForAShares": [
+        {
+          "zh": "《HKEX_Annual_Report_2023.pdf》，財務回顧（A）按資金劃分的重大金融資產及負債；附注 33 及 37，官方印刷第 71, 178, 181 頁。",
+          "en": "HKEX Annual Report 2023.pdf, Financial Review (A) Significant Financial Assets and Financial Liabilities by Funds; Notes 33 and 37, official printed p.71, 178, 181."
+        },
+        {
+          "zh": "《HKEX_Annual_Report_2024.pdf》，財務回顧：按資金劃分的重大金融資產及負債；附注 33 及 37，官方印刷第 75, 188, 191 頁。",
+          "en": "HKEX Annual Report 2024.pdf, Financial Review Significant Financial Assets and Financial Liabilities by Funds; Notes 33 and 37, official printed p.75, 188, 191."
+        },
+        {
+          "zh": "《HKEX_Annual_Report_2025.pdf》，財務回顧（B）按資金劃分的重大金融資產及負債；附注 33 及 37，官方印刷第 76, 188, 191 頁。",
+          "en": "HKEX Annual Report 2025.pdf, Financial Review (B) Significant Financial Assets and Financial Liabilities by Funds; Notes 33 and 37, official printed p.76, 188, 191."
+        }
+      ],
+      "goodwill": [
+        {
+          "zh": "《HKEX_Annual_Report_2023.pdf》，附注 30 商譽及其他無形資產，官方印刷第 173 頁。",
+          "en": "HKEX Annual Report 2023.pdf, Note 30 Goodwill and Other Intangible Assets, official printed p.173."
+        },
+        {
+          "zh": "《HKEX_Annual_Report_2024.pdf》，附注 30 商譽及其他無形資產，官方印刷第 183 頁。",
+          "en": "HKEX Annual Report 2024.pdf, Note 30 Goodwill and Other Intangible Assets, official printed p.183."
+        },
+        {
+          "zh": "《HKEX_Annual_Report_2025.pdf》，附注 30 商譽及其他無形資產，官方印刷第 183–184 頁。",
+          "en": "HKEX Annual Report 2025.pdf, Note 30 Goodwill and Other Intangible Assets, official printed pp.183–184."
+        }
+      ],
+      "otherIntangiblesNet": [
+        {
+          "zh": "《HKEX_Annual_Report_2023.pdf》，附注 30 商譽及其他無形資產，官方印刷第 173 頁。",
+          "en": "HKEX Annual Report 2023.pdf, Note 30 Goodwill and Other Intangible Assets, official printed p.173."
+        },
+        {
+          "zh": "《HKEX_Annual_Report_2024.pdf》，附注 30 商譽及其他無形資產，官方印刷第 183 頁。",
+          "en": "HKEX Annual Report 2024.pdf, Note 30 Goodwill and Other Intangible Assets, official printed p.183."
+        },
+        {
+          "zh": "《HKEX_Annual_Report_2025.pdf》，附注 30 商譽及其他無形資產，官方印刷第 183–184 頁。",
+          "en": "HKEX Annual Report 2025.pdf, Note 30 Goodwill and Other Intangible Assets, official printed pp.183–184."
+        }
+      ],
+      "propertyAndEquipmentNet": [
+        {
+          "zh": "《HKEX_Annual_Report_2023.pdf》，附注 31–32 固定資產及使用權資產，官方印刷第 176–177 頁。",
+          "en": "HKEX Annual Report 2023.pdf, Notes 31–32 Fixed Assets and Right-of-use Assets, official printed pp.176–177."
+        },
+        {
+          "zh": "《HKEX_Annual_Report_2024.pdf》，附注 31–32 固定資產及使用權資產，官方印刷第 186–187 頁。",
+          "en": "HKEX Annual Report 2024.pdf, Notes 31–32 Fixed Assets and Right-of-use Assets, official printed pp.186–187."
+        },
+        {
+          "zh": "《HKEX_Annual_Report_2025.pdf》，附注 27、31 及 32，官方印刷第 175, 186–187 頁。",
+          "en": "HKEX Annual Report 2025.pdf, Notes 27, 31 and 32, official printed pp.175, 186–187."
+        }
+      ],
+      "rightOfUseAssets": [
+        {
+          "zh": "《HKEX_Annual_Report_2023.pdf》，附注 31–32 固定資產及使用權資產，官方印刷第 176–177 頁。",
+          "en": "HKEX Annual Report 2023.pdf, Notes 31–32 Fixed Assets and Right-of-use Assets, official printed pp.176–177."
+        },
+        {
+          "zh": "《HKEX_Annual_Report_2024.pdf》，附注 31–32 固定資產及使用權資產，官方印刷第 186–187 頁。",
+          "en": "HKEX Annual Report 2024.pdf, Notes 31–32 Fixed Assets and Right-of-use Assets, official printed pp.186–187."
+        },
+        {
+          "zh": "《HKEX_Annual_Report_2025.pdf》，附注 27、31 及 32，官方印刷第 175, 186–187 頁。",
+          "en": "HKEX Annual Report 2025.pdf, Notes 27, 31 and 32, official printed pp.175, 186–187."
+        }
+      ],
+      "totalAssets": [
+        {
+          "zh": "《HKEX_Annual_Report_2023.pdf》，合併財務狀況表，官方印刷第 135 頁。",
+          "en": "HKEX Annual Report 2023.pdf, Consolidated Statement of Financial Position, official printed p.135."
+        },
+        {
+          "zh": "《HKEX_Annual_Report_2024.pdf》，合併財務狀況表，官方印刷第 142 頁。",
+          "en": "HKEX Annual Report 2024.pdf, Consolidated Statement of Financial Position, official printed p.142."
+        },
+        {
+          "zh": "《HKEX_Annual_Report_2025.pdf》，合併財務狀況表，官方印刷第 143 頁。",
+          "en": "HKEX Annual Report 2025.pdf, Consolidated Statement of Financial Position, official printed p.143."
+        }
+      ],
+      "marginDepositsAndClearingParticipantsLiabilities": [
+        {
+          "zh": "《HKEX_Annual_Report_2023.pdf》，合併財務狀況表，官方印刷第 135 頁。",
+          "en": "HKEX Annual Report 2023.pdf, Consolidated Statement of Financial Position, official printed p.135."
+        },
+        {
+          "zh": "《HKEX_Annual_Report_2024.pdf》，合併財務狀況表，官方印刷第 142 頁。",
+          "en": "HKEX Annual Report 2024.pdf, Consolidated Statement of Financial Position, official printed p.142."
+        },
+        {
+          "zh": "《HKEX_Annual_Report_2025.pdf》，合併財務狀況表，官方印刷第 143 頁。",
+          "en": "HKEX Annual Report 2025.pdf, Consolidated Statement of Financial Position, official printed p.143."
+        }
+      ],
+      "bankBorrowingsTotal": [
+        {
+          "zh": "《HKEX_Annual_Report_2023.pdf》，附注 38–39 租賃負債及借款，官方印刷第 182–183 頁。",
+          "en": "HKEX Annual Report 2023.pdf, Notes 38–39 Lease Liabilities and Borrowings, official printed pp.182–183."
+        },
+        {
+          "zh": "《HKEX_Annual_Report_2024.pdf》，附注 38–39 租賃負債及借款，官方印刷第 192–193 頁。",
+          "en": "HKEX Annual Report 2024.pdf, Notes 38–39 Lease Liabilities and Borrowings, official printed pp.192–193."
+        },
+        {
+          "zh": "《HKEX_Annual_Report_2025.pdf》，附注 38–39 租賃負債及借款，官方印刷第 192–193 頁。",
+          "en": "HKEX Annual Report 2025.pdf, Notes 38–39 Lease Liabilities and Borrowings, official printed pp.192–193."
+        }
+      ],
+      "borrowingsWrittenPutOptionsToNci": [
+        {
+          "zh": "《HKEX_Annual_Report_2023.pdf》，附注 38–39 租賃負債及借款，官方印刷第 182–183 頁。",
+          "en": "HKEX Annual Report 2023.pdf, Notes 38–39 Lease Liabilities and Borrowings, official printed pp.182–183."
+        },
+        {
+          "zh": "《HKEX_Annual_Report_2024.pdf》，附注 38–39 租賃負債及借款，官方印刷第 192–193 頁。",
+          "en": "HKEX Annual Report 2024.pdf, Notes 38–39 Lease Liabilities and Borrowings, official printed pp.192–193."
+        },
+        {
+          "zh": "《HKEX_Annual_Report_2025.pdf》，附注 38–39 租賃負債及借款，官方印刷第 192–193 頁。",
+          "en": "HKEX Annual Report 2025.pdf, Notes 38–39 Lease Liabilities and Borrowings, official printed pp.192–193."
+        }
+      ],
+      "leaseLiabilitiesTotal_IFRS16": [
+        {
+          "zh": "《HKEX_Annual_Report_2023.pdf》，附注 38–39 租賃負債及借款，官方印刷第 182–183 頁。",
+          "en": "HKEX Annual Report 2023.pdf, Notes 38–39 Lease Liabilities and Borrowings, official printed pp.182–183."
+        },
+        {
+          "zh": "《HKEX_Annual_Report_2024.pdf》，附注 38–39 租賃負債及借款，官方印刷第 192–193 頁。",
+          "en": "HKEX Annual Report 2024.pdf, Notes 38–39 Lease Liabilities and Borrowings, official printed pp.192–193."
+        },
+        {
+          "zh": "《HKEX_Annual_Report_2025.pdf》，附注 38–39 租賃負債及借款，官方印刷第 192–193 頁。",
+          "en": "HKEX Annual Report 2025.pdf, Notes 38–39 Lease Liabilities and Borrowings, official printed pp.192–193."
+        }
+      ],
+      "totalLiabilities": [
+        {
+          "zh": "《HKEX_Annual_Report_2023.pdf》，合併財務狀況表，官方印刷第 135 頁。",
+          "en": "HKEX Annual Report 2023.pdf, Consolidated Statement of Financial Position, official printed p.135."
+        },
+        {
+          "zh": "《HKEX_Annual_Report_2024.pdf》，合併財務狀況表，官方印刷第 142 頁。",
+          "en": "HKEX Annual Report 2024.pdf, Consolidated Statement of Financial Position, official printed p.142."
+        },
+        {
+          "zh": "《HKEX_Annual_Report_2025.pdf》，合併財務狀況表，官方印刷第 143 頁。",
+          "en": "HKEX Annual Report 2025.pdf, Consolidated Statement of Financial Position, official printed p.143."
+        }
+      ],
+      "attributableEquity": [
+        {
+          "zh": "《HKEX_Annual_Report_2023.pdf》，合併財務狀況表，官方印刷第 135 頁。",
+          "en": "HKEX Annual Report 2023.pdf, Consolidated Statement of Financial Position, official printed p.135."
+        },
+        {
+          "zh": "《HKEX_Annual_Report_2024.pdf》，合併財務狀況表，官方印刷第 142 頁。",
+          "en": "HKEX Annual Report 2024.pdf, Consolidated Statement of Financial Position, official printed p.142."
+        },
+        {
+          "zh": "《HKEX_Annual_Report_2025.pdf》，合併財務狀況表，官方印刷第 143 頁。",
+          "en": "HKEX Annual Report 2025.pdf, Consolidated Statement of Financial Position, official printed p.143."
+        }
+      ],
+      "totalEquity": [
+        {
+          "zh": "《HKEX_Annual_Report_2023.pdf》，合併財務狀況表，官方印刷第 135 頁。",
+          "en": "HKEX Annual Report 2023.pdf, Consolidated Statement of Financial Position, official printed p.135."
+        },
+        {
+          "zh": "《HKEX_Annual_Report_2024.pdf》，合併財務狀況表，官方印刷第 142 頁。",
+          "en": "HKEX Annual Report 2024.pdf, Consolidated Statement of Financial Position, official printed p.142."
+        },
+        {
+          "zh": "《HKEX_Annual_Report_2025.pdf》，合併財務狀況表，官方印刷第 143 頁。",
+          "en": "HKEX Annual Report 2025.pdf, Consolidated Statement of Financial Position, official printed p.143."
+        }
+      ]
+    },
+    "cashFlow": {
+      "operatingCashFlow_IFRS": [
+        {
+          "zh": "《HKEX_Annual_Report_2023.pdf》，合併現金流量表，官方印刷第 137 頁。",
+          "en": "HKEX Annual Report 2023.pdf, Consolidated Statement of Cash Flows, official printed p.137."
+        },
+        {
+          "zh": "《HKEX_Annual_Report_2024.pdf》，合併現金流量表，官方印刷第 144 頁。",
+          "en": "HKEX Annual Report 2024.pdf, Consolidated Statement of Cash Flows, official printed p.144."
+        },
+        {
+          "zh": "《HKEX_Annual_Report_2025.pdf》，合併現金流量表，官方印刷第 145 頁。",
+          "en": "HKEX Annual Report 2025.pdf, Consolidated Statement of Cash Flows, official printed p.145."
+        }
+      ],
+      "capexPPE": [
+        {
+          "zh": "《HKEX_Annual_Report_2023.pdf》，合併現金流量表，官方印刷第 137 頁。",
+          "en": "HKEX Annual Report 2023.pdf, Consolidated Statement of Cash Flows, official printed p.137."
+        },
+        {
+          "zh": "《HKEX_Annual_Report_2024.pdf》，合併現金流量表，官方印刷第 144 頁。",
+          "en": "HKEX Annual Report 2024.pdf, Consolidated Statement of Cash Flows, official printed p.144."
+        },
+        {
+          "zh": "《HKEX_Annual_Report_2025.pdf》，合併現金流量表，官方印刷第 145 頁。",
+          "en": "HKEX Annual Report 2025.pdf, Consolidated Statement of Cash Flows, official printed p.145."
+        }
+      ],
+      "hqPropertyPurchaseOutflow": [
+        {
+          "zh": "《HKEX_Annual_Report_2023.pdf》，合併現金流量表，官方印刷第 137 頁。",
+          "en": "HKEX Annual Report 2023.pdf, Consolidated Statement of Cash Flows, official printed p.137."
+        },
+        {
+          "zh": "《HKEX_Annual_Report_2024.pdf》，合併現金流量表，官方印刷第 144 頁。",
+          "en": "HKEX Annual Report 2024.pdf, Consolidated Statement of Cash Flows, official printed p.144."
+        },
+        {
+          "zh": "《HKEX_Annual_Report_2025.pdf》，合併現金流量表，官方印刷第 145 頁。",
+          "en": "HKEX Annual Report 2025.pdf, Consolidated Statement of Cash Flows, official printed p.145."
+        }
+      ],
+      "freeCashFlow": [
+        {
+          "zh": "《HKEX_Annual_Report_2023.pdf》，合併現金流量表，官方印刷第 137 頁。",
+          "en": "HKEX Annual Report 2023.pdf, Consolidated Statement of Cash Flows, official printed p.137."
+        },
+        {
+          "zh": "《HKEX_Annual_Report_2024.pdf》，合併現金流量表，官方印刷第 144 頁。",
+          "en": "HKEX Annual Report 2024.pdf, Consolidated Statement of Cash Flows, official printed p.144."
+        },
+        {
+          "zh": "《HKEX_Annual_Report_2025.pdf》，合併現金流量表，官方印刷第 145 頁。",
+          "en": "HKEX Annual Report 2025.pdf, Consolidated Statement of Cash Flows, official printed p.145."
+        }
+      ],
+      "freeCashFlowAfterTotalCashCapex": [
+        {
+          "zh": "《HKEX_Annual_Report_2023.pdf》，合併現金流量表，官方印刷第 137 頁。",
+          "en": "HKEX Annual Report 2023.pdf, Consolidated Statement of Cash Flows, official printed p.137."
+        },
+        {
+          "zh": "《HKEX_Annual_Report_2024.pdf》，合併現金流量表，官方印刷第 144 頁。",
+          "en": "HKEX Annual Report 2024.pdf, Consolidated Statement of Cash Flows, official printed p.144."
+        },
+        {
+          "zh": "《HKEX_Annual_Report_2025.pdf》，合併現金流量表，官方印刷第 145 頁。",
+          "en": "HKEX Annual Report 2025.pdf, Consolidated Statement of Cash Flows, official printed p.145."
+        }
+      ],
+      "dividendsPaid": [
+        {
+          "zh": "《HKEX_Annual_Report_2023.pdf》，合併現金流量表，官方印刷第 137 頁。",
+          "en": "HKEX Annual Report 2023.pdf, Consolidated Statement of Cash Flows, official printed p.137."
+        },
+        {
+          "zh": "《HKEX_Annual_Report_2024.pdf》，合併現金流量表，官方印刷第 144 頁。",
+          "en": "HKEX Annual Report 2024.pdf, Consolidated Statement of Cash Flows, official printed p.144."
+        },
+        {
+          "zh": "《HKEX_Annual_Report_2025.pdf》，合併現金流量表，官方印刷第 145 頁。",
+          "en": "HKEX Annual Report 2025.pdf, Consolidated Statement of Cash Flows, official printed p.145."
+        }
+      ],
+      "shareAwardsPurchases": [
+        {
+          "zh": "《HKEX_Annual_Report_2023.pdf》，合併現金流量表，官方印刷第 137 頁。",
+          "en": "HKEX Annual Report 2023.pdf, Consolidated Statement of Cash Flows, official printed p.137."
+        },
+        {
+          "zh": "《HKEX_Annual_Report_2024.pdf》，合併現金流量表，官方印刷第 144 頁。",
+          "en": "HKEX Annual Report 2024.pdf, Consolidated Statement of Cash Flows, official printed p.144."
+        },
+        {
+          "zh": "《HKEX_Annual_Report_2025.pdf》，合併現金流量表，官方印刷第 145 頁。",
+          "en": "HKEX Annual Report 2025.pdf, Consolidated Statement of Cash Flows, official printed p.145."
+        }
+      ],
+      "dividendsDeclaredToShareholders": [
+        {
+          "zh": "《HKEX Annual Report 2024》，附注 18 每股盈利及附注 19 股息，官方印刷第 164 頁。",
+          "en": "HKEX Annual Report 2024, Notes to the Consolidated Financial Statements — Note 18 Earnings Per Share; Note 19 Dividends, official printed p.164."
+        },
+        {
+          "zh": "《HKEX Annual Report 2024》，附注 18 每股盈利及附注 19 股息，官方印刷第 164 頁。",
+          "en": "HKEX Annual Report 2024, Notes to the Consolidated Financial Statements — Note 18 Earnings Per Share; Note 19 Dividends, official printed p.164."
+        },
+        {
+          "zh": "《HKEX Annual Report 2025》，附注 18 每股盈利及附注 19 股息，官方印刷第 164 頁。",
+          "en": "HKEX Annual Report 2025, Notes to the Consolidated Financial Statements — Note 18 Earnings Per Share; Note 19 Dividends, official printed p.164."
+        }
+      ]
+    },
+    "operationalKPIs": {
+      "headlineAdtHkdBillion": [
+        {
+          "zh": "《HKEX Annual Report 2024》，戰略及財務摘要—主要財務數據及市場統計，官方印刷第 9 頁。",
+          "en": "HKEX Annual Report 2024, Strategic and Financial Highlights — Key Financials; Key Market Statistics, official printed p.9."
+        },
+        {
+          "zh": "《HKEX Annual Report 2024》，戰略及財務摘要—主要財務數據及市場統計，官方印刷第 9 頁。",
+          "en": "HKEX Annual Report 2024, Strategic and Financial Highlights — Key Financials; Key Market Statistics, official printed p.9."
+        },
+        {
+          "zh": "《HKEX Annual Report 2025》，戰略及財務摘要—主要財務數據及市場統計，官方印刷第 9 頁。",
+          "en": "HKEX Annual Report 2025, Strategic and Financial Highlights — Key Financials; Key Market Statistics, official printed p.9."
+        }
+      ],
+      "southboundAdtHkdBillion": [
+        {
+          "zh": "《HKEX Annual Report 2024》，戰略及財務摘要—主要財務數據及市場統計，官方印刷第 9 頁。",
+          "en": "HKEX Annual Report 2024, Strategic and Financial Highlights — Key Financials; Key Market Statistics, official printed p.9."
+        },
+        {
+          "zh": "《HKEX Annual Report 2024》，戰略及財務摘要—主要財務數據及市場統計，官方印刷第 9 頁。",
+          "en": "HKEX Annual Report 2024, Strategic and Financial Highlights — Key Financials; Key Market Statistics, official printed p.9."
+        },
+        {
+          "zh": "《HKEX Annual Report 2025》，戰略及財務摘要—主要財務數據及市場統計，官方印刷第 9 頁。",
+          "en": "HKEX Annual Report 2025, Strategic and Financial Highlights — Key Financials; Key Market Statistics, official printed p.9."
+        }
+      ],
+      "northboundAdtRmbBillion": [
+        {
+          "zh": "《HKEX Annual Report 2024》，戰略及財務摘要—主要財務數據及市場統計，官方印刷第 9 頁。",
+          "en": "HKEX Annual Report 2024, Strategic and Financial Highlights — Key Financials; Key Market Statistics, official printed p.9."
+        },
+        {
+          "zh": "《HKEX Annual Report 2024》，戰略及財務摘要—主要財務數據及市場統計，官方印刷第 9 頁。",
+          "en": "HKEX Annual Report 2024, Strategic and Financial Highlights — Key Financials; Key Market Statistics, official printed p.9."
+        },
+        {
+          "zh": "《HKEX Annual Report 2025》，戰略及財務摘要—主要財務數據及市場統計，官方印刷第 9 頁。",
+          "en": "HKEX Annual Report 2025, Strategic and Financial Highlights — Key Financials; Key Market Statistics, official printed p.9."
+        }
+      ],
+      "derivativesAdvThousandContracts": [
+        {
+          "zh": "《HKEX Annual Report 2024》，業務回顧—衍生品分部—結算及交收費圖表，官方印刷第 59 頁。",
+          "en": "HKEX Annual Report 2024, Business Review — Equity and Financial Derivatives Segment — Clearing and Settlement Fees chart, official printed p.59."
+        },
+        {
+          "zh": "《HKEX Annual Report 2024》，業務回顧—衍生品分部—結算及交收費圖表，官方印刷第 59 頁。",
+          "en": "HKEX Annual Report 2024, Business Review — Equity and Financial Derivatives Segment — Clearing and Settlement Fees chart, official printed p.59."
+        },
+        {
+          "zh": "《HKEX Annual Report 2025》，業務回顧—衍生品分部—結算及交收費圖表，官方印刷第 59 頁。",
+          "en": "HKEX Annual Report 2025, Business Review — Equity and Financial Derivatives Segment — Clearing and Settlement Fees chart, official printed p.59."
+        }
+      ],
+      "lmeAdvThousandLots": [
+        {
+          "zh": "《HKEX Annual Report 2024》，戰略及財務摘要—主要財務數據及市場統計，官方印刷第 9 頁。",
+          "en": "HKEX Annual Report 2024, Strategic and Financial Highlights — Key Financials; Key Market Statistics, official printed p.9."
+        },
+        {
+          "zh": "《HKEX Annual Report 2024》，戰略及財務摘要—主要財務數據及市場統計，官方印刷第 9 頁。",
+          "en": "HKEX Annual Report 2024, Strategic and Financial Highlights — Key Financials; Key Market Statistics, official printed p.9."
+        },
+        {
+          "zh": "《HKEX Annual Report 2025》，戰略及財務摘要—主要財務數據及市場統計，官方印刷第 9 頁。",
+          "en": "HKEX Annual Report 2025, Strategic and Financial Highlights — Key Financials; Key Market Statistics, official printed p.9."
+        }
+      ],
+      "ipoFundsRaisedHkdBillion": [
+        {
+          "zh": "《HKEX Annual Report 2024》，業務回顧—現貨分部—主要市場指標，官方印刷第 47 頁。",
+          "en": "HKEX Annual Report 2024, Business Review — Cash Segment — Key Market Indicators, official printed p.47."
+        },
+        {
+          "zh": "《HKEX Annual Report 2024》，業務回顧—現貨分部—主要市場指標，官方印刷第 47 頁。",
+          "en": "HKEX Annual Report 2024, Business Review — Cash Segment — Key Market Indicators, official printed p.47."
+        },
+        {
+          "zh": "《HKEX Annual Report 2025》，業務回顧—現貨分部—主要市場指標，官方印刷第 47 頁。",
+          "en": "HKEX Annual Report 2025, Business Review — Cash Segment — Key Market Indicators, official printed p.47."
+        }
+      ],
+      "avgMarginAndClearingFundsHkdBillion": [
+        {
+          "zh": "《HKEX Annual Report 2023》，財務回顧（B）保證金及結算所基金淨投資收益，官方印刷第 72 頁。",
+          "en": "HKEX Annual Report 2023, Financial Review — (B) Net Investment Income of Margin Funds and Clearing House Funds, official printed p.72."
+        },
+        {
+          "zh": "《HKEX Annual Report 2024》，財務回顧（A）保證金及結算所基金淨投資收益，官方印刷第 73–74 頁。",
+          "en": "HKEX Annual Report 2024, Financial Review — (A) Net Investment Income of Margin Funds and Clearing House Funds, official printed pp.73–74."
+        },
+        {
+          "zh": "《HKEX Annual Report 2025》，財務回顧（A）保證金及結算所基金淨投資收益，官方印刷第 74–75 頁。",
+          "en": "HKEX Annual Report 2025, Financial Review — (A) Net Investment Income of Margin Funds and Clearing House Funds, official printed pp.74–75."
+        }
+      ],
+      "totalNiiShareOfRevenuePct": [
+        {
+          "zh": "《HKEX_Annual_Report_2023.pdf》，合併利潤表，官方印刷第 133 頁。",
+          "en": "HKEX Annual Report 2023.pdf, Consolidated Income Statement, official printed p.133."
+        },
+        {
+          "zh": "《HKEX_Annual_Report_2024.pdf》，合併利潤表，官方印刷第 140 頁。",
+          "en": "HKEX Annual Report 2024.pdf, Consolidated Income Statement, official printed p.140."
+        },
+        {
+          "zh": "《HKEX_Annual_Report_2025.pdf》，合併利潤表，官方印刷第 141 頁。",
+          "en": "HKEX Annual Report 2025.pdf, Consolidated Income Statement, official printed p.141."
+        }
+      ],
+      "clientFundsToTotalAssetsPct": [
+        {
+          "zh": "《HKEX_Annual_Report_2023.pdf》，財務回顧（A）按資金劃分的重大金融資產及負債；附注 33 及 37，官方印刷第 71, 178, 181 頁。",
+          "en": "HKEX Annual Report 2023.pdf, Financial Review (A) Significant Financial Assets and Financial Liabilities by Funds; Notes 33 and 37, official printed p.71, 178, 181."
+        },
+        {
+          "zh": "《HKEX_Annual_Report_2024.pdf》，財務回顧：按資金劃分的重大金融資產及負債；附注 33 及 37，官方印刷第 75, 188, 191 頁。",
+          "en": "HKEX Annual Report 2024.pdf, Financial Review Significant Financial Assets and Financial Liabilities by Funds; Notes 33 and 37, official printed p.75, 188, 191."
+        },
+        {
+          "zh": "《HKEX_Annual_Report_2025.pdf》，財務回顧（B）按資金劃分的重大金融資產及負債；附注 33 及 37，官方印刷第 76, 188, 191 頁。",
+          "en": "HKEX Annual Report 2025.pdf, Financial Review (B) Significant Financial Assets and Financial Liabilities by Funds; Notes 33 and 37, official printed p.76, 188, 191."
+        }
+      ],
+      "goodwillToEquityPct": [
+        {
+          "zh": "《HKEX_Annual_Report_2023.pdf》，附注 30 商譽及其他無形資產，官方印刷第 173 頁。",
+          "en": "HKEX Annual Report 2023.pdf, Note 30 Goodwill and Other Intangible Assets, official printed p.173."
+        },
+        {
+          "zh": "《HKEX_Annual_Report_2024.pdf》，附注 30 商譽及其他無形資產，官方印刷第 183 頁。",
+          "en": "HKEX Annual Report 2024.pdf, Note 30 Goodwill and Other Intangible Assets, official printed p.183."
+        },
+        {
+          "zh": "《HKEX_Annual_Report_2025.pdf》，附注 30 商譽及其他無形資產，官方印刷第 183–184 頁。",
+          "en": "HKEX Annual Report 2025.pdf, Note 30 Goodwill and Other Intangible Assets, official printed pp.183–184."
+        }
+      ],
+      "dividendPayoutRatioPct": [
+        {
+          "zh": "《HKEX Annual Report 2024》，戰略及財務摘要—主要財務數據及市場統計，官方印刷第 9 頁。",
+          "en": "HKEX Annual Report 2024, Strategic and Financial Highlights — Key Financials; Key Market Statistics, official printed p.9."
+        },
+        {
+          "zh": "《HKEX Annual Report 2024》，戰略及財務摘要—主要財務數據及市場統計，官方印刷第 9 頁。",
+          "en": "HKEX Annual Report 2024, Strategic and Financial Highlights — Key Financials; Key Market Statistics, official printed p.9."
+        },
+        {
+          "zh": "《HKEX Annual Report 2025》，戰略及財務摘要—主要財務數據及市場統計，官方印刷第 9 頁。",
+          "en": "HKEX Annual Report 2025, Strategic and Financial Highlights — Key Financials; Key Market Statistics, official printed p.9."
+        }
+      ],
+      "corporateNetCashHkdMillion": [
+        {
+          "zh": "《HKEX_Annual_Report_2023.pdf》，附注 21–25（特別是附注 25 公司資金），官方印刷第 157–164 頁。",
+          "en": "HKEX Annual Report 2023.pdf, Notes 21–25 (especially Note 25 Corporate Funds), official printed pp.157–164."
+        },
+        {
+          "zh": "《HKEX_Annual_Report_2024.pdf》，附注 21–25（特別是附注 25 公司資金），官方印刷第 165–173 頁。",
+          "en": "HKEX Annual Report 2024.pdf, Notes 21–25 (especially Note 25 Corporate Funds), official printed pp.165–173."
+        },
+        {
+          "zh": "《HKEX_Annual_Report_2025.pdf》，附注 21–25（特別是附注 25 公司資金），官方印刷第 165–173 頁。",
+          "en": "HKEX Annual Report 2025.pdf, Notes 21–25 (especially Note 25 Corporate Funds), official printed pp.165–173."
+        }
+      ],
+      "periodEndSharesMillion": [
+        {
+          "zh": "《HKEX Annual Report 2024》，附注 42 股本及股份獎勵計劃持股，官方印刷第 196 頁。",
+          "en": "HKEX Annual Report 2024, Notes to the Consolidated Financial Statements — Note 42 Share Capital and Shares Held for Share Award Scheme, official printed p.196."
+        },
+        {
+          "zh": "《HKEX Annual Report 2024》，附注 42 股本及股份獎勵計劃持股，官方印刷第 196 頁。",
+          "en": "HKEX Annual Report 2024, Notes to the Consolidated Financial Statements — Note 42 Share Capital and Shares Held for Share Award Scheme, official printed p.196."
+        },
+        {
+          "zh": "《HKEX Annual Report 2025》，附注 42 股本及股份獎勵計劃持股，官方印刷第 196 頁。",
+          "en": "HKEX Annual Report 2025, Notes to the Consolidated Financial Statements — Note 42 Share Capital and Shares Held for Share Award Scheme, official printed p.196."
+        }
+      ],
+      "dilutedSharesMillion": [
+        {
+          "zh": "《HKEX Annual Report 2024》，附注 18 每股盈利及附注 19 股息，官方印刷第 164 頁。",
+          "en": "HKEX Annual Report 2024, Notes to the Consolidated Financial Statements — Note 18 Earnings Per Share; Note 19 Dividends, official printed p.164."
+        },
+        {
+          "zh": "《HKEX Annual Report 2024》，附注 18 每股盈利及附注 19 股息，官方印刷第 164 頁。",
+          "en": "HKEX Annual Report 2024, Notes to the Consolidated Financial Statements — Note 18 Earnings Per Share; Note 19 Dividends, official printed p.164."
+        },
+        {
+          "zh": "《HKEX Annual Report 2025》，附注 18 每股盈利及附注 19 股息，官方印刷第 164 頁。",
+          "en": "HKEX Annual Report 2025, Notes to the Consolidated Financial Statements — Note 18 Earnings Per Share; Note 19 Dividends, official printed p.164."
+        }
+      ],
+      "epsDilutedHkd": [
+        {
+          "zh": "《HKEX Annual Report 2024》，附注 18 每股盈利及附注 19 股息，官方印刷第 164 頁。",
+          "en": "HKEX Annual Report 2024, Notes to the Consolidated Financial Statements — Note 18 Earnings Per Share; Note 19 Dividends, official printed p.164."
+        },
+        {
+          "zh": "《HKEX Annual Report 2024》，附注 18 每股盈利及附注 19 股息，官方印刷第 164 頁。",
+          "en": "HKEX Annual Report 2024, Notes to the Consolidated Financial Statements — Note 18 Earnings Per Share; Note 19 Dividends, official printed p.164."
+        },
+        {
+          "zh": "《HKEX Annual Report 2025》，附注 18 每股盈利及附注 19 股息，官方印刷第 164 頁。",
+          "en": "HKEX Annual Report 2025, Notes to the Consolidated Financial Statements — Note 18 Earnings Per Share; Note 19 Dividends, official printed p.164."
+        }
+      ],
+      "dpsHkd": [
+        {
+          "zh": "《HKEX Annual Report 2024》，戰略及財務摘要—主要財務數據及市場統計，官方印刷第 9 頁。",
+          "en": "HKEX Annual Report 2024, Strategic and Financial Highlights — Key Financials; Key Market Statistics, official printed p.9."
+        },
+        {
+          "zh": "《HKEX Annual Report 2024》，戰略及財務摘要—主要財務數據及市場統計，官方印刷第 9 頁。",
+          "en": "HKEX Annual Report 2024, Strategic and Financial Highlights — Key Financials; Key Market Statistics, official printed p.9."
+        },
+        {
+          "zh": "《HKEX Annual Report 2025》，戰略及財務摘要—主要財務數據及市場統計，官方印刷第 9 頁。",
+          "en": "HKEX Annual Report 2025, Strategic and Financial Highlights — Key Financials; Key Market Statistics, official printed p.9."
+        }
+      ],
+      "roePct": [
+        {
+          "zh": "《HKEX_Annual_Report_2023.pdf》，合併財務狀況表，官方印刷第 135 頁。",
+          "en": "HKEX Annual Report 2023.pdf, Consolidated Statement of Financial Position, official printed p.135."
+        },
+        {
+          "zh": "《HKEX_Annual_Report_2024.pdf》，合併財務狀況表，官方印刷第 142 頁。",
+          "en": "HKEX Annual Report 2024.pdf, Consolidated Statement of Financial Position, official printed p.142."
+        },
+        {
+          "zh": "《HKEX_Annual_Report_2025.pdf》，合併財務狀況表，官方印刷第 143 頁。",
+          "en": "HKEX Annual Report 2025.pdf, Consolidated Statement of Financial Position, official printed p.143."
+        }
+      ]
+    },
+    "exchangeFundsAndMargins": {
+      "pools": [
+        {
+          "zh": "《HKEX Annual Report 2023》，財務回顧（B）保證金及結算所基金淨投資收益，官方印刷第 72 頁。",
+          "en": "HKEX Annual Report 2023, Financial Review — (B) Net Investment Income of Margin Funds and Clearing House Funds, official printed p.72."
+        },
+        {
+          "zh": "《HKEX Annual Report 2024》，財務回顧（A）保證金及結算所基金淨投資收益，官方印刷第 73–74 頁。",
+          "en": "HKEX Annual Report 2024, Financial Review — (A) Net Investment Income of Margin Funds and Clearing House Funds, official printed pp.73–74."
+        },
+        {
+          "zh": "《HKEX Annual Report 2025》，財務回顧（A）保證金及結算所基金淨投資收益，官方印刷第 74–75 頁。",
+          "en": "HKEX Annual Report 2025, Financial Review — (A) Net Investment Income of Margin Funds and Clearing House Funds, official printed pp.74–75."
+        }
+      ],
+      "corporateFunds": [
+        {
+          "zh": "《HKEX Annual Report 2024》，業務回顧—公司項目—淨投資收益及平均資金規模，官方印刷第 68–69 頁。",
+          "en": "HKEX Annual Report 2024, Business Review — Corporate Items — Net Investment Income; Average Fund Size, official printed pp.68–69."
+        },
+        {
+          "zh": "《HKEX Annual Report 2024》，業務回顧—公司項目—淨投資收益及平均資金規模，官方印刷第 68–69 頁。",
+          "en": "HKEX Annual Report 2024, Business Review — Corporate Items — Net Investment Income; Average Fund Size, official printed pp.68–69."
+        },
+        {
+          "zh": "《HKEX Annual Report 2025》，業務回顧—公司項目—淨投資收益及平均資金規模，官方印刷第 68–69 頁。",
+          "en": "HKEX Annual Report 2025, Business Review — Corporate Items — Net Investment Income; Average Fund Size, official printed pp.68–69."
+        }
+      ],
+      "interestRateSensitivity": [
+        {
+          "zh": "《HKEX Annual Report 2023》，附注 53(a)(iv) 利率風險敏感度，官方印刷第 204 頁。",
+          "en": "HKEX Annual Report 2023, Notes to the Consolidated Financial Statements — Note 53(a)(iv) Sensitivity analysis — Investments other than investment funds — Interest rate risk, official printed p.204."
+        },
+        {
+          "zh": "《HKEX Annual Report 2024》，附注 53(a)(iv) 利率風險敏感度，官方印刷第 214 頁。",
+          "en": "HKEX Annual Report 2024, Notes to the Consolidated Financial Statements — Note 53(a)(iv) Sensitivity analysis — Investments other than investment funds — Interest rate risk, official printed p.214."
+        },
+        {
+          "zh": "《HKEX Annual Report 2025》，附注 53(a)(iv) 利率風險敏感度，官方印刷第 213 頁。",
+          "en": "HKEX Annual Report 2025, Notes to the Consolidated Financial Statements — Note 53(a)(iv) Sensitivity analysis — Investments other than investment funds — Interest rate risk, official printed p.213."
+        }
+      ],
+      "isolationBridge": [
+        {
+          "zh": "《HKEX_Annual_Report_2023.pdf》，附注 21–25（特別是附注 25 公司資金），官方印刷第 157–164 頁。",
+          "en": "HKEX Annual Report 2023.pdf, Notes 21–25 (especially Note 25 Corporate Funds), official printed pp.157–164."
+        },
+        {
+          "zh": "《HKEX_Annual_Report_2024.pdf》，附注 21–25（特別是附注 25 公司資金），官方印刷第 165–173 頁。",
+          "en": "HKEX Annual Report 2024.pdf, Notes 21–25 (especially Note 25 Corporate Funds), official printed pp.165–173."
+        },
+        {
+          "zh": "《HKEX_Annual_Report_2025.pdf》，附注 21–25（特別是附注 25 公司資金），官方印刷第 165–173 頁。",
+          "en": "HKEX Annual Report 2025.pdf, Notes 21–25 (especially Note 25 Corporate Funds), official printed pp.165–173."
+        }
+      ]
+    }
+  },
+  "calculationBaselines": {
+    "FY2022": {
+      "attributableEquity": 49728,
+      "source": {
+        "zh": "《HKEX_Annual_Report_2023.pdf》，合併財務狀況表，官方印刷第 135 頁。",
+        "en": "HKEX Annual Report 2023.pdf, Consolidated Statement of Financial Position, official printed p.135."
+      }
+    },
+    "roeConvention": {
+      "zh": "ROE＝股東應佔溢利／期初及期末股東應佔權益平均值；FY2023 期初採 FY2022 的 HK$49,728M。",
+      "en": "ROE equals attributable profit divided by average opening and closing attributable equity; FY2023 opening equity is FY2022's HK$49,728M."
+    },
+    "netCashConvention": {
+      "zh": "公司淨現金只計 Corporate Funds 現金、FVOCI 及攤餘成本債務金融資產，減銀行借款及租賃負債；排除外部組合、非上市股權、保證金及結算所基金。",
+      "en": "Corporate net cash includes only Corporate Funds cash, FVOCI and amortised-cost debt financial assets, less bank borrowings and lease liabilities; the External Portfolio, unlisted equities, Margin Funds and Clearing House Funds are excluded."
+    },
+    "fcfConvention": {
+      "zh": "freeCashFlow 只扣日常固定及無形資產現金購置；freeCashFlowAfterTotalCashCapex 再扣總部購置。FY2025 經營現金流含外部組合贖回 HK$5,772M，不應視為經常性核心現金創造。",
+      "en": "freeCashFlow deducts recurring fixed and intangible asset purchases only; freeCashFlowAfterTotalCashCapex additionally deducts the headquarters outflow. FY2025 operating cash flow includes HK$5,772M of External Portfolio redemptions and is not wholly recurring core cash generation."
+    },
+    "ebitConvention": {
+      "zh": "EBIT 為官方經營溢利，即 EBITDA 減折舊、攤銷及減值，包含 Corporate Funds NII；FY2025 折舊攤銷行包含 HK$55M 商譽減值。",
+      "en": "EBIT is official operating profit, namely EBITDA less depreciation, amortisation and impairment, and includes Corporate Funds NII; the FY2025 D&A line includes HK$55M of goodwill impairment."
+    },
+    "corporateFundsIsolationConvention": {
+      "zh": "公司資金總額＝現金＋FVOCI＋攤餘成本債務金融資產＋外部組合＋非上市股權；三年均逐元對賬。",
+      "en": "Total Corporate Funds equal cash + FVOCI + amortised-cost debt financial assets + External Portfolio + unlisted equities; the bridge reconciles exactly in all three years."
+    },
+    "headquartersConvention": {
+      "zh": "FY2025 總部現金流出 3,148＝已資本化總部資產 2,433＋收購預付款 715；2,433 與現金流量及年度資本開支屬不同口徑。",
+      "en": "The FY2025 headquarters cash outflow of 3,148 equals capitalised headquarters assets of 2,433 plus acquisition prepayments of 715; capitalised assets, cash flow and annual capital expenditure are distinct measures."
+    }
+  },
+  "citations": {
+    "statementConvention": {
+      "zh": "收入、利潤、資產及權益以正數呈列；開支、稅項、現金流出及非控股權益利潤以正數保存，公式中減除。Corporate Items EBITDA 可為負數。",
+      "en": "Revenue, profit, assets and equity are positive; expenses, tax, cash outflows and NCI profit are stored as positive amounts and deducted in formulas. Corporate Items EBITDA may be negative."
+    },
+    "ebitdaMarginConvention": {
+      "zh": "historicalFinancials.ebitdaMarginPct 保存官方整數披露，分母為收入及其他收益減交易相關支出；排雷第五項按指令以收入及其他收益為分母。",
+      "en": "historicalFinancials.ebitdaMarginPct preserves the official rounded disclosure using revenue and other income less transaction-related expenses; forensic check five uses revenue and other income as instructed."
+    },
+    "cashFlowConvention": {
+      "zh": "freeCashFlow 只扣日常固定及無形資產現金購置；freeCashFlowAfterTotalCashCapex 再扣總部購置。FY2025 經營現金流含外部組合贖回 HK$5,772M，不應視為經常性核心現金創造。",
+      "en": "freeCashFlow deducts recurring fixed and intangible asset purchases only; freeCashFlowAfterTotalCashCapex additionally deducts the headquarters outflow. FY2025 operating cash flow includes HK$5,772M of External Portfolio redemptions and is not wholly recurring core cash generation."
+    },
+    "corporateFundsIsolation": {
+      "zh": "公司淨現金只計 Corporate Funds 現金、FVOCI 及攤餘成本債務金融資產，減銀行借款及租賃負債；排除外部組合、非上市股權、保證金及結算所基金。",
+      "en": "Corporate net cash includes only Corporate Funds cash, FVOCI and amortised-cost debt financial assets, less bank borrowings and lease liabilities; the External Portfolio, unlisted equities, Margin Funds and Clearing House Funds are excluded."
+    },
+    "clientFundsGrossupConvention": {
+      "zh": "客戶及結算相關資產包括保證金金融資產、結算所基金總資產、CCP 衍生金融工具資產及 A 股預付款抵押；該口徑與僅計保證金及結算所基金資產的欄位不同。",
+      "en": "Client and clearing-related assets include Margin Funds financial assets, gross Clearing House Funds assets, CCP derivative financial assets and A-share prepayments and collateral; this differs from the narrower Margin and Clearing House Funds asset field."
+    },
+    "dividendPayoutConvention": {
+      "zh": "官方 90% 派息率剔除 HKEX Foundation 財務業績；宣派股息總額與股東應佔溢利的簡單比率只是近似交叉核對，不能取代官方口徑。",
+      "en": "The official 90% payout ratio excludes HKEX Foundation's financial results; gross declared dividends divided by attributable profit is only an approximate cross-check and does not replace the official measure."
+    },
+    "marketPulseCompatibility": {
+      "zh": "淨現金橋沿用 cashAndEquivalents＋termDepositsAndShortTermInvestments－bankBorrowingsTotal－leaseLiabilitiesTotal_IFRS16；遺留 RMB 命名在 HKD 報表下按 HKD 百萬元處理，匯率為 1.0。",
+      "en": "The net-cash bridge is cashAndEquivalents + termDepositsAndShortTermInvestments - bankBorrowingsTotal - leaseLiabilitiesTotal_IFRS16; legacy RMB field names represent HKD million here, with an FX rate of 1.0."
+    },
+    "shareCountConvention": {
+      "zh": "估值採期末已發行股數減股份獎勵信託持股；歷史攤薄 EPS 採官方加權平均攤薄股數，兩者不得互換。",
+      "en": "Valuation uses period-end issued shares less Share Award Scheme trust holdings; historical diluted EPS uses official weighted average diluted shares, and the two measures are not interchangeable."
+    },
+    "dcfDoubleCountingConvention": {
+      "zh": "baseCaseValuation 保留官方 EBIT 以匹配引擎；adjustedBaseCaseMemo 從基期 EBIT 剔除 Corporate Funds NII，降低與公司淨現金橋重複計息的風險。",
+      "en": "baseCaseValuation retains official EBIT to match the engine; adjustedBaseCaseMemo removes Corporate Funds NII from base EBIT to reduce double-counting interest alongside the corporate net-cash bridge."
+    }
+  },
+  "evidenceSources": [
+    {
+      "title": {
+        "zh": "HKEX Annual Report 2025",
+        "en": "HKEX Annual Report 2025"
+      },
+      "scope": {
+        "zh": "FY2025 經審計三表、FY2024 比較數、營運、資金池、商譽、總部及股息。",
+        "en": "FY2025 audited statements, FY2024 comparatives, operations, fund pools, goodwill, headquarters and dividends."
+      },
+      "url": "https://www.hkexgroup.com/-/media/HKEX-Group-Site/ssd/Investor-Relations/Regulatory-Reports/documents/2026/260316ar_e.pdf"
+    },
+    {
+      "title": {
+        "zh": "HKEX Annual Report 2024",
+        "en": "HKEX Annual Report 2024"
+      },
+      "scope": {
+        "zh": "FY2024 經審計三表、FY2023 比較數及營運與資金池披露。",
+        "en": "FY2024 audited statements, FY2023 comparatives and operating and fund-pool disclosures."
+      },
+      "url": "https://www.hkexgroup.com/-/media/HKEX-Group-Site/ssd/Investor-Relations/Regulatory-Reports/documents/2025/250317ar_e.pdf"
+    },
+    {
+      "title": {
+        "zh": "HKEX Annual Report 2023",
+        "en": "HKEX Annual Report 2023"
+      },
+      "scope": {
+        "zh": "FY2023 經審計三表及 FY2022 權益基期。",
+        "en": "FY2023 audited statements and FY2022 equity baseline."
+      },
+      "url": "https://www.hkexgroup.com/-/media/HKEX-Group-Site/ssd/Investor-Relations/Regulatory-Reports/documents/2024/240318ar_e_WCAG.pdf"
+    },
+    {
+      "title": {
+        "zh": "HKEX FY2025 全年業績公告",
+        "en": "HKEX FY2025 Final Results Announcement"
+      },
+      "scope": {
+        "zh": "全年核心指標交叉核對。",
+        "en": "Cross-check of full-year headline metrics."
+      },
+      "url": "https://www.hkex.com.hk/News/News-Release/2026/260226news"
+    },
+    {
+      "title": {
+        "zh": "HKEX FY2024 全年業績公告",
+        "en": "HKEX FY2024 Final Results Announcement"
+      },
+      "scope": {
+        "zh": "全年核心指標交叉核對。",
+        "en": "Cross-check of full-year headline metrics."
+      },
+      "url": "https://www.hkex.com.hk/News/News-Release/2025/250227news"
+    },
+    {
+      "title": {
+        "zh": "HKEX FY2023 全年業績公告",
+        "en": "HKEX FY2023 Final Results Announcement"
+      },
+      "scope": {
+        "zh": "全年核心指標交叉核對。",
+        "en": "Cross-check of full-year headline metrics."
+      },
+      "url": "https://www.hkex.com.hk/News/News-Release/2024/2402292news"
+    },
+    {
+      "title": {
+        "zh": "HKEX 2026 年第三季業績",
+        "en": "HKEX 2026 Q3 Results"
+      },
+      "scope": {
+        "zh": "僅用於管理層承諾進度，不混入 FY2023–FY2025 數組。",
+        "en": "Used only for management-commitment progress, never mixed into FY2023–FY2025 arrays."
+      },
+      "url": "https://www.hkex.com.hk/-/media/HKEX-Market/News/News-Release/2026/261106news/261106news_e.pdf"
+    },
+    {
+      "title": {
+        "zh": "Yahoo Finance 0388.HK 市場快照",
+        "en": "Yahoo Finance 0388.HK Market Snapshot"
+      },
+      "scope": {
+        "zh": "2026-12-22 最近完整交易日收盤 HK$353.40。",
+        "en": "Latest completed-session close of HK$353.40 on 2026-12-22."
+      },
+      "url": "https://query1.finance.yahoo.com/v8/finance/chart/0388.HK?range=5d&interval=1d&events=history"
+    }
+  ]
+}

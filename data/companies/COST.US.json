@@ -1,0 +1,3423 @@
+{
+  "meta": {
+    "schemaVersion": "2.0",
+    "ticker": "COST.US",
+    "name": {
+      "zh": "开市客 Costco",
+      "en": "Costco Wholesale"
+    },
+    "sector": {
+      "zh": "消费零售 · 会员制仓储超市标杆",
+      "en": "Consumer Retail · Membership Warehouse Club"
+    },
+    "tagline": {
+      "zh": "11.1% 商品毛利、50.6% 会员费营业利润贡献、LIFO 存货与 116.9% 应付款覆盖共同刻画会员制飞轮",
+      "en": "An 11.1% merchandise margin, 50.6% membership-fee share of EBIT, LIFO inventory and 116.9% payables coverage define the membership flywheel"
+    },
+    "gallerySummary": {
+      "heroMetric": "11.1%",
+      "heroMetricLabel": {
+        "zh": "FY26 商品毛利率",
+        "en": "FY26 merchandise margin"
+      },
+      "shortHook": {
+        "zh": "低毛利 × 会员费 × LIFO 存货审计",
+        "en": "Low margins x membership fees and LIFO inventory audit"
+      },
+      "specimenMetric": {
+        "zh": "50.6% 会员利润",
+        "en": "50.6% Membership"
+      },
+      "specimenSub": {
+        "zh": "3绿2黄1红｜会员与稀释约束",
+        "en": "3G/2Y/1R | Renewal and dilution"
+      }
+    },
+    "moatSection": {
+      "nav": {
+        "zh": "会员飞轮与估值边界",
+        "en": "Membership Flywheel & Valuation Boundary"
+      },
+      "title": {
+        "zh": "为什么极低商品毛利仍需审计会员、周转与价格",
+        "en": "Why low merchandise margins require audits of membership, turnover and price"
+      },
+      "note": {
+        "zh": "开市客与高毛利品牌模式相反：主动把商品毛利率维持在约 11%，以会员费、快速周转、供应商融资和自有仓储形成护城河。累计 LIFO 储备未披露、全球续卡率略低于 90%、回购未覆盖全部 SBC，以及高市盈率估值差距，共同限定该护城河的投资边界。",
+        "en": "Costco is the opposite of a high-margin brand model: it deliberately holds merchandise margin near 11% while membership fees, rapid turnover, supplier financing and owned warehouses form the moat. Undisclosed cumulative LIFO reserves, worldwide renewal slightly below 90%, repurchases below SBC and a large valuation gap define the investment boundaries of that moat."
+      }
+    },
+    "accountingStandard": "US GAAP",
+    "reportingCurrency": "USD",
+    "tradingCurrency": "USD",
+    "fxRateRmbToHkd": 1.0,
+    "unit": "USD_Million",
+    "unitLabel": {
+      "zh": "百万美元",
+      "en": "USD Million"
+    },
+    "fiscalYears": [
+      "FY2024",
+      "FY2025",
+      "FY2026"
+    ],
+    "overviewKpis": [
+      {
+        "label": {
+          "zh": "FY2026 营业总收入",
+          "en": "FY2026 total revenue"
+        },
+        "displayValue": "US$303.2B",
+        "note": {
+          "zh": "商品净销售与会员费之和",
+          "en": "Net sales plus membership fees"
+        },
+        "source": {
+          "zh": "FY2026 Form 10-K，Item 8，Consolidated Statements of Income，p.36。",
+          "en": "FY2026 Form 10-K, Item 8, Consolidated Statements of Income, p.36."
+        }
+      },
+      {
+        "label": {
+          "zh": "FY2026 商品毛利率",
+          "en": "FY2026 merchandise margin"
+        },
+        "displayValue": "11.1%",
+        "note": {
+          "zh": "不含会员费的商品口径",
+          "en": "Merchandise basis excluding membership fees"
+        },
+        "source": {
+          "zh": "按 FY2026 Form 10-K，Item 8，Consolidated Statements of Income，p.36。复算。",
+          "en": "Recomputed from FY2026 Form 10-K, Item 8, Consolidated Statements of Income, p.36."
+        }
+      },
+      {
+        "label": {
+          "zh": "会员费 / 营业利润",
+          "en": "Membership fees / EBIT"
+        },
+        "displayValue": "50.6%",
+        "note": {
+          "zh": "5,907 / 11,685",
+          "en": "5,907 / 11,685"
+        },
+        "source": {
+          "zh": "FY2026 Form 10-K，Item 8，Consolidated Statements of Income，p.36。",
+          "en": "FY2026 Form 10-K, Item 8, Consolidated Statements of Income, p.36."
+        }
+      },
+      {
+        "label": {
+          "zh": "美加会员续卡率",
+          "en": "North American renewal"
+        },
+        "displayValue": "92.3%",
+        "note": {
+          "zh": "官方 7–18 个月滚动口径",
+          "en": "Official trailing seven-to-eighteen-month basis"
+        },
+        "source": {
+          "zh": "FY2026 Form 10-K，Item 1，p.5。",
+          "en": "FY2026 Form 10-K, Item 1, p.5."
+        }
+      }
+    ],
+    "latestMarketSnapshot": {
+      "dilutedSharesMillion": 444.427,
+      "referenceSharePriceHkd": 1047.7,
+      "source": {
+        "zh": "摊薄股数为 FY2026 Form 10-K p.36 的全年加权平均摊薄股数 444.427 百万股。参考股价为 Yahoo Finance 2026-12-22 COST 美元收盘价 1047.70，报价时间戳对应美东 16:00 收市；字段名沿用工作台兼容键，实际币种为 USD，换算乘数 1.0。",
+        "en": "Diluted shares are FY2026 weighted-average diluted shares of 444.427 million from Form 10-K p.36. The reference price is Yahoo Finance's COST USD close of 1047.70 on 2026-12-22, with the quote timestamp corresponding to 16:00 Eastern Time. The legacy field name is retained for compatibility; actual currency is USD and the multiplier is 1.0."
+      }
+    },
+    "auditTrail": {
+      "reportPath": "../research/raw-notes/costco_membership_and_audit_report.md",
+      "jsonPath": "../data/companies/COST.US.json",
+      "validatorPath": "../research/scripts/validate_cost.py"
+    }
+  },
+  "historicalFinancials": {
+    "revenueMix": [
+      {
+        "label": {
+          "zh": "食品及杂货",
+          "en": "Foods and Sundries"
+        },
+        "value": 116788
+      },
+      {
+        "label": {
+          "zh": "非食品",
+          "en": "Non-Foods"
+        },
+        "value": 77375
+      },
+      {
+        "label": {
+          "zh": "生鲜食品",
+          "en": "Fresh Foods"
+        },
+        "value": 41715
+      },
+      {
+        "label": {
+          "zh": "仓储配套及其他业务",
+          "en": "Warehouse Ancillary and Other Businesses"
+        },
+        "value": 61369
+      },
+      {
+        "label": {
+          "zh": "会员费",
+          "en": "Membership Fees"
+        },
+        "value": 5907
+      }
+    ],
+    "revenueMixDenominator": 303154,
+    "revenueMixTitle": {
+      "zh": "FY2026 品类净销售及会员费收入结构",
+      "en": "FY2026 Category Net Sales and Membership Fee Revenue"
+    },
+    "revenueMixNote": {
+      "zh": "四项品类为净销售，加入会员费后严格等于营业总收入 303,154；来源为 FY2026 Form 10-K，Item 8，Note 11，p.64 与利润表 p.36。",
+      "en": "The four categories are net sales; adding membership fees gives total revenue of 303,154 exactly. Sources are FY2026 Form 10-K, Item 8, Note 11, p.64 and the income statement at p.36."
+    },
+    "incomeStatement": {
+      "netSales": [
+        249625,
+        269912,
+        297247
+      ],
+      "membershipFees": [
+        4828,
+        5323,
+        5907
+      ],
+      "revenueTotal": [
+        254453,
+        275235,
+        303154
+      ],
+      "merchandiseCosts": [
+        222358,
+        239886,
+        264279
+      ],
+      "merchandiseGrossProfit": [
+        27267,
+        30026,
+        32968
+      ],
+      "merchandiseGrossMarginPct": [
+        10.9,
+        11.1,
+        11.1
+      ],
+      "grossProfit": [
+        32095,
+        35349,
+        38875
+      ],
+      "grossMarginPct": [
+        12.6,
+        12.8,
+        12.8
+      ],
+      "sgaExp": [
+        22810,
+        24966,
+        27190
+      ],
+      "preopeningAndOtherOperatingExp": [
+        0,
+        0,
+        0
+      ],
+      "operatingProfitEBIT": [
+        9285,
+        10383,
+        11685
+      ],
+      "operatingMarginPct": [
+        3.6,
+        3.8,
+        3.9
+      ],
+      "merchandiseOnlyOperatingProfit": [
+        4457,
+        5060,
+        5778
+      ],
+      "interestExpense": [
+        169,
+        154,
+        145
+      ],
+      "interestIncomeAndOtherNet": [
+        624,
+        589,
+        711
+      ],
+      "profitBeforeTax": [
+        9740,
+        10818,
+        12251
+      ],
+      "incomeTaxExpense": [
+        2373,
+        2719,
+        3025
+      ],
+      "netProfitIFRS": [
+        7367,
+        8099,
+        9226
+      ],
+      "lifoChargeOrCredit": [
+        null,
+        142,
+        206
+      ],
+      "shareBasedCompensation": [
+        818,
+        860,
+        924
+      ],
+      "depreciationAndAmortization": [
+        2237,
+        2426,
+        2674
+      ]
+    },
+    "balanceSheet": {
+      "cashAndEquivalents": [
+        9906,
+        14161,
+        20207
+      ],
+      "termDepositsAndShortTermInvestments": [
+        1238,
+        1123,
+        1094
+      ],
+      "tradeReceivables": [
+        2721,
+        3203,
+        3959
+      ],
+      "inventoryNet": [
+        18647,
+        18116,
+        19324
+      ],
+      "otherCurrentAssets": [
+        1734,
+        1777,
+        1998
+      ],
+      "propertyAndEquipmentNet": [
+        29032,
+        31909,
+        35633
+      ],
+      "operatingLeaseAssets": [
+        2617,
+        2725,
+        2697
+      ],
+      "otherLongTermAssets": [
+        3936,
+        4085,
+        4133
+      ],
+      "totalAssets": [
+        69831,
+        77099,
+        89045
+      ],
+      "tradePayables": [
+        19421,
+        19783,
+        22591
+      ],
+      "accruedSalariesAndBenefits": [
+        4794,
+        5205,
+        5641
+      ],
+      "accruedMemberRewards": [
+        2435,
+        2677,
+        3037
+      ],
+      "deferredMembershipFees": [
+        2501,
+        2854,
+        3006
+      ],
+      "shortTermDebt": [
+        103,
+        75,
+        2248
+      ],
+      "longTermDebt": [
+        5794,
+        5713,
+        3914
+      ],
+      "bankBorrowingsTotal": [
+        5897,
+        5788,
+        6162
+      ],
+      "operatingLeaseLiabilitiesCurrent": [
+        179,
+        208,
+        192
+      ],
+      "operatingLeaseLiabilitiesNoncurrent": [
+        2375,
+        2460,
+        2414
+      ],
+      "leaseLiabilitiesTotal_IFRS16": [
+        2554,
+        2668,
+        2606
+      ],
+      "totalLiabilities": [
+        46209,
+        47935,
+        53242
+      ],
+      "totalEquity": [
+        23622,
+        29164,
+        35803
+      ]
+    },
+    "cashFlow": {
+      "operatingCashFlow_IFRS": [
+        11339,
+        13335,
+        15817
+      ],
+      "capexPPE": [
+        4710,
+        5498,
+        6435
+      ],
+      "freeCashFlow": [
+        6629,
+        7837,
+        9382
+      ],
+      "dividendsPaid": [
+        9041,
+        2183,
+        2458
+      ],
+      "shareBuybacks": [
+        700,
+        903,
+        848
+      ],
+      "netDebtIssuance": [
+        -571,
+        -149,
+        403
+      ]
+    },
+    "operationalKPIs": {
+      "warehousesEndCount": [
+        890,
+        914,
+        939
+      ],
+      "ownedWarehouseSharePct": [
+        79.0,
+        79.3,
+        80.4
+      ],
+      "paidHouseholdMembersMillion": [
+        76.2,
+        81.0,
+        84.1
+      ],
+      "totalCardholdersMillion": [
+        136.8,
+        145.2,
+        150.4
+      ],
+      "executiveMembersSharePct": [
+        46.5,
+        47.8,
+        50.3
+      ],
+      "usCanadaRenewalRatePct": [
+        92.9,
+        92.3,
+        92.3
+      ],
+      "worldwideRenewalRatePct": [
+        90.5,
+        89.8,
+        89.8
+      ],
+      "membershipFeesToEbitPct": [
+        52.0,
+        51.3,
+        50.6
+      ],
+      "apToInventoryPct": [
+        104.2,
+        109.2,
+        116.9
+      ],
+      "dioDays": [
+        29.0,
+        28.0,
+        25.9
+      ],
+      "dsoDays": [
+        3.6,
+        3.9,
+        4.3
+      ],
+      "dpoDays": [
+        30.3,
+        29.8,
+        29.3
+      ],
+      "cashConversionCycleDays": [
+        2.3,
+        2.1,
+        0.9
+      ],
+      "netCashUsdMillion": [
+        2693,
+        6828,
+        12533
+      ],
+      "periodEndSharesMillion": [
+        443.126,
+        443.237,
+        443.266
+      ],
+      "dilutedSharesMillion": [
+        444.759,
+        444.803,
+        444.427
+      ],
+      "epsDilutedGaapUsd": [
+        16.56,
+        18.21,
+        20.76
+      ],
+      "dpsRegularUsd": [
+        4.36,
+        4.92,
+        5.54
+      ],
+      "roePct": [
+        30.3,
+        30.7,
+        28.4
+      ]
+    },
+    "tabLabels": {
+      "incomeStatement": {
+        "zh": "利润表、商品毛利与会员费",
+        "en": "Income Statement, Merchandise Margin & Membership"
+      },
+      "balanceSheet": {
+        "zh": "资产负债、租赁与净现金",
+        "en": "Balance Sheet, Leases & Net Cash"
+      },
+      "cashFlow": {
+        "zh": "现金流、资本开支与股东回报",
+        "en": "Cash Flow, Capital Expenditure & Returns"
+      },
+      "operationalKPIs": {
+        "zh": "会员、物业、周转与每股指标",
+        "en": "Membership, Property, Turnover & Per-Share KPIs"
+      }
+    },
+    "customFieldLabels": {
+      "netSales": {
+        "zh": "商品净销售额",
+        "en": "Net merchandise sales"
+      },
+      "membershipFees": {
+        "zh": "会员费收入",
+        "en": "Membership fee revenue"
+      },
+      "revenueTotal": {
+        "zh": "营业总收入",
+        "en": "Total revenue"
+      },
+      "merchandiseCosts": {
+        "zh": "商品成本",
+        "en": "Merchandise costs"
+      },
+      "merchandiseGrossProfit": {
+        "zh": "商品毛利",
+        "en": "Merchandise gross profit"
+      },
+      "merchandiseGrossMarginPct": {
+        "zh": "商品毛利率",
+        "en": "Merchandise gross margin"
+      },
+      "grossProfit": {
+        "zh": "含会员费综合毛利",
+        "en": "Gross profit including membership fees"
+      },
+      "grossMarginPct": {
+        "zh": "含会员费综合毛利率",
+        "en": "Gross margin including membership fees"
+      },
+      "sgaExp": {
+        "zh": "销售、一般及行政费用",
+        "en": "Selling, general and administrative expense"
+      },
+      "preopeningAndOtherOperatingExp": {
+        "zh": "开店前及其他营业费用桥接项",
+        "en": "Preopening and other operating expense bridge"
+      },
+      "operatingProfitEBIT": {
+        "zh": "US GAAP 营业利润",
+        "en": "US GAAP operating income"
+      },
+      "operatingMarginPct": {
+        "zh": "营业利润率",
+        "en": "Operating margin"
+      },
+      "merchandiseOnlyOperatingProfit": {
+        "zh": "扣除会员费后的商品营业利润",
+        "en": "Merchandise-only operating profit"
+      },
+      "interestExpense": {
+        "zh": "利息费用（正数绝对值）",
+        "en": "Interest expense (positive absolute value)"
+      },
+      "interestIncomeAndOtherNet": {
+        "zh": "利息收入及其他净额",
+        "en": "Interest income and other, net"
+      },
+      "profitBeforeTax": {
+        "zh": "税前利润",
+        "en": "Income before income taxes"
+      },
+      "incomeTaxExpense": {
+        "zh": "所得税费用",
+        "en": "Income tax expense"
+      },
+      "netProfitIFRS": {
+        "zh": "US GAAP 净利润",
+        "en": "US GAAP net income"
+      },
+      "lifoChargeOrCredit": {
+        "zh": "年度 LIFO 费用；空值为未量化",
+        "en": "Annual LIFO charge; null means not quantified"
+      },
+      "shareBasedCompensation": {
+        "zh": "股份支付薪酬",
+        "en": "Stock-based compensation"
+      },
+      "depreciationAndAmortization": {
+        "zh": "折旧及摊销",
+        "en": "Depreciation and amortization"
+      },
+      "cashAndEquivalents": {
+        "zh": "现金及现金等价物",
+        "en": "Cash and cash equivalents"
+      },
+      "termDepositsAndShortTermInvestments": {
+        "zh": "短期投资",
+        "en": "Short-term investments"
+      },
+      "tradeReceivables": {
+        "zh": "应收款项净额",
+        "en": "Receivables, net"
+      },
+      "inventoryNet": {
+        "zh": "商品存货",
+        "en": "Merchandise inventories"
+      },
+      "otherCurrentAssets": {
+        "zh": "其他流动资产",
+        "en": "Other current assets"
+      },
+      "propertyAndEquipmentNet": {
+        "zh": "物业及设备净额",
+        "en": "Property and equipment, net"
+      },
+      "operatingLeaseAssets": {
+        "zh": "经营租赁使用权资产",
+        "en": "Operating lease right-of-use assets"
+      },
+      "otherLongTermAssets": {
+        "zh": "其他长期资产",
+        "en": "Other long-term assets"
+      },
+      "totalAssets": {
+        "zh": "总资产",
+        "en": "Total assets"
+      },
+      "tradePayables": {
+        "zh": "应付账款",
+        "en": "Accounts payable"
+      },
+      "accruedSalariesAndBenefits": {
+        "zh": "应计薪酬及福利",
+        "en": "Accrued salaries and benefits"
+      },
+      "accruedMemberRewards": {
+        "zh": "应计会员奖励",
+        "en": "Accrued member rewards"
+      },
+      "deferredMembershipFees": {
+        "zh": "递延会员费",
+        "en": "Deferred membership fees"
+      },
+      "shortTermDebt": {
+        "zh": "长期债务流动部分",
+        "en": "Current portion of long-term debt"
+      },
+      "longTermDebt": {
+        "zh": "长期债务（不含流动部分）",
+        "en": "Long-term debt excluding current portion"
+      },
+      "bankBorrowingsTotal": {
+        "zh": "债务账面净值合计（不含租赁）",
+        "en": "Total debt carrying value excluding leases"
+      },
+      "operatingLeaseLiabilitiesCurrent": {
+        "zh": "流动经营租赁负债",
+        "en": "Current operating lease liabilities"
+      },
+      "operatingLeaseLiabilitiesNoncurrent": {
+        "zh": "非流动经营租赁负债",
+        "en": "Non-current operating lease liabilities"
+      },
+      "leaseLiabilitiesTotal_IFRS16": {
+        "zh": "ASC 842 经营租赁负债合计",
+        "en": "Total ASC 842 operating lease liabilities"
+      },
+      "totalLiabilities": {
+        "zh": "总负债",
+        "en": "Total liabilities"
+      },
+      "totalEquity": {
+        "zh": "股东权益合计",
+        "en": "Total equity"
+      },
+      "operatingCashFlow_IFRS": {
+        "zh": "经营现金流（US GAAP）",
+        "en": "Operating cash flow (US GAAP)"
+      },
+      "capexPPE": {
+        "zh": "物业及设备资本开支",
+        "en": "Additions to property and equipment"
+      },
+      "freeCashFlow": {
+        "zh": "自由现金流（经营现金流减资本开支）",
+        "en": "Free cash flow (OCF less capital expenditure)"
+      },
+      "dividendsPaid": {
+        "zh": "已付股息（正数绝对值）",
+        "en": "Dividends paid (positive absolute value)"
+      },
+      "shareBuybacks": {
+        "zh": "股票回购现金支出（正数绝对值）",
+        "en": "Share repurchase cash payments (positive absolute value)"
+      },
+      "netDebtIssuance": {
+        "zh": "债务发行减偿还净额",
+        "en": "Debt issuance less repayments"
+      },
+      "warehousesEndCount": {
+        "zh": "期末全球仓库数",
+        "en": "Worldwide warehouses at year end"
+      },
+      "ownedWarehouseSharePct": {
+        "zh": "自有土地及建筑仓库占比",
+        "en": "Warehouses with owned land and buildings"
+      },
+      "paidHouseholdMembersMillion": {
+        "zh": "付费会员数（百万）",
+        "en": "Paid members (million)"
+      },
+      "totalCardholdersMillion": {
+        "zh": "总持卡人数（百万）",
+        "en": "Total cardholders (million)"
+      },
+      "executiveMembersSharePct": {
+        "zh": "黑钻会员占付费会员比例",
+        "en": "Executive members as a share of paid members"
+      },
+      "usCanadaRenewalRatePct": {
+        "zh": "美国及加拿大续卡率",
+        "en": "United States and Canada renewal rate"
+      },
+      "worldwideRenewalRatePct": {
+        "zh": "全球续卡率",
+        "en": "Worldwide renewal rate"
+      },
+      "membershipFeesToEbitPct": {
+        "zh": "会员费占营业利润比例",
+        "en": "Membership fees as a share of operating income"
+      },
+      "apToInventoryPct": {
+        "zh": "应付账款占期末存货比例",
+        "en": "Accounts payable as a share of ending inventory"
+      },
+      "dioDays": {
+        "zh": "存货周转天数（平均余额）",
+        "en": "Days inventory outstanding (average balance)"
+      },
+      "dsoDays": {
+        "zh": "应收款项周转天数（平均余额）",
+        "en": "Days sales outstanding (average balance)"
+      },
+      "dpoDays": {
+        "zh": "应付账款周转天数（平均余额）",
+        "en": "Days payable outstanding (average balance)"
+      },
+      "cashConversionCycleDays": {
+        "zh": "现金转换周期",
+        "en": "Cash conversion cycle"
+      },
+      "netCashUsdMillion": {
+        "zh": "扣债务及经营租赁后的净现金",
+        "en": "Net cash after debt and operating leases"
+      },
+      "periodEndSharesMillion": {
+        "zh": "期末流通股数（百万股）",
+        "en": "Period-end shares outstanding (million)"
+      },
+      "dilutedSharesMillion": {
+        "zh": "加权平均摊薄股数（百万股）",
+        "en": "Weighted-average diluted shares (million)"
+      },
+      "epsDilutedGaapUsd": {
+        "zh": "GAAP 摊薄每股收益（美元）",
+        "en": "GAAP diluted EPS (USD)"
+      },
+      "dpsRegularUsd": {
+        "zh": "常规每股宣派股息（美元）",
+        "en": "Regular dividends declared per share (USD)"
+      },
+      "roePct": {
+        "zh": "平均股东权益回报率",
+        "en": "Return on average equity"
+      },
+      "lifoChargeAnnual": {
+        "zh": "年度 LIFO 费用（未量化则为空）",
+        "en": "Annual LIFO charge (null if not quantified)"
+      },
+      "cumulativeLifoReserve": {
+        "zh": "期末累计 LIFO 储备（未披露）",
+        "en": "Ending cumulative LIFO reserve (not disclosed)"
+      },
+      "fifoEquivalentInventory": {
+        "zh": "FIFO 还原存货（不可还原则为空）",
+        "en": "FIFO-equivalent inventory (null if unavailable)"
+      },
+      "deferredMembershipFeesOpening": {
+        "zh": "期初递延会员费",
+        "en": "Opening deferred membership fees"
+      },
+      "deferredMembershipFeesClosing": {
+        "zh": "期末递延会员费",
+        "en": "Closing deferred membership fees"
+      },
+      "executiveMemberSalesSharePct": {
+        "zh": "黑钻会员销售占比",
+        "en": "Executive member share of worldwide net sales"
+      },
+      "executiveRewardSalesReduction": {
+        "zh": "黑钻奖励冲减净销售额",
+        "en": "Executive rewards reducing net sales"
+      },
+      "ownedLandAndBuildingWarehousesCount": {
+        "zh": "自有土地及建筑物仓库数",
+        "en": "Warehouses on owned land and buildings"
+      },
+      "leasedWarehousesCount": {
+        "zh": "租赁仓库数",
+        "en": "Leased warehouses"
+      },
+      "merchandiseOnlyOperatingMarginPct": {
+        "zh": "商品业务营业利润率",
+        "en": "Merchandise-only operating margin"
+      },
+      "statementConvention": {
+        "zh": "报表、财年及兼容键口径",
+        "en": "Statement, fiscal-year and compatibility-key convention"
+      },
+      "membershipRevenueConvention": {
+        "zh": "会员费与黑钻奖励会计口径",
+        "en": "Membership fee and Executive reward accounting convention"
+      },
+      "lifoConvention": {
+        "zh": "LIFO 披露边界",
+        "en": "LIFO disclosure limitation"
+      },
+      "turnoverConvention": {
+        "zh": "周转天数与平均余额口径",
+        "en": "Turnover-day and average-balance convention"
+      },
+      "netCashConvention": {
+        "zh": "净现金与租赁负债口径",
+        "en": "Net cash and lease-liability convention"
+      },
+      "capitalReturnsConvention": {
+        "zh": "常规与特别股息口径",
+        "en": "Regular and special dividend convention"
+      },
+      "marketPulseCompatibility": {
+        "zh": "行情引擎兼容契约",
+        "en": "Market-engine compatibility contract"
+      },
+      "valuationConvention": {
+        "zh": "估值情景与市场参考口径",
+        "en": "Valuation scenario and market-reference convention"
+      }
+    },
+    "statementOrder": {
+      "incomeStatement": [
+        "netSales",
+        "membershipFees",
+        "revenueTotal",
+        "merchandiseCosts",
+        "merchandiseGrossProfit",
+        "merchandiseGrossMarginPct",
+        "grossProfit",
+        "grossMarginPct",
+        "sgaExp",
+        "preopeningAndOtherOperatingExp",
+        "operatingProfitEBIT",
+        "operatingMarginPct",
+        "merchandiseOnlyOperatingProfit",
+        "interestExpense",
+        "interestIncomeAndOtherNet",
+        "profitBeforeTax",
+        "incomeTaxExpense",
+        "netProfitIFRS",
+        "lifoChargeOrCredit",
+        "shareBasedCompensation",
+        "depreciationAndAmortization"
+      ],
+      "balanceSheet": [
+        "cashAndEquivalents",
+        "termDepositsAndShortTermInvestments",
+        "tradeReceivables",
+        "inventoryNet",
+        "otherCurrentAssets",
+        "propertyAndEquipmentNet",
+        "operatingLeaseAssets",
+        "otherLongTermAssets",
+        "totalAssets",
+        "tradePayables",
+        "accruedSalariesAndBenefits",
+        "accruedMemberRewards",
+        "deferredMembershipFees",
+        "shortTermDebt",
+        "longTermDebt",
+        "bankBorrowingsTotal",
+        "operatingLeaseLiabilitiesCurrent",
+        "operatingLeaseLiabilitiesNoncurrent",
+        "leaseLiabilitiesTotal_IFRS16",
+        "totalLiabilities",
+        "totalEquity"
+      ],
+      "cashFlow": [
+        "operatingCashFlow_IFRS",
+        "capexPPE",
+        "freeCashFlow",
+        "dividendsPaid",
+        "shareBuybacks",
+        "netDebtIssuance"
+      ],
+      "operationalKPIs": [
+        "warehousesEndCount",
+        "ownedWarehouseSharePct",
+        "paidHouseholdMembersMillion",
+        "totalCardholdersMillion",
+        "executiveMembersSharePct",
+        "usCanadaRenewalRatePct",
+        "worldwideRenewalRatePct",
+        "membershipFeesToEbitPct",
+        "apToInventoryPct",
+        "dioDays",
+        "dsoDays",
+        "dpoDays",
+        "cashConversionCycleDays",
+        "netCashUsdMillion",
+        "periodEndSharesMillion",
+        "dilutedSharesMillion",
+        "epsDilutedGaapUsd",
+        "dpsRegularUsd",
+        "roePct"
+      ]
+    }
+  },
+  "membershipAndInventoryDetails": {
+    "lifoChargeAnnual": [
+      null,
+      142,
+      206
+    ],
+    "cumulativeLifoReserve": [
+      null,
+      null,
+      null
+    ],
+    "fifoEquivalentInventory": [
+      null,
+      null,
+      null
+    ],
+    "deferredMembershipFeesOpening": [
+      2337,
+      2501,
+      2854
+    ],
+    "deferredMembershipFeesClosing": [
+      2501,
+      2854,
+      3006
+    ],
+    "executiveMemberSalesSharePct": [
+      73.3,
+      73.6,
+      75.2
+    ],
+    "executiveRewardSalesReduction": [
+      2804,
+      3007,
+      3383
+    ],
+    "kirklandSignatureSalesShareNote": {
+      "zh": "FY2026 Form 10-K 仅称 Kirkland Signature 有助于降低成本、差异化商品并通常取得较高毛利，且预计销售渗透继续提高；未披露销售金额或占比，故不采用外部估计。",
+      "en": "The FY2026 Form 10-K states that Kirkland Signature helps lower costs, differentiate merchandise and generally earn higher margins, with sales penetration expected to increase. No sales amount or share is disclosed, so no external estimate is substituted."
+    },
+    "ownedLandAndBuildingWarehousesCount": [
+      703,
+      725,
+      755
+    ],
+    "leasedWarehousesCount": [
+      187,
+      189,
+      184
+    ],
+    "postFy2026SpecialDividendNote": {
+      "zh": "董事会于 2026-11-10 宣派每股 US$30 特别股息，2026-11-24 登记并于 2026-12-04 支付；公告估计约 US$13.3B，Q1 FY2027 Form 10-Q 确认实际支付 US$13,314M（US$13.314B）。该事项仅用于日后事项分析，不进入 FY2024–FY2026 历史数组；FY2026 期末净现金 US$12,533M 未作期后股息机械调整，期后现金会因此下降。",
+      "en": "The Board declared a US$30 per-share special dividend on 2026-11-10, with record date 2026-11-24 and payment on 2026-12-04. The announcement estimated approximately US$13.3 billion, while the Q1 FY2027 Form 10-Q confirmed an actual aggregate payment of US$13,314 million, or US$13.314 billion. This subsequent event is excluded from FY2024-FY2026 historical arrays. FY2026 ending net cash of US$12,533 million is not mechanically adjusted, although subsequent cash declined as a result of the payment."
+    }
+  },
+  "forensicChecks": [
+    {
+      "id": "retail_membership_profit_concentration",
+      "name": {
+        "zh": "会员费对营业利润的依赖度",
+        "en": "Membership fee profit concentration"
+      },
+      "formula": "Membership Fees / Operating Income * 100",
+      "direction": "lower",
+      "unit": "pct",
+      "valuesByYear": [
+        52.0,
+        51.3,
+        50.6
+      ],
+      "latestValue": 50.6,
+      "thresholds": {
+        "green": 45.0,
+        "yellow": 60.0
+      },
+      "status": "yellow",
+      "metrics": {
+        "membershipFees": [
+          4828,
+          5323,
+          5907
+        ],
+        "operatingProfitEBIT": [
+          9285,
+          10383,
+          11685
+        ],
+        "merchandiseOnlyOperatingProfit": [
+          4457,
+          5060,
+          5778
+        ],
+        "netSales": [
+          249625,
+          269912,
+          297247
+        ]
+      },
+      "calculation": {
+        "zh": "FY2026：5,907 / 11,685 × 100 = 50.6%；商品业务营业利润 5,778 / 297,247 = 1.9%。",
+        "en": "FY2026: 5,907 / 11,685 × 100 = 50.6%; merchandise-only operating margin was 5,778 / 297,247 = 1.9%."
+      },
+      "cpaCommentary": {
+        "zh": "会员费贡献 50.6% 营业利润，黄灯反映续卡与提价依赖风险。商品业务扣除 SG&A 后的营业利润率仅 1.9%；会员费相当于 FY2026 净利润的 64.0%，但收入与利润贡献不是同一口径，不能直接解释为净利润归因。续卡、会员数与费率变化必须结合商品成本和 SG&A 一并监测。",
+        "en": "Membership fees supplied 50.6% of operating income, triggering a yellow flag for renewal dependence risk. Merchandise-only operating margin was 1.9% after SG&A. Membership fees equalled 64.0% of FY2026 net income, but revenue and profit contributions are not identical measures and should not be treated as direct net-income attribution. Renewal, member counts and fee changes require joint monitoring with merchandise costs and SG&A."
+      },
+      "source": {
+        "zh": "FY2026 Form 10-K，Item 8，Consolidated Statements of Income，p.36。会员续卡与人数见 Item 1，p.5。",
+        "en": "FY2026 Form 10-K, Item 8, Consolidated Statements of Income, p.36. Membership renewal and counts are in Item 1, p.5."
+      }
+    },
+    {
+      "id": "retail_merchandise_margin_discipline",
+      "name": {
+        "zh": "商品毛利率纪律与成本压力",
+        "en": "Merchandise margin discipline and cost pressure"
+      },
+      "formula": "(Net Sales - Merchandise Costs) / Net Sales * 100",
+      "direction": "higher",
+      "unit": "pct",
+      "valuesByYear": [
+        10.9,
+        11.1,
+        11.1
+      ],
+      "latestValue": 11.1,
+      "thresholds": {
+        "green": 10.8,
+        "yellow": 10.0
+      },
+      "status": "green",
+      "metrics": {
+        "netSales": [
+          249625,
+          269912,
+          297247
+        ],
+        "merchandiseCosts": [
+          222358,
+          239886,
+          264279
+        ],
+        "lifoChargeAnnual": [
+          null,
+          142,
+          206
+        ],
+        "cumulativeLifoReserve": [
+          null,
+          null,
+          null
+        ]
+      },
+      "calculation": {
+        "zh": "FY2026：(297,247 − 264,279) / 297,247 × 100 = 11.1%；LIFO charge 206 已含在商品成本。",
+        "en": "FY2026: (297,247 - 264,279) / 297,247 × 100 = 11.1%; the LIFO charge of 206 is already in merchandise costs."
+      },
+      "cpaCommentary": {
+        "zh": "商品毛利率维持 11.1%，绿灯确认低价纪律在通胀下尚未失守。FY2025/FY2026 LIFO 费用分别为 US$142M 与 US$206M，均已计入商品成本，不得再次扣减。FY2024 仅披露不重大 LIFO 收益且未量化；三年累计储备均未披露，故 FIFO 存货与还原毛利率保留空值，不能以年度费用累加替代。",
+        "en": "Merchandise gross margin held at 11.1%, earning a green flag for pricing discipline under inflation. LIFO charges were US$142 million in FY2025 and US$206 million in FY2026 and are already in merchandise costs, so no second deduction is permitted. FY2024 disclosed only an unquantified immaterial benefit. No ending cumulative reserve was disclosed for any year, leaving FIFO inventory and restated margin null rather than accumulating annual charges."
+      },
+      "source": {
+        "zh": "FY2024/FY2025/FY2026 Form 10-K，Item 8，Note 1，pp.42、43、44；利润表见 FY2026 p.36。",
+        "en": "FY2024/FY2025/FY2026 Forms 10-K, Item 8, Note 1, pp.42,43,44; the income statement is in FY2026 p.36."
+      }
+    },
+    {
+      "id": "retail_renewal_and_deferred_quality",
+      "name": {
+        "zh": "全球续卡率与递延会员收入质量",
+        "en": "Worldwide renewal and deferred membership quality"
+      },
+      "formula": "Worldwide Membership Renewal Rate",
+      "direction": "higher",
+      "unit": "pct",
+      "valuesByYear": [
+        90.5,
+        89.8,
+        89.8
+      ],
+      "latestValue": 89.8,
+      "thresholds": {
+        "green": 90.0,
+        "yellow": 87.0
+      },
+      "status": "yellow",
+      "metrics": {
+        "worldwideRenewalRatePct": [
+          90.5,
+          89.8,
+          89.8
+        ],
+        "usCanadaRenewalRatePct": [
+          92.9,
+          92.3,
+          92.3
+        ],
+        "deferredMembershipFees": [
+          2501,
+          2854,
+          3006
+        ]
+      },
+      "calculation": {
+        "zh": "FY2026 全球续卡率 89.8%，低于 90.0% 绿线；美加为 92.3%，期末递延会员费为 3,006。",
+        "en": "FY2026 worldwide renewal was 89.8%, below the 90.0% green threshold; North American renewal was 92.3% and deferred fees were 3,006."
+      },
+      "cpaCommentary": {
+        "zh": "全球续卡率为 89.8%，略低于绿灯阈值并需持续监测海外扩张。官方口径追踪报告日前 7–18 个月的续卡，并排除期末前 6 个月内到期会员；海外新会员及线上促销会员续卡率偏低。递延会员费升至 US$3,006M，提供无息负债，但不能替代续卡率质量判断。",
+        "en": "Worldwide renewal reached 89.8%, narrowly missing the green threshold and warranting continued monitoring across international markets. The official trailing calculation captures renewals seven to eighteen months before the reporting date and excludes memberships expiring within six months of year end. International growth and online promotions weigh on renewal. Deferred fees rose to US$3,006 million, providing interest-free financing but not proving renewal quality."
+      },
+      "source": {
+        "zh": "FY2026 Form 10-K，Item 1，p.5；Item 8，Note 1，p.47；FY2024/FY2025 续卡率见各年 Item 1，p.5。",
+        "en": "FY2026 Form 10-K, Item 1, p.5 and Item 8, Note 1, p.47; FY2024/FY2025 renewal rates are in each Item 1, p.5."
+      }
+    },
+    {
+      "id": "retail_ap_inventory_float",
+      "name": {
+        "zh": "应付账款覆盖存货与供应商融资",
+        "en": "Payables coverage of inventory and supplier financing"
+      },
+      "formula": "Accounts Payable / Merchandise Inventories * 100",
+      "direction": "higher",
+      "unit": "pct",
+      "valuesByYear": [
+        104.2,
+        109.2,
+        116.9
+      ],
+      "latestValue": 116.9,
+      "thresholds": {
+        "green": 105.0,
+        "yellow": 90.0
+      },
+      "status": "green",
+      "metrics": {
+        "tradePayables": [
+          19421,
+          19783,
+          22591
+        ],
+        "inventoryNet": [
+          18647,
+          18116,
+          19324
+        ],
+        "dioDays": [
+          29.0,
+          28.0,
+          25.9
+        ]
+      },
+      "calculation": {
+        "zh": "FY2026：22,591 / 19,324 × 100 = 116.9%；平均余额 DIO 为 25.9 天。",
+        "en": "FY2026: 22,591 / 19,324 × 100 = 116.9%; average-balance DIO was 25.9 days."
+      },
+      "cpaCommentary": {
+        "zh": "应付账款覆盖存货 116.9%，绿灯确认供应商融资优势与快速周转。覆盖率连续上升且 DIO 降至 25.9 天，与公司“常在付款前售出存货”的政策一致；但期末比率不能单独证明所有供应商账期改善，仍需结合采购、早付折扣、汇率和季度波动核验。",
+        "en": "Payables covered 116.9% of inventory, earning a green flag for supplier financing and rapid turnover. Coverage rose while DIO fell to 25.9 days, consistent with frequently selling inventory before payment. The period-end ratio alone does not prove better terms for every supplier; purchasing, early-payment discounts, currency and quarterly seasonality still require review."
+      },
+      "source": {
+        "zh": "按 FY2026 Form 10-K，Item 8，pp.36、38、40 及 FY2024 Form 10-K，Item 8，p.37 原数复算；详见研究底稿。业务模式见 FY2026 Item 1，p.3。",
+        "en": "Recomputed from FY2026 Form 10-K, Item 8, pp.36,38,40 and FY2024 Form 10-K, Item 8, p.37; see the audit report. The business model is described in FY2026 Item 1, p.3."
+      }
+    },
+    {
+      "id": "retail_fcf_cash_conversion",
+      "name": {
+        "zh": "自由现金流相对净利润的含金量",
+        "en": "Free cash flow conversion of net income"
+      },
+      "formula": "(Operating Cash Flow - Capital Expenditure) / Net Income * 100",
+      "direction": "higher",
+      "unit": "pct",
+      "valuesByYear": [
+        90.0,
+        96.8,
+        101.7
+      ],
+      "latestValue": 101.7,
+      "thresholds": {
+        "green": 95.0,
+        "yellow": 75.0
+      },
+      "status": "green",
+      "metrics": {
+        "operatingCashFlow_IFRS": [
+          11339,
+          13335,
+          15817
+        ],
+        "capexPPE": [
+          4710,
+          5498,
+          6435
+        ],
+        "freeCashFlow": [
+          6629,
+          7837,
+          9382
+        ],
+        "netProfitIFRS": [
+          7367,
+          8099,
+          9226
+        ],
+        "dividendsPaid": [
+          9041,
+          2183,
+          2458
+        ]
+      },
+      "calculation": {
+        "zh": "FY2026：(15,817 − 6,435) / 9,226 × 100 = 101.7%；FCF 为 9,382。",
+        "en": "FY2026: (15,817 - 6,435) / 9,226 × 100 = 101.7%; FCF was 9,382."
+      },
+      "cpaCommentary": {
+        "zh": "自由现金流达净利润 101.7%，绿灯确认盈利在扩张期仍具现金含量。FY2026 资本开支 US$6,435M 后仍产生 US$9,382M 自由现金流；ASC 842 经营租赁付款已在经营现金流中，不重复扣除。FY2024 已付股息含 US$15/股特别股息，不能与常规派息率混用；期后特别股息另作日后事项披露。",
+        "en": "Free cash flow reached 101.7% of net income, earning a green flag for cash conversion. FY2026 generated US$9,382 million after US$6,435 million of capital expenditure. ASC 842 operating lease payments are already in operating cash flow and are not deducted again. FY2024 dividends included the USD 15 per-share special dividend and cannot define the regular payout ratio; subsequent special dividends remain separate events."
+      },
+      "source": {
+        "zh": "FY2026 Form 10-K，Item 8，Consolidated Statements of Cash Flows，p.40。股息见 Item 8，Note 6，p.54。",
+        "en": "FY2026 Form 10-K, Item 8, Consolidated Statements of Cash Flows, p.40. Dividends are in Item 8, Note 6, p.54."
+      }
+    },
+    {
+      "id": "retail_sbc_buyback_dilution_check",
+      "name": {
+        "zh": "股份薪酬与回购稀释覆盖",
+        "en": "Stock compensation and repurchase dilution coverage"
+      },
+      "formula": "Stock-Based Compensation / Cash Share Repurchases * 100",
+      "direction": "lower",
+      "unit": "pct",
+      "valuesByYear": [
+        116.9,
+        95.2,
+        109.0
+      ],
+      "latestValue": 109.0,
+      "thresholds": {
+        "green": 85.0,
+        "yellow": 105.0
+      },
+      "status": "red",
+      "metrics": {
+        "shareBasedCompensation": [
+          818,
+          860,
+          924
+        ],
+        "shareBuybacks": [
+          700,
+          903,
+          848
+        ],
+        "periodEndSharesMillion": [
+          443.126,
+          443.237,
+          443.266
+        ]
+      },
+      "calculation": {
+        "zh": "FY2026：924 / 848 × 100 = 109.0%；期末股数由 443.237 百万股微增至 443.266 百万股。",
+        "en": "FY2026: 924 / 848 × 100 = 109.0%; period-end shares edged up from 443.237 million to 443.266 million."
+      },
+      "cpaCommentary": {
+        "zh": "股份薪酬达回购支出 109.0%，红灯显示回购对稀释的覆盖不足。该比率比较会计费用与现金支出，不是严格的每股稀释模型；但期末股数三年基本持平且 FY2026 微增，支持回购主要对冲 RSU 而非持续净缩股的判断。资本回报评价应同时纳入常规及特别股息。",
+        "en": "Stock compensation reached 109.0% of repurchases, triggering a red flag for dilution coverage for shareholders. This compares accounting expense with cash outflow and is not a complete per-share dilution model. Nevertheless, broadly flat three-year share counts and a slight FY2026 increase support the view that repurchases mainly offset RSUs rather than drive sustained shrinkage. Regular and special dividends remain essential to capital-return assessment."
+      },
+      "source": {
+        "zh": "FY2026 Form 10-K，Item 8，Consolidated Statements of Cash Flows，p.40。股数见 Item 8，Balance Sheets，p.38。",
+        "en": "FY2026 Form 10-K, Item 8, Consolidated Statements of Cash Flows, p.40. Share counts are in Item 8, Balance Sheets, p.38."
+      }
+    }
+  ],
+  "behavioralMoat": [
+    {
+      "id": "membership_value_flywheel",
+      "title": {
+        "zh": "11% 商品毛利 × 高续卡会员费飞轮",
+        "en": "Low Merchandise Margin x Membership Fee Flywheel"
+      },
+      "psychologyLogic": {
+        "zh": "11.1% 商品毛利率与 92.3% 美加续卡率共同支撑会员费飞轮。开市客以少于 4,000 个核心 SKU、规模采购及 Kirkland Signature 差异化维持低价信任，而非依赖品牌商品高加价；黑钻会员占付费会员 50.3%，贡献全球净销售 75.2%，强化高消费会员黏性。",
+        "en": "An 11.1% merchandise margin and 92.3% North American renewal sustain the membership-fee flywheel through disciplined member value. Costco uses fewer than 4,000 core SKUs, scale procurement and Kirkland Signature differentiation to maintain price trust rather than high branded markups. Executive members reached 50.3% of paid members and generated 75.2% of worldwide net sales, deepening engagement among higher-spending members."
+      },
+      "financialImpact": {
+        "zh": "会员费贡献 50.6% 营业利润，并形成 US$3.01B 无息递延负债供未来确认。会员费 FY2024–FY2026 由 US$4,828M 增至 US$5,907M，黑钻 2% 奖励则作为销售减项而非 SG&A，FY2026 冲减 US$3,383M；低价让渡与会员收入必须放在同一会计框架评价。",
+        "en": "Membership fees supplied 50.6% of operating income and created US$3.01B of deferred revenue for future recognition. Fees rose from US$4,828 million in FY2024 to US$5,907 million in FY2026. The Executive 2% reward reduced sales rather than SG&A by US$3,383 million in FY2026, so member value and fee economics must be assessed within one accounting framework."
+      },
+      "source": {
+        "zh": "FY2026 Form 10-K，Item 1，pp.4、5、7；Item 8，Note 1，p.47 与利润表 p.36。",
+        "en": "FY2026 Form 10-K, Item 1, pp.4,5,7; Item 8, Note 1, p.47 and income statement p.36."
+      }
+    },
+    {
+      "id": "working_capital_machine",
+      "title": {
+        "zh": "极简 SKU × 快速周转 × 供应商融资",
+        "en": "Lean SKUs x Fast Turns x Supplier Financing"
+      },
+      "psychologyLogic": {
+        "zh": "少于 4,000 个 SKU 与 25.9 天存货周转共同压缩营运资金占用并提高单品议价能力。仓储式陈列、交叉转运与有限选品降低处理和人工成本，FY2026 SG&A 仅相当于商品净销售约 9.1%；这种模式把效率优先让渡给会员价格，而不是全部留作毛利。",
+        "en": "Fewer than 4,000 SKUs and 25.9 inventory days tightly constrain working-capital requirements across the global warehouse network. Warehouse displays, cross-docking and curated selection reduce handling and labor costs, with FY2026 SG&A at about 9.1% of net sales. The model passes much of this efficiency to members through price rather than retaining it entirely as margin."
+      },
+      "financialImpact": {
+        "zh": "应付账款覆盖存货 116.9%，现金转换周期仅为 0.9 天，整体融资效率突出。FY2026 应付账款 US$22,591M 超过存货 US$19,324M；LIFO 费用 US$206M 已计入商品成本，可形成时间性税务影响，但累计储备未披露，不能把税盾或 FIFO 还原额虚构为确定金额。",
+        "en": "Payables covered 116.9% of inventory while the cash conversion cycle was only 0.9 days overall. FY2026 payables of US$22,591 million exceeded inventory of US$19,324 million. The US$206 million LIFO charge is already in merchandise costs and can create timing-related tax effects, but the undisclosed cumulative reserve prevents any fabricated tax-shield total or FIFO restatement."
+      },
+      "source": {
+        "zh": "FY2026 Form 10-K，Item 1，pp.3–4；Item 7，p.29；Item 8，Note 1，p.44 与报表 pp.36、38、40。",
+        "en": "FY2026 Form 10-K, Item 1, pp.3-4; Item 7, p.29; Item 8, Note 1, p.44 and statements pp.36,38,40."
+      }
+    },
+    {
+      "id": "property_and_valuation_boundary",
+      "title": {
+        "zh": "自有物业安全垫 × 高市盈率估值纪律",
+        "en": "Property Ownership x Valuation Discipline"
+      },
+      "psychologyLogic": {
+        "zh": "80.4% 自有土地及建筑仓库降低租金风险，却不消除估值风险。755 个仓库自有土地及建筑，另有 136 个仅租土地但自有建筑；物业控制隔离部分租金通胀并支持长期选址，但全球续卡率 89.8%、国际执行与资本开支仍要求审慎回报检验。",
+        "en": "Owning land and buildings at 80.4% of warehouses reduces rent exposure but not valuation risk. Costco owns both land and buildings at 755 warehouses and owns buildings at another 136 land-only leases. Property control mitigates some rent inflation and supports durable locations, while 89.8% worldwide renewal, international execution and capital expenditure still demand disciplined return analysis."
+      },
+      "financialImpact": {
+        "zh": "50.47 倍静态市盈率要求增长、利润率与资本回报持续兑现多年。基准 FCFF 情景每股 US$420.29，相对 2026-12-22 收盘 US$1,047.70 为 -59.9% 情景差；期后特别股息会降低现金，不应被当作额外经营价值。好公司不等于便宜价格，估值结果不是目标价或投资建议。",
+        "en": "A 50.47 times static earnings multiple demands durable growth, margins and capital returns over many years. The base FCFF scenario yields US$420.29 per share, a -59.9% scenario difference from the US$1,047.70 close on 2026-12-22. A subsequent special dividend reduces cash and is not additional operating value. A good company is not necessarily a cheap price; this is not a target or investment advice."
+      },
+      "source": {
+        "zh": "FY2026 Form 10-K，Item 2，p.20；Item 8，Note 5，p.52；Yahoo Finance 2026-12-22 收盘快照；FCFF 复算见研究底稿。",
+        "en": "FY2026 Form 10-K, Item 2, p.20 and Item 8, Note 5, p.52; Yahoo Finance close snapshot on 2026-12-22; FCFF recomputation is in the audit report."
+      }
+    }
+  ],
+  "dcfAssumptionsBase": {
+    "valuationModel": "fcff",
+    "projectionYears": 5,
+    "revenueCagr5YrBasePct": 8.0,
+    "grossMarginTargetPct": 13.0,
+    "ebitMarginTargetPct": 4.2,
+    "effectiveTaxRatePct": 25.0,
+    "capexPctOfRevenue": 2.15,
+    "daPctOfRevenue": 1.0,
+    "nwcChangePctOfRevenueDelta": -1.0,
+    "waccBasePct": 7.8,
+    "terminalGrowthPct": 3.25,
+    "comparableMultiples": {
+      "peers": [
+        "Walmart Inc. (WMT.US)",
+        "BJ's Wholesale Club (BJ.US)",
+        "Target Corp. (TGT.US)",
+        "Home Depot (HD.US)"
+      ],
+      "targetPERange": [
+        26.0,
+        36.0
+      ],
+      "targetEvEbitdaRange": [
+        16.0,
+        22.0
+      ]
+    },
+    "rationale": {
+      "zh": "本情景以 FY2026 营业总收入 US$303,154M 为基数，五年收入复合增速 8.0%；GAAP 营业利润率由工作台展示值 3.9% 线性过渡至 4.2%，绝不因旧界面下限而虚增。13.0% 综合毛利率目标仅作经营参照，不直接进入 FCFF。税率 25.0%、CapEx/收入 2.15%、折旧摊销/收入 1.0%、营运资金变动为收入增量的 -1.0%，WACC 7.8%、永续增长 3.25%。按年末折现，显性期 FCFF 现值 US$30,244.3M，终值现值 US$144,009.5M，企业价值 US$174,253.9M；加 FY2026 扣债务与 ASC 842 经营租赁后的净现金 US$12,533.0M，股权价值 US$186,786.9M，除以 444.427 百万股得每股 US$420.29。相对 2026-12-22 参考收盘 US$1,047.70 为 -59.9% 情景差；参考价对应 FY2026 摊薄 EPS 的静态市盈率 50.47 倍，Yahoo 滚动市盈率为 46.81 倍。该净现金为期末历史口径，未机械扣除期后特别股息。好公司不等于便宜价格，本结果不是目标价或投资建议。",
+      "en": "This scenario compounds FY2026 revenue of US$303,154 million at 8.0% for five years and fades GAAP operating margin linearly from the displayed workbench value of 3.9% to 4.2%, without inflating it for a legacy interface limit. The 13.0% gross-margin target is contextual and does not enter FCFF directly. Assumptions are a 25.0% tax rate, 2.15% capital expenditure, 1.0% depreciation and amortisation, working-capital change at -1.0% of revenue growth, a 7.8% WACC and 3.25% terminal growth. Year-end discounting gives explicit-period FCFF present value of US$30,244.3 million, terminal present value of US$144,009.5 million and enterprise value of US$174,253.9 million. Adding FY2026 net cash after debt and ASC 842 operating leases of US$12,533.0 million gives equity value of US$186,786.9 million, or US$420.29 per share using 444.427 million diluted shares. This is a -59.9% scenario difference from the US$1,047.70 reference close on 2026-12-22, representing 50.47 times FY2026 diluted EPS; Yahoo's trailing multiple was 46.81 times. Net cash is the historical year-end measure and is not mechanically reduced for the subsequent special dividend. A good company is not necessarily a cheap price; this is not a target price or investment advice."
+    }
+  },
+  "managementCredibility": {
+    "overallScorePct": 90.0,
+    "verdict": {
+      "zh": "14 条可验证事项中 10 条已届满，8 条兑现或超额、2 条部分兑现、0 条未达或延后，评分 90.0；4 条 ongoing 不计分。未届满 FY2027 计划不进入分母。",
+      "en": "Of 14 verifiable items, 10 matured: 8 met or exceeded, 2 partial and 0 missed or delayed, producing 90.0. 4 ongoing items are unscored, and immature FY2027 plans are excluded from the denominator."
+    },
+    "promises": [
+      {
+        "id": "P01",
+        "dateOrReportMade": {
+          "zh": "2023-10-11，FY2023 Form 10-K。",
+          "en": "2023-10-11, FY2023 Form 10-K."
+        },
+        "executive": {
+          "zh": "Costco 管理层；时任 CEO Craig Jelinek，执行期 CEO Ron Vachris。",
+          "en": "Costco management; then-CEO Craig Jelinek, with execution under CEO Ron Vachris."
+        },
+        "category": {
+          "zh": "开店计划",
+          "en": "Warehouse openings"
+        },
+        "promiseStatement": {
+          "zh": "FY2024 计划最多开设 28 家仓库，含 1 家搬迁。",
+          "en": "Open up to 28 warehouses in FY2024, including one relocation."
+        },
+        "targetPeriod": {
+          "zh": "FY2024",
+          "en": "FY2024"
+        },
+        "targetMetric": {
+          "zh": "毛开店最多 28 家，含 1 家搬迁。",
+          "en": "Up to 28 gross openings, including one relocation."
+        },
+        "actualResult": {
+          "zh": "实际开设 30 家，含 1 家搬迁；仓库数由 861 增至 890，净增 29 家。",
+          "en": "Opened 30 warehouses including one relocation; the network rose from 861 to 890, a net increase of 29."
+        },
+        "achievementRatioPct": null,
+        "status": "exceeded",
+        "sourcePromise": {
+          "zh": "FY2023 Form 10-K，Item 7—Capital Expenditure Plans，p.26。https://www.sec.gov/Archives/edgar/data/909832/000090983223000042/cost-20230903.htm",
+          "en": "FY2023 Form 10-K, Item 7-Capital Expenditure Plans, p.26. https://www.sec.gov/Archives/edgar/data/909832/000090983223000042/cost-20230903.htm"
+        },
+        "sourceActual": {
+          "zh": "FY2024 Form 10-K，Item 1 p.3 与 Item 7 pp.28–29。https://www.sec.gov/Archives/edgar/data/909832/000090983224000049/cost-20240901.htm",
+          "en": "FY2024 Form 10-K, Item 1 p.3 and Item 7 pp.28-29. https://www.sec.gov/Archives/edgar/data/909832/000090983224000049/cost-20240901.htm"
+        },
+        "evidenceTier": "T1",
+        "verificationNote": {
+          "zh": "30 家高于 28 家计划数；净增与期末仓库数差一致。",
+          "en": "Thirty openings exceeded the stated 28, and the net increase reconciles to year-end warehouse counts."
+        },
+        "scoringMethod": {
+          "zh": "exceeded/met=100，partial=50，missed/delayed=0；ongoing/pending 剔除分母。",
+          "en": "exceeded/met=100, partial=50, missed/delayed=0; ongoing/pending are excluded from the denominator."
+        }
+      },
+      {
+        "id": "P02",
+        "dateOrReportMade": {
+          "zh": "2024-10-09，FY2024 Form 10-K。",
+          "en": "2024-10-09, FY2024 Form 10-K."
+        },
+        "executive": {
+          "zh": "CEO Ron Vachris 与 CFO Gary Millerchip。",
+          "en": "CEO Ron Vachris and CFO Gary Millerchip."
+        },
+        "category": {
+          "zh": "开店计划",
+          "en": "Warehouse openings"
+        },
+        "promiseStatement": {
+          "zh": "FY2025 计划最多开设 29 家仓库，含 3 家搬迁。",
+          "en": "Open up to 29 warehouses in FY2025, including three relocations."
+        },
+        "targetPeriod": {
+          "zh": "FY2025",
+          "en": "FY2025"
+        },
+        "targetMetric": {
+          "zh": "毛开店最多 29 家，含 3 家搬迁。",
+          "en": "Up to 29 gross openings, including three relocations."
+        },
+        "actualResult": {
+          "zh": "实际开设 27 家，含 3 家搬迁；仓库数由 890 增至 914，净增 24 家并跨过 900 家。",
+          "en": "Opened 27 warehouses including three relocations; the network rose from 890 to 914, adding 24 net warehouses and passing 900."
+        },
+        "achievementRatioPct": 93.1,
+        "status": "partial",
+        "sourcePromise": {
+          "zh": "FY2024 Form 10-K，Item 7—Capital Expenditure Plans，pp.28–29。https://www.sec.gov/Archives/edgar/data/909832/000090983224000049/cost-20240901.htm",
+          "en": "FY2024 Form 10-K, Item 7-Capital Expenditure Plans, pp.28-29. https://www.sec.gov/Archives/edgar/data/909832/000090983224000049/cost-20240901.htm"
+        },
+        "sourceActual": {
+          "zh": "FY2025 Form 10-K，Item 1 p.3 与 Item 7 pp.25、29。https://www.sec.gov/Archives/edgar/data/909832/000090983225000101/cost-20250831.htm",
+          "en": "FY2025 Form 10-K, Item 1 p.3 and Item 7 pp.25,29. https://www.sec.gov/Archives/edgar/data/909832/000090983225000101/cost-20250831.htm"
+        },
+        "evidenceTier": "T1",
+        "verificationNote": {
+          "zh": "实际低于所列 29 家；因原文为 up to，审慎记 partial 而非 missed。",
+          "en": "Actual openings were below the stated 29; because the wording was up to, the item is conservatively partial rather than missed."
+        },
+        "scoringMethod": {
+          "zh": "exceeded/met=100，partial=50，missed/delayed=0；ongoing/pending 剔除分母。",
+          "en": "exceeded/met=100, partial=50, missed/delayed=0; ongoing/pending are excluded from the denominator."
+        }
+      },
+      {
+        "id": "P03",
+        "dateOrReportMade": {
+          "zh": "2025-10-08，FY2025 Form 10-K。",
+          "en": "2025-10-08, FY2025 Form 10-K."
+        },
+        "executive": {
+          "zh": "CEO Ron Vachris 与 CFO Gary Millerchip。",
+          "en": "CEO Ron Vachris and CFO Gary Millerchip."
+        },
+        "category": {
+          "zh": "开店计划",
+          "en": "Warehouse openings"
+        },
+        "promiseStatement": {
+          "zh": "FY2026 计划最多开设 35 家仓库，含 5 家搬迁。",
+          "en": "Open up to 35 warehouses in FY2026, including five relocations."
+        },
+        "targetPeriod": {
+          "zh": "FY2026",
+          "en": "FY2026"
+        },
+        "targetMetric": {
+          "zh": "毛开店最多 35 家，含 5 家搬迁。",
+          "en": "Up to 35 gross openings, including five relocations."
+        },
+        "actualResult": {
+          "zh": "实际开设 28 家，含 3 家搬迁；仓库数由 914 增至 939，净增 25 家。",
+          "en": "Opened 28 warehouses including three relocations; the network rose from 914 to 939, a net increase of 25."
+        },
+        "achievementRatioPct": 80.0,
+        "status": "partial",
+        "sourcePromise": {
+          "zh": "FY2025 Form 10-K，Item 7—Capital Expenditure Plans，p.29。https://www.sec.gov/Archives/edgar/data/909832/000090983225000101/cost-20250831.htm",
+          "en": "FY2025 Form 10-K, Item 7-Capital Expenditure Plans, p.29. https://www.sec.gov/Archives/edgar/data/909832/000090983225000101/cost-20250831.htm"
+        },
+        "sourceActual": {
+          "zh": "FY2026 Form 10-K，Item 1 p.3 与 Item 7 pp.25、29。https://www.sec.gov/Archives/edgar/data/909832/000090983226000093/cost-20260830.htm",
+          "en": "FY2026 Form 10-K, Item 1 p.3 and Item 7 pp.25,29. https://www.sec.gov/Archives/edgar/data/909832/000090983226000093/cost-20260830.htm"
+        },
+        "evidenceTier": "T1",
+        "verificationNote": {
+          "zh": "毛开店与搬迁数均低于计划；因原文为 up to，记 partial。",
+          "en": "Gross openings and relocations were below plan; the up-to wording supports a partial classification."
+        },
+        "scoringMethod": {
+          "zh": "exceeded/met=100，partial=50，missed/delayed=0；ongoing/pending 剔除分母。",
+          "en": "exceeded/met=100, partial=50, missed/delayed=0; ongoing/pending are excluded from the denominator."
+        }
+      },
+      {
+        "id": "P04",
+        "dateOrReportMade": {
+          "zh": "2026-10-07，FY2026 Form 10-K。",
+          "en": "2026-10-07, FY2026 Form 10-K."
+        },
+        "executive": {
+          "zh": "CEO Ron Vachris 与 CFO Gary Millerchip。",
+          "en": "CEO Ron Vachris and CFO Gary Millerchip."
+        },
+        "category": {
+          "zh": "开店计划",
+          "en": "Warehouse openings"
+        },
+        "promiseStatement": {
+          "zh": "FY2027 计划最多开设 33 家仓库，含 5 家搬迁。",
+          "en": "Open up to 33 warehouses in FY2027, including five relocations."
+        },
+        "targetPeriod": {
+          "zh": "FY2027，尚未届满。",
+          "en": "FY2027, not yet complete."
+        },
+        "targetMetric": {
+          "zh": "毛开店最多 33 家，含 5 家搬迁。",
+          "en": "Up to 33 gross openings, including five relocations."
+        },
+        "actualResult": {
+          "zh": "Q1 已开 12 家、含 3 家搬迁，净增 9 家；2026-11-22 为 948 家，公司维持其余季度再开 21 家的计划。2026-12-10 公告为 951 家，属于较晚时点，不与季末数混用。",
+          "en": "Q1 included 12 openings with three relocations and nine net additions, reaching 948 at 2026-11-22; plans for 21 more were maintained. The later 2026-12-10 release reported 951 and is not mixed with the quarter-end count."
+        },
+        "achievementRatioPct": null,
+        "status": "ongoing",
+        "sourcePromise": {
+          "zh": "FY2026 Form 10-K，Item 7—Capital Expenditure Plans，p.29。https://www.sec.gov/Archives/edgar/data/909832/000090983226000093/cost-20260830.htm",
+          "en": "FY2026 Form 10-K, Item 7-Capital Expenditure Plans, p.29. https://www.sec.gov/Archives/edgar/data/909832/000090983226000093/cost-20260830.htm"
+        },
+        "sourceActual": {
+          "zh": "Q1 FY2027 Form 10-Q，Item 2 pp.20、25–26；2026-12-10 业绩公告。https://www.sec.gov/Archives/edgar/data/909832/000090983226000185/cost-20261122.htm",
+          "en": "Q1 FY2027 Form 10-Q, Item 2 pp.20,25-26, and the 2026-12-10 earnings release. https://www.sec.gov/Archives/edgar/data/909832/000090983226000185/cost-20261122.htm"
+        },
+        "evidenceTier": "T1",
+        "verificationNote": {
+          "zh": "财年未结束，期中开店不线性年化，也不提前计分。",
+          "en": "The fiscal year is incomplete; interim openings are not annualised or scored early."
+        },
+        "scoringMethod": {
+          "zh": "exceeded/met=100，partial=50，missed/delayed=0；ongoing/pending 剔除分母。",
+          "en": "exceeded/met=100, partial=50, missed/delayed=0; ongoing/pending are excluded from the denominator."
+        }
+      },
+      {
+        "id": "P05",
+        "dateOrReportMade": {
+          "zh": "2023-10-11，FY2023 Form 10-K。",
+          "en": "2023-10-11, FY2023 Form 10-K."
+        },
+        "executive": {
+          "zh": "Costco 管理层。",
+          "en": "Costco management."
+        },
+        "category": {
+          "zh": "资本开支",
+          "en": "Capital expenditure"
+        },
+        "promiseStatement": {
+          "zh": "FY2024 资本开支计划为 US$4.4B–US$4.6B。",
+          "en": "FY2024 capital expenditure was planned at US$4.4 billion to US$4.6 billion."
+        },
+        "targetPeriod": {
+          "zh": "FY2024",
+          "en": "FY2024"
+        },
+        "targetMetric": {
+          "zh": "资本开支 US$4,400M–US$4,600M。",
+          "en": "Capital expenditure of US$4,400 million to US$4,600 million."
+        },
+        "actualResult": {
+          "zh": "实际资本开支 US$4,710M，比区间上限高 US$110M，约 2.4%。",
+          "en": "Actual capital expenditure was US$4,710 million, US$110 million or about 2.4% above the upper bound."
+        },
+        "achievementRatioPct": null,
+        "status": "exceeded",
+        "sourcePromise": {
+          "zh": "FY2023 Form 10-K，Item 7—Capital Expenditure Plans，p.26。https://www.sec.gov/Archives/edgar/data/909832/000090983223000042/cost-20230903.htm",
+          "en": "FY2023 Form 10-K, Item 7-Capital Expenditure Plans, p.26. https://www.sec.gov/Archives/edgar/data/909832/000090983223000042/cost-20230903.htm"
+        },
+        "sourceActual": {
+          "zh": "FY2024 Form 10-K，Item 7 pp.28–29 与 Item 8 现金流量表 p.39。https://www.sec.gov/Archives/edgar/data/909832/000090983224000049/cost-20240901.htm",
+          "en": "FY2024 Form 10-K, Item 7 pp.28-29 and Item 8 cash-flow statement p.39. https://www.sec.gov/Archives/edgar/data/909832/000090983224000049/cost-20240901.htm"
+        },
+        "evidenceTier": "T1",
+        "verificationNote": {
+          "zh": "exceeded 仅表示金额高于计划上限，不把资本开支超支解释为正面经营事件。",
+          "en": "Exceeded describes only spending above the planned ceiling and does not present overspending as a positive operating outcome."
+        },
+        "scoringMethod": {
+          "zh": "exceeded/met=100，partial=50，missed/delayed=0；ongoing/pending 剔除分母。",
+          "en": "exceeded/met=100, partial=50, missed/delayed=0; ongoing/pending are excluded from the denominator."
+        }
+      },
+      {
+        "id": "P06",
+        "dateOrReportMade": {
+          "zh": "2025-10-08，FY2025 Form 10-K。",
+          "en": "2025-10-08, FY2025 Form 10-K."
+        },
+        "executive": {
+          "zh": "CEO Ron Vachris 与 CFO Gary Millerchip。",
+          "en": "CEO Ron Vachris and CFO Gary Millerchip."
+        },
+        "category": {
+          "zh": "资本开支",
+          "en": "Capital expenditure"
+        },
+        "promiseStatement": {
+          "zh": "FY2026 资本开支计划为 US$6.0B–US$6.5B。",
+          "en": "FY2026 capital expenditure was planned at US$6.0 billion to US$6.5 billion."
+        },
+        "targetPeriod": {
+          "zh": "FY2026",
+          "en": "FY2026"
+        },
+        "targetMetric": {
+          "zh": "资本开支 US$6,000M–US$6,500M。",
+          "en": "Capital expenditure of US$6,000 million to US$6,500 million."
+        },
+        "actualResult": {
+          "zh": "实际资本开支 US$6,435M，落在计划区间内并接近上限。",
+          "en": "Actual capital expenditure was US$6,435 million, within the guided range and near its upper bound."
+        },
+        "achievementRatioPct": null,
+        "status": "met",
+        "sourcePromise": {
+          "zh": "FY2025 Form 10-K，Item 7—Capital Expenditure Plans，p.29。https://www.sec.gov/Archives/edgar/data/909832/000090983225000101/cost-20250831.htm",
+          "en": "FY2025 Form 10-K, Item 7-Capital Expenditure Plans, p.29. https://www.sec.gov/Archives/edgar/data/909832/000090983225000101/cost-20250831.htm"
+        },
+        "sourceActual": {
+          "zh": "FY2026 Form 10-K，Item 7 p.29 与 Item 8 现金流量表 p.40。https://www.sec.gov/Archives/edgar/data/909832/000090983226000093/cost-20260830.htm",
+          "en": "FY2026 Form 10-K, Item 7 p.29 and Item 8 cash-flow statement p.40. https://www.sec.gov/Archives/edgar/data/909832/000090983226000093/cost-20260830.htm"
+        },
+        "evidenceTier": "T1",
+        "verificationNote": {
+          "zh": "实际值可直接与官方区间核对，记 met。",
+          "en": "The actual amount falls directly within the official range and is classified as met."
+        },
+        "scoringMethod": {
+          "zh": "exceeded/met=100，partial=50，missed/delayed=0；ongoing/pending 剔除分母。",
+          "en": "exceeded/met=100, partial=50, missed/delayed=0; ongoing/pending are excluded from the denominator."
+        }
+      },
+      {
+        "id": "P07",
+        "dateOrReportMade": {
+          "zh": "2026-10-07，FY2026 Form 10-K。",
+          "en": "2026-10-07, FY2026 Form 10-K."
+        },
+        "executive": {
+          "zh": "CEO Ron Vachris 与 CFO Gary Millerchip。",
+          "en": "CEO Ron Vachris and CFO Gary Millerchip."
+        },
+        "category": {
+          "zh": "资本开支",
+          "en": "Capital expenditure"
+        },
+        "promiseStatement": {
+          "zh": "FY2027 计划资本开支约 US$7.5B。",
+          "en": "FY2027 capital expenditure was planned at approximately US$7.5 billion."
+        },
+        "targetPeriod": {
+          "zh": "FY2027，尚未届满。",
+          "en": "FY2027, not yet complete."
+        },
+        "targetMetric": {
+          "zh": "全年资本开支约 US$7,500M。",
+          "en": "Full-year capital expenditure of approximately US$7,500 million."
+        },
+        "actualResult": {
+          "zh": "Q1 已投入 US$2,180M，约为全年计划的 29.1%；公司维持约 US$7.5B 计划。",
+          "en": "Q1 expenditure was US$2,180 million, about 29.1% of the annual plan, which remained approximately US$7.5 billion."
+        },
+        "achievementRatioPct": null,
+        "status": "ongoing",
+        "sourcePromise": {
+          "zh": "FY2026 Form 10-K，Item 7—Capital Expenditure Plans，p.29。https://www.sec.gov/Archives/edgar/data/909832/000090983226000093/cost-20260830.htm",
+          "en": "FY2026 Form 10-K, Item 7-Capital Expenditure Plans, p.29. https://www.sec.gov/Archives/edgar/data/909832/000090983226000093/cost-20260830.htm"
+        },
+        "sourceActual": {
+          "zh": "Q1 FY2027 Form 10-Q，Item 1 现金流量表 p.7 与 Item 2 pp.25–26。https://www.sec.gov/Archives/edgar/data/909832/000090983226000185/cost-20261122.htm",
+          "en": "Q1 FY2027 Form 10-Q, Item 1 cash-flow statement p.7 and Item 2 pp.25-26. https://www.sec.gov/Archives/edgar/data/909832/000090983226000185/cost-20261122.htm"
+        },
+        "evidenceTier": "T1",
+        "verificationNote": {
+          "zh": "财年未结束，资本开支不可按 Q1 简单线性年化，ongoing 不计分。",
+          "en": "The year is incomplete; quarterly capital expenditure is not simply annualised, and the ongoing item is unscored."
+        },
+        "scoringMethod": {
+          "zh": "exceeded/met=100，partial=50，missed/delayed=0；ongoing/pending 剔除分母。",
+          "en": "exceeded/met=100, partial=50, missed/delayed=0; ongoing/pending are excluded from the denominator."
+        }
+      },
+      {
+        "id": "P08",
+        "dateOrReportMade": {
+          "zh": "2024-07-10 公告，2024-09-01 生效；FY2024 Form 10-K 给出收入预估。",
+          "en": "Announced 2024-07-10 and effective 2024-09-01; the FY2024 Form 10-K supplied the revenue estimate."
+        },
+        "executive": {
+          "zh": "Costco 管理层；CEO Ron Vachris 与 CFO Gary Millerchip。",
+          "en": "Costco management, CEO Ron Vachris and CFO Gary Millerchip."
+        },
+        "category": {
+          "zh": "会员费与续卡",
+          "en": "Membership fees and renewal"
+        },
+        "promiseStatement": {
+          "zh": "美加普通会员年费由 US$60 升至 US$65，Executive 由 US$120 升至 US$130；预计两年增收约 US$370M，其中 FY2025 约 US$190M。",
+          "en": "United States and Canada standard annual fees rose from US$60 to US$65 and Executive fees from US$120 to US$130, with approximately US$370 million of incremental revenue expected over two years, including US$190 million in FY2025."
+        },
+        "targetPeriod": {
+          "zh": "FY2025–FY2026，并观察 FY2027 Q1 续卡韧性。",
+          "en": "FY2025-FY2026, with renewal resilience observed through Q1 FY2027."
+        },
+        "targetMetric": {
+          "zh": "两年费率调整增收约 US$370M；FY2025 约 US$190M。",
+          "en": "Approximately US$370 million of fee-increase revenue over two years, including about US$190 million in FY2025."
+        },
+        "actualResult": {
+          "zh": "FY2025 会员费增加 US$495M，费率调整约占 40% 即约 US$198M；FY2026 增加 US$584M，费率调整约占 30% 即约 US$175M，两年合计约 US$373M。付费会员 76.2→81.0→84.1→84.6 百万；美加续卡率 92.9%→92.3%→92.3%→92.4%，全球 90.5%→89.8%→89.8%→90.0%。",
+          "en": "FY2025 membership fees rose US$495 million, with about 40% or US$198 million from the fee change; FY2026 rose US$584 million, with about 30% or US$175 million, totalling approximately US$373 million. Paid members moved from 76.2 to 81.0, 84.1 and 84.6 million. North American renewal moved from 92.9% to 92.3%, 92.3% and 92.4%; worldwide renewal moved from 90.5% to 89.8%, 89.8% and 90.0%."
+        },
+        "achievementRatioPct": 100.8,
+        "status": "met",
+        "sourcePromise": {
+          "zh": "2024-07-10 Form 8-K Exhibit 99.1（无印刷页码）；FY2024 Form 10-K Item 7 p.26。https://www.sec.gov/Archives/edgar/data/909832/000090983224000036/costex9918-k71024.htm",
+          "en": "Form 8-K Exhibit 99.1 dated 2024-07-10, unnumbered release, and FY2024 Form 10-K Item 7 p.26. https://www.sec.gov/Archives/edgar/data/909832/000090983224000036/costex9918-k71024.htm"
+        },
+        "sourceActual": {
+          "zh": "FY2025 Form 10-K Item 7 pp.26–27；FY2026 Form 10-K Item 7 pp.26–27；Q1 FY2027 Form 10-Q Item 2 p.23。https://www.sec.gov/Archives/edgar/data/909832/000090983226000093/cost-20260830.htm",
+          "en": "FY2025 Form 10-K Item 7 pp.26-27, FY2026 Form 10-K Item 7 pp.26-27 and Q1 FY2027 Form 10-Q Item 2 p.23. https://www.sec.gov/Archives/edgar/data/909832/000090983226000093/cost-20260830.htm"
+        },
+        "evidenceTier": "T1",
+        "verificationNote": {
+          "zh": "两年推算约 US$373M 达到约 US$370M 目标；续卡率先小幅回落后回稳。公司未承诺续卡率不得下降，不另设零流失条件。",
+          "en": "Estimated two-year fee revenue of about US$373 million met the approximate US$370 million objective, while renewal stabilised after a modest decline. No zero-decline renewal commitment was invented."
+        },
+        "scoringMethod": {
+          "zh": "exceeded/met=100，partial=50，missed/delayed=0；ongoing/pending 剔除分母。",
+          "en": "exceeded/met=100, partial=50, missed/delayed=0; ongoing/pending are excluded from the denominator."
+        }
+      },
+      {
+        "id": "P09",
+        "dateOrReportMade": {
+          "zh": "2023-12-14，董事会宣派。",
+          "en": "Declared by the Board on 2023-12-14."
+        },
+        "executive": {
+          "zh": "Costco 董事会。",
+          "en": "Costco Board of Directors."
+        },
+        "category": {
+          "zh": "特别股息",
+          "en": "Special dividend"
+        },
+        "promiseStatement": {
+          "zh": "FY2024 每股 US$15 特别股息，2023-12-28 登记、2024-01-12 支付，公告估计约 US$6.7B。",
+          "en": "A FY2024 special dividend of US$15 per share, with record date 2023-12-28 and payment date 2024-01-12, initially estimated at approximately US$6.7 billion."
+        },
+        "targetPeriod": {
+          "zh": "FY2024，支付日 2024-01-12。",
+          "en": "FY2024, with payment on 2024-01-12."
+        },
+        "targetMetric": {
+          "zh": "按每股 US$15 于指定日期完成支付。",
+          "en": "Complete payment of US$15 per share on the specified date."
+        },
+        "actualResult": {
+          "zh": "已按期支付；FY2024 Form 10-K 记录实际总额约 US$6,655M。",
+          "en": "Payment occurred as scheduled; the FY2024 Form 10-K recorded an actual aggregate amount of approximately US$6,655 million."
+        },
+        "achievementRatioPct": null,
+        "status": "met",
+        "sourcePromise": {
+          "zh": "2023-12-14 Form 8-K Exhibit 99.1（无印刷页码）。https://www.sec.gov/Archives/edgar/data/909832/000090983223000062/costex9918-k121423.htm",
+          "en": "Form 8-K Exhibit 99.1 dated 2023-12-14, unnumbered release. https://www.sec.gov/Archives/edgar/data/909832/000090983223000062/costex9918-k121423.htm"
+        },
+        "sourceActual": {
+          "zh": "FY2024 Form 10-K，Item 7—Dividends p.29 与 Item 8—Equity。https://www.sec.gov/Archives/edgar/data/909832/000090983224000049/cost-20240901.htm",
+          "en": "FY2024 Form 10-K, Item 7-Dividends p.29 and Item 8-Equity. https://www.sec.gov/Archives/edgar/data/909832/000090983224000049/cost-20240901.htm"
+        },
+        "evidenceTier": "T1",
+        "verificationNote": {
+          "zh": "US$6.7B 是宣派时约数，US$6,655M 是后续文件实际数，两者不混用。",
+          "en": "US$6.7 billion was the announcement estimate, while US$6,655 million was the subsequent actual amount; the measures are not conflated."
+        },
+        "scoringMethod": {
+          "zh": "exceeded/met=100，partial=50，missed/delayed=0；ongoing/pending 剔除分母。",
+          "en": "exceeded/met=100, partial=50, missed/delayed=0; ongoing/pending are excluded from the denominator."
+        }
+      },
+      {
+        "id": "P10",
+        "dateOrReportMade": {
+          "zh": "2026-11-10，董事会宣派。",
+          "en": "Declared by the Board on 2026-11-10."
+        },
+        "executive": {
+          "zh": "Costco 董事会。",
+          "en": "Costco Board of Directors."
+        },
+        "category": {
+          "zh": "特别股息",
+          "en": "Special dividend"
+        },
+        "promiseStatement": {
+          "zh": "每股 US$30 特别股息，2026-11-24 登记、2026-12-04 支付，公告估计约 US$13.3B。",
+          "en": "A special dividend of US$30 per share, with record date 2026-11-24 and payment date 2026-12-04, initially estimated at approximately US$13.3 billion."
+        },
+        "targetPeriod": {
+          "zh": "Q1 FY2027 日后支付事项，支付日 2026-12-04。",
+          "en": "A Q1 FY2027 subsequent payment event dated 2026-12-04."
+        },
+        "targetMetric": {
+          "zh": "按每股 US$30 于指定日期完成支付。",
+          "en": "Complete payment of US$30 per share on the specified date."
+        },
+        "actualResult": {
+          "zh": "已于 2026-12-04 支付；Q1 FY2027 Form 10-Q 记录精确总额 US$13,314M。该行动属于日历 2026 年底及 Q1 FY2027，不进入 FY2026 历史数组。",
+          "en": "The dividend was paid on 2026-12-04; the Q1 FY2027 Form 10-Q recorded an exact aggregate payment of US$13,314 million. This calendar-2026 action belongs to Q1 FY2027 and is excluded from FY2026 historical arrays."
+        },
+        "achievementRatioPct": null,
+        "status": "met",
+        "sourcePromise": {
+          "zh": "2026-11-10 Form 8-K Exhibit 99.1（无印刷页码）。https://www.sec.gov/Archives/edgar/data/909832/000090983226000134/costex9918-k111026.htm",
+          "en": "Form 8-K Exhibit 99.1 dated 2026-11-10, unnumbered release. https://www.sec.gov/Archives/edgar/data/909832/000090983226000134/costex9918-k111026.htm"
+        },
+        "sourceActual": {
+          "zh": "Q1 FY2027 Form 10-Q，Item 1 Note 5—Equity p.11 与 Item 2 p.26。https://www.sec.gov/Archives/edgar/data/909832/000090983226000185/cost-20261122.htm",
+          "en": "Q1 FY2027 Form 10-Q, Item 1 Note 5-Equity p.11 and Item 2 p.26. https://www.sec.gov/Archives/edgar/data/909832/000090983226000185/cost-20261122.htm"
+        },
+        "evidenceTier": "T1",
+        "verificationNote": {
+          "zh": "支付日及 US$13,314M 均获官方确认；公告与 10-Q 未列具体除息日，不以第三方日历补写。",
+          "en": "The payment date and US$13,314 million are officially confirmed. No precise ex-dividend date is supplied in the reviewed announcement or Form 10-Q, so no third-party date is substituted."
+        },
+        "scoringMethod": {
+          "zh": "exceeded/met=100，partial=50，missed/delayed=0；ongoing/pending 剔除分母。",
+          "en": "exceeded/met=100, partial=50, missed/delayed=0; ongoing/pending are excluded from the denominator."
+        }
+      },
+      {
+        "id": "P11",
+        "dateOrReportMade": {
+          "zh": "2026-11-10，董事会授权。",
+          "en": "Authorised by the Board on 2026-11-10."
+        },
+        "executive": {
+          "zh": "Costco 董事会。",
+          "en": "Costco Board of Directors."
+        },
+        "category": {
+          "zh": "股票回购",
+          "en": "Share repurchases"
+        },
+        "promiseStatement": {
+          "zh": "重新授权最多 US$4.0B 回购，有效期至 2030 年 11 月，取代 2023 年计划。",
+          "en": "Reauthorise up to US$4.0 billion of repurchases through November 2030, replacing the 2023 programme."
+        },
+        "targetPeriod": {
+          "zh": "2026-11-10 至 2030 年 11 月，尚未届满。",
+          "en": "From 2026-11-10 through November 2030, not yet complete."
+        },
+        "targetMetric": {
+          "zh": "在授权期内按市场条件执行最多 US$4.0B 回购。",
+          "en": "Execute up to US$4.0 billion of repurchases over the authorisation period as conditions warrant."
+        },
+        "actualResult": {
+          "zh": "授权已生效；Q1 FY2027 末尚余 US$3,980M 额度。",
+          "en": "The authorisation took effect; US$3,980 million remained available at the end of Q1 FY2027."
+        },
+        "achievementRatioPct": null,
+        "status": "ongoing",
+        "sourcePromise": {
+          "zh": "2026-11-10 Form 8-K Exhibit 99.1（无印刷页码）。https://www.sec.gov/Archives/edgar/data/909832/000090983226000134/costex9918-k111026.htm",
+          "en": "Form 8-K Exhibit 99.1 dated 2026-11-10, unnumbered release. https://www.sec.gov/Archives/edgar/data/909832/000090983226000134/costex9918-k111026.htm"
+        },
+        "sourceActual": {
+          "zh": "Q1 FY2027 Form 10-Q，Item 1 Note 5—Stock Repurchase Programs p.11。https://www.sec.gov/Archives/edgar/data/909832/000090983226000185/cost-20261122.htm",
+          "en": "Q1 FY2027 Form 10-Q, Item 1 Note 5-Stock Repurchase Programs p.11. https://www.sec.gov/Archives/edgar/data/909832/000090983226000185/cost-20261122.htm"
+        },
+        "evidenceTier": "T1",
+        "verificationNote": {
+          "zh": "授权不是必须全部执行的承诺，且执行期持续至 2030 年，故 ongoing 不计分。",
+          "en": "An authorisation is not a commitment to complete the full amount, and the programme runs through 2030, so it remains ongoing and unscored."
+        },
+        "scoringMethod": {
+          "zh": "exceeded/met=100，partial=50，missed/delayed=0；ongoing/pending 剔除分母。",
+          "en": "exceeded/met=100, partial=50, missed/delayed=0; ongoing/pending are excluded from the denominator."
+        }
+      },
+      {
+        "id": "P12",
+        "dateOrReportMade": {
+          "zh": "2023-10-18，Form 8-K Item 5.02。",
+          "en": "2023-10-18, Form 8-K Item 5.02."
+        },
+        "executive": {
+          "zh": "Costco 董事会、Craig Jelinek 与 Ron Vachris。",
+          "en": "Costco Board, Craig Jelinek and Ron Vachris."
+        },
+        "category": {
+          "zh": "管理层交接",
+          "en": "Management succession"
+        },
+        "promiseStatement": {
+          "zh": "Ron Vachris 自 2024-01-01 起任 President & CEO；Craig Jelinek 留任顾问及交接角色至 2024 年 4 月。",
+          "en": "Ron Vachris would become President and CEO on 2024-01-01, with Craig Jelinek remaining in an advisory and transition role through April 2024."
+        },
+        "targetPeriod": {
+          "zh": "生效日 2024-01-01。",
+          "en": "Effective 2024-01-01."
+        },
+        "targetMetric": {
+          "zh": "按指定日期完成 CEO 职务交接。",
+          "en": "Complete the CEO transition on the specified date."
+        },
+        "actualResult": {
+          "zh": "FY2024 Form 10-K 已列 Ron Vachris 为 President & CEO，与生效日期一致。",
+          "en": "The FY2024 Form 10-K listed Ron Vachris as President and CEO, consistent with the effective date."
+        },
+        "achievementRatioPct": null,
+        "status": "met",
+        "sourcePromise": {
+          "zh": "2023-10-18 Form 8-K，Item 5.02（SEC HTML 无印刷页码）。https://www.sec.gov/Archives/edgar/data/909832/000090983223000047/cost-20231018.htm",
+          "en": "Form 8-K dated 2023-10-18, Item 5.02, unnumbered SEC HTML. https://www.sec.gov/Archives/edgar/data/909832/000090983223000047/cost-20231018.htm"
+        },
+        "sourceActual": {
+          "zh": "FY2024 Form 10-K，Item 1—Information about our Executive Officers，p.8。https://www.sec.gov/Archives/edgar/data/909832/000090983224000049/cost-20240901.htm",
+          "en": "FY2024 Form 10-K, Item 1-Information about our Executive Officers, p.8. https://www.sec.gov/Archives/edgar/data/909832/000090983224000049/cost-20240901.htm"
+        },
+        "evidenceTier": "T1",
+        "verificationNote": {
+          "zh": "公告的生效日期与年报实际职位一致，记 met。",
+          "en": "The announced effective date and subsequent annual-report position agree, supporting met."
+        },
+        "scoringMethod": {
+          "zh": "exceeded/met=100，partial=50，missed/delayed=0；ongoing/pending 剔除分母。",
+          "en": "exceeded/met=100, partial=50, missed/delayed=0; ongoing/pending are excluded from the denominator."
+        }
+      },
+      {
+        "id": "P13",
+        "dateOrReportMade": {
+          "zh": "2024-02-05，Form 8-K Item 5.02。",
+          "en": "2024-02-05, Form 8-K Item 5.02."
+        },
+        "executive": {
+          "zh": "Costco 董事会、Richard Galanti 与 Gary Millerchip。",
+          "en": "Costco Board, Richard Galanti and Gary Millerchip."
+        },
+        "category": {
+          "zh": "管理层交接",
+          "en": "Management succession"
+        },
+        "promiseStatement": {
+          "zh": "Gary Millerchip 自 2024-02-29 任 Executive Vice President，并自 2024-03-15 接任 CFO。",
+          "en": "Gary Millerchip would become Executive Vice President on 2024-02-29 and CFO on 2024-03-15."
+        },
+        "targetPeriod": {
+          "zh": "生效日 2024-02-29 与 2024-03-15。",
+          "en": "Effective 2024-02-29 and 2024-03-15."
+        },
+        "targetMetric": {
+          "zh": "按两个指定日期完成 EVP 与 CFO 职务交接。",
+          "en": "Complete the EVP and CFO transitions on the two specified dates."
+        },
+        "actualResult": {
+          "zh": "FY2024 Form 10-K 已列 Gary Millerchip 为 Executive Vice President 与 CFO。",
+          "en": "The FY2024 Form 10-K listed Gary Millerchip as Executive Vice President and CFO."
+        },
+        "achievementRatioPct": null,
+        "status": "met",
+        "sourcePromise": {
+          "zh": "2024-02-05 Form 8-K，Item 5.02（SEC HTML 无印刷页码）。https://www.sec.gov/Archives/edgar/data/909832/000090983224000008/cost-20240205.htm",
+          "en": "Form 8-K dated 2024-02-05, Item 5.02, unnumbered SEC HTML. https://www.sec.gov/Archives/edgar/data/909832/000090983224000008/cost-20240205.htm"
+        },
+        "sourceActual": {
+          "zh": "FY2024 Form 10-K，Item 1—Information about our Executive Officers，p.8。https://www.sec.gov/Archives/edgar/data/909832/000090983224000049/cost-20240901.htm",
+          "en": "FY2024 Form 10-K, Item 1-Information about our Executive Officers, p.8. https://www.sec.gov/Archives/edgar/data/909832/000090983224000049/cost-20240901.htm"
+        },
+        "evidenceTier": "T1",
+        "verificationNote": {
+          "zh": "两个生效节点与年报实际职位一致，记 met。",
+          "en": "Both effective dates and the subsequent annual-report role agree, supporting met."
+        },
+        "scoringMethod": {
+          "zh": "exceeded/met=100，partial=50，missed/delayed=0；ongoing/pending 剔除分母。",
+          "en": "exceeded/met=100, partial=50, missed/delayed=0; ongoing/pending are excluded from the denominator."
+        }
+      },
+      {
+        "id": "P14",
+        "dateOrReportMade": {
+          "zh": "2026-10-07，FY2026 Form 10-K。",
+          "en": "2026-10-07, FY2026 Form 10-K."
+        },
+        "executive": {
+          "zh": "CEO Ron Vachris 与 CFO Gary Millerchip。",
+          "en": "CEO Ron Vachris and CFO Gary Millerchip."
+        },
+        "category": {
+          "zh": "关税退款与会员价值",
+          "en": "Tariff refunds and member value"
+        },
+        "promiseStatement": {
+          "zh": "拟持续把 IEEPA 关税退款的大部分投入会员价值。",
+          "en": "Continue investing the majority of IEEPA tariff refunds in increased member value."
+        },
+        "targetPeriod": {
+          "zh": "FY2027 持续行动，尚未届满。",
+          "en": "Continuing FY2027 action, not yet complete."
+        },
+        "targetMetric": {
+          "zh": "大部分退款用于会员价值；最终比例须待执行期结束核验。",
+          "en": "Invest the majority of refunds in member value, with the final proportion assessed only after the execution period."
+        },
+        "actualResult": {
+          "zh": "FY2026 已收 US$184M，其中 US$174M 冲减商品成本、US$10M 为利息，部分用于降价；Q1 FY2027 再收 US$305M，其中 US$289M 冲减商品成本、US$16M 为利息，并再次披露部分用于会员降价。公司预计持续价格投入将使 Q2 出现净负面影响。",
+          "en": "FY2026 receipts were US$184 million, comprising US$174 million reducing merchandise costs and US$10 million of interest, with part invested in lower member prices. Q1 FY2027 added US$305 million, comprising US$289 million reducing merchandise costs and US$16 million of interest, again with part invested in member prices. Continued price investment was expected to produce a net negative Q2 impact."
+        },
+        "achievementRatioPct": null,
+        "status": "ongoing",
+        "sourcePromise": {
+          "zh": "FY2026 Form 10-K，Item 7—Tariff Impacts，p.25。https://www.sec.gov/Archives/edgar/data/909832/000090983226000093/cost-20260830.htm",
+          "en": "FY2026 Form 10-K, Item 7-Tariff Impacts, p.25. https://www.sec.gov/Archives/edgar/data/909832/000090983226000093/cost-20260830.htm"
+        },
+        "sourceActual": {
+          "zh": "Q1 FY2027 Form 10-Q，Item 2—Tariff Impacts，p.21。https://www.sec.gov/Archives/edgar/data/909832/000090983226000185/cost-20261122.htm",
+          "en": "Q1 FY2027 Form 10-Q, Item 2-Tariff Impacts, p.21. https://www.sec.gov/Archives/edgar/data/909832/000090983226000185/cost-20261122.htm"
+        },
+        "evidenceTier": "T1",
+        "verificationNote": {
+          "zh": "已有可核实降价投入，但大部分退款的最终比例尚不能在执行期中途结算，故 ongoing。",
+          "en": "Price investment is verifiable, but the final majority-of-refunds proportion cannot be settled mid-period, so the item remains ongoing."
+        },
+        "scoringMethod": {
+          "zh": "exceeded/met=100，partial=50，missed/delayed=0；ongoing/pending 剔除分母。",
+          "en": "exceeded/met=100, partial=50, missed/delayed=0; ongoing/pending are excluded from the denominator."
+        }
+      }
+    ]
+  },
+  "fieldSources": {
+    "incomeStatement": {
+      "netSales": [
+        {
+          "zh": "FY2026 Form 10-K，Item 8，Consolidated Statements of Income，p.36。",
+          "en": "FY2026 Form 10-K, Item 8, Consolidated Statements of Income, p.36."
+        },
+        {
+          "zh": "FY2026 Form 10-K，Item 8，Consolidated Statements of Income，p.36。",
+          "en": "FY2026 Form 10-K, Item 8, Consolidated Statements of Income, p.36."
+        },
+        {
+          "zh": "FY2026 Form 10-K，Item 8，Consolidated Statements of Income，p.36。",
+          "en": "FY2026 Form 10-K, Item 8, Consolidated Statements of Income, p.36."
+        }
+      ],
+      "membershipFees": [
+        {
+          "zh": "FY2026 Form 10-K，Item 8，Consolidated Statements of Income，p.36。",
+          "en": "FY2026 Form 10-K, Item 8, Consolidated Statements of Income, p.36."
+        },
+        {
+          "zh": "FY2026 Form 10-K，Item 8，Consolidated Statements of Income，p.36。",
+          "en": "FY2026 Form 10-K, Item 8, Consolidated Statements of Income, p.36."
+        },
+        {
+          "zh": "FY2026 Form 10-K，Item 8，Consolidated Statements of Income，p.36。",
+          "en": "FY2026 Form 10-K, Item 8, Consolidated Statements of Income, p.36."
+        }
+      ],
+      "revenueTotal": [
+        {
+          "zh": "FY2026 Form 10-K，Item 8，Consolidated Statements of Income，p.36。",
+          "en": "FY2026 Form 10-K, Item 8, Consolidated Statements of Income, p.36."
+        },
+        {
+          "zh": "FY2026 Form 10-K，Item 8，Consolidated Statements of Income，p.36。",
+          "en": "FY2026 Form 10-K, Item 8, Consolidated Statements of Income, p.36."
+        },
+        {
+          "zh": "FY2026 Form 10-K，Item 8，Consolidated Statements of Income，p.36。",
+          "en": "FY2026 Form 10-K, Item 8, Consolidated Statements of Income, p.36."
+        }
+      ],
+      "merchandiseCosts": [
+        {
+          "zh": "FY2026 Form 10-K，Item 8，Consolidated Statements of Income，p.36。",
+          "en": "FY2026 Form 10-K, Item 8, Consolidated Statements of Income, p.36."
+        },
+        {
+          "zh": "FY2026 Form 10-K，Item 8，Consolidated Statements of Income，p.36。",
+          "en": "FY2026 Form 10-K, Item 8, Consolidated Statements of Income, p.36."
+        },
+        {
+          "zh": "FY2026 Form 10-K，Item 8，Consolidated Statements of Income，p.36。",
+          "en": "FY2026 Form 10-K, Item 8, Consolidated Statements of Income, p.36."
+        }
+      ],
+      "merchandiseGrossProfit": [
+        {
+          "zh": "按 FY2026 Form 10-K，Item 8，Consolidated Statements of Income，p.36。原数复算。",
+          "en": "Recomputed from FY2026 Form 10-K, Item 8, Consolidated Statements of Income, p.36."
+        },
+        {
+          "zh": "按 FY2026 Form 10-K，Item 8，Consolidated Statements of Income，p.36。原数复算。",
+          "en": "Recomputed from FY2026 Form 10-K, Item 8, Consolidated Statements of Income, p.36."
+        },
+        {
+          "zh": "按 FY2026 Form 10-K，Item 8，Consolidated Statements of Income，p.36。原数复算。",
+          "en": "Recomputed from FY2026 Form 10-K, Item 8, Consolidated Statements of Income, p.36."
+        }
+      ],
+      "merchandiseGrossMarginPct": [
+        {
+          "zh": "按 FY2026 Form 10-K，Item 8，Consolidated Statements of Income，p.36。原数复算。",
+          "en": "Recomputed from FY2026 Form 10-K, Item 8, Consolidated Statements of Income, p.36."
+        },
+        {
+          "zh": "按 FY2026 Form 10-K，Item 8，Consolidated Statements of Income，p.36。原数复算。",
+          "en": "Recomputed from FY2026 Form 10-K, Item 8, Consolidated Statements of Income, p.36."
+        },
+        {
+          "zh": "按 FY2026 Form 10-K，Item 8，Consolidated Statements of Income，p.36。原数复算。",
+          "en": "Recomputed from FY2026 Form 10-K, Item 8, Consolidated Statements of Income, p.36."
+        }
+      ],
+      "grossProfit": [
+        {
+          "zh": "按 FY2026 Form 10-K，Item 8，Consolidated Statements of Income，p.36。原数复算。",
+          "en": "Recomputed from FY2026 Form 10-K, Item 8, Consolidated Statements of Income, p.36."
+        },
+        {
+          "zh": "按 FY2026 Form 10-K，Item 8，Consolidated Statements of Income，p.36。原数复算。",
+          "en": "Recomputed from FY2026 Form 10-K, Item 8, Consolidated Statements of Income, p.36."
+        },
+        {
+          "zh": "按 FY2026 Form 10-K，Item 8，Consolidated Statements of Income，p.36。原数复算。",
+          "en": "Recomputed from FY2026 Form 10-K, Item 8, Consolidated Statements of Income, p.36."
+        }
+      ],
+      "grossMarginPct": [
+        {
+          "zh": "按 FY2026 Form 10-K，Item 8，Consolidated Statements of Income，p.36。原数复算。",
+          "en": "Recomputed from FY2026 Form 10-K, Item 8, Consolidated Statements of Income, p.36."
+        },
+        {
+          "zh": "按 FY2026 Form 10-K，Item 8，Consolidated Statements of Income，p.36。原数复算。",
+          "en": "Recomputed from FY2026 Form 10-K, Item 8, Consolidated Statements of Income, p.36."
+        },
+        {
+          "zh": "按 FY2026 Form 10-K，Item 8，Consolidated Statements of Income，p.36。原数复算。",
+          "en": "Recomputed from FY2026 Form 10-K, Item 8, Consolidated Statements of Income, p.36."
+        }
+      ],
+      "sgaExp": [
+        {
+          "zh": "FY2026 Form 10-K，Item 8，Consolidated Statements of Income，p.36。",
+          "en": "FY2026 Form 10-K, Item 8, Consolidated Statements of Income, p.36."
+        },
+        {
+          "zh": "FY2026 Form 10-K，Item 8，Consolidated Statements of Income，p.36。",
+          "en": "FY2026 Form 10-K, Item 8, Consolidated Statements of Income, p.36."
+        },
+        {
+          "zh": "FY2026 Form 10-K，Item 8，Consolidated Statements of Income，p.36。",
+          "en": "FY2026 Form 10-K, Item 8, Consolidated Statements of Income, p.36."
+        }
+      ],
+      "preopeningAndOtherOperatingExp": [
+        {
+          "zh": "FY2026 Form 10-K，Item 8，Note 1—SG&A，p.48；开店前费用并入 SG&A，0 仅为 Schema 桥接值，并非独立披露原数。",
+          "en": "FY2026 Form 10-K, Item 8, Note 1-SG&A, p.48; preopening costs are included in SG&A, so zero is only a schema bridge and not a separately reported amount."
+        },
+        {
+          "zh": "FY2026 Form 10-K，Item 8，Note 1—SG&A，p.48；开店前费用并入 SG&A，0 仅为 Schema 桥接值，并非独立披露原数。",
+          "en": "FY2026 Form 10-K, Item 8, Note 1-SG&A, p.48; preopening costs are included in SG&A, so zero is only a schema bridge and not a separately reported amount."
+        },
+        {
+          "zh": "FY2026 Form 10-K，Item 8，Note 1—SG&A，p.48；开店前费用并入 SG&A，0 仅为 Schema 桥接值，并非独立披露原数。",
+          "en": "FY2026 Form 10-K, Item 8, Note 1-SG&A, p.48; preopening costs are included in SG&A, so zero is only a schema bridge and not a separately reported amount."
+        }
+      ],
+      "operatingProfitEBIT": [
+        {
+          "zh": "FY2026 Form 10-K，Item 8，Consolidated Statements of Income，p.36。",
+          "en": "FY2026 Form 10-K, Item 8, Consolidated Statements of Income, p.36."
+        },
+        {
+          "zh": "FY2026 Form 10-K，Item 8，Consolidated Statements of Income，p.36。",
+          "en": "FY2026 Form 10-K, Item 8, Consolidated Statements of Income, p.36."
+        },
+        {
+          "zh": "FY2026 Form 10-K，Item 8，Consolidated Statements of Income，p.36。",
+          "en": "FY2026 Form 10-K, Item 8, Consolidated Statements of Income, p.36."
+        }
+      ],
+      "operatingMarginPct": [
+        {
+          "zh": "按 FY2026 Form 10-K，Item 8，Consolidated Statements of Income，p.36。原数复算。",
+          "en": "Recomputed from FY2026 Form 10-K, Item 8, Consolidated Statements of Income, p.36."
+        },
+        {
+          "zh": "按 FY2026 Form 10-K，Item 8，Consolidated Statements of Income，p.36。原数复算。",
+          "en": "Recomputed from FY2026 Form 10-K, Item 8, Consolidated Statements of Income, p.36."
+        },
+        {
+          "zh": "按 FY2026 Form 10-K，Item 8，Consolidated Statements of Income，p.36。原数复算。",
+          "en": "Recomputed from FY2026 Form 10-K, Item 8, Consolidated Statements of Income, p.36."
+        }
+      ],
+      "merchandiseOnlyOperatingProfit": [
+        {
+          "zh": "按 FY2026 Form 10-K，Item 8，Consolidated Statements of Income，p.36。原数复算。",
+          "en": "Recomputed from FY2026 Form 10-K, Item 8, Consolidated Statements of Income, p.36."
+        },
+        {
+          "zh": "按 FY2026 Form 10-K，Item 8，Consolidated Statements of Income，p.36。原数复算。",
+          "en": "Recomputed from FY2026 Form 10-K, Item 8, Consolidated Statements of Income, p.36."
+        },
+        {
+          "zh": "按 FY2026 Form 10-K，Item 8，Consolidated Statements of Income，p.36。原数复算。",
+          "en": "Recomputed from FY2026 Form 10-K, Item 8, Consolidated Statements of Income, p.36."
+        }
+      ],
+      "interestExpense": [
+        {
+          "zh": "FY2026 Form 10-K，Item 8，Consolidated Statements of Income，p.36。",
+          "en": "FY2026 Form 10-K, Item 8, Consolidated Statements of Income, p.36."
+        },
+        {
+          "zh": "FY2026 Form 10-K，Item 8，Consolidated Statements of Income，p.36。",
+          "en": "FY2026 Form 10-K, Item 8, Consolidated Statements of Income, p.36."
+        },
+        {
+          "zh": "FY2026 Form 10-K，Item 8，Consolidated Statements of Income，p.36。",
+          "en": "FY2026 Form 10-K, Item 8, Consolidated Statements of Income, p.36."
+        }
+      ],
+      "interestIncomeAndOtherNet": [
+        {
+          "zh": "FY2026 Form 10-K，Item 8，Consolidated Statements of Income，p.36。",
+          "en": "FY2026 Form 10-K, Item 8, Consolidated Statements of Income, p.36."
+        },
+        {
+          "zh": "FY2026 Form 10-K，Item 8，Consolidated Statements of Income，p.36。",
+          "en": "FY2026 Form 10-K, Item 8, Consolidated Statements of Income, p.36."
+        },
+        {
+          "zh": "FY2026 Form 10-K，Item 8，Consolidated Statements of Income，p.36。",
+          "en": "FY2026 Form 10-K, Item 8, Consolidated Statements of Income, p.36."
+        }
+      ],
+      "profitBeforeTax": [
+        {
+          "zh": "FY2026 Form 10-K，Item 8，Consolidated Statements of Income，p.36。",
+          "en": "FY2026 Form 10-K, Item 8, Consolidated Statements of Income, p.36."
+        },
+        {
+          "zh": "FY2026 Form 10-K，Item 8，Consolidated Statements of Income，p.36。",
+          "en": "FY2026 Form 10-K, Item 8, Consolidated Statements of Income, p.36."
+        },
+        {
+          "zh": "FY2026 Form 10-K，Item 8，Consolidated Statements of Income，p.36。",
+          "en": "FY2026 Form 10-K, Item 8, Consolidated Statements of Income, p.36."
+        }
+      ],
+      "incomeTaxExpense": [
+        {
+          "zh": "FY2026 Form 10-K，Item 8，Consolidated Statements of Income，p.36。",
+          "en": "FY2026 Form 10-K, Item 8, Consolidated Statements of Income, p.36."
+        },
+        {
+          "zh": "FY2026 Form 10-K，Item 8，Consolidated Statements of Income，p.36。",
+          "en": "FY2026 Form 10-K, Item 8, Consolidated Statements of Income, p.36."
+        },
+        {
+          "zh": "FY2026 Form 10-K，Item 8，Consolidated Statements of Income，p.36。",
+          "en": "FY2026 Form 10-K, Item 8, Consolidated Statements of Income, p.36."
+        }
+      ],
+      "netProfitIFRS": [
+        {
+          "zh": "FY2026 Form 10-K，Item 8，Consolidated Statements of Income，p.36。",
+          "en": "FY2026 Form 10-K, Item 8, Consolidated Statements of Income, p.36."
+        },
+        {
+          "zh": "FY2026 Form 10-K，Item 8，Consolidated Statements of Income，p.36。",
+          "en": "FY2026 Form 10-K, Item 8, Consolidated Statements of Income, p.36."
+        },
+        {
+          "zh": "FY2026 Form 10-K，Item 8，Consolidated Statements of Income，p.36。",
+          "en": "FY2026 Form 10-K, Item 8, Consolidated Statements of Income, p.36."
+        }
+      ],
+      "lifoChargeOrCredit": [
+        {
+          "zh": "FY2024 Form 10-K，Item 8，Note 1—Merchandise Inventories，p.42；仅称 LIFO benefit 不重大，未量化，故为 null。",
+          "en": "FY2024 Form 10-K, Item 8, Note 1-Merchandise Inventories, p.42; the LIFO benefit was only described as immaterial and is therefore null."
+        },
+        {
+          "zh": "FY2025 Form 10-K，Item 8，Note 1—Merchandise Inventories，p.43；年度 LIFO charge 142。",
+          "en": "FY2025 Form 10-K, Item 8, Note 1-Merchandise Inventories, p.43; annual LIFO charge of 142."
+        },
+        {
+          "zh": "FY2026 Form 10-K，Item 8，Note 1—Merchandise Inventories，p.44；年度 LIFO charge 206。",
+          "en": "FY2026 Form 10-K, Item 8, Note 1-Merchandise Inventories, p.44; annual LIFO charge of 206."
+        }
+      ],
+      "shareBasedCompensation": [
+        {
+          "zh": "FY2026 Form 10-K，Item 8，Consolidated Statements of Cash Flows，p.40。",
+          "en": "FY2026 Form 10-K, Item 8, Consolidated Statements of Cash Flows, p.40."
+        },
+        {
+          "zh": "FY2026 Form 10-K，Item 8，Consolidated Statements of Cash Flows，p.40。",
+          "en": "FY2026 Form 10-K, Item 8, Consolidated Statements of Cash Flows, p.40."
+        },
+        {
+          "zh": "FY2026 Form 10-K，Item 8，Consolidated Statements of Cash Flows，p.40。",
+          "en": "FY2026 Form 10-K, Item 8, Consolidated Statements of Cash Flows, p.40."
+        }
+      ],
+      "depreciationAndAmortization": [
+        {
+          "zh": "FY2026 Form 10-K，Item 8，Consolidated Statements of Cash Flows，p.40。",
+          "en": "FY2026 Form 10-K, Item 8, Consolidated Statements of Cash Flows, p.40."
+        },
+        {
+          "zh": "FY2026 Form 10-K，Item 8，Consolidated Statements of Cash Flows，p.40。",
+          "en": "FY2026 Form 10-K, Item 8, Consolidated Statements of Cash Flows, p.40."
+        },
+        {
+          "zh": "FY2026 Form 10-K，Item 8，Consolidated Statements of Cash Flows，p.40。",
+          "en": "FY2026 Form 10-K, Item 8, Consolidated Statements of Cash Flows, p.40."
+        }
+      ]
+    },
+    "balanceSheet": {
+      "cashAndEquivalents": [
+        {
+          "zh": "FY2024 Form 10-K，Item 8，Consolidated Balance Sheets，p.37。",
+          "en": "FY2024 Form 10-K, Item 8, Consolidated Balance Sheets, p.37."
+        },
+        {
+          "zh": "FY2026 Form 10-K，Item 8，Consolidated Balance Sheets，p.38。",
+          "en": "FY2026 Form 10-K, Item 8, Consolidated Balance Sheets, p.38."
+        },
+        {
+          "zh": "FY2026 Form 10-K，Item 8，Consolidated Balance Sheets，p.38。",
+          "en": "FY2026 Form 10-K, Item 8, Consolidated Balance Sheets, p.38."
+        }
+      ],
+      "termDepositsAndShortTermInvestments": [
+        {
+          "zh": "FY2024 Form 10-K，Item 8，Consolidated Balance Sheets，p.37。",
+          "en": "FY2024 Form 10-K, Item 8, Consolidated Balance Sheets, p.37."
+        },
+        {
+          "zh": "FY2026 Form 10-K，Item 8，Consolidated Balance Sheets，p.38。",
+          "en": "FY2026 Form 10-K, Item 8, Consolidated Balance Sheets, p.38."
+        },
+        {
+          "zh": "FY2026 Form 10-K，Item 8，Consolidated Balance Sheets，p.38。",
+          "en": "FY2026 Form 10-K, Item 8, Consolidated Balance Sheets, p.38."
+        }
+      ],
+      "tradeReceivables": [
+        {
+          "zh": "FY2024 Form 10-K，Item 8，Consolidated Balance Sheets，p.37。",
+          "en": "FY2024 Form 10-K, Item 8, Consolidated Balance Sheets, p.37."
+        },
+        {
+          "zh": "FY2026 Form 10-K，Item 8，Consolidated Balance Sheets，p.38。",
+          "en": "FY2026 Form 10-K, Item 8, Consolidated Balance Sheets, p.38."
+        },
+        {
+          "zh": "FY2026 Form 10-K，Item 8，Consolidated Balance Sheets，p.38。",
+          "en": "FY2026 Form 10-K, Item 8, Consolidated Balance Sheets, p.38."
+        }
+      ],
+      "inventoryNet": [
+        {
+          "zh": "FY2024 Form 10-K，Item 8，Consolidated Balance Sheets，p.37。",
+          "en": "FY2024 Form 10-K, Item 8, Consolidated Balance Sheets, p.37."
+        },
+        {
+          "zh": "FY2026 Form 10-K，Item 8，Consolidated Balance Sheets，p.38。",
+          "en": "FY2026 Form 10-K, Item 8, Consolidated Balance Sheets, p.38."
+        },
+        {
+          "zh": "FY2026 Form 10-K，Item 8，Consolidated Balance Sheets，p.38。",
+          "en": "FY2026 Form 10-K, Item 8, Consolidated Balance Sheets, p.38."
+        }
+      ],
+      "otherCurrentAssets": [
+        {
+          "zh": "FY2024 Form 10-K，Item 8，Consolidated Balance Sheets，p.37。",
+          "en": "FY2024 Form 10-K, Item 8, Consolidated Balance Sheets, p.37."
+        },
+        {
+          "zh": "FY2026 Form 10-K，Item 8，Consolidated Balance Sheets，p.38。",
+          "en": "FY2026 Form 10-K, Item 8, Consolidated Balance Sheets, p.38."
+        },
+        {
+          "zh": "FY2026 Form 10-K，Item 8，Consolidated Balance Sheets，p.38。",
+          "en": "FY2026 Form 10-K, Item 8, Consolidated Balance Sheets, p.38."
+        }
+      ],
+      "propertyAndEquipmentNet": [
+        {
+          "zh": "FY2024 Form 10-K，Item 8，Consolidated Balance Sheets，p.37。",
+          "en": "FY2024 Form 10-K, Item 8, Consolidated Balance Sheets, p.37."
+        },
+        {
+          "zh": "FY2026 Form 10-K，Item 8，Consolidated Balance Sheets，p.38。",
+          "en": "FY2026 Form 10-K, Item 8, Consolidated Balance Sheets, p.38."
+        },
+        {
+          "zh": "FY2026 Form 10-K，Item 8，Consolidated Balance Sheets，p.38。",
+          "en": "FY2026 Form 10-K, Item 8, Consolidated Balance Sheets, p.38."
+        }
+      ],
+      "operatingLeaseAssets": [
+        {
+          "zh": "FY2024 Form 10-K，Item 8，Consolidated Balance Sheets，p.37。",
+          "en": "FY2024 Form 10-K, Item 8, Consolidated Balance Sheets, p.37."
+        },
+        {
+          "zh": "FY2026 Form 10-K，Item 8，Consolidated Balance Sheets，p.38。",
+          "en": "FY2026 Form 10-K, Item 8, Consolidated Balance Sheets, p.38."
+        },
+        {
+          "zh": "FY2026 Form 10-K，Item 8，Consolidated Balance Sheets，p.38。",
+          "en": "FY2026 Form 10-K, Item 8, Consolidated Balance Sheets, p.38."
+        }
+      ],
+      "otherLongTermAssets": [
+        {
+          "zh": "FY2024 Form 10-K，Item 8，Consolidated Balance Sheets，p.37。",
+          "en": "FY2024 Form 10-K, Item 8, Consolidated Balance Sheets, p.37."
+        },
+        {
+          "zh": "FY2026 Form 10-K，Item 8，Consolidated Balance Sheets，p.38。",
+          "en": "FY2026 Form 10-K, Item 8, Consolidated Balance Sheets, p.38."
+        },
+        {
+          "zh": "FY2026 Form 10-K，Item 8，Consolidated Balance Sheets，p.38。",
+          "en": "FY2026 Form 10-K, Item 8, Consolidated Balance Sheets, p.38."
+        }
+      ],
+      "totalAssets": [
+        {
+          "zh": "FY2024 Form 10-K，Item 8，Consolidated Balance Sheets，p.37。",
+          "en": "FY2024 Form 10-K, Item 8, Consolidated Balance Sheets, p.37."
+        },
+        {
+          "zh": "FY2026 Form 10-K，Item 8，Consolidated Balance Sheets，p.38。",
+          "en": "FY2026 Form 10-K, Item 8, Consolidated Balance Sheets, p.38."
+        },
+        {
+          "zh": "FY2026 Form 10-K，Item 8，Consolidated Balance Sheets，p.38。",
+          "en": "FY2026 Form 10-K, Item 8, Consolidated Balance Sheets, p.38."
+        }
+      ],
+      "tradePayables": [
+        {
+          "zh": "FY2024 Form 10-K，Item 8，Consolidated Balance Sheets，p.37。",
+          "en": "FY2024 Form 10-K, Item 8, Consolidated Balance Sheets, p.37."
+        },
+        {
+          "zh": "FY2026 Form 10-K，Item 8，Consolidated Balance Sheets，p.38。",
+          "en": "FY2026 Form 10-K, Item 8, Consolidated Balance Sheets, p.38."
+        },
+        {
+          "zh": "FY2026 Form 10-K，Item 8，Consolidated Balance Sheets，p.38。",
+          "en": "FY2026 Form 10-K, Item 8, Consolidated Balance Sheets, p.38."
+        }
+      ],
+      "accruedSalariesAndBenefits": [
+        {
+          "zh": "FY2024 Form 10-K，Item 8，Consolidated Balance Sheets，p.37。",
+          "en": "FY2024 Form 10-K, Item 8, Consolidated Balance Sheets, p.37."
+        },
+        {
+          "zh": "FY2026 Form 10-K，Item 8，Consolidated Balance Sheets，p.38。",
+          "en": "FY2026 Form 10-K, Item 8, Consolidated Balance Sheets, p.38."
+        },
+        {
+          "zh": "FY2026 Form 10-K，Item 8，Consolidated Balance Sheets，p.38。",
+          "en": "FY2026 Form 10-K, Item 8, Consolidated Balance Sheets, p.38."
+        }
+      ],
+      "accruedMemberRewards": [
+        {
+          "zh": "FY2024 Form 10-K，Item 8，Consolidated Balance Sheets，p.37。",
+          "en": "FY2024 Form 10-K, Item 8, Consolidated Balance Sheets, p.37."
+        },
+        {
+          "zh": "FY2026 Form 10-K，Item 8，Consolidated Balance Sheets，p.38。",
+          "en": "FY2026 Form 10-K, Item 8, Consolidated Balance Sheets, p.38."
+        },
+        {
+          "zh": "FY2026 Form 10-K，Item 8，Consolidated Balance Sheets，p.38。",
+          "en": "FY2026 Form 10-K, Item 8, Consolidated Balance Sheets, p.38."
+        }
+      ],
+      "deferredMembershipFees": [
+        {
+          "zh": "FY2024 Form 10-K，Item 8，Consolidated Balance Sheets，p.37。",
+          "en": "FY2024 Form 10-K, Item 8, Consolidated Balance Sheets, p.37."
+        },
+        {
+          "zh": "FY2026 Form 10-K，Item 8，Consolidated Balance Sheets，p.38。",
+          "en": "FY2026 Form 10-K, Item 8, Consolidated Balance Sheets, p.38."
+        },
+        {
+          "zh": "FY2026 Form 10-K，Item 8，Consolidated Balance Sheets，p.38。",
+          "en": "FY2026 Form 10-K, Item 8, Consolidated Balance Sheets, p.38."
+        }
+      ],
+      "shortTermDebt": [
+        {
+          "zh": "FY2024 Form 10-K，Item 8，Note 4—Debt，p.51；短期银行借款不重大且未量化，本字段为长期债务流动部分。",
+          "en": "FY2024 Form 10-K, Item 8, Note 4-Debt, p.51; short-term bank borrowings were immaterial and unquantified, and this field is the current portion of long-term debt."
+        },
+        {
+          "zh": "FY2025 Form 10-K，Item 8，Note 4—Debt，p.52；短期银行借款不重大且未量化。",
+          "en": "FY2025 Form 10-K, Item 8, Note 4-Debt, p.52; short-term bank borrowings were immaterial and unquantified."
+        },
+        {
+          "zh": "FY2026 Form 10-K，Item 8，Note 4—Debt，p.52；期末无短期银行借款。",
+          "en": "FY2026 Form 10-K, Item 8, Note 4-Debt, p.52; no short-term bank borrowings were outstanding at year end."
+        }
+      ],
+      "longTermDebt": [
+        {
+          "zh": "FY2024 Form 10-K，Item 8，Note 4—Debt，p.51；短期银行借款不重大且未量化，本字段为长期债务流动部分。",
+          "en": "FY2024 Form 10-K, Item 8, Note 4-Debt, p.51; short-term bank borrowings were immaterial and unquantified, and this field is the current portion of long-term debt."
+        },
+        {
+          "zh": "FY2025 Form 10-K，Item 8，Note 4—Debt，p.52；短期银行借款不重大且未量化。",
+          "en": "FY2025 Form 10-K, Item 8, Note 4-Debt, p.52; short-term bank borrowings were immaterial and unquantified."
+        },
+        {
+          "zh": "FY2026 Form 10-K，Item 8，Note 4—Debt，p.52；期末无短期银行借款。",
+          "en": "FY2026 Form 10-K, Item 8, Note 4-Debt, p.52; no short-term bank borrowings were outstanding at year end."
+        }
+      ],
+      "bankBorrowingsTotal": [
+        {
+          "zh": "FY2024 Form 10-K，Item 8，Note 4—Debt，p.51；短期银行借款不重大且未量化，本字段为长期债务流动部分。",
+          "en": "FY2024 Form 10-K, Item 8, Note 4-Debt, p.51; short-term bank borrowings were immaterial and unquantified, and this field is the current portion of long-term debt."
+        },
+        {
+          "zh": "FY2025 Form 10-K，Item 8，Note 4—Debt，p.52；短期银行借款不重大且未量化。",
+          "en": "FY2025 Form 10-K, Item 8, Note 4-Debt, p.52; short-term bank borrowings were immaterial and unquantified."
+        },
+        {
+          "zh": "FY2026 Form 10-K，Item 8，Note 4—Debt，p.52；期末无短期银行借款。",
+          "en": "FY2026 Form 10-K, Item 8, Note 4-Debt, p.52; no short-term bank borrowings were outstanding at year end."
+        }
+      ],
+      "operatingLeaseLiabilitiesCurrent": [
+        {
+          "zh": "FY2024 Form 10-K，Item 8，Note 5—Leases，p.52；流动经营租赁负债列入其他流动负债。",
+          "en": "FY2024 Form 10-K, Item 8, Note 5-Leases, p.52; the current operating lease liability is within other current liabilities."
+        },
+        {
+          "zh": "FY2025 Form 10-K，Item 8，Note 5—Leases，p.52。",
+          "en": "FY2025 Form 10-K, Item 8, Note 5-Leases, p.52."
+        },
+        {
+          "zh": "FY2026 Form 10-K，Item 8，Note 5—Leases，p.52；流动 192 加非流动 2,414。",
+          "en": "FY2026 Form 10-K, Item 8, Note 5-Leases, p.52; current 192 plus non-current 2,414."
+        }
+      ],
+      "operatingLeaseLiabilitiesNoncurrent": [
+        {
+          "zh": "FY2024 Form 10-K，Item 8，Note 5—Leases，p.52；流动经营租赁负债列入其他流动负债。",
+          "en": "FY2024 Form 10-K, Item 8, Note 5-Leases, p.52; the current operating lease liability is within other current liabilities."
+        },
+        {
+          "zh": "FY2025 Form 10-K，Item 8，Note 5—Leases，p.52。",
+          "en": "FY2025 Form 10-K, Item 8, Note 5-Leases, p.52."
+        },
+        {
+          "zh": "FY2026 Form 10-K，Item 8，Note 5—Leases，p.52；流动 192 加非流动 2,414。",
+          "en": "FY2026 Form 10-K, Item 8, Note 5-Leases, p.52; current 192 plus non-current 2,414."
+        }
+      ],
+      "leaseLiabilitiesTotal_IFRS16": [
+        {
+          "zh": "FY2024 Form 10-K，Item 8，Note 5—Leases，p.52；流动经营租赁负债列入其他流动负债。",
+          "en": "FY2024 Form 10-K, Item 8, Note 5-Leases, p.52; the current operating lease liability is within other current liabilities."
+        },
+        {
+          "zh": "FY2025 Form 10-K，Item 8，Note 5—Leases，p.52。",
+          "en": "FY2025 Form 10-K, Item 8, Note 5-Leases, p.52."
+        },
+        {
+          "zh": "FY2026 Form 10-K，Item 8，Note 5—Leases，p.52；流动 192 加非流动 2,414。",
+          "en": "FY2026 Form 10-K, Item 8, Note 5-Leases, p.52; current 192 plus non-current 2,414."
+        }
+      ],
+      "totalLiabilities": [
+        {
+          "zh": "FY2024 Form 10-K，Item 8，Consolidated Balance Sheets，p.37。",
+          "en": "FY2024 Form 10-K, Item 8, Consolidated Balance Sheets, p.37."
+        },
+        {
+          "zh": "FY2026 Form 10-K，Item 8，Consolidated Balance Sheets，p.38。",
+          "en": "FY2026 Form 10-K, Item 8, Consolidated Balance Sheets, p.38."
+        },
+        {
+          "zh": "FY2026 Form 10-K，Item 8，Consolidated Balance Sheets，p.38。",
+          "en": "FY2026 Form 10-K, Item 8, Consolidated Balance Sheets, p.38."
+        }
+      ],
+      "totalEquity": [
+        {
+          "zh": "FY2024 Form 10-K，Item 8，Consolidated Balance Sheets，p.37。",
+          "en": "FY2024 Form 10-K, Item 8, Consolidated Balance Sheets, p.37."
+        },
+        {
+          "zh": "FY2026 Form 10-K，Item 8，Consolidated Balance Sheets，p.38。",
+          "en": "FY2026 Form 10-K, Item 8, Consolidated Balance Sheets, p.38."
+        },
+        {
+          "zh": "FY2026 Form 10-K，Item 8，Consolidated Balance Sheets，p.38。",
+          "en": "FY2026 Form 10-K, Item 8, Consolidated Balance Sheets, p.38."
+        }
+      ]
+    },
+    "cashFlow": {
+      "operatingCashFlow_IFRS": [
+        {
+          "zh": "FY2026 Form 10-K，Item 8，Consolidated Statements of Cash Flows，p.40。",
+          "en": "FY2026 Form 10-K, Item 8, Consolidated Statements of Cash Flows, p.40."
+        },
+        {
+          "zh": "FY2026 Form 10-K，Item 8，Consolidated Statements of Cash Flows，p.40。",
+          "en": "FY2026 Form 10-K, Item 8, Consolidated Statements of Cash Flows, p.40."
+        },
+        {
+          "zh": "FY2026 Form 10-K，Item 8，Consolidated Statements of Cash Flows，p.40。",
+          "en": "FY2026 Form 10-K, Item 8, Consolidated Statements of Cash Flows, p.40."
+        }
+      ],
+      "capexPPE": [
+        {
+          "zh": "FY2026 Form 10-K，Item 8，Consolidated Statements of Cash Flows，p.40。",
+          "en": "FY2026 Form 10-K, Item 8, Consolidated Statements of Cash Flows, p.40."
+        },
+        {
+          "zh": "FY2026 Form 10-K，Item 8，Consolidated Statements of Cash Flows，p.40。",
+          "en": "FY2026 Form 10-K, Item 8, Consolidated Statements of Cash Flows, p.40."
+        },
+        {
+          "zh": "FY2026 Form 10-K，Item 8，Consolidated Statements of Cash Flows，p.40。",
+          "en": "FY2026 Form 10-K, Item 8, Consolidated Statements of Cash Flows, p.40."
+        }
+      ],
+      "freeCashFlow": [
+        {
+          "zh": "按 FY2026 Form 10-K，Item 8，Consolidated Statements of Cash Flows，p.40。原数复算；净债务发行为短期及长期借款发行减偿还。",
+          "en": "Recomputed from FY2026 Form 10-K, Item 8, Consolidated Statements of Cash Flows, p.40. Net debt issuance equals short- and long-term proceeds less repayments."
+        },
+        {
+          "zh": "按 FY2026 Form 10-K，Item 8，Consolidated Statements of Cash Flows，p.40。原数复算；净债务发行为短期及长期借款发行减偿还。",
+          "en": "Recomputed from FY2026 Form 10-K, Item 8, Consolidated Statements of Cash Flows, p.40. Net debt issuance equals short- and long-term proceeds less repayments."
+        },
+        {
+          "zh": "按 FY2026 Form 10-K，Item 8，Consolidated Statements of Cash Flows，p.40。原数复算；净债务发行为短期及长期借款发行减偿还。",
+          "en": "Recomputed from FY2026 Form 10-K, Item 8, Consolidated Statements of Cash Flows, p.40. Net debt issuance equals short- and long-term proceeds less repayments."
+        }
+      ],
+      "dividendsPaid": [
+        {
+          "zh": "FY2026 Form 10-K，Item 8，Consolidated Statements of Cash Flows，p.40。",
+          "en": "FY2026 Form 10-K, Item 8, Consolidated Statements of Cash Flows, p.40."
+        },
+        {
+          "zh": "FY2026 Form 10-K，Item 8，Consolidated Statements of Cash Flows，p.40。",
+          "en": "FY2026 Form 10-K, Item 8, Consolidated Statements of Cash Flows, p.40."
+        },
+        {
+          "zh": "FY2026 Form 10-K，Item 8，Consolidated Statements of Cash Flows，p.40。",
+          "en": "FY2026 Form 10-K, Item 8, Consolidated Statements of Cash Flows, p.40."
+        }
+      ],
+      "shareBuybacks": [
+        {
+          "zh": "FY2026 Form 10-K，Item 8，Consolidated Statements of Cash Flows，p.40。",
+          "en": "FY2026 Form 10-K, Item 8, Consolidated Statements of Cash Flows, p.40."
+        },
+        {
+          "zh": "FY2026 Form 10-K，Item 8，Consolidated Statements of Cash Flows，p.40。",
+          "en": "FY2026 Form 10-K, Item 8, Consolidated Statements of Cash Flows, p.40."
+        },
+        {
+          "zh": "FY2026 Form 10-K，Item 8，Consolidated Statements of Cash Flows，p.40。",
+          "en": "FY2026 Form 10-K, Item 8, Consolidated Statements of Cash Flows, p.40."
+        }
+      ],
+      "netDebtIssuance": [
+        {
+          "zh": "按 FY2026 Form 10-K，Item 8，Consolidated Statements of Cash Flows，p.40。原数复算；净债务发行为短期及长期借款发行减偿还。",
+          "en": "Recomputed from FY2026 Form 10-K, Item 8, Consolidated Statements of Cash Flows, p.40. Net debt issuance equals short- and long-term proceeds less repayments."
+        },
+        {
+          "zh": "按 FY2026 Form 10-K，Item 8，Consolidated Statements of Cash Flows，p.40。原数复算；净债务发行为短期及长期借款发行减偿还。",
+          "en": "Recomputed from FY2026 Form 10-K, Item 8, Consolidated Statements of Cash Flows, p.40. Net debt issuance equals short- and long-term proceeds less repayments."
+        },
+        {
+          "zh": "按 FY2026 Form 10-K，Item 8，Consolidated Statements of Cash Flows，p.40。原数复算；净债务发行为短期及长期借款发行减偿还。",
+          "en": "Recomputed from FY2026 Form 10-K, Item 8, Consolidated Statements of Cash Flows, p.40. Net debt issuance equals short- and long-term proceeds less repayments."
+        }
+      ]
+    },
+    "operationalKPIs": {
+      "warehousesEndCount": [
+        {
+          "zh": "FY2026 Form 10-K，Item 1—Business，p.3。",
+          "en": "FY2026 Form 10-K, Item 1-Business, p.3."
+        },
+        {
+          "zh": "FY2026 Form 10-K，Item 1—Business，p.3。",
+          "en": "FY2026 Form 10-K, Item 1-Business, p.3."
+        },
+        {
+          "zh": "FY2026 Form 10-K，Item 1—Business，p.3。",
+          "en": "FY2026 Form 10-K, Item 1-Business, p.3."
+        }
+      ],
+      "ownedWarehouseSharePct": [
+        {
+          "zh": "FY2024 Form 10-K，Item 2—Properties，p.19；703/890 复算。",
+          "en": "FY2024 Form 10-K, Item 2-Properties, p.19; recomputed as 703/890."
+        },
+        {
+          "zh": "FY2025 Form 10-K，Item 2—Properties，p.20；725/914 复算。",
+          "en": "FY2025 Form 10-K, Item 2-Properties, p.20; recomputed as 725/914."
+        },
+        {
+          "zh": "FY2026 Form 10-K，Item 2—Properties，p.20；755/939 复算。",
+          "en": "FY2026 Form 10-K, Item 2-Properties, p.20; recomputed as 755/939."
+        }
+      ],
+      "paidHouseholdMembersMillion": [
+        {
+          "zh": "FY2026 Form 10-K，Item 1—Business，Membership，p.5；历史续卡率见 FY2024/FY2025 Form 10-K 同项 p.5。",
+          "en": "FY2026 Form 10-K, Item 1-Business, Membership, p.5; historical renewal rates are in the equivalent FY2024/FY2025 Form 10-K disclosure at p.5."
+        },
+        {
+          "zh": "FY2026 Form 10-K，Item 1—Business，Membership，p.5；历史续卡率见 FY2024/FY2025 Form 10-K 同项 p.5。",
+          "en": "FY2026 Form 10-K, Item 1-Business, Membership, p.5; historical renewal rates are in the equivalent FY2024/FY2025 Form 10-K disclosure at p.5."
+        },
+        {
+          "zh": "FY2026 Form 10-K，Item 1—Business，Membership，p.5；历史续卡率见 FY2024/FY2025 Form 10-K 同项 p.5。",
+          "en": "FY2026 Form 10-K, Item 1-Business, Membership, p.5; historical renewal rates are in the equivalent FY2024/FY2025 Form 10-K disclosure at p.5."
+        }
+      ],
+      "totalCardholdersMillion": [
+        {
+          "zh": "FY2026 Form 10-K，Item 1—Business，Membership，p.5；历史续卡率见 FY2024/FY2025 Form 10-K 同项 p.5。",
+          "en": "FY2026 Form 10-K, Item 1-Business, Membership, p.5; historical renewal rates are in the equivalent FY2024/FY2025 Form 10-K disclosure at p.5."
+        },
+        {
+          "zh": "FY2026 Form 10-K，Item 1—Business，Membership，p.5；历史续卡率见 FY2024/FY2025 Form 10-K 同项 p.5。",
+          "en": "FY2026 Form 10-K, Item 1-Business, Membership, p.5; historical renewal rates are in the equivalent FY2024/FY2025 Form 10-K disclosure at p.5."
+        },
+        {
+          "zh": "FY2026 Form 10-K，Item 1—Business，Membership，p.5；历史续卡率见 FY2024/FY2025 Form 10-K 同项 p.5。",
+          "en": "FY2026 Form 10-K, Item 1-Business, Membership, p.5; historical renewal rates are in the equivalent FY2024/FY2025 Form 10-K disclosure at p.5."
+        }
+      ],
+      "executiveMembersSharePct": [
+        {
+          "zh": "FY2026 Form 10-K，Item 1—Business，Membership，p.5；历史续卡率见 FY2024/FY2025 Form 10-K 同项 p.5。",
+          "en": "FY2026 Form 10-K, Item 1-Business, Membership, p.5; historical renewal rates are in the equivalent FY2024/FY2025 Form 10-K disclosure at p.5."
+        },
+        {
+          "zh": "FY2026 Form 10-K，Item 1—Business，Membership，p.5；历史续卡率见 FY2024/FY2025 Form 10-K 同项 p.5。",
+          "en": "FY2026 Form 10-K, Item 1-Business, Membership, p.5; historical renewal rates are in the equivalent FY2024/FY2025 Form 10-K disclosure at p.5."
+        },
+        {
+          "zh": "FY2026 Form 10-K，Item 1—Business，Membership，p.5；历史续卡率见 FY2024/FY2025 Form 10-K 同项 p.5。",
+          "en": "FY2026 Form 10-K, Item 1-Business, Membership, p.5; historical renewal rates are in the equivalent FY2024/FY2025 Form 10-K disclosure at p.5."
+        }
+      ],
+      "usCanadaRenewalRatePct": [
+        {
+          "zh": "FY2026 Form 10-K，Item 1—Business，Membership，p.5；历史续卡率见 FY2024/FY2025 Form 10-K 同项 p.5。",
+          "en": "FY2026 Form 10-K, Item 1-Business, Membership, p.5; historical renewal rates are in the equivalent FY2024/FY2025 Form 10-K disclosure at p.5."
+        },
+        {
+          "zh": "FY2026 Form 10-K，Item 1—Business，Membership，p.5；历史续卡率见 FY2024/FY2025 Form 10-K 同项 p.5。",
+          "en": "FY2026 Form 10-K, Item 1-Business, Membership, p.5; historical renewal rates are in the equivalent FY2024/FY2025 Form 10-K disclosure at p.5."
+        },
+        {
+          "zh": "FY2026 Form 10-K，Item 1—Business，Membership，p.5；历史续卡率见 FY2024/FY2025 Form 10-K 同项 p.5。",
+          "en": "FY2026 Form 10-K, Item 1-Business, Membership, p.5; historical renewal rates are in the equivalent FY2024/FY2025 Form 10-K disclosure at p.5."
+        }
+      ],
+      "worldwideRenewalRatePct": [
+        {
+          "zh": "FY2026 Form 10-K，Item 1—Business，Membership，p.5；历史续卡率见 FY2024/FY2025 Form 10-K 同项 p.5。",
+          "en": "FY2026 Form 10-K, Item 1-Business, Membership, p.5; historical renewal rates are in the equivalent FY2024/FY2025 Form 10-K disclosure at p.5."
+        },
+        {
+          "zh": "FY2026 Form 10-K，Item 1—Business，Membership，p.5；历史续卡率见 FY2024/FY2025 Form 10-K 同项 p.5。",
+          "en": "FY2026 Form 10-K, Item 1-Business, Membership, p.5; historical renewal rates are in the equivalent FY2024/FY2025 Form 10-K disclosure at p.5."
+        },
+        {
+          "zh": "FY2026 Form 10-K，Item 1—Business，Membership，p.5；历史续卡率见 FY2024/FY2025 Form 10-K 同项 p.5。",
+          "en": "FY2026 Form 10-K, Item 1-Business, Membership, p.5; historical renewal rates are in the equivalent FY2024/FY2025 Form 10-K disclosure at p.5."
+        }
+      ],
+      "membershipFeesToEbitPct": [
+        {
+          "zh": "按 FY2026 Form 10-K，Item 8，pp.36、38、40 及 FY2024 Form 10-K，Item 8，p.37 原数复算；详见研究底稿。",
+          "en": "Recomputed from FY2026 Form 10-K, Item 8, pp.36,38,40 and FY2024 Form 10-K, Item 8, p.37; see the audit report."
+        },
+        {
+          "zh": "按 FY2026 Form 10-K，Item 8，pp.36、38、40 及 FY2024 Form 10-K，Item 8，p.37 原数复算；详见研究底稿。",
+          "en": "Recomputed from FY2026 Form 10-K, Item 8, pp.36,38,40 and FY2024 Form 10-K, Item 8, p.37; see the audit report."
+        },
+        {
+          "zh": "按 FY2026 Form 10-K，Item 8，pp.36、38、40 及 FY2024 Form 10-K，Item 8，p.37 原数复算；详见研究底稿。",
+          "en": "Recomputed from FY2026 Form 10-K, Item 8, pp.36,38,40 and FY2024 Form 10-K, Item 8, p.37; see the audit report."
+        }
+      ],
+      "apToInventoryPct": [
+        {
+          "zh": "按 FY2026 Form 10-K，Item 8，pp.36、38、40 及 FY2024 Form 10-K，Item 8，p.37 原数复算；详见研究底稿。",
+          "en": "Recomputed from FY2026 Form 10-K, Item 8, pp.36,38,40 and FY2024 Form 10-K, Item 8, p.37; see the audit report."
+        },
+        {
+          "zh": "按 FY2026 Form 10-K，Item 8，pp.36、38、40 及 FY2024 Form 10-K，Item 8，p.37 原数复算；详见研究底稿。",
+          "en": "Recomputed from FY2026 Form 10-K, Item 8, pp.36,38,40 and FY2024 Form 10-K, Item 8, p.37; see the audit report."
+        },
+        {
+          "zh": "按 FY2026 Form 10-K，Item 8，pp.36、38、40 及 FY2024 Form 10-K，Item 8，p.37 原数复算；详见研究底稿。",
+          "en": "Recomputed from FY2026 Form 10-K, Item 8, pp.36,38,40 and FY2024 Form 10-K, Item 8, p.37; see the audit report."
+        }
+      ],
+      "dioDays": [
+        {
+          "zh": "按 FY2026 Form 10-K，Item 8，pp.36、38、40 及 FY2024 Form 10-K，Item 8，p.37 原数复算；详见研究底稿。",
+          "en": "Recomputed from FY2026 Form 10-K, Item 8, pp.36,38,40 and FY2024 Form 10-K, Item 8, p.37; see the audit report."
+        },
+        {
+          "zh": "按 FY2026 Form 10-K，Item 8，pp.36、38、40 及 FY2024 Form 10-K，Item 8，p.37 原数复算；详见研究底稿。",
+          "en": "Recomputed from FY2026 Form 10-K, Item 8, pp.36,38,40 and FY2024 Form 10-K, Item 8, p.37; see the audit report."
+        },
+        {
+          "zh": "按 FY2026 Form 10-K，Item 8，pp.36、38、40 及 FY2024 Form 10-K，Item 8，p.37 原数复算；详见研究底稿。",
+          "en": "Recomputed from FY2026 Form 10-K, Item 8, pp.36,38,40 and FY2024 Form 10-K, Item 8, p.37; see the audit report."
+        }
+      ],
+      "dsoDays": [
+        {
+          "zh": "按 FY2026 Form 10-K，Item 8，pp.36、38、40 及 FY2024 Form 10-K，Item 8，p.37 原数复算；详见研究底稿。",
+          "en": "Recomputed from FY2026 Form 10-K, Item 8, pp.36,38,40 and FY2024 Form 10-K, Item 8, p.37; see the audit report."
+        },
+        {
+          "zh": "按 FY2026 Form 10-K，Item 8，pp.36、38、40 及 FY2024 Form 10-K，Item 8，p.37 原数复算；详见研究底稿。",
+          "en": "Recomputed from FY2026 Form 10-K, Item 8, pp.36,38,40 and FY2024 Form 10-K, Item 8, p.37; see the audit report."
+        },
+        {
+          "zh": "按 FY2026 Form 10-K，Item 8，pp.36、38、40 及 FY2024 Form 10-K，Item 8，p.37 原数复算；详见研究底稿。",
+          "en": "Recomputed from FY2026 Form 10-K, Item 8, pp.36,38,40 and FY2024 Form 10-K, Item 8, p.37; see the audit report."
+        }
+      ],
+      "dpoDays": [
+        {
+          "zh": "按 FY2026 Form 10-K，Item 8，pp.36、38、40 及 FY2024 Form 10-K，Item 8，p.37 原数复算；详见研究底稿。",
+          "en": "Recomputed from FY2026 Form 10-K, Item 8, pp.36,38,40 and FY2024 Form 10-K, Item 8, p.37; see the audit report."
+        },
+        {
+          "zh": "按 FY2026 Form 10-K，Item 8，pp.36、38、40 及 FY2024 Form 10-K，Item 8，p.37 原数复算；详见研究底稿。",
+          "en": "Recomputed from FY2026 Form 10-K, Item 8, pp.36,38,40 and FY2024 Form 10-K, Item 8, p.37; see the audit report."
+        },
+        {
+          "zh": "按 FY2026 Form 10-K，Item 8，pp.36、38、40 及 FY2024 Form 10-K，Item 8，p.37 原数复算；详见研究底稿。",
+          "en": "Recomputed from FY2026 Form 10-K, Item 8, pp.36,38,40 and FY2024 Form 10-K, Item 8, p.37; see the audit report."
+        }
+      ],
+      "cashConversionCycleDays": [
+        {
+          "zh": "按 FY2026 Form 10-K，Item 8，pp.36、38、40 及 FY2024 Form 10-K，Item 8，p.37 原数复算；详见研究底稿。",
+          "en": "Recomputed from FY2026 Form 10-K, Item 8, pp.36,38,40 and FY2024 Form 10-K, Item 8, p.37; see the audit report."
+        },
+        {
+          "zh": "按 FY2026 Form 10-K，Item 8，pp.36、38、40 及 FY2024 Form 10-K，Item 8，p.37 原数复算；详见研究底稿。",
+          "en": "Recomputed from FY2026 Form 10-K, Item 8, pp.36,38,40 and FY2024 Form 10-K, Item 8, p.37; see the audit report."
+        },
+        {
+          "zh": "按 FY2026 Form 10-K，Item 8，pp.36、38、40 及 FY2024 Form 10-K，Item 8，p.37 原数复算；详见研究底稿。",
+          "en": "Recomputed from FY2026 Form 10-K, Item 8, pp.36,38,40 and FY2024 Form 10-K, Item 8, p.37; see the audit report."
+        }
+      ],
+      "netCashUsdMillion": [
+        {
+          "zh": "按 FY2026 Form 10-K，Item 8，pp.36、38、40 及 FY2024 Form 10-K，Item 8，p.37 原数复算；详见研究底稿。",
+          "en": "Recomputed from FY2026 Form 10-K, Item 8, pp.36,38,40 and FY2024 Form 10-K, Item 8, p.37; see the audit report."
+        },
+        {
+          "zh": "按 FY2026 Form 10-K，Item 8，pp.36、38、40 及 FY2024 Form 10-K，Item 8，p.37 原数复算；详见研究底稿。",
+          "en": "Recomputed from FY2026 Form 10-K, Item 8, pp.36,38,40 and FY2024 Form 10-K, Item 8, p.37; see the audit report."
+        },
+        {
+          "zh": "按 FY2026 Form 10-K，Item 8，pp.36、38、40 及 FY2024 Form 10-K，Item 8，p.37 原数复算；详见研究底稿。",
+          "en": "Recomputed from FY2026 Form 10-K, Item 8, pp.36,38,40 and FY2024 Form 10-K, Item 8, p.37; see the audit report."
+        }
+      ],
+      "periodEndSharesMillion": [
+        {
+          "zh": "FY2024 Form 10-K，Item 8，Consolidated Balance Sheets，p.37。",
+          "en": "FY2024 Form 10-K, Item 8, Consolidated Balance Sheets, p.37."
+        },
+        {
+          "zh": "FY2026 Form 10-K，Item 8，Consolidated Balance Sheets，p.38。",
+          "en": "FY2026 Form 10-K, Item 8, Consolidated Balance Sheets, p.38."
+        },
+        {
+          "zh": "FY2026 Form 10-K，Item 8，Consolidated Balance Sheets，p.38。",
+          "en": "FY2026 Form 10-K, Item 8, Consolidated Balance Sheets, p.38."
+        }
+      ],
+      "dilutedSharesMillion": [
+        {
+          "zh": "FY2026 Form 10-K，Item 8，Consolidated Statements of Income，p.36。",
+          "en": "FY2026 Form 10-K, Item 8, Consolidated Statements of Income, p.36."
+        },
+        {
+          "zh": "FY2026 Form 10-K，Item 8，Consolidated Statements of Income，p.36。",
+          "en": "FY2026 Form 10-K, Item 8, Consolidated Statements of Income, p.36."
+        },
+        {
+          "zh": "FY2026 Form 10-K，Item 8，Consolidated Statements of Income，p.36。",
+          "en": "FY2026 Form 10-K, Item 8, Consolidated Statements of Income, p.36."
+        }
+      ],
+      "epsDilutedGaapUsd": [
+        {
+          "zh": "FY2026 Form 10-K，Item 8，Consolidated Statements of Income，p.36。",
+          "en": "FY2026 Form 10-K, Item 8, Consolidated Statements of Income, p.36."
+        },
+        {
+          "zh": "FY2026 Form 10-K，Item 8，Consolidated Statements of Income，p.36。",
+          "en": "FY2026 Form 10-K, Item 8, Consolidated Statements of Income, p.36."
+        },
+        {
+          "zh": "FY2026 Form 10-K，Item 8，Consolidated Statements of Income，p.36。",
+          "en": "FY2026 Form 10-K, Item 8, Consolidated Statements of Income, p.36."
+        }
+      ],
+      "dpsRegularUsd": [
+        {
+          "zh": "FY2024 Form 10-K，Item 7—Dividends，p.29；每股 19.36 减特别股息 15.00，常规为 4.36。",
+          "en": "FY2024 Form 10-K, Item 7-Dividends, p.29; USD 19.36 less the USD 15.00 special dividend gives USD 4.36 regular."
+        },
+        {
+          "zh": "FY2025 Form 10-K，Item 7—Dividends，p.29；常规每股 4.92。",
+          "en": "FY2025 Form 10-K, Item 7-Dividends, p.29; regular dividends of USD 4.92 per share."
+        },
+        {
+          "zh": "FY2026 Form 10-K，Item 8，Note 6—Equity，p.54；常规每股 5.54。",
+          "en": "FY2026 Form 10-K, Item 8, Note 6-Equity, p.54; regular dividends of USD 5.54 per share."
+        }
+      ],
+      "roePct": [
+        {
+          "zh": "按 FY2026 Form 10-K，Item 8，pp.36、38、40 及 FY2024 Form 10-K，Item 8，p.37 原数复算；详见研究底稿。",
+          "en": "Recomputed from FY2026 Form 10-K, Item 8, pp.36,38,40 and FY2024 Form 10-K, Item 8, p.37; see the audit report."
+        },
+        {
+          "zh": "按 FY2026 Form 10-K，Item 8，pp.36、38、40 及 FY2024 Form 10-K，Item 8，p.37 原数复算；详见研究底稿。",
+          "en": "Recomputed from FY2026 Form 10-K, Item 8, pp.36,38,40 and FY2024 Form 10-K, Item 8, p.37; see the audit report."
+        },
+        {
+          "zh": "按 FY2026 Form 10-K，Item 8，pp.36、38、40 及 FY2024 Form 10-K，Item 8，p.37 原数复算；详见研究底稿。",
+          "en": "Recomputed from FY2026 Form 10-K, Item 8, pp.36,38,40 and FY2024 Form 10-K, Item 8, p.37; see the audit report."
+        }
+      ]
+    },
+    "membershipAndInventoryDetails": {
+      "lifoChargeAnnual": [
+        {
+          "zh": "FY2024 Form 10-K，Item 8，Note 1—Merchandise Inventories，p.42；仅称 LIFO benefit 不重大，未量化，故为 null。",
+          "en": "FY2024 Form 10-K, Item 8, Note 1-Merchandise Inventories, p.42; the LIFO benefit was only described as immaterial and is therefore null."
+        },
+        {
+          "zh": "FY2025 Form 10-K，Item 8，Note 1—Merchandise Inventories，p.43；年度 LIFO charge 142。",
+          "en": "FY2025 Form 10-K, Item 8, Note 1-Merchandise Inventories, p.43; annual LIFO charge of 142."
+        },
+        {
+          "zh": "FY2026 Form 10-K，Item 8，Note 1—Merchandise Inventories，p.44；年度 LIFO charge 206。",
+          "en": "FY2026 Form 10-K, Item 8, Note 1-Merchandise Inventories, p.44; annual LIFO charge of 206."
+        }
+      ],
+      "cumulativeLifoReserve": [
+        {
+          "zh": "FY2024 Form 10-K，Item 8，Note 1—Merchandise Inventories，p.42；仅称 LIFO benefit 不重大，未量化，故为 null。",
+          "en": "FY2024 Form 10-K, Item 8, Note 1-Merchandise Inventories, p.42; the LIFO benefit was only described as immaterial and is therefore null."
+        },
+        {
+          "zh": "FY2025 Form 10-K，Item 8，Note 1—Merchandise Inventories，p.43；年度 LIFO charge 142。",
+          "en": "FY2025 Form 10-K, Item 8, Note 1-Merchandise Inventories, p.43; annual LIFO charge of 142."
+        },
+        {
+          "zh": "FY2026 Form 10-K，Item 8，Note 1—Merchandise Inventories，p.44；年度 LIFO charge 206。",
+          "en": "FY2026 Form 10-K, Item 8, Note 1-Merchandise Inventories, p.44; annual LIFO charge of 206."
+        }
+      ],
+      "fifoEquivalentInventory": [
+        {
+          "zh": "FY2024 Form 10-K，Item 8，Note 1—Merchandise Inventories，p.42；仅称 LIFO benefit 不重大，未量化，故为 null。",
+          "en": "FY2024 Form 10-K, Item 8, Note 1-Merchandise Inventories, p.42; the LIFO benefit was only described as immaterial and is therefore null."
+        },
+        {
+          "zh": "FY2025 Form 10-K，Item 8，Note 1—Merchandise Inventories，p.43；年度 LIFO charge 142。",
+          "en": "FY2025 Form 10-K, Item 8, Note 1-Merchandise Inventories, p.43; annual LIFO charge of 142."
+        },
+        {
+          "zh": "FY2026 Form 10-K，Item 8，Note 1—Merchandise Inventories，p.44；年度 LIFO charge 206。",
+          "en": "FY2026 Form 10-K, Item 8, Note 1-Merchandise Inventories, p.44; annual LIFO charge of 206."
+        }
+      ],
+      "deferredMembershipFeesOpening": [
+        {
+          "zh": "FY2024 Form 10-K，Item 8，Balance Sheets，p.37 与 Note 1—Revenue Recognition，p.46。",
+          "en": "FY2024 Form 10-K, Item 8, Balance Sheets, p.37 and Note 1-Revenue Recognition, p.46."
+        },
+        {
+          "zh": "FY2025 Form 10-K，Item 8，Balance Sheets，p.38。",
+          "en": "FY2025 Form 10-K, Item 8, Balance Sheets, p.38."
+        },
+        {
+          "zh": "FY2026 Form 10-K，Item 8，Note 1—Revenue Recognition，p.47。",
+          "en": "FY2026 Form 10-K, Item 8, Note 1-Revenue Recognition, p.47."
+        }
+      ],
+      "deferredMembershipFeesClosing": [
+        {
+          "zh": "FY2024 Form 10-K，Item 8，Balance Sheets，p.37 与 Note 1—Revenue Recognition，p.46。",
+          "en": "FY2024 Form 10-K, Item 8, Balance Sheets, p.37 and Note 1-Revenue Recognition, p.46."
+        },
+        {
+          "zh": "FY2025 Form 10-K，Item 8，Balance Sheets，p.38。",
+          "en": "FY2025 Form 10-K, Item 8, Balance Sheets, p.38."
+        },
+        {
+          "zh": "FY2026 Form 10-K，Item 8，Note 1—Revenue Recognition，p.47。",
+          "en": "FY2026 Form 10-K, Item 8, Note 1-Revenue Recognition, p.47."
+        }
+      ],
+      "executiveMemberSalesSharePct": [
+        {
+          "zh": "FY2026 Form 10-K，Item 1—Business，Membership，p.5；历史续卡率见 FY2024/FY2025 Form 10-K 同项 p.5。",
+          "en": "FY2026 Form 10-K, Item 1-Business, Membership, p.5; historical renewal rates are in the equivalent FY2024/FY2025 Form 10-K disclosure at p.5."
+        },
+        {
+          "zh": "FY2026 Form 10-K，Item 1—Business，Membership，p.5；历史续卡率见 FY2024/FY2025 Form 10-K 同项 p.5。",
+          "en": "FY2026 Form 10-K, Item 1-Business, Membership, p.5; historical renewal rates are in the equivalent FY2024/FY2025 Form 10-K disclosure at p.5."
+        },
+        {
+          "zh": "FY2026 Form 10-K，Item 1—Business，Membership，p.5；历史续卡率见 FY2024/FY2025 Form 10-K 同项 p.5。",
+          "en": "FY2026 Form 10-K, Item 1-Business, Membership, p.5; historical renewal rates are in the equivalent FY2024/FY2025 Form 10-K disclosure at p.5."
+        }
+      ],
+      "executiveRewardSalesReduction": [
+        {
+          "zh": "FY2026 Form 10-K，Item 8，Note 1—Revenue Recognition，p.47；奖励作为销售减项并扣除估计未兑换部分。",
+          "en": "FY2026 Form 10-K, Item 8, Note 1-Revenue Recognition, p.47; rewards reduce sales net of estimated breakage."
+        },
+        {
+          "zh": "FY2026 Form 10-K，Item 8，Note 1—Revenue Recognition，p.47；奖励作为销售减项并扣除估计未兑换部分。",
+          "en": "FY2026 Form 10-K, Item 8, Note 1-Revenue Recognition, p.47; rewards reduce sales net of estimated breakage."
+        },
+        {
+          "zh": "FY2026 Form 10-K，Item 8，Note 1—Revenue Recognition，p.47；奖励作为销售减项并扣除估计未兑换部分。",
+          "en": "FY2026 Form 10-K, Item 8, Note 1-Revenue Recognition, p.47; rewards reduce sales net of estimated breakage."
+        }
+      ],
+      "kirklandSignatureSalesShareNote": {
+        "zh": "FY2026 Form 10-K，Item 1—Intellectual Property，p.7。",
+        "en": "FY2026 Form 10-K, Item 1-Intellectual Property, p.7."
+      },
+      "ownedLandAndBuildingWarehousesCount": [
+        {
+          "zh": "FY2024 Form 10-K，Item 2—Properties，p.19；703/890 复算。",
+          "en": "FY2024 Form 10-K, Item 2-Properties, p.19; recomputed as 703/890."
+        },
+        {
+          "zh": "FY2025 Form 10-K，Item 2—Properties，p.20；725/914 复算。",
+          "en": "FY2025 Form 10-K, Item 2-Properties, p.20; recomputed as 725/914."
+        },
+        {
+          "zh": "FY2026 Form 10-K，Item 2—Properties，p.20；755/939 复算。",
+          "en": "FY2026 Form 10-K, Item 2-Properties, p.20; recomputed as 755/939."
+        }
+      ],
+      "leasedWarehousesCount": [
+        {
+          "zh": "FY2024 Form 10-K，Item 2—Properties，p.19；703/890 复算。",
+          "en": "FY2024 Form 10-K, Item 2-Properties, p.19; recomputed as 703/890."
+        },
+        {
+          "zh": "FY2025 Form 10-K，Item 2—Properties，p.20；725/914 复算。",
+          "en": "FY2025 Form 10-K, Item 2-Properties, p.20; recomputed as 725/914."
+        },
+        {
+          "zh": "FY2026 Form 10-K，Item 2—Properties，p.20；755/939 复算。",
+          "en": "FY2026 Form 10-K, Item 2-Properties, p.20; recomputed as 755/939."
+        }
+      ],
+      "postFy2026SpecialDividendNote": {
+        "zh": "2026-11-10 Form 8-K Exhibit 99.1（无印刷页码）与 Q1 FY2027 Form 10-Q，Item 1，Note 5—Equity，p.11。https://www.sec.gov/Archives/edgar/data/909832/000090983226000185/cost-20261122.htm",
+        "en": "Form 8-K Exhibit 99.1 dated 2026-11-10, unnumbered release, and Q1 FY2027 Form 10-Q, Item 1, Note 5-Equity, p.11. https://www.sec.gov/Archives/edgar/data/909832/000090983226000185/cost-20261122.htm"
+      }
+    }
+  },
+  "calculationBaselines": {
+    "FY2023": {
+      "tradeReceivables": 2285,
+      "inventoryNet": 16651,
+      "tradePayables": 17483,
+      "totalEquity": 25058,
+      "revenueTotal": 242290,
+      "source": {
+        "zh": "FY2024 Form 10-K，Item 8，Consolidated Balance Sheets，p.37 与 Statements of Income，p.35；FY2023 为截至 2023-09-03 的 53 周年度，用于 FY2024 平均余额与 ROE 复算。",
+        "en": "FY2024 Form 10-K, Item 8, Consolidated Balance Sheets, p.37 and Statements of Income, p.35; FY2023 was the 53-week year ended 2023-09-03 and supplies FY2024 average-balance and ROE baselines."
+      }
+    },
+    "turnoverConvention": {
+      "zh": "DIO 与 DPO 分母为商品成本，DSO 分母为营业总收入；使用期初期末平均余额及统一 365 天展示口径。FY2023 为 53 周，FY2024–FY2026 均为 52 周，未静默调整同比。",
+      "en": "DIO and DPO use merchandise costs, while DSO uses total revenue. Average opening and closing balances and a consistent 365-day presentation are applied. FY2023 had 53 weeks and FY2024-FY2026 each had 52 weeks; no silent annualisation adjustment is made."
+    },
+    "netCashConvention": {
+      "zh": "净现金 = 现金 + 短期投资 − 长期债务流动及非流动账面值 − ASC 842 流动及非流动经营租赁负债。融资租赁负债不包含在该固定兼容口径内，短期银行借款不重大且未量化时不造数。",
+      "en": "Net cash equals cash plus short-term investments less current and non-current long-term debt carrying values and current and non-current ASC 842 operating lease liabilities. Finance leases are outside this fixed compatibility measure, and no amount is invented for immaterial unquantified short-term bank borrowings."
+    },
+    "freeCashFlowConvention": {
+      "zh": "自由现金流 = US GAAP 经营现金流 − 物业及设备资本开支；经营租赁现金付款已在 OCF 内，不重复扣除。该口径为分析复算，并非公司另行披露的 Non-GAAP 指标。",
+      "en": "Free cash flow equals US GAAP operating cash flow less additions to property and equipment. Operating lease payments are already in OCF and are not deducted again. This analytical recomputation is not a separately reported company Non-GAAP measure."
+    }
+  },
+  "citations": {
+    "statementConvention": {
+      "zh": "金额除百分比、天数、每股指标、会员数及股数外均为 USD 百万，顺序为 FY2024/FY2025/FY2026。netProfitIFRS、operatingCashFlow_IFRS 与 leaseLiabilitiesTotal_IFRS16 是历史兼容键，实际口径分别为 US GAAP 净利润、US GAAP 经营现金流与 ASC 842 经营租赁。",
+      "en": "Amounts are USD million except percentages, days, per-share measures, member counts and share counts, in FY2024/FY2025/FY2026 order. netProfitIFRS, operatingCashFlow_IFRS and leaseLiabilitiesTotal_IFRS16 are legacy keys representing US GAAP net income, US GAAP operating cash flow and ASC 842 operating leases respectively."
+    },
+    "membershipRevenueConvention": {
+      "zh": "会员费扣除退款后在一年会员期内按比例确认；黑钻 2% 奖励扣除估计未兑换部分后冲减销售，负债列入应计会员奖励，而非 SG&A。",
+      "en": "Membership fees net of refunds are recognised ratably over the one-year membership period. Executive 2% rewards reduce sales net of estimated breakage, with the liability in accrued member rewards rather than SG&A."
+    },
+    "lifoConvention": {
+      "zh": "美国存货采用 LIFO，加拿大及其他国际存货主要采用 FIFO。FY2024 LIFO 收益仅称不重大且未量化，累计储备三年均未披露；相关年度费用、累计储备与 FIFO 还原数组中的 null 不代表零。",
+      "en": "United States inventories use LIFO, while Canadian and Other International inventories predominantly use FIFO. FY2024 disclosed only an immaterial unquantified LIFO benefit, and no ending cumulative reserve was disclosed for the three years. Null annual charges, reserves and FIFO values do not mean zero."
+    },
+    "turnoverConvention": {
+      "zh": "DIO 与 DPO 分母为商品成本，DSO 分母为营业总收入；使用期初期末平均余额及统一 365 天展示口径。FY2023 为 53 周，FY2024–FY2026 均为 52 周，未静默调整同比。",
+      "en": "DIO and DPO use merchandise costs, while DSO uses total revenue. Average opening and closing balances and a consistent 365-day presentation are applied. FY2023 had 53 weeks and FY2024-FY2026 each had 52 weeks; no silent annualisation adjustment is made."
+    },
+    "netCashConvention": {
+      "zh": "净现金 = 现金 + 短期投资 − 长期债务流动及非流动账面值 − ASC 842 流动及非流动经营租赁负债。融资租赁负债不包含在该固定兼容口径内，短期银行借款不重大且未量化时不造数。",
+      "en": "Net cash equals cash plus short-term investments less current and non-current long-term debt carrying values and current and non-current ASC 842 operating lease liabilities. Finance leases are outside this fixed compatibility measure, and no amount is invented for immaterial unquantified short-term bank borrowings."
+    },
+    "capitalReturnsConvention": {
+      "zh": "dividendsPaid 为现金流量表实际付款，dpsRegularUsd 为宣派的常规每股股息并剔除特别股息。FY2024 每股 15 美元特别股息及 FY2026 期后特别股息不得混入常规派息率或历史年度数组。",
+      "en": "dividendsPaid is the cash-flow-statement payment, while dpsRegularUsd is regular declared dividends per share excluding special dividends. The FY2024 USD 15 per-share special dividend and the post-FY2026 special dividend are excluded from regular payout ratios and historical annual arrays."
+    },
+    "marketPulseCompatibility": {
+      "zh": "现金、短期投资、债务、ASC 842 经营租赁负债、收入与营业利润率均为三年有限数字数组，fxRateRmbToHkd=1.0；兼容键名中的 HKD/IFRS 仅为历史接口，实际为 USD/US GAAP。",
+      "en": "Cash, short-term investments, debt, ASC 842 operating lease liabilities, revenue and operating margin are finite three-year arrays and fxRateRmbToHkd equals 1.0. Legacy HKD/IFRS key names are interface labels only; actual bases are USD and US GAAP."
+    },
+    "valuationConvention": {
+      "zh": "FCFF 采用五年复利收入、营业利润率线性过渡、年末折现与 Gordon Growth 终值；企业价值加 FY2026 历史净现金后除以摊薄股数。参考股价为 2026-12-22 收盘，结果仅为情景差，不是目标价。",
+      "en": "FCFF uses five-year compounded revenue, linear operating-margin transition, year-end discounting and a Gordon Growth terminal value. Enterprise value plus FY2026 historical net cash is divided by diluted shares. The reference price is the 2026-12-22 close and the result is a scenario difference, not a target price."
+    }
+  },
+  "evidenceSources": [
+    {
+      "title": {
+        "zh": "Costco FY2024 Form 10-K",
+        "en": "Costco FY2024 Form 10-K"
+      },
+      "scope": {
+        "zh": "FY2023 基数、FY2024 审计报表、会员、物业、LIFO 与租赁。",
+        "en": "FY2023 baselines, FY2024 audited statements, membership, properties, LIFO and leases."
+      },
+      "url": "https://www.sec.gov/Archives/edgar/data/909832/000090983224000049/cost-20240901.htm"
+    },
+    {
+      "title": {
+        "zh": "Costco FY2025 Form 10-K",
+        "en": "Costco FY2025 Form 10-K"
+      },
+      "scope": {
+        "zh": "FY2025 审计报表、会员、物业、LIFO、债务与租赁。",
+        "en": "FY2025 audited statements, membership, properties, LIFO, debt and leases."
+      },
+      "url": "https://www.sec.gov/Archives/edgar/data/909832/000090983225000101/cost-20250831.htm"
+    },
+    {
+      "title": {
+        "zh": "Costco FY2026 Form 10-K",
+        "en": "Costco FY2026 Form 10-K"
+      },
+      "scope": {
+        "zh": "FY2024–FY2026 审计报表、会员、品类、物业、LIFO、租赁与股息。",
+        "en": "FY2024-FY2026 audited statements, membership, categories, properties, LIFO, leases and dividends."
+      },
+      "url": "https://www.sec.gov/Archives/edgar/data/909832/000090983226000093/cost-20260830.htm"
+    },
+    {
+      "title": {
+        "zh": "Yahoo Finance COST 报价",
+        "en": "Yahoo Finance COST Quote"
+      },
+      "scope": {
+        "zh": "2026-12-22 美元收盘价 1047.70 与滚动市盈率市场快照。",
+        "en": "USD close of 1047.70 and trailing price-earnings market snapshot on 2026-12-22."
+      },
+      "url": "https://finance.yahoo.com/quote/COST/"
+    },
+    {
+      "title": {
+        "zh": "Costco FY2023 Form 10-K",
+        "en": "Costco FY2023 Form 10-K"
+      },
+      "scope": {
+        "zh": "FY2024 开店与资本开支原始计划。",
+        "en": "Original FY2024 warehouse-opening and capital-expenditure plans."
+      },
+      "url": "https://www.sec.gov/Archives/edgar/data/909832/000090983223000042/cost-20230903.htm"
+    },
+    {
+      "title": {
+        "zh": "2024 年会员费上调公告",
+        "en": "2024 Membership Fee Increase Announcement"
+      },
+      "scope": {
+        "zh": "2024-09-01 生效的美加会员费与 Executive 奖励上限调整。",
+        "en": "United States and Canada membership fees and Executive reward cap effective 2024-09-01."
+      },
+      "url": "https://www.sec.gov/Archives/edgar/data/909832/000090983224000036/costex9918-k71024.htm"
+    },
+    {
+      "title": {
+        "zh": "Costco Q1 FY2027 Form 10-Q",
+        "en": "Costco Q1 FY2027 Form 10-Q"
+      },
+      "scope": {
+        "zh": "期后 US$30 特别股息支付、回购、开店、资本开支、会员及关税退款进展。",
+        "en": "Subsequent US$30 special-dividend payment, repurchases, openings, capital expenditure, membership and tariff-refund progress."
+      },
+      "url": "https://www.sec.gov/Archives/edgar/data/909832/000090983226000185/cost-20261122.htm"
+    },
+    {
+      "title": {
+        "zh": "Costco Q1 FY2027 业绩公告",
+        "en": "Costco Q1 FY2027 Earnings Release"
+      },
+      "scope": {
+        "zh": "2026-12-10 的 951 家仓库与数字化销售最新公告口径。",
+        "en": "Latest announced warehouse count of 951 and digitally-enabled sales as of 2026-12-10."
+      },
+      "url": "https://www.sec.gov/Archives/edgar/data/909832/000090983226000181/costex9918-k121026.htm"
+    },
+    {
+      "title": {
+        "zh": "FY2024 每股 US$15 特别股息公告",
+        "en": "FY2024 US$15 Special Dividend Announcement"
+      },
+      "scope": {
+        "zh": "2023-12-14 宣派、2023-12-28 登记及 2024-01-12 支付安排。",
+        "en": "Declaration on 2023-12-14, record date 2023-12-28 and payment date 2024-01-12."
+      },
+      "url": "https://www.sec.gov/Archives/edgar/data/909832/000090983223000062/costex9918-k121423.htm"
+    },
+    {
+      "title": {
+        "zh": "2026 年每股 US$30 特别股息与回购授权公告",
+        "en": "2026 US$30 Special Dividend and Repurchase Authorization"
+      },
+      "scope": {
+        "zh": "2026-11-10 宣派 US$30 特别股息、约 US$13.3B 预计总额及 US$4.0B 回购授权。",
+        "en": "US$30 special dividend declared on 2026-11-10, approximately US$13.3 billion estimated payment and US$4.0 billion repurchase authorisation."
+      },
+      "url": "https://www.sec.gov/Archives/edgar/data/909832/000090983226000134/costex9918-k111026.htm"
+    },
+    {
+      "title": {
+        "zh": "CEO 交接 Form 8-K",
+        "en": "CEO Transition Form 8-K"
+      },
+      "scope": {
+        "zh": "Ron Vachris 自 2024-01-01 任 President & CEO。",
+        "en": "Ron Vachris becoming President and CEO effective 2024-01-01."
+      },
+      "url": "https://www.sec.gov/Archives/edgar/data/909832/000090983223000047/cost-20231018.htm"
+    },
+    {
+      "title": {
+        "zh": "CFO 交接 Form 8-K",
+        "en": "CFO Transition Form 8-K"
+      },
+      "scope": {
+        "zh": "Gary Millerchip 的 EVP 与 CFO 生效日期。",
+        "en": "Gary Millerchip's effective dates as Executive Vice President and CFO."
+      },
+      "url": "https://www.sec.gov/Archives/edgar/data/909832/000090983224000008/cost-20240205.htm"
+    }
+  ]
+}

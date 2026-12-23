@@ -32,7 +32,7 @@ jobs:
       - name: Install market-data dependency
         run: python -m pip install --no-cache-dir yfinance || echo "yfinance install failed; proceeding with cached baseline and Open FX fallback"
 
-      - name: Refresh market snapshot with online-cache fallback
+      - name: Refresh market snapshot with sanity-checked online fallback
         shell: bash
         run: |
           set -euo pipefail
@@ -41,32 +41,53 @@ jobs:
           if curl --fail --silent --show-error --location --max-time 30 \
               "https://master-ky.github.io/data/market-pulse.json" \
               --output "$ONLINE_BASELINE" \
-              && python -m json.tool "$ONLINE_BASELINE" > /dev/null; then
+              && python -c "import json, sys; d=json.load(open(sys.argv[1], encoding='utf-8')); fx=d.get('fxRatesToUsd',{}); assert d.get('schemaVersion')=='1.0' and 7.0<=fx.get('HKD',0)<=8.5 and 5.5<=fx.get('RMB',0)<=9.0 and len(d.get('equities',{}))>=3" "$ONLINE_BASELINE"; then
             BASELINE="$ONLINE_BASELINE"
-            echo "Using the latest deployed Market Pulse snapshot as baseline."
+            echo "Using validated latest deployed Market Pulse snapshot as baseline."
           else
-            echo "Online baseline unavailable or invalid; using the repository snapshot."
+            echo "Online baseline unavailable or failed sanity guard; using repository seed snapshot."
           fi
           python scripts/fetch_market_pulse.py --baseline "$BASELINE"
 
-      - name: Validate company research data
-        run: python research/scripts/validate_9992.py
-
-      - name: Validate Market Pulse and finance tools
-        run: python research/scripts/test_tools.py
+      - name: Validate all 14 flagship dossiers, cross-industry engines, tools, and Vault v1/v2
+        shell: bash
+        run: |
+          set -euo pipefail
+          python research/scripts/test_cross_industry.py
+          python research/scripts/test_tools.py
+          for script in research/scripts/validate_*.py; do
+            echo "=== Running $script ==="
+            python "$script"
+          done
 
       - name: Configure GitHub Pages
         uses: actions/configure-pages@v5
 
-      - name: Stage site without Git metadata
+      - name: Stage public site via strict publish whitelist
         shell: bash
         run: |
           set -euo pipefail
           STAGING_DIR="$RUNNER_TEMP/pages-artifact"
           mkdir -p "$STAGING_DIR"
-          # Copy rather than delete: hidden site assets are retained, while
-          # repository and workflow metadata never enter the Pages artifact.
-          rsync -a --exclude='.git' --exclude='.github' ./ "$STAGING_DIR/"
+          # Publish ONLY vetted public web assets and workbench-linked audit notes/validators.
+          # Internal pipelines, scripts, prompts, and red-team files never enter Pages.
+          for item in index.html LICENSE assets data workbench tools game; do
+            if [ -e "$item" ]; then
+              cp -R "$item" "$STAGING_DIR/"
+            fi
+          done
+
+          mkdir -p "$STAGING_DIR/vault"
+          for item in vault/index.html vault/vault.css vault/locales.json vault/js vault/vendor vault/sql vault/data; do
+            if [ -e "$item" ]; then
+              cp -R "$item" "$STAGING_DIR/vault/"
+            fi
+          done
+
+          # Preserve public audit reports and CPA validators linked from /workbench/
+          mkdir -p "$STAGING_DIR/research/raw-notes" "$STAGING_DIR/research/scripts"
+          cp research/raw-notes/*_audit_report.md "$STAGING_DIR/research/raw-notes/"
+          cp research/scripts/validate_*.py "$STAGING_DIR/research/scripts/"
 
       - name: Upload GitHub Pages artifact
         uses: actions/upload-pages-artifact@v4

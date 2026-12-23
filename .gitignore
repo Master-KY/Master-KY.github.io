@@ -23,3 +23,7 @@ research/raw-notes/*_10k_official.*
 *.sqlite-*
 *.db
 raw_cache/
+
+# Internal research workflow prompts & red-team audit artifacts (backed up privately outside public repo)
+research/kimi-prompts/
+research/*red_team*.md

@@ -186,7 +186,7 @@
                 </div>
                 <div class="control-group">
                   <label for="ebit-slider"><span data-i18n="ebitMargin">目标 EBIT 经营利润率</span><output id="ebit-output"></output></label>
-                  <input id="ebit-slider" data-dcf-key="ebitMarginTargetPct" type="range" min="5" max="75" step="0.5">
+                  <input id="ebit-slider" data-dcf-key="ebitMarginTargetPct" type="range" min="1" max="75" step="0.1">
                 </div>
                 <div class="control-group">
                   <label for="wacc-slider"><span>WACC</span><output id="wacc-output"></output></label>
@@ -194,13 +194,13 @@
                 </div>
                 <div class="control-group">
                   <label for="terminal-slider"><span data-i18n="terminalGrowth">永续增长率 g</span><output id="terminal-output"></output></label>
-                  <input id="terminal-slider" data-dcf-key="terminalGrowthPct" type="range" min="0" max="5" step="0.1">
+                  <input id="terminal-slider" data-dcf-key="terminalGrowthPct" type="range" min="0" max="5" step="0.05">
                 </div>
                 <div class="assumption-details">
                   <label for="tax-input" data-i18n="taxRate">实际税率 %</label>
                   <input id="tax-input" data-dcf-key="effectiveTaxRatePct" type="number" min="0" max="60" step="0.1">
                   <label for="capex-input" data-i18n="capexRate">资本开支 / 收入 %</label>
-                  <input id="capex-input" data-dcf-key="capexPctOfRevenue" type="number" min="0" max="30" step="0.1">
+                  <input id="capex-input" data-dcf-key="capexPctOfRevenue" type="number" min="0" max="60" step="0.1">
                 </div>
               </div>
 

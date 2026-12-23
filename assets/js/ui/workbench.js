@@ -247,6 +247,41 @@ const defaultAuditTrails = {
     reportPath: "../research/raw-notes/nvidia_ai_compute_and_audit_report.md",
     jsonPath: "../data/companies/NVDA.US.json",
     validatorPath: "../research/scripts/validate_nvda.py"
+  },
+  "0066.HK": {
+    reportPath: "../research/raw-notes/mtr_rail_property_and_audit_report.md",
+    jsonPath: "../data/companies/0066.HK.json",
+    validatorPath: "../research/scripts/validate_mtr.py"
+  },
+  "LLY.US": {
+    reportPath: "../research/raw-notes/lilly_pharma_and_audit_report.md",
+    jsonPath: "../data/companies/LLY.US.json",
+    validatorPath: "../research/scripts/validate_lly.py"
+  },
+  "COST.US": {
+    reportPath: "../research/raw-notes/costco_membership_and_audit_report.md",
+    jsonPath: "../data/companies/COST.US.json",
+    validatorPath: "../research/scripts/validate_cost.py"
+  },
+  "0388.HK": {
+    reportPath: "../research/raw-notes/hkex_exchange_and_audit_report.md",
+    jsonPath: "../data/companies/0388.HK.json",
+    validatorPath: "../research/scripts/validate_hkex.py"
+  },
+  "GS.US": {
+    reportPath: "../research/raw-notes/goldman_ib_and_audit_report.md",
+    jsonPath: "../data/companies/GS.US.json",
+    validatorPath: "../research/scripts/validate_gs.py"
+  },
+  "TSM.US": {
+    reportPath: "../research/raw-notes/tsmc_foundry_and_audit_report.md",
+    jsonPath: "../data/companies/TSM.US.json",
+    validatorPath: "../research/scripts/validate_tsm.py"
+  },
+  "CB.US": {
+    reportPath: "../research/raw-notes/chubb_pc_insurance_and_audit_report.md",
+    jsonPath: "../data/companies/CB.US.json",
+    validatorPath: "../research/scripts/validate_cb.py"
   }
 };
 
@@ -289,6 +324,7 @@ function reportingUnitShort() {
     RMB_Million: "RMB mn",
     USD_Million: "USD mn",
     HKD_Million: "HKD mn",
+    TWD_Million: "TWD mn",
     RMB_Billion: "RMB bn",
     USD_Billion: "USD bn",
     HKD_Billion: "HKD bn"
@@ -494,7 +530,7 @@ function renderOverview() {
     $("#regional-mix-title").textContent = data.historicalFinancials.revenueMixTitle
       ? localize(data.historicalFinancials.revenueMixTitle)
       : t("revenueMixBreakdown");
-    segments = customMix.map((item) => ({ name: localize(item.label), value: item.value }));
+    segments = customMix.map((item) => ({ name: localize(item.label || item.name), value: item.value }));
   } else {
     $("#regional-mix-title").textContent = t("regionalMix");
     segments = [
@@ -722,13 +758,14 @@ function renderForensics() {
         : formatCell(key, last(values));
       return `<div><dt>${esc(label(key))}</dt><dd>${esc(seriesText)}</dd></div>`;
     }).join("");
-    const calcText = check.calculation ? localize(check.calculation) : check.formula;
+    const formulaText = typeof check.formula === "object" && check.formula ? localize(check.formula) : (check.formula || "");
+    const calcText = check.calculation ? localize(check.calculation) : formulaText;
     const trendSeries = Array.isArray(check.valuesByYear) && check.valuesByYear.length
       ? check.valuesByYear.map((v, idx) => `${years[idx] || `Y${idx + 1}`}: ${formatCheckUnitValue(check.unit, v)}`).join("  →  ")
       : "";
     const fullCommentary = localize(check.cpaCommentary);
     const commSplit = splitExecutiveLead(fullCommentary);
-    return `<article class="forensic-item forensic-item--${esc(check.status)}"><div class="forensic-title"><span class="status-dot ${esc(check.status)}"></span><div><h3>${esc(localize(check.name))}</h3><p>${esc(check.formula)}</p></div></div><div class="forensic-value"><strong>${esc(checkValue(check))}</strong><span>${esc(latestLabel)}</span></div><p class="forensic-commentary mck-lead">${esc(commSplit.lead)}</p><details class="forensic-details"${isFull ? " open" : ""}><summary>${esc(t("details"))}</summary>${commSplit.rest ? `<p class="mck-rest forensic-rest-note">${esc(commSplit.rest)}</p>` : ""}<div class="forensic-calc-box"><div class="forensic-calc-row"><span>${esc(t("calculationBreakdown"))}</span><code>${esc(calcText)}</code></div>${trendSeries ? `<div class="forensic-calc-row"><span>${esc(t("threeYearTrend"))}</span><code>${esc(trendSeries)}</code></div>` : ""}</div>${metrics ? `<dl>${metrics}</dl>` : ""}<p class="forensic-source">${esc(t("source"))}: ${esc(localize(check.source))}</p></details></article>`;
+    return `<article class="forensic-item forensic-item--${esc(check.status)}"><div class="forensic-title"><span class="status-dot ${esc(check.status)}"></span><div><h3>${esc(localize(check.name))}</h3><p>${esc(formulaText)}</p></div></div><div class="forensic-value"><strong>${esc(checkValue(check))}</strong><span>${esc(latestLabel)}</span></div><p class="forensic-commentary mck-lead">${esc(commSplit.lead)}</p><details class="forensic-details"${isFull ? " open" : ""}><summary>${esc(t("details"))}</summary>${commSplit.rest ? `<p class="mck-rest forensic-rest-note">${esc(commSplit.rest)}</p>` : ""}<div class="forensic-calc-box"><div class="forensic-calc-row"><span>${esc(t("calculationBreakdown"))}</span><code>${esc(calcText)}</code></div>${trendSeries ? `<div class="forensic-calc-row"><span>${esc(t("threeYearTrend"))}</span><code>${esc(trendSeries)}</code></div>` : ""}</div>${metrics ? `<dl>${metrics}</dl>` : ""}<p class="forensic-source">${esc(t("source"))}: ${esc(localize(check.source))}</p></details></article>`;
   }).join("") || `<p class="empty-state">${esc(t("noData"))}</p>`;
 }
 
@@ -834,10 +871,14 @@ function syncDcfControls() {
 function computeLatestEbitda() {
   const i = latestIndex();
   const income = state.data.historicalFinancials.incomeStatement || {};
+  if (finite(income.ebitdaRecurrent?.[i])) return income.ebitdaRecurrent[i];
   const ebit = income.operatingProfitEBIT?.[i];
   if (!finite(ebit)) return null;
-  const da = finite(income.depreciationAndAmortization?.[i])
+  const daVal = finite(income.depreciationAndAmortization?.[i])
     ? income.depreciationAndAmortization[i]
+    : income.depreciationAndAmortisation?.[i];
+  const da = finite(daVal)
+    ? daVal
     : (income.depreciationPPE?.[i] || 0) + (income.depreciationROUAssets_IFRS16?.[i] || 0) + (income.amortizationIntangibles?.[i] || 0);
   return ebit + da;
 }
@@ -1047,8 +1088,12 @@ function renderMultiplesFootballField(input, result) {
   const sotpMemo = state.data.dcfAssumptionsBase?.sotpInvestmentMemo;
   const hasSotp = Boolean(sotpMemo && finite(sotpMemo.investmentAddonPerShareHkd) && sotpMemo.investmentAddonPerShareHkd > 0);
   const sotpPerShare = hasSotp ? result.perShareHkd + sotpMemo.investmentAddonPerShareHkd : 0;
+  const mtrSotp = state.data.dcfAssumptionsBase?.sotpRailPlusPropertyMemo;
+  const hasMtrSotp = Boolean(mtrSotp && finite(mtrSotp.sotpImpliedPerShareHkd) && finite(mtrSotp.ordinaryBookValuePerShareHkd));
+  const mtrSotpPerShare = hasMtrSotp ? Math.max(0, mtrSotp.sotpImpliedPerShareHkd) : 0;
+  const mtrBvps = hasMtrSotp ? Math.max(0, mtrSotp.ordinaryBookValuePerShareHkd) : 0;
 
-  const maxCandidate = Math.max(result.perShareHkd, sotpPerShare, pePriceHigh, evPriceHigh, finite(refPrice) ? refPrice : 0, 10);
+  const maxCandidate = Math.max(result.perShareHkd, sotpPerShare, mtrSotpPerShare, mtrBvps, pePriceHigh, evPriceHigh, finite(refPrice) ? refPrice : 0, 10);
   const scaleMax = maxCandidate * 1.15;
   const pos = (val) => Math.max(0, Math.min(100, (val / scaleMax) * 100));
   const refLineHtml = finite(refPrice) && refPrice > 0
@@ -1077,7 +1122,29 @@ function renderMultiplesFootballField(input, result) {
         <span class="ff-point-marker" style="left:${pos(sotpPerShare).toFixed(2)}%"></span>
         ${refLineHtml}
       </div>
-    </div>` : "";
+    </div>` : (hasMtrSotp ? `
+    <div class="ff-row">
+      <div class="ff-row-head">
+        <span>${esc(t("ffMtrSotpBar"))}</span>
+        <strong>${esc(formatSharePrice(mtrSotpPerShare, 2))}</strong>
+      </div>
+      <div class="ff-track">
+        <span class="ff-range-bar" style="left:0%;width:${pos(mtrSotpPerShare).toFixed(2)}%;background:rgba(153,15,61,0.58)"></span>
+        <span class="ff-point-marker" style="left:${pos(mtrSotpPerShare).toFixed(2)}%"></span>
+        ${refLineHtml}
+      </div>
+    </div>
+    <div class="ff-row">
+      <div class="ff-row-head">
+        <span>${esc(t("ffBvpsBar"))}</span>
+        <strong>${esc(formatSharePrice(mtrBvps, 2))}</strong>
+      </div>
+      <div class="ff-track">
+        <span class="ff-range-bar" style="left:0%;width:${pos(mtrBvps).toFixed(2)}%;background:rgba(31,87,75,0.45)"></span>
+        <span class="ff-point-marker" style="left:${pos(mtrBvps).toFixed(2)}%"></span>
+        ${refLineHtml}
+      </div>
+    </div>` : "");
 
   container.innerHTML = `
     <div class="ff-row">
@@ -1322,23 +1389,17 @@ async function loadCompany(ticker, useQueryPrice = false) {
     state.assumptions = clone(state.data.dcfAssumptionsBase);
     state.statement = "incomeStatement";
     state.forensicFilter = "all";
-    const queryPrice = useQueryPrice ? Number(new URLSearchParams(location.search).get("mktPrice")) : NaN;
-    if (finite(queryPrice) && queryPrice > 0) {
-      state.data.meta.latestMarketSnapshot.referenceSharePriceHkd = queryPrice;
-    }
     renderAll();
     $("#loading-state").hidden = true;
     $("#workbench-content").hidden = false;
     requestAnimationFrame(updateActiveNav);
-    if (!(finite(queryPrice) && queryPrice > 0)) {
-      fetch("../data/market-pulse.json", { cache: "no-cache" }).then((res) => res.ok ? res.json() : null).then((pulse) => {
-        const price = pulse?.equities?.[company.ticker]?.price;
-        if (finite(price) && price > 0 && state.data?.meta.ticker === company.ticker) {
-          state.data.meta.latestMarketSnapshot.referenceSharePriceHkd = price;
-          renderValuation(false);
-        }
-      }).catch(() => {});
-    }
+    fetch("../data/market-pulse.json", { cache: "no-cache" }).then((res) => res.ok ? res.json() : null).then((pulse) => {
+      const price = pulse?.equities?.[company.ticker]?.price;
+      if (finite(price) && price > 0 && state.data?.meta.ticker === company.ticker) {
+        state.data.meta.latestMarketSnapshot.referenceSharePriceHkd = price;
+        renderValuation(false);
+      }
+    }).catch(() => {});
   } catch (error) {
     $("#loading-state").hidden = true;
     $("#error-state").hidden = false;
@@ -1403,7 +1464,6 @@ function handleCompanySelection(nextTicker) {
   closeMenu();
   const nextUrl = new URL(location.href);
   nextUrl.searchParams.set("ticker", nextTicker);
-  nextUrl.searchParams.delete("mktPrice");
   history.replaceState(null, "", nextUrl);
   loadCompany(nextTicker);
 }

@@ -1,7 +1,7 @@
 {
   "schemaVersion": "1.0",
-  "updatedAtUtc": "2026-12-12T08:30:00Z",
-  "updatedAtHkt": "2026-12-12 16:30 HKT",
+  "updatedAtUtc": "2026-12-23T09:48:54Z",
+  "updatedAtHkt": "2026-12-23 17:48 HKT",
   "marketStatus": {
     "code": "closed",
     "label": {
@@ -15,15 +15,19 @@
   },
   "fxRatesToUsd": {
     "USD": 1.0,
-    "HKD": 7.7785,
-    "RMB": 7.245,
-    "JPY": 152.4
+    "HKD": 7.8371,
+    "RMB": 6.7043,
+    "JPY": 161.75,
+    "TWD": 33.107
   },
   "macroAnchors": [
     {
       "id": "us10y",
       "symbol": "^TNX",
-      "name": { "zh": "10Y 美债收益率", "en": "US 10Y Treasury" },
+      "name": {
+        "zh": "10Y 美债收益率",
+        "en": "US 10Y Treasury"
+      },
       "roleNote": {
         "zh": "DCF 无风险利率定价地基",
         "en": "Global risk-free rate anchor for DCF"
@@ -38,7 +42,10 @@
     {
       "id": "hsi",
       "symbol": "^HSI",
-      "name": { "zh": "恒生指数 HSI", "en": "Hang Seng Index" },
+      "name": {
+        "zh": "恒生指数 HSI",
+        "en": "Hang Seng Index"
+      },
       "roleNote": {
         "zh": "港股市场整体水位基准",
         "en": "HK equity market benchmark"
@@ -53,7 +60,10 @@
     {
       "id": "sp500",
       "symbol": "^GSPC",
-      "name": { "zh": "标普 500 指数", "en": "S&P 500 Index" },
+      "name": {
+        "zh": "标普 500 指数",
+        "en": "S&P 500 Index"
+      },
       "roleNote": {
         "zh": "美股大型股定价基准",
         "en": "US large-cap equity benchmark"
@@ -68,14 +78,17 @@
     {
       "id": "fx_cross",
       "symbol": "HKD=X / CNY=X",
-      "name": { "zh": "USD/HKD · RMB/HKD", "en": "USD/HKD · RMB/HKD" },
+      "name": {
+        "zh": "USD/HKD · RMB/HKD",
+        "en": "USD/HKD · RMB/HKD"
+      },
       "roleNote": {
         "zh": "跨市场财报与港股市值折算锚",
         "en": "Cross-border filing & HKD market-cap bridge"
       },
-      "value": 7.7785,
-      "secondaryValue": 1.0736,
-      "displayValue": "7.78 / 1.074",
+      "value": 7.8371,
+      "secondaryValue": 1.168966,
+      "displayValue": "7.84 / 1.169",
       "changeAbs": 0.0015,
       "changePct": 0.02,
       "changeDisplay": "+0.02%",
@@ -84,7 +97,10 @@
     {
       "id": "vix",
       "symbol": "^VIX",
-      "name": { "zh": "VIX 恐慌指数", "en": "CBOE VIX Index" },
+      "name": {
+        "zh": "VIX 恐慌指数",
+        "en": "CBOE VIX Index"
+      },
       "roleNote": {
         "zh": "市场风险偏好与波动温度计",
         "en": "Implied volatility & risk-appetite gauge"
@@ -102,25 +118,113 @@
       "ticker": "9992.HK",
       "yfinanceSymbol": "9992.HK",
       "currency": "HKD",
-      "price": 134.5,
+      "price": 141.6,
       "changePct": 1.89,
-      "updatedAtHkt": "2026-12-12 16:08 HKT"
+      "updatedAtHkt": "2026-12-23 17:48 HKT"
     },
     "AAPL.US": {
       "ticker": "AAPL.US",
       "yfinanceSymbol": "AAPL",
       "currency": "USD",
-      "price": 247.9,
+      "price": 342.01,
       "changePct": 0.45,
-      "updatedAtHkt": "2026-12-12 05:00 HKT"
+      "updatedAtHkt": "2026-12-23 17:48 HKT"
     },
     "6862.HK": {
       "ticker": "6862.HK",
       "yfinanceSymbol": "6862.HK",
       "currency": "HKD",
-      "price": 16.24,
+      "price": 10.66,
       "changePct": -0.73,
-      "updatedAtHkt": "2026-12-12 16:08 HKT"
+      "updatedAtHkt": "2026-12-23 17:48 HKT"
+    },
+    "0005.HK": {
+      "ticker": "0005.HK",
+      "yfinanceSymbol": "0005.HK",
+      "currency": "HKD",
+      "price": 123.0,
+      "changePct": 0.0,
+      "updatedAtHkt": "2026-12-23 17:48 HKT"
+    },
+    "1299.HK": {
+      "ticker": "1299.HK",
+      "yfinanceSymbol": "1299.HK",
+      "currency": "HKD",
+      "price": 73.05,
+      "changePct": 0.0,
+      "updatedAtHkt": "2026-12-23 17:48 HKT"
+    },
+    "0700.HK": {
+      "ticker": "0700.HK",
+      "yfinanceSymbol": "0700.HK",
+      "currency": "HKD",
+      "price": 360.6,
+      "changePct": 0.0,
+      "updatedAtHkt": "2026-12-23 17:48 HKT"
+    },
+    "NVDA.US": {
+      "ticker": "NVDA.US",
+      "yfinanceSymbol": "NVDA",
+      "currency": "USD",
+      "price": 141.44,
+      "changePct": 0.0,
+      "updatedAtHkt": "2026-12-23 17:48 HKT"
+    },
+    "0066.HK": {
+      "ticker": "0066.HK",
+      "yfinanceSymbol": "0066.HK",
+      "currency": "HKD",
+      "price": 31.1,
+      "changePct": 0.0,
+      "updatedAtHkt": "2026-12-23 17:48 HKT"
+    },
+    "LLY.US": {
+      "ticker": "LLY.US",
+      "yfinanceSymbol": "LLY",
+      "currency": "USD",
+      "price": 1314.47,
+      "changePct": 0.0,
+      "updatedAtHkt": "2026-12-23 17:48 HKT"
+    },
+    "COST.US": {
+      "ticker": "COST.US",
+      "yfinanceSymbol": "COST",
+      "currency": "USD",
+      "price": 1030.5601,
+      "changePct": 0.0,
+      "updatedAtHkt": "2026-12-23 17:48 HKT"
+    },
+    "0388.HK": {
+      "ticker": "0388.HK",
+      "yfinanceSymbol": "0388.HK",
+      "currency": "HKD",
+      "price": 357.8,
+      "changePct": 0.0,
+      "updatedAtHkt": "2026-12-23 17:48 HKT"
+    },
+    "GS.US": {
+      "ticker": "GS.US",
+      "yfinanceSymbol": "GS",
+      "currency": "USD",
+      "price": 820.7,
+      "changePct": 0.0,
+      "updatedAtHkt": "2026-12-23 17:48 HKT"
+    },
+    "TSM.US": {
+      "ticker": "TSM.US",
+      "yfinanceSymbol": "TSM",
+      "currency": "USD",
+      "price": 358.04,
+      "changePct": 0.0,
+      "updatedAtHkt": "2026-12-23 17:48 HKT"
+    },
+    "CB.US": {
+      "ticker": "CB.US",
+      "yfinanceSymbol": "CB",
+      "currency": "USD",
+      "price": 355.37,
+      "changePct": 0.0,
+      "updatedAtHkt": "2026-12-23 17:48 HKT"
     }
   }
 }

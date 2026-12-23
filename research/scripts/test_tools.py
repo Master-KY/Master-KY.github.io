@@ -246,11 +246,11 @@ class MarketPulseSchemaTests(unittest.TestCase):
 
     def test_fx_rates_are_complete_positive_finite_numbers(self) -> None:
         rates = self.data["fxRatesToUsd"]
-        self.assertEqual(set(rates), set(CURRENCIES))
-        for currency in CURRENCIES:
+        self.assertTrue(set(CURRENCIES) <= set(rates))
+        for currency, value in rates.items():
             with self.subTest(currency=currency):
-                self.assertTrue(is_finite_number(rates[currency]))
-                self.assertGreater(rates[currency], 0)
+                self.assertTrue(is_finite_number(value))
+                self.assertGreater(value, 0)
 
     def test_five_macro_anchors_have_complete_schema(self) -> None:
         anchors = self.data["macroAnchors"]

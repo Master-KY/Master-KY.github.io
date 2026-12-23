@@ -3,12 +3,10 @@
 <head>
   <meta charset="utf-8">
   <meta name="viewport" content="width=device-width, initial-scale=1">
-  <meta name="description" content="HKYHUGH 系列 02：跨市场财报清洗、赚钱实力与多年健康度排行、长期复利沙盘及公开 SQL 车间。">
-  <title>价值投资百企数据库 — HKYHUGH</title>
-  <link rel="preconnect" href="https://fonts.googleapis.com">
-  <link rel="preconnect" href="https://fonts.gstatic.com" crossorigin>
-  <link rel="stylesheet" href="../assets/css/main.css">
-  <link rel="stylesheet" href="./vault.css">
+  <meta name="description" content="HKYHUGH 系列 02：标普 500、恒生指数与精选核心池共 599 企跨市场四轨财报清洗、健康度排行、长期复利沙盘及按需懒加载 SQL 车间。">
+  <title>价值投资全市场数据库（599 企） — HKYHUGH</title>
+  <link rel="stylesheet" href="../assets/css/main.css?v=20261223">
+  <link rel="stylesheet" href="./vault.css?v=20261223">
 </head>
 <body class="tools-page vault-page">
   <a class="vault-skip-link" href="#vault-workbench" data-i18n="skipToWorkbench">跳至数据库工作台</a>
@@ -17,7 +15,7 @@
       <span>HKYHUGH</span>
       <small data-i18n="brandSubWorkbench">← 返回作品收藏夹</small>
     </a>
-    <span class="series-header-tag" data-i18n="seriesBadge">SERIES 02 · 价值投资百企数据库</span>
+    <span class="series-header-tag" data-i18n="seriesBadge">SERIES 02 · 港美 599 企财报数据库</span>
     <div class="header-actions">
       <a class="header-ext-link" href="../tools/" data-i18n="toolkitLink">口袋工具箱 ↗</a>
       <a class="header-ext-link" href="mailto:hkyhugh@gmail.com">Email ↗</a>
@@ -34,27 +32,28 @@
     <section class="vault-hero" aria-labelledby="vault-title">
       <div class="vault-hero-grid" aria-hidden="true"></div>
       <div class="vault-folio-bar" aria-hidden="true">
-        <span>SECTION B · ARCHIVAL CLIPPINGS &amp; LEDGER DOSSIERS</span>
+        <span>SECTION B · S&amp;P 500 ∪ HSI ∪ CURATED · FOUR-TRACK ARCHIVE</span>
         <strong>◆ THE HKYHUGH FINANCIAL GAZETTE ◆</strong>
-        <span>PYTHON 3.12 · SQLITE 3.45 · PRIMARY FILINGS</span>
+        <span>SEC XBRL · SQLITE 3.45 · TWO-LAYER LAZY LEDGER</span>
       </div>
       <div class="vault-hero-inner">
         <div class="vault-hero-copy">
-          <p class="collection-eyebrow" data-i18n="heroEyebrow">ANNUAL FILINGS → CLEAN TABLES → COMPARABLE EVIDENCE</p>
+          <p class="collection-eyebrow" data-i18n="heroEyebrow">S&amp;P 500 ∪ HSI ∪ CURATED · FOUR-TRACK NORMALIZED LEDGERS</p>
           <h1 id="vault-title" data-i18n="heroTitle">把不同账本，放上同一把尺。</h1>
-          <p class="vault-hero-lead" data-i18n="heroLead">跨市场年度财报经会计口径清洗后，以统一美元百万与原财报币种双轨呈现；排名、现金质量、资本配置和复利假设都可亲手复核。</p>
+          <p class="vault-hero-lead" data-i18n="heroLead">汇集标普 500、恒生指数与精选核心池共 599 家港美股连续年度财报，按一般企业、金融、REIT 与公用事业四轨清洗，支持美元百万与原财报币种双轨对照与双层按需查账。</p>
           <div class="vault-hero-actions">
             <a class="vault-primary-link" href="#profit" data-i18n="heroPrimary">查看赚钱实力榜 ↓</a>
             <a class="vault-text-link" href="#sandbox" data-i18n="heroSecondary">打开复利沙盘 ↗</a>
           </div>
         </div>
         <aside class="vault-edition-card" aria-label="Dataset edition">
-          <div class="vault-edition-top"><span>HKYHUGH / DATA EDITION</span><span id="schema-version">SCHEMA —</span></div>
+          <div class="vault-edition-top"><span>HKYHUGH / VAULT EDITION</span><span id="schema-version">SCHEMA —</span></div>
           <strong id="hero-company-count">—</strong>
-          <span data-i18n="heroCompanyUnit">家公司 · 连续年度轨迹</span>
-          <dl class="vault-edition-stats">
+          <span data-i18n="heroCompanyUnit">家港美股 · 双层按需查账</span>
+          <dl class="vault-edition-stats vault-edition-stats--4">
             <div><dt data-i18n="marketUsShort">美股 US</dt><dd id="hero-us-count">—</dd></div>
             <div><dt data-i18n="marketHkShort">港股 HKEX</dt><dd id="hero-hk-count">—</dd></div>
+            <div><dt data-i18n="tier1Short">Tier 1 精审</dt><dd id="hero-tier1-count">—</dd></div>
             <div><dt data-i18n="fiscalSpan">财年跨度</dt><dd id="hero-fy-span">—</dd></div>
           </dl>
           <p id="generated-at">—</p>
@@ -64,7 +63,7 @@
 
     <div id="boot-state" class="vault-state vault-state--loading" role="status" aria-live="polite">
       <span class="vault-loader" aria-hidden="true"></span>
-      <div><strong data-i18n="loadingTitle">正在读取清洗后的财务数据包</strong><p data-i18n="loadingBody">加载三语字典、三大 SQL 视图与公司年度轨迹…</p></div>
+      <div><strong data-i18n="loadingTitle">正在读取轻量级双层财务索引</strong><p data-i18n="loadingBody">加载 599 企列式索引、三语字典与四轨 SQL 视图…</p></div>
     </div>
     <div id="error-state" class="vault-state vault-state--error" role="alert" hidden>
       <div><strong data-i18n="errorTitle">数据暂时无法载入</strong><p id="error-detail" data-i18n="errorBody">请确认静态 JSON 数据包完整，然后重试。</p></div>
@@ -76,7 +75,7 @@
       <nav class="vault-tabs" role="tablist" aria-label="Database views">
         <a id="tab-profit" href="#profit" role="tab" data-route="profit" aria-controls="panel-profit" aria-selected="true"><span>01</span><b data-i18n="tabProfit">赚钱实力榜</b><small data-i18n="tabProfitSub">利润 · 利润率 · 现金含金量</small></a>
         <a id="tab-capital" href="#capital" role="tab" data-route="capital" aria-controls="panel-capital" aria-selected="false" tabindex="-1"><span>02</span><b data-i18n="tabCapital">多年健康度与资本配置</b><small data-i18n="tabCapitalSub">健康轨迹 · 缩股 · 分红回购</small></a>
-        <a id="tab-sandbox" href="#sandbox" role="tab" data-route="sandbox" aria-controls="panel-sandbox" aria-selected="false" tabindex="-1"><span>03</span><b data-i18n="tabSandbox">长期复利沙盘与 SQL 车间</b><small data-i18n="tabSandboxSub">透明推演 · 源码 · CSV</small></a>
+        <a id="tab-sandbox" href="#sandbox" role="tab" data-route="sandbox" aria-controls="panel-sandbox" aria-selected="false" tabindex="-1"><span>03</span><b data-i18n="tabSandbox">长期复利沙盘与 SQL 车间</b><small data-i18n="tabSandboxSub">透明推演 · 真 SQL 回放 · CSV</small></a>
       </nav>
 
       <section id="explorer-controls" class="vault-controls" aria-label="Search and filters">
@@ -85,7 +84,7 @@
             <label class="vault-search" for="company-filter">
               <span class="sr-only" data-i18n="searchLabel">搜索代码、中文名或英文名</span>
               <svg viewBox="0 0 24 24" width="18" height="18" aria-hidden="true"><circle cx="10.5" cy="10.5" r="6.5" fill="none" stroke="currentColor" stroke-width="1.7"/><path d="m15.5 15.5 5 5" fill="none" stroke="currentColor" stroke-width="1.7"/></svg>
-              <input id="company-filter" type="search" autocomplete="off" spellcheck="false" placeholder="搜索 0700、NVDA、腾讯、Apple…" aria-keyshortcuts="Control+K Meta+K">
+              <input id="company-filter" type="search" autocomplete="off" spellcheck="false" placeholder="搜索 0700、NVDA、TSM、CB、腾讯、Apple…" aria-keyshortcuts="Control+K Meta+K">
               <kbd>Ctrl / ⌘ K</kbd>
             </label>
             <label class="vault-compounder-toggle" for="compounder-only">
@@ -98,16 +97,42 @@
               <button type="button" data-currency="native" aria-pressed="false" data-i18n="currencyNative">原财报币种对照</button>
             </div>
           </div>
+
           <div class="vault-filter-group">
-            <span class="vault-filter-label" data-i18n="marketFilter">市场</span>
-            <div id="market-filters" class="vault-filter-pills" role="group" aria-label="Market filter">
-              <button type="button" data-market="ALL" class="is-active" aria-pressed="true"><span data-i18n="allMarkets">全部市场</span> <b id="market-count-all">0</b></button>
-              <button type="button" data-market="US" aria-pressed="false"><span data-i18n="marketUs">美股 US</span> <b id="market-count-us">0</b></button>
-              <button type="button" data-market="HKEX" aria-pressed="false"><span data-i18n="marketHk">港股 HKEX</span> <b id="market-count-hk">0</b></button>
+            <span class="vault-filter-label" data-i18n="indexFilter">标的池</span>
+            <div id="index-filters" class="vault-filter-pills" role="group" aria-label="Index universe filter">
+              <button type="button" data-index-pool="ALL" class="is-active" aria-pressed="true"><span data-i18n="indexAll">全部标的</span> <b id="index-count-all">0</b></button>
+              <button type="button" data-index-pool="TIER1" class="vault-pill--tier1" aria-pressed="false"><span data-i18n="indexTier1">Tier 1 精审</span> <b id="index-count-tier1">0</b></button>
+              <button type="button" data-index-pool="SP500" aria-pressed="false"><span data-i18n="indexSp500">标普 500</span> <b id="index-count-sp500">0</b></button>
+              <button type="button" data-index-pool="HSI" aria-pressed="false"><span data-i18n="indexHsi">恒生指数 HSI</span> <b id="index-count-hsi">0</b></button>
+              <button type="button" data-index-pool="CURATED" aria-pressed="false"><span data-i18n="indexCurated">精选核心池</span> <b id="index-count-curated">0</b></button>
             </div>
           </div>
+
+          <div class="vault-filter-row-split">
+            <div class="vault-filter-group">
+              <span class="vault-filter-label" data-i18n="marketFilter">市场</span>
+              <div id="market-filters" class="vault-filter-pills" role="group" aria-label="Market filter">
+                <button type="button" data-market="ALL" class="is-active" aria-pressed="true"><span data-i18n="allMarkets">全部市场</span> <b id="market-count-all">0</b></button>
+                <button type="button" data-market="US" aria-pressed="false"><span data-i18n="marketUs">美股 US</span> <b id="market-count-us">0</b></button>
+                <button type="button" data-market="HKEX" aria-pressed="false"><span data-i18n="marketHk">港股 HKEX</span> <b id="market-count-hk">0</b></button>
+              </div>
+            </div>
+
+            <div class="vault-filter-group">
+              <span class="vault-filter-label" data-i18n="trackFilter">四轨口径</span>
+              <div id="track-filters" class="vault-filter-pills" role="group" aria-label="Accounting track filter">
+                <button type="button" data-track="ALL" class="is-active" aria-pressed="true"><span data-i18n="trackAll">全部轨道</span> <b id="track-count-all">0</b></button>
+                <button type="button" data-track="GENERAL" aria-pressed="false"><span data-i18n="trackGeneral">一般企业</span> <b id="track-count-general">0</b></button>
+                <button type="button" data-track="FINANCIAL" aria-pressed="false"><span data-i18n="trackFinancial">金融机构</span> <b id="track-count-financial">0</b></button>
+                <button type="button" data-track="REIT" aria-pressed="false"><span data-i18n="trackReit">房托 REIT</span> <b id="track-count-reit">0</b></button>
+                <button type="button" data-track="UTILITY" aria-pressed="false"><span data-i18n="trackUtility">公用事业</span> <b id="track-count-utility">0</b></button>
+              </div>
+            </div>
+          </div>
+
           <div class="vault-filter-group vault-filter-group--sectors">
-            <span class="vault-filter-label" data-i18n="sectorFilter">六大赛道</span>
+            <span class="vault-filter-label" data-i18n="sectorFilter">八大赛道</span>
             <div id="sector-filters" class="vault-filter-pills" role="group" aria-label="Sector filter"></div>
           </div>
         </fieldset>
@@ -115,12 +140,12 @@
 
       <section id="panel-profit" class="vault-tab-panel" role="tabpanel" aria-labelledby="tab-profit" data-panel="profit">
         <header class="vault-section-heading">
-          <div><span class="section-code">VIEW 01 / PROFIT POWER</span><h2 data-i18n="profitTitle">赚得真不真，看利润也看现金。</h2></div>
-          <p data-i18n="profitLead">最新完整财年同台比较。点击数字列头即时排序；金融机构不以实体企业毛利率作比较。</p>
+          <div><span class="section-code">VIEW 01 / PROFIT POWER · FOUR-TRACK</span><h2 data-i18n="profitTitle">赚得真不真，看利润也看现金。</h2></div>
+          <p data-i18n="profitLead">最新完整财年同台比较。点击数字列头即时排序，点击公司名按需拉取完整多年年报档案；金融、REIT 与公用事业严格按所属轨道呈现。</p>
         </header>
         <details class="vault-plain-card">
-          <summary data-i18n="plainCardTitle">口径与方法小贴士</summary>
-          <div class="vault-plain-grid"><p data-i18n="plainCash">现金含金量：经营现金流 ÷ 净利润。若长期显著低于 1.0x，需重点核查应收账款账期或存货积压。</p><p data-i18n="plainFinancial">金融分轨：银行与保险机构以利差、准备金及资本金为经营核心，不适用传统商品毛利率口径，故保留空白并统一考察 ROE。</p><p data-i18n="plainRank">RANK() OVER：按所属赛道独立计算名次；页面前端筛选仅过滤当前视图，不篡改底层 SQL 原始排名。</p></div>
+          <summary data-i18n="plainCardTitle">口径、四轨分流与信任边界说明</summary>
+          <div class="vault-plain-grid"><p data-i18n="plainCash">现金含金量：一般企业考察经营现金流 ÷ 净利润；金融、REIT 与公用事业因准备金、折旧或受监管资本开支结构不同，按专属轨道单独标识。</p><p data-i18n="plainFinancial">四轨会计分流：金融机构保留毛利/净现金空白并聚焦 ROE；REIT 不强算 ROIC，改以资产负债率、OCF 覆盖与分派率评估；公用事业重点考察经营现金偿债与分红稳健度。</p><p data-i18n="plainRank">双层信任边界：Tier 1 精审旗舰来自逐页官方年报底稿并直连估值工作台；Tier 2 为 SEC XBRL / 自动化财报初筛，点击单企档案可随时查验数据源与审计备注。</p></div>
         </details>
         <div class="vault-table-shell" id="profit-table-shell" aria-busy="false">
           <div class="vault-table-scroll" tabindex="0" role="region" aria-label="Profit ranking table">
@@ -135,12 +160,12 @@
 
       <section id="panel-capital" class="vault-tab-panel" role="tabpanel" aria-labelledby="tab-capital" data-panel="capital" hidden>
         <header class="vault-section-heading">
-          <div><span class="section-code">VIEW 02 / HEALTH &amp; CAPITAL</span><h2 data-i18n="capitalTitle">好公司，还要看底子与分钱方式。</h2></div>
-          <p data-i18n="capitalLead">把连续 3–4 年健康分、净现金、核心回报与股数变化放在一起，区分真注销缩股和发股稀释。</p>
+          <div><span class="section-code">VIEW 02 / HEALTH &amp; CAPITAL · FOUR-TRACK</span><h2 data-i18n="capitalTitle">好公司，还要看底子与分钱方式。</h2></div>
+          <p data-i18n="capitalLead">把连续 3–4 年健康分演变、净现金安全垫、核心回报与总股数变化放在一起，区分真注销缩股和发股稀释。</p>
         </header>
         <details class="vault-plain-card">
-          <summary data-i18n="plainCardTitle">口径与方法小贴士</summary>
-          <div class="vault-plain-grid"><p data-i18n="plainBuyback">回购注销：总利润不变时，回购并真正注销股份将直接缩减总股本分母、增厚每股收益（EPS）；仅回购作库存股或抵消股权激励发股则不能混为一谈。</p><p data-i18n="plainHealth">健康分：0–100 分的透明规则评分，综合净现金安全垫、现金含金量与核心资本回报；核心在于观察连续 3–4 年的演变方向。</p><p data-i18n="plainLag">LAG() 与 FIRST_VALUE()：将基期与过往年度数据对齐至同一行，直接测算财务健康分与总股本的跨期增减。</p></div>
+          <summary data-i18n="plainCardTitle">口径、四轨分流与信任边界说明</summary>
+          <div class="vault-plain-grid"><p data-i18n="plainBuyback">回购注销：总利润不变时，回购并真正注销股份将直接缩减总股本分母、增厚每股收益（EPS）；仅回购作库存股或抵消股权激励发股则不能混为一谈。</p><p data-i18n="plainHealth">四轨健康分（0–100）：一般企业综合净现金垫、现金转化与 ROIC；金融、REIT 与公用事业均采用适配本行业的独立规则打分，重点看多年演变方向。</p><p data-i18n="plainLag">LAG() 与 FIRST_VALUE()：将基期与过往年度数据对齐至同一行，直接测算财务健康分与总股本的跨期增减；点开单企档案可查阅完整逐年折线。</p></div>
         </details>
         <div class="vault-table-shell" id="capital-table-shell" aria-busy="false">
           <div class="vault-table-scroll" tabindex="0" role="region" aria-label="Capital allocation ranking table">
@@ -156,24 +181,24 @@
       <div id="table-pagination" class="vault-pagination">
         <p id="pagination-summary" aria-live="polite">—</p>
         <div class="vault-pagination-actions">
-          <label for="page-size"><span data-i18n="rowsPerPage">每页行数</span><select id="page-size"><option value="25">25</option><option value="50">50</option><option value="100">100</option><option value="all" data-i18n="showAll">全部</option></select></label>
+          <label for="page-size"><span data-i18n="rowsPerPage">每页行数</span><select id="page-size"><option value="25">25</option><option value="50" selected>50</option><option value="100">100</option><option value="all" data-i18n="showAll">全部</option></select></label>
           <nav id="page-buttons" aria-label="Pagination"></nav>
         </div>
       </div>
 
       <section id="panel-sandbox" class="vault-tab-panel" role="tabpanel" aria-labelledby="tab-sandbox" data-panel="sandbox" hidden>
         <header class="vault-section-heading">
-          <div><span class="section-code">VIEW 03 / COMPOUNDER SANDBOX</span><h2 data-i18n="sandboxTitle">把长期回报，拆成四笔明白账。</h2></div>
-          <p data-i18n="sandboxLead">任选库内公司载入真实基准，再调整五个假设。模型不复投分红、不预测目标价，只展示透明的情景算术。</p>
+          <div><span class="section-code">VIEW 03 / COMPOUNDER SANDBOX · 599 EQUITIES</span><h2 data-i18n="sandboxTitle">把长期回报，拆成四笔明白账。</h2></div>
+          <p data-i18n="sandboxLead">任选库内 599 家公司载入真实基准，再调整五个假设。模型不复投分红、不预测目标价，只展示透明的情景算术。</p>
         </header>
         <details class="vault-plain-card">
-          <summary data-i18n="plainCardTitle">口径与方法小贴士</summary>
-          <div class="vault-plain-grid"><p data-i18n="plainDrivers"><strong>四个驱动：</strong>业务利润变厚、每股份额变厚、现金分红落袋，以及市场情绪带来的估值变化；最后一项既可能加分，也可能扣分。</p><p data-i18n="plainDividend"><strong>审慎分红口径：</strong>每年分红按当年期初利润尺度累计，不假设免税复投。四驱动相加正好解释期末总价值相对初始本金的变化。</p><p data-i18n="plainLimits"><strong>不是预言：</strong>历史缩股与收入增速只是滑块起点，不代表未来承诺；亏损、周期与会计制度差异仍需另查底稿。</p></div>
+          <summary data-i18n="plainCardTitle">口径、四轨分流与信任边界说明</summary>
+          <div class="vault-plain-grid"><p data-i18n="plainDrivers">四个驱动：业务利润变厚、每股份额变厚、现金分红落袋，以及市场情绪带来的估值变化；最后一项既可能加分，也可能扣分。</p><p data-i18n="plainDividend">审慎分红口径：每年分红按当年期初利润尺度累计，不假设免税复投。四驱动相加正好解释期末总价值相对初始本金的变化。</p><p data-i18n="plainLimits">不是预言：历史缩股与收入增速只是滑块起点，不代表未来承诺；亏损、周期与会计制度差异仍需另查底稿。</p></div>
         </details>
 
         <div class="sandbox-selector-panel">
           <div class="company-combobox" id="company-combobox">
-            <label for="sandbox-company" data-i18n="companyPickerLabel">搜索并选择公司</label>
+            <label for="sandbox-company" data-i18n="companyPickerLabel">搜索并选择公司（599 家）</label>
             <div class="company-combobox-control">
               <input id="sandbox-company" type="text" role="combobox" aria-autocomplete="list" aria-expanded="false" aria-controls="company-options" autocomplete="off" spellcheck="false" placeholder="输入代码或公司名称">
               <span aria-hidden="true">↓</span>
@@ -212,17 +237,69 @@
         </div>
 
         <section class="sql-workshop" aria-labelledby="sql-title">
-          <header class="sql-workshop-header"><div><span class="section-code">OPEN SOURCE / SQLITE WINDOW FUNCTIONS</span><h2 id="sql-title" data-i18n="sqlTitle">SQL 源码车间</h2><p data-i18n="sqlLead">页面展示数据包内嵌的真实视图源码，而非重写一份示意查询。切换视图即可核对 RANK、PERCENT_RANK、FIRST_VALUE 与 LAG。</p></div><a class="vault-download" href="./data/vault_clean.csv" download><svg viewBox="0 0 24 24" width="17" height="17" aria-hidden="true"><path d="M12 3v12m-5-5 5 5 5-5M4 18v3h16v-3" fill="none" stroke="currentColor" stroke-width="1.7"/></svg><span data-i18n="downloadCsv">下载完整清洗后 CSV</span></a></header>
-          <div class="sql-quality-strip"><div><span data-i18n="qualityCompanies">入库公司</span><strong id="quality-companies">—</strong></div><div><span data-i18n="qualityAudited">旗舰深底稿覆盖</span><strong id="quality-audited">—</strong></div><div><span data-i18n="qualityYears">年度记录</span><strong id="quality-years">—</strong></div></div>
+          <header class="sql-workshop-header"><div><span class="section-code">OPEN SOURCE / SQLITE 3.45 FOUR-TRACK VIEWS</span><h2 id="sql-title" data-i18n="sqlTitle">SQL v2 源码与交互实验室</h2><p data-i18n="sqlLead">上方展示四轨真实视图源码（RANK、PERCENT_RANK、FIRST_VALUE、LAG）；进入本页时按需懒加载 2,376 条多年期 CSV 并装载内存 SQLite 引擎，可直接执行只读 SQL 查询。</p></div><a class="vault-download" href="./data/vault_clean_v2.csv" download><svg viewBox="0 0 24 24" width="17" height="17" aria-hidden="true"><path d="M12 3v12m-5-5 5 5 5-5M4 18v3h16v-3" fill="none" stroke="currentColor" stroke-width="1.7"/></svg><span data-i18n="downloadCsv">下载完整 599 企 CSV (v2)</span></a></header>
+          <div class="sql-quality-strip"><div><span data-i18n="qualityCompanies">入库公司</span><strong id="quality-companies">—</strong></div><div><span data-i18n="qualityAudited">Tier 1 精审旗舰</span><strong id="quality-audited">—</strong></div><div><span data-i18n="qualityYears">多年期年度记录</span><strong id="quality-years">—</strong></div></div>
           <div class="sql-tabs" role="tablist" aria-label="SQL views"><button type="button" role="tab" data-sql-view="tab1" aria-selected="true">vw_tab1_profit_power</button><button type="button" role="tab" data-sql-view="tab2" aria-selected="false" tabindex="-1">vw_tab2_health_capital</button><button type="button" role="tab" data-sql-view="tab3" aria-selected="false" tabindex="-1">vw_tab3_compounder_seed</button></div>
           <pre class="sql-source" tabindex="0"><code id="sql-source-code">—</code></pre>
+
+          <div class="sql-lab" id="sql-lab">
+            <div class="sql-lab-header">
+              <div>
+                <span class="section-code" data-i18n="sqlLabKicker">LAZY-LOADED SQLITE PLAYGROUND · 2,376 ANNUAL ROWS</span>
+                <h3 data-i18n="sqlLabTitle">在浏览器中直接查询 599 企 × 2,376 行真数据</h3>
+              </div>
+              <p id="sql-lab-status" class="sql-lab-status" role="status" aria-live="polite" data-i18n="sqlLabStatusIdle">按需懒加载：点击任一预设查询或启动按钮后载入 1.85 MB 多年期宽表。</p>
+            </div>
+            <div class="sql-preset-row" role="group" aria-label="Preset SQL queries">
+              <button type="button" data-sql-preset="leaders" class="is-active" data-i18n="sqlPreset1">四轨龙头盈利 Top 20</button>
+              <button type="button" data-sql-preset="compounders" data-i18n="sqlPreset2">长期复利缩股优等生</button>
+              <button type="button" data-sql-preset="reitUtility" data-i18n="sqlPreset3">REIT 与公用事业稳健榜</button>
+              <button type="button" data-sql-preset="tier1History" data-i18n="sqlPreset4">14 家 Tier 1 精审多年轨迹</button>
+            </div>
+            <div class="sql-editor-wrap">
+              <label for="sql-query-input" class="sr-only" data-i18n="sqlEditorLabel">SQL 查询语句（只读）</label>
+              <textarea id="sql-query-input" class="sql-editor" rows="5" spellcheck="false"></textarea>
+              <div class="sql-editor-actions">
+                <span id="sql-result-meta" class="sql-result-meta" aria-live="polite"></span>
+                <button id="sql-run-btn" type="button" class="vault-button" data-i18n="sqlRunBtn">执行只读 SQL (Ctrl+Enter)</button>
+              </div>
+            </div>
+            <div id="sql-result-shell" class="sql-result-shell" hidden>
+              <div class="sql-result-scroll" tabindex="0">
+                <table class="vault-table sql-result-table">
+                  <thead id="sql-result-thead"></thead>
+                  <tbody id="sql-result-tbody"></tbody>
+                </table>
+              </div>
+            </div>
+          </div>
         </section>
       </section>
       <p id="dataset-status" class="vault-dataset-status" role="status"></p>
     </section>
   </main>
 
-  <footer class="vault-footer"><p data-i18n="disclaimer">免责声明：本项目用于个人学术研究与数字作品展示；所有推演均为情景算术，不构成投资建议或目标价承诺。</p><div><a href="../index.html" data-i18n="backHome">返回作品收藏夹 ↑</a><a href="./data/vault_clean.csv" download data-i18n="footerCsv">下载 CSV ↓</a></div></footer>
-  <script type="module" src="./js/vault-page.js"></script>
+  <!-- On-Demand Layer 2 Equity Dossier Drawer -->
+  <div id="company-drawer" class="vault-drawer" role="dialog" aria-modal="true" aria-labelledby="drawer-company-name" hidden>
+    <div class="vault-drawer-backdrop" data-drawer-close></div>
+    <article class="vault-drawer-panel">
+      <header class="vault-drawer-header">
+        <div class="vault-drawer-title-block">
+          <span class="section-code" id="drawer-kicker" data-i18n="drawerTitle">单企多年财报档案</span>
+          <h2 id="drawer-company-name">—</h2>
+          <p id="drawer-company-sub" class="vault-drawer-sub">—</p>
+        </div>
+        <button id="drawer-close-btn" type="button" class="vault-drawer-close" data-drawer-close aria-label="关闭档案抽屉">×</button>
+      </header>
+      <div id="drawer-body" class="vault-drawer-body"></div>
+      <footer class="vault-drawer-footer">
+        <a id="drawer-workbench-link" class="vault-primary-link" href="../workbench/" hidden data-i18n="deepDive">深度工作台 ↗</a>
+        <button id="drawer-sandbox-btn" type="button" class="vault-button vault-button--ghost" data-i18n="openSandbox">复利推演 →</button>
+      </footer>
+    </article>
+  </div>
+
+  <footer class="vault-footer"><p data-i18n="disclaimer">免责声明：本项目用于个人学术研究与数字作品展示；Tier 2 数据系自动化财报初筛，所有推演均为情景算术，不构成投资建议或目标价承诺。</p><div><a href="../index.html" data-i18n="backHome">返回作品收藏夹 ↑</a><a href="./data/vault_clean_v2.csv" download data-i18n="footerCsv">下载 CSV (v2) ↓</a></div></footer>
+  <script type="module" src="./js/vault-page.js?v=20261223"></script>
 </body>
 </html>
