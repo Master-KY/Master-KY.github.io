@@ -178,7 +178,13 @@ fetch("../data/market-pulse.json").then((response) => response.ok ? response.jso
   fxSnapshotHkt = pulse.updatedAtHkt;
   $("#fx-updated-at").textContent = `${t("fxSnapshot")} · ${fxSnapshotHkt}`;
   if (!fxTouched) {
-    Object.entries(pulse.fxRatesToUsd).forEach(([currency, value]) => { const input = $(`#fx-${currency}`); if (input) input.value = value; });
+    for (const currency of ["HKD", "RMB", "JPY"]) {
+      const value = pulse?.fxRatesToUsd?.[currency];
+      const input = document.getElementById(`fx-${currency}`);
+      if (input && Number.isFinite(Number(value)) && Number(value) > 0) {
+        input.value = value;
+      }
+    }
     renderConverter();
   }
 }).catch(() => {});

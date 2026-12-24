@@ -67,6 +67,33 @@ AUDIT_COLUMNS = ["ticker", "years_covered", "min_fiscal_year", "max_fiscal_year"
 class DataQualityError(ValueError):
     """Real source data cannot satisfy the vault contract."""
 
+
+TICKER_RE = re.compile(r"^[A-Z0-9]{1,10}(?:-[A-Z0-9]{1,4})?(?:\.[A-Z]{2})?$")
+CSV_FORMULA_PREFIXES = ("=", "+", "-", "@", "\t", "\r")
+
+
+def safe_ticker(ticker: str) -> str:
+    if not isinstance(ticker, str) or ".." in ticker or not TICKER_RE.fullmatch(ticker):
+        raise DataQualityError(f"Unsafe ticker: {ticker!r}")
+    return ticker
+
+
+def safe_child_path(base_dir: Path, *parts: str) -> Path:
+    base_resolved = base_dir.resolve()
+    candidate = base_dir.joinpath(*parts)
+    resolved = candidate.resolve()
+    if not resolved.is_relative_to(base_resolved) or resolved == base_resolved:
+        raise DataQualityError(f"Path traversal blocked: {candidate!r}")
+    return resolved
+
+
+def safe_csv_cell(value: Any) -> Any:
+    if value is None or (isinstance(value, (int, float)) and not isinstance(value, bool)):
+        return value
+    if isinstance(value, str) and value.startswith(CSV_FORMULA_PREFIXES):
+        return f"'{value}"
+    return value
+
 def utc_now() -> str:
     return datetime.now(timezone.utc).replace(microsecond=0).isoformat().replace("+00:00", "Z")
 
@@ -441,8 +468,8 @@ def series_value(doc: dict[str, Any], section: str, key: str, index: int) -> Any
 
 def load_audited_company(company: dict[str, Any], rates: dict[str, float]
                          ) -> tuple[list[dict[str, Any]], dict[str, Any] | None, list[str]]:
-    ticker = company["ticker"]
-    doc = read_json(COMPANY_DIR / f"{ticker}.json")
+    ticker = safe_ticker(company["ticker"])
+    doc = read_json(safe_child_path(COMPANY_DIR, f"{ticker}.json"))
     meta = doc.get("meta", {})
     if meta.get("ticker") != ticker:
         raise DataQualityError(f"{ticker}: audited JSON ticker mismatch")
@@ -635,9 +662,8 @@ def fetch_yfinance_raw(company: dict[str, Any], limiter: RateLimiter) -> dict[st
     raise RuntimeError(f"{ticker}: yfinance failed after 3 attempts: {last_error}")
 
 def cache_path(ticker: str) -> Path:
-    if not re.fullmatch(r"[A-Z0-9.-]+", ticker):
-        raise DataQualityError(f"Unsafe cache ticker: {ticker!r}")
-    return CACHE_DIR / f"{ticker}.json"
+    safe_t = safe_ticker(ticker)
+    return safe_child_path(CACHE_DIR, f"{safe_t}.json")
 
 def read_valid_cache(company: dict[str, Any]) -> dict[str, Any] | None:
     path = cache_path(company["ticker"])
@@ -899,10 +925,11 @@ def export_outputs(conn: sqlite3.Connection, universe: dict[str, Any], rates: di
         JOIN etl_quality_audit q ON q.ticker = f.ticker
         ORDER BY c.ticker, f.fiscal_year
     """)
+    safe_rows = [{key: safe_csv_cell(row.get(key)) for key in csv_columns} for row in csv_rows]
     with CSV_PATH.open("w", encoding="utf-8-sig", newline="") as handle:
         writer = csv.DictWriter(handle, fieldnames=csv_columns, extrasaction="ignore", lineterminator="\n")
         writer.writeheader()
-        writer.writerows(csv_rows)
+        writer.writerows(safe_rows)
     return {"datasetBytes": size, **quality_summary}
 
 def positive_int(value: str) -> int:

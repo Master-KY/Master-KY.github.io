@@ -278,8 +278,8 @@ export function projectCagr(input) {
   const { startValue, cagrPct, years } = input;
   assertRange(startValue, "startValue / 起点值", 0, undefined, true);
   assertRange(cagrPct, "cagrPct / 年复合增速", -100, undefined, true);
-  if (!Number.isInteger(years) || years < 1) {
-    throw new Error("years 必须是至少为 1 的整数。/ years must be an integer of at least 1.");
+  if (!Number.isInteger(years) || years < 1 || years > 100) {
+    throw new Error("years 必须是 1 至 100 的整数。/ years must be an integer from 1 to 100.");
   }
 
   return Array.from({ length: years + 1 }, (_, year) => {

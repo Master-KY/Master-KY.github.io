@@ -11,7 +11,7 @@ import {
   isDistrictUnlocked,
   getManagerById
 } from "./state.js";
-import { L, T, formatHKD } from "./game-i18n.js";
+import { L, T, formatHKD, esc } from "./game-i18n.js";
 
 const SVG_NS = "http://www.w3.org/2000/svg";
 const MAP_W = 1100;
@@ -474,8 +474,8 @@ function renderBorderPorts() {
     g.addEventListener("mouseenter", (e) => {
       if (!tooltipEl) return;
       tooltipEl.innerHTML = `
-        <div class="tt-title">🛃 ${L(port.name)}</div>
-        <div class="tt-sub">${T("borderPortTag")}</div>
+        <div class="tt-title">🛃 ${esc(L(port.name))}</div>
+        <div class="tt-sub">${esc(T("borderPortTag"))}</div>
       `;
       tooltipEl.classList.add("visible");
       moveTooltip(e);
@@ -821,8 +821,8 @@ function renderMapBubbles() {
     g.addEventListener("mouseenter", (e) => {
       if (!tooltipEl) return;
       tooltipEl.innerHTML = `
-        <div class="tt-title">${b.bubbleIcon} ${L(ev.title)}</div>
-        <div class="tt-sub">${L(plot.name)} · ${T("bubbleDaysLeft", { days: b.daysLeft })}</div>
+        <div class="tt-title">${esc(b.bubbleIcon)} ${esc(L(ev.title))}</div>
+        <div class="tt-sub">${esc(L(plot.name))} · ${esc(T("bubbleDaysLeft", { days: b.daysLeft }))}</div>
       `;
       tooltipEl.classList.add("visible");
       moveTooltip(e);
@@ -965,14 +965,14 @@ function showDistrictTooltip(e, district, unlocked, isMono) {
 
   if (!unlocked) {
     tooltipEl.innerHTML = `
-      <div class="tt-title">🔒 ${L(district.name)}</div>
-      <div class="tt-sub">${L(actObj?.title)} · ${T("districtLockedTag", { amt: formatHKD(district.unlockNetWorthHkd, true) })}</div>
+      <div class="tt-title">🔒 ${esc(L(district.name))}</div>
+      <div class="tt-sub">${esc(L(actObj?.title))} · ${esc(T("districtLockedTag", { amt: formatHKD(district.unlockNetWorthHkd, true) }))}</div>
     `;
   } else {
     tooltipEl.innerHTML = `
-      <div class="tt-title">${isMono ? "👑 " : ""}${L(district.name)} (${owned}/${district.plotCount})</div>
-      <div class="tt-sub">${L(district.customerProfile)}</div>
-      <div class="tt-meta">${T("districtCostTier", { mult: district.capexMult, rev: district.revenueTierMult })}</div>
+      <div class="tt-title">${isMono ? "👑 " : ""}${esc(L(district.name))} (${esc(owned)}/${esc(district.plotCount)})</div>
+      <div class="tt-sub">${esc(L(district.customerProfile))}</div>
+      <div class="tt-meta">${esc(T("districtCostTier", { mult: district.capexMult, rev: district.revenueTierMult }))}</div>
     `;
   }
   tooltipEl.classList.add("visible");
@@ -986,20 +986,20 @@ function showPlotTooltip(e, plot, district, store, unlocked) {
 
   if (!unlocked) {
     tooltipEl.innerHTML = `
-      <div class="tt-title">🔒 ${L(plot.name)}</div>
-      <div class="tt-sub">${distName} · ${T("districtLockedTag", { amt: formatHKD(district?.unlockNetWorthHkd || 0, true) })}</div>
+      <div class="tt-title">🔒 ${esc(L(plot.name))}</div>
+      <div class="tt-sub">${esc(distName)} · ${esc(T("districtLockedTag", { amt: formatHKD(district?.unlockNetWorthHkd || 0, true) }))}</div>
     `;
   } else if (store && shopType) {
     tooltipEl.innerHTML = `
-      <div class="tt-title">${shopType.icon} ${L(plot.name)} · Lv.${store.level}</div>
-      <div class="tt-sub">${distName} · ${L(shopType.name)}</div>
-      <div class="tt-meta">${T("lastProfitLabel")}: ${formatHKD(store.lastProfit, true)} · ${T("trafficLabel")} ${plot.trafficMultiplier.toFixed(2)}x</div>
+      <div class="tt-title">${esc(shopType.icon)} ${esc(L(plot.name))} · Lv.${esc(store.level)}</div>
+      <div class="tt-sub">${esc(distName)} · ${esc(L(shopType.name))}</div>
+      <div class="tt-meta">${esc(T("lastProfitLabel"))}: ${esc(formatHKD(store.lastProfit, true))} · ${esc(T("trafficLabel"))} ${esc(plot.trafficMultiplier.toFixed(2))}x</div>
     `;
   } else {
     tooltipEl.innerHTML = `
-      <div class="tt-title">${plot.isIndoor ? "🏢" : "🏮"} ${L(plot.name)}</div>
-      <div class="tt-sub">${distName} · ${plot.isIndoor ? T("indoorTag") : T("streetTag")}</div>
-      <div class="tt-meta">${T("dailyRent")}: ${formatHKD(plot.baseRentDaily)}/d · ${T("trafficLabel")} ${plot.trafficMultiplier.toFixed(2)}x</div>
+      <div class="tt-title">${plot.isIndoor ? "🏢" : "🏮"} ${esc(L(plot.name))}</div>
+      <div class="tt-sub">${esc(distName)} · ${esc(plot.isIndoor ? T("indoorTag") : T("streetTag"))}</div>
+      <div class="tt-meta">${esc(T("dailyRent"))}: ${esc(formatHKD(plot.baseRentDaily))}/d · ${esc(T("trafficLabel"))} ${esc(plot.trafficMultiplier.toFixed(2))}x</div>
     `;
   }
 

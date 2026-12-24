@@ -288,15 +288,40 @@ def is_rate_limit(error: Exception) -> bool:
     return "429" in text or "too many" in text or "rate limit" in text or "rate limited" in text
 
 
+TICKER_RE = re.compile(r"^[A-Z0-9]{1,10}(?:-[A-Z0-9]{1,4})?(?:\.[A-Z]{2})?$")
+CIK_RE = re.compile(r"^\d{1,10}$")
+CSV_FORMULA_PREFIXES = ("=", "+", "-", "@", "\t", "\r")
+
+
 def safe_ticker(ticker: str) -> str:
-    if not re.fullmatch(r"[A-Z0-9.-]+", ticker):
+    if not isinstance(ticker, str) or ".." in ticker or not TICKER_RE.fullmatch(ticker):
         raise DataQualityError(f"Unsafe ticker: {ticker!r}")
     return ticker
 
 
+def safe_child_path(base_dir: Path, *parts: str) -> Path:
+    base_resolved = base_dir.resolve()
+    candidate = base_dir.joinpath(*parts)
+    resolved = candidate.resolve()
+    if not resolved.is_relative_to(base_resolved) or resolved == base_resolved:
+        raise DataQualityError(f"Path traversal blocked: {candidate!r}")
+    return resolved
+
+
+def safe_csv_cell(value: Any) -> Any:
+    if value is None or (isinstance(value, (int, float)) and not isinstance(value, bool)):
+        return value
+    if isinstance(value, str) and value.startswith(CSV_FORMULA_PREFIXES):
+        return f"'{value}"
+    return value
+
+
 def read_yf_cache(company: dict[str, Any]) -> dict[str, Any] | None:
     ticker = safe_ticker(company["ticker"])
-    candidates = [YF_CACHE / f"{ticker}.json", CACHE / f"{ticker}.json"]
+    candidates = [
+        safe_child_path(YF_CACHE, f"{ticker}.json"),
+        safe_child_path(CACHE, f"{ticker}.json"),
+    ]
     for path in candidates:
         if not path.exists():
             continue
@@ -380,20 +405,21 @@ class SecFetcher:
     def direct(self, company: dict[str, Any], refresh: bool) -> Path | None:
         """Reuse direct companyfacts cache; the measured 403 route is not retried."""
         cik = company.get("secCik")
-        if not cik:
+        if not cik or not isinstance(cik, str) or not CIK_RE.fullmatch(cik):
             return None
-        path = SEC_CACHE / f"CIK{cik}.json"
+        path = safe_child_path(SEC_CACHE, f"CIK{cik}.json")
         return path if path.exists() and not refresh else None
 
     def gateway(self, company: dict[str, Any], refresh: bool) -> list[Path]:
-        latest_path = SEC_STATEMENT_CACHE / f"{company['ticker']}.csv"
+        ticker = safe_ticker(company["ticker"])
+        latest_path = safe_child_path(SEC_STATEMENT_CACHE, f"{ticker}.csv")
         if latest_path.exists() and not refresh:
             paths = [latest_path]
-            prior_path = SEC_STATEMENT_CACHE / f"{company['ticker']}.prior.csv"
+            prior_path = safe_child_path(SEC_STATEMENT_CACHE, f"{ticker}.prior.csv")
             if prior_path.exists():
                 paths.append(prior_path)
             return paths
-        payload = {"data_source_name": "sec_edgar", "api_name": "sec_edgar_get_financial_statements", "params": {"ticker": company["yfinanceSymbol"], "statement": "all", "view": "detailed", "report_type": "annual", "file_path": str(latest_path.resolve())}}
+        payload = {"data_source_name": "sec_edgar", "api_name": "sec_edgar_get_financial_statements", "params": {"ticker": company["yfinanceSymbol"], "statement": "all", "view": "detailed", "report_type": "annual", "file_path": str(latest_path)}}
         raw = self.call_gateway(payload)
         files = raw.get("files") or []
         if not files:
@@ -405,10 +431,11 @@ class SecFetcher:
         return [latest_path]
 
     def ensure_prior(self, company: dict[str, Any], earliest_year: int, refresh: bool = False) -> Path | None:
-        prior_path = SEC_STATEMENT_CACHE / f"{company['ticker']}.prior.csv"
+        ticker = safe_ticker(company["ticker"])
+        prior_path = safe_child_path(SEC_STATEMENT_CACHE, f"{ticker}.prior.csv")
         if prior_path.exists() and not refresh:
             return prior_path
-        payload = {"data_source_name": "sec_edgar", "api_name": "sec_edgar_get_financial_statements", "params": {"ticker": company["yfinanceSymbol"], "statement": "all", "view": "detailed", "financial_parameter": f"FY{earliest_year}", "file_path": str(prior_path.resolve())}}
+        payload = {"data_source_name": "sec_edgar", "api_name": "sec_edgar_get_financial_statements", "params": {"ticker": company["yfinanceSymbol"], "statement": "all", "view": "detailed", "financial_parameter": f"FY{earliest_year}", "file_path": str(prior_path)}}
         raw = self.call_gateway(payload)
         if not raw.get("files"):
             return None
@@ -833,7 +860,7 @@ def sec_needs_supplement(records: list[dict[str, Any]], track: str) -> bool:
 
 
 def process_company(company: dict[str, Any], rates: dict[str, float], tag_map: dict[str, Any], sec_fetcher: SecFetcher, yf_limiter: RateLimiter, args: argparse.Namespace, network_selected: bool) -> dict[str, Any]:
-    ticker = company["ticker"]
+    ticker = safe_ticker(company["ticker"])
     if company["trustTier"] == "TIER1":
         records, snapshot, notes = load_audited(company, rates)
         return {"company": company, "records": records, "snapshot": snapshot, "source": "AUDITED_WORKBENCH", "grade": "GOLD_AUDITED", "notes": notes}
@@ -842,10 +869,12 @@ def process_company(company: dict[str, Any], rates: dict[str, float], tag_map: d
     sec_notes: list[str] = []
     effective = dict(company)
     cached_yf_for_sec = read_yf_cache(company)
-    sec_cache_available = (SEC_CACHE / f"CIK{company.get('secCik')}.json").exists() or (SEC_STATEMENT_CACHE / f"{ticker}.csv").exists()
+    cik = company.get("secCik")
+    cik_valid = isinstance(cik, str) and bool(CIK_RE.fullmatch(cik))
+    sec_cache_available = (cik_valid and safe_child_path(SEC_CACHE, f"CIK{cik}.json").exists()) or safe_child_path(SEC_STATEMENT_CACHE, f"{ticker}.csv").exists()
     if company["market"] == "US" and "SP500" in company["indices"] and (network_selected or sec_cache_available):
         try:
-            direct_path = sec_fetcher.direct(company, args.refresh_sec or args.refresh_all or (network_selected and bool(args.tickers))) if not args.prices_only else (SEC_CACHE / f"CIK{company.get('secCik')}.json")
+            direct_path = sec_fetcher.direct(company, args.refresh_sec or args.refresh_all or (network_selected and bool(args.tickers))) if not args.prices_only else (safe_child_path(SEC_CACHE, f"CIK{cik}.json") if cik_valid else None)
             if direct_path and direct_path.exists():
                 facts = direct_companyfacts(direct_path, tag_map, company["track"])
                 raw, currency = sec_to_raw(facts, tag_map, company)
@@ -889,7 +918,7 @@ def process_company(company: dict[str, Any], rates: dict[str, float], tag_map: d
             if not network_selected and (args.tickers or args.retry_failed):
                 raise DataQualityError("Not selected for network refresh")
             raw_yf = fetch_yfinance_raw(company, yf_limiter)
-            atomic_write_json(YF_CACHE / f"{safe_ticker(ticker)}.json", raw_yf)
+            atomic_write_json(safe_child_path(YF_CACHE, f"{ticker}.json"), raw_yf)
         yf_records, snapshot, notes, effective = normalize_yf(effective, raw_yf, rates)
         if sec_records:
             if revenues_diverge(sec_records, yf_records) and len(yf_records) >= 3:
@@ -989,7 +1018,7 @@ def download_prices(companies: list[dict[str, Any]], refresh: bool) -> dict[str,
         except Exception:
             pass
     payload = {"quotes": quotes, "fx": fx, "fetchedAtUtc": (cached or {}).get("fetchedAtUtc", utc_now())}
-    atomic_write_json(PRICE_CACHE / f"{date.today().isoformat()}.json", payload)
+    atomic_write_json(safe_child_path(PRICE_CACHE, f"{date.today().isoformat()}.json"), payload)
     return payload
 
 
@@ -1174,7 +1203,7 @@ def export_csv(path: Path, dimensions: list[dict[str, Any]], annuals: list[dict[
             for annual in sorted(annuals, key=lambda row: (row["ticker"], row["fiscal_year"])):
                 ticker = annual["ticker"]
                 row = {**dim_by[ticker], **annual, **snap_by.get(ticker, {}), **audit_by[ticker]}
-                writer.writerow({key: row.get(key) for key in header})
+                writer.writerow({key: safe_csv_cell(row.get(key)) for key in header})
             handle.flush()
             os.fsync(handle.fileno())
         os.replace(temporary, path)
@@ -1204,12 +1233,13 @@ def export_outputs(conn: sqlite3.Connection, universe: dict[str, Any], rates: di
     companies = []
     catalog = []
     for ticker in sorted(tab1):
+        safe_t = safe_ticker(ticker)
         one, two, three = tab1[ticker], tab2[ticker], tab3[ticker]
         result = result_by[ticker]
         latest = result["records"][-1]
         snapshot = result.get("snapshot")
         market_folder = "us" if one["market"] == "US" else "hk"
-        detail_path = f"details/{market_folder}/{ticker}.json"
+        detail_path = f"details/{market_folder}/{safe_t}.json"
         item = {
             "ticker": ticker, "nameZh": one["name_zh"], "nameEn": one["name_en"], "market": one["market"],
             "indices": json.loads(one["indices_json"]), "indexStatus": one["index_status"], "sector": one["sector_code"],
@@ -1262,7 +1292,7 @@ def export_outputs(conn: sqlite3.Connection, universe: dict[str, Any], rates: di
             "trustBoundary": {"zh": "逐頁官方年報精審底稿" if tier1 else "自動化財報數據初篩，未逐頁核對附註", "en": "Page-reviewed official annual-report workpapers" if tier1 else "Automated financial-statement screening; notes have not been reviewed page by page"},
         }
         # Strip daily-changing market snapshots from the 599 static detail files to eliminate daily Git churn.
-        atomic_write_json(OUTPUT / detail_path, {"schemaVersion": "2.0", "meta": meta, "annuals": [annual_detail(row) for row in result["records"]]})
+        atomic_write_json(safe_child_path(OUTPUT, "details", market_folder, f"{safe_t}.json"), {"schemaVersion": "2.0", "meta": meta, "annuals": [annual_detail(row) for row in result["records"]]})
     source_counts = Counter(result["source"] for result in results)
     index_breakdown = Counter(label for item in companies for label in item["indices"])
     track_breakdown = Counter(item["track"] for item in companies)

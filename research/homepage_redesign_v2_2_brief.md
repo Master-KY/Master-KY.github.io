@@ -173,10 +173,10 @@
 ## 4. 验收清单（全部通过方可交付）
 
 1. **自动化体检（全部 PASS）**：
-   - `python "G:\我的雲端硬碟\Cool Stuff\cool01\research\scripts\test_tools.py"`（17/17 PASS，验证 `index.html` 与 `i18n.js` 键对称与非空）
-   - `python "G:\我的雲端硬碟\Cool Stuff\cool01\research\scripts\test_cross_industry.py"`（PASS，验证跨行业契约未受破坏）
+   - `python research/scripts/test_tools.py`（17/17 PASS，验证 `index.html` 与 `i18n.js` 键对称与非空）
+   - `python research/scripts/test_cross_industry.py`（PASS，验证跨行业契约未受破坏）
 2. **本机无缓存预览实测**：
-   - 启动 `python "G:\我的雲端硬碟\Cool Stuff\cool01\scripts\dev_server.py" 7101`，访问 `http://127.0.0.1:7101/`：
+   - 启动 `python scripts/dev_server.py 7101`，访问 `http://127.0.0.1:7101/`：
      - 桌面端（`1440×900`）滚完全程：验证 `00→01→02→03→04→05` 昼→暮→夜→归位呼吸过渡、左侧中轴线进度与点击跳转、顶栏零位移、GSAP 错峰入场、`01` Paper Peel、`02` Specular Sheen + `#forensics` 直跳、`03` Projector Halo + 单集精准弹窗、`04` 真实香港 18 区雷达 + 8-bit 火星 + 离屏停算、`05` 补全事实行。
      - 切到 `EN` 英文版复查一遍：确认顶栏不换行、无漏翻、无残余中文。
      - 手机端（`390×844`）复查：无横向滚动条、顶栏与卡片排版清爽、弹窗在暗厅中清晰可读。

@@ -1140,7 +1140,12 @@ export const tr = (zhText, enText, tcText) => {
   return zhText;
 };
 
-export const t = (key) => (messages[language] && messages[language][key]) || messages.en[key] || key;
+export const t = (key) => {
+  const dict = Object.hasOwn(messages, language) ? messages[language] : null;
+  if (dict && Object.hasOwn(dict, key)) return dict[key];
+  if (messages.en && Object.hasOwn(messages.en, key)) return messages.en[key];
+  return key;
+};
 
 export const localize = (value) => {
   if (value && typeof value === "object") {
@@ -1180,7 +1185,7 @@ export function applyLanguage(root = document) {
 
 export function setLanguage(next) {
   const normalized = next === "sc" ? "zh" : next;
-  if (!messages[normalized] || normalized === language) return;
+  if (!Object.hasOwn(messages, normalized) || normalized === language) return;
   language = normalized;
   syncStorage(language);
   applyLanguage();
@@ -1190,14 +1195,18 @@ export function setLanguage(next) {
 export function registerMessages(bundle) {
   if (!bundle || typeof bundle !== "object") return;
   for (const lang of ["zh", "en", "tc"]) {
-    if (bundle[lang] && typeof bundle[lang] === "object") {
-      if (!messages[lang]) messages[lang] = {};
-      Object.assign(messages[lang], bundle[lang]);
+    if (Object.hasOwn(bundle, lang) && bundle[lang] && typeof bundle[lang] === "object") {
+      if (!Object.hasOwn(messages, lang)) messages[lang] = {};
+      for (const [k, v] of Object.entries(bundle[lang])) {
+        if (k === "__proto__" || k === "constructor" || k === "prototype") continue;
+        messages[lang][k] = v;
+      }
     }
   }
-  if (bundle.zh && typeof bundle.zh === "object") {
+  if (Object.hasOwn(bundle, "zh") && bundle.zh && typeof bundle.zh === "object") {
     for (const [k, v] of Object.entries(bundle.zh)) {
-      if (!bundle.tc || !(k in bundle.tc)) {
+      if (k === "__proto__" || k === "constructor" || k === "prototype") continue;
+      if (!bundle.tc || !Object.hasOwn(bundle.tc, k)) {
         messages.tc[k] = toTraditionalHK(v);
       }
     }

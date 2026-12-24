@@ -8,6 +8,28 @@ import { calculateCredibility } from "../engines/credibility.js";
 const $ = (selector) => document.querySelector(selector);
 const $$ = (selector) => [...document.querySelectorAll(selector)];
 const esc = (value) => String(value ?? "").replace(/[&<>"']/g, (char) => ({ "&": "&amp;", "<": "&lt;", ">": "&gt;", '"': "&quot;", "'": "&#39;" }[char]));
+const safeAuditPath = (rawPath) => {
+  if (typeof rawPath !== "string") return null;
+  const trimmed = rawPath.trim();
+  if (!trimmed || trimmed.includes("\\") || trimmed.includes("//")) return null;
+  if (/^[a-zA-Z][a-zA-Z0-9+.-]*:/.test(trimmed)) return null;
+  if (!/^\.\.\/(?:data\/companies|research\/raw-notes|research\/scripts)\/[A-Za-z0-9_.\-/]+$/.test(trimmed)) return null;
+  const remainder = trimmed.slice(3);
+  if (remainder.split("/").some((segment) => segment === "" || segment === "." || segment === "..")) return null;
+  return trimmed;
+};
+
+const safeHttpUrl = (rawUrl) => {
+  if (typeof rawUrl !== "string") return null;
+  const trimmed = rawUrl.trim();
+  if (!/^https?:\/\//i.test(trimmed)) return null;
+  try {
+    const parsed = new URL(trimmed);
+    return (parsed.protocol === "http:" || parsed.protocol === "https:") ? parsed.href : null;
+  } catch (_) {
+    return null;
+  }
+};
 const clone = (value) => JSON.parse(JSON.stringify(value));
 const last = (array) => Array.isArray(array) ? array.at(-1) : null;
 const finite = (value) => typeof value === "number" && Number.isFinite(value);
@@ -949,7 +971,7 @@ function renderMultiplesFootballField(input, result) {
       <div class="ff-row">
         <div class="ff-row-head">
           <span>${esc(t("ffAvBar"))}</span>
-          <strong>${esc(formatSharePrice(result.perShareHkd, 2))} <small>(${fy} P/EV ${number(impliedPev, 2)}x · NBV ${number(impliedNbv, 2)}x · P/OPAT ${number(impliedPopat, 1)}x)</small></strong>
+          <strong>${esc(formatSharePrice(result.perShareHkd, 2))} <small>(${esc(fy)} P/EV ${number(impliedPev, 2)}x · NBV ${number(impliedNbv, 2)}x · P/OPAT ${number(impliedPopat, 1)}x)</small></strong>
         </div>
         <div class="ff-track">
           <span class="ff-range-bar" style="left:0%;width:${pos(result.perShareHkd).toFixed(2)}%;background:var(--accent)"></span>
@@ -959,7 +981,7 @@ function renderMultiplesFootballField(input, result) {
       </div>
       <div class="ff-row">
         <div class="ff-row-head">
-          <span>${esc(t("ffPevBar"))} <small>(${number(pevLow, 2)}x–${number(pevHigh, 2)}x ${fy} EV)</small></span>
+          <span>${esc(t("ffPevBar"))} <small>(${number(pevLow, 2)}x–${number(pevHigh, 2)}x ${esc(fy)} EV)</small></span>
           <strong>${esc(formatSharePrice(pevPriceLow, 2))} – ${esc(number(pevPriceHigh, 2))}</strong>
         </div>
         <div class="ff-track">
@@ -969,7 +991,7 @@ function renderMultiplesFootballField(input, result) {
       </div>
       <div class="ff-row">
         <div class="ff-row-head">
-          <span>${esc(t("ffPopatBar"))} <small>(${number(popatLow, 1)}x–${number(popatHigh, 1)}x ${fy} OPAT)</small></span>
+          <span>${esc(t("ffPopatBar"))} <small>(${number(popatLow, 1)}x–${number(popatHigh, 1)}x ${esc(fy)} OPAT)</small></span>
           <strong>${esc(formatSharePrice(popatPriceLow, 2))} – ${esc(number(popatPriceHigh, 2))}</strong>
         </div>
         <div class="ff-track">
@@ -1030,7 +1052,7 @@ function renderMultiplesFootballField(input, result) {
       <div class="ff-row">
         <div class="ff-row-head">
           <span>${esc(t("ffRiBar"))}</span>
-          <strong>${esc(formatSharePrice(result.perShareHkd, 2))} <small>(${fy} ${pbLabel} ${number(impliedPb, 2)}x · P/E ${number(impliedPe, 1)}x)</small></strong>
+          <strong>${esc(formatSharePrice(result.perShareHkd, 2))} <small>(${esc(fy)} ${esc(pbLabel)} ${number(impliedPb, 2)}x · P/E ${number(impliedPe, 1)}x)</small></strong>
         </div>
         <div class="ff-track">
           <span class="ff-range-bar" style="left:0%;width:${pos(result.perShareHkd).toFixed(2)}%;background:var(--accent)"></span>
@@ -1040,7 +1062,7 @@ function renderMultiplesFootballField(input, result) {
       </div>
       <div class="ff-row">
         <div class="ff-row-head">
-          <span>${esc(t("ffPbBar"))} <small>(${number(pbLow, 2)}x–${number(pbHigh, 2)}x ${fy} ${bvLabel})</small></span>
+          <span>${esc(t("ffPbBar"))} <small>(${number(pbLow, 2)}x–${number(pbHigh, 2)}x ${esc(fy)} ${esc(bvLabel)})</small></span>
           <strong>${esc(formatSharePrice(pbPriceLow, 2))} – ${esc(number(pbPriceHigh, 2))}</strong>
         </div>
         <div class="ff-track">
@@ -1050,7 +1072,7 @@ function renderMultiplesFootballField(input, result) {
       </div>
       <div class="ff-row">
         <div class="ff-row-head">
-          <span>${esc(t("ffPeBar"))} <small>(${number(peLow, 1)}x–${number(peHigh, 1)}x ${fy} ${std} NP)</small></span>
+          <span>${esc(t("ffPeBar"))} <small>(${number(peLow, 1)}x–${number(peHigh, 1)}x ${esc(fy)} ${esc(std)} NP)</small></span>
           <strong>${esc(formatSharePrice(pePriceLow, 2))} – ${esc(number(pePriceHigh, 2))}</strong>
         </div>
         <div class="ff-track">
@@ -1150,7 +1172,7 @@ function renderMultiplesFootballField(input, result) {
     <div class="ff-row">
       <div class="ff-row-head">
         <span>${esc(t("ffDcfBar"))}</span>
-        <strong>${esc(formatSharePrice(result.perShareHkd, 2))} <small>(${fy} P/E ${number(dcfPe, 1)}x · EV/EBITDA ${number(dcfEvEbitda, 1)}x)</small></strong>
+        <strong>${esc(formatSharePrice(result.perShareHkd, 2))} <small>(${esc(fy)} P/E ${number(dcfPe, 1)}x · EV/EBITDA ${number(dcfEvEbitda, 1)}x)</small></strong>
       </div>
       <div class="ff-track">
         <span class="ff-range-bar" style="left:0%;width:${pos(result.perShareHkd).toFixed(2)}%;background:var(--accent)"></span>
@@ -1161,7 +1183,7 @@ function renderMultiplesFootballField(input, result) {
     ${sotpRowHtml}
     <div class="ff-row">
       <div class="ff-row-head">
-        <span>${esc(t("ffPeBar"))} <small>(${number(peLow, 0)}x–${number(peHigh, 0)}x ${fy} ${std} NP)</small></span>
+        <span>${esc(t("ffPeBar"))} <small>(${number(peLow, 0)}x–${number(peHigh, 0)}x ${esc(fy)} ${esc(std)} NP)</small></span>
         <strong>${esc(formatSharePrice(pePriceLow, 2))} – ${esc(number(pePriceHigh, 2))}</strong>
       </div>
       <div class="ff-track">
@@ -1171,7 +1193,7 @@ function renderMultiplesFootballField(input, result) {
     </div>
     <div class="ff-row">
       <div class="ff-row-head">
-        <span>${esc(t("ffEvEbitdaBar"))} <small>(${number(evLow, 0)}x–${number(evHigh, 0)}x ${fy} EBITDA + Net Cash)</small></span>
+        <span>${esc(t("ffEvEbitdaBar"))} <small>(${number(evLow, 0)}x–${number(evHigh, 0)}x ${esc(fy)} EBITDA + Net Cash)</small></span>
         <strong>${esc(formatSharePrice(evPriceLow, 2))} – ${esc(number(evPriceHigh, 2))}</strong>
       </div>
       <div class="ff-track">
@@ -1343,22 +1365,34 @@ function renderSources() {
   const reportLink = $("#audit-report-link");
   const jsonLink = $("#audit-json-link");
   const validatorLink = $("#audit-validator-link");
+  const reportHref = safeAuditPath(trail.reportPath);
+  const jsonHref = safeAuditPath(trail.jsonPath);
+  const validatorHref = safeAuditPath(trail.validatorPath);
   if (reportLink) {
-    reportLink.hidden = !trail.reportPath;
-    if (trail.reportPath) reportLink.href = trail.reportPath;
+    reportLink.hidden = !reportHref;
+    if (reportHref) reportLink.href = reportHref;
+    else reportLink.removeAttribute("href");
   }
   if (jsonLink) {
-    jsonLink.hidden = !trail.jsonPath;
-    if (trail.jsonPath) jsonLink.href = trail.jsonPath;
+    jsonLink.hidden = !jsonHref;
+    if (jsonHref) jsonLink.href = jsonHref;
+    else jsonLink.removeAttribute("href");
   }
   if (validatorLink) {
-    validatorLink.hidden = !trail.validatorPath;
-    if (trail.validatorPath) validatorLink.href = trail.validatorPath;
+    validatorLink.hidden = !validatorHref;
+    if (validatorHref) validatorLink.href = validatorHref;
+    else validatorLink.removeAttribute("href");
   }
 
   const citations = { ...(state.data.historicalFinancials.citations || {}), ...(state.data.citations || {}) };
   const citationHtml = Object.entries(citations).map(([key, value]) => `<details><summary>${esc(label(key) || key)}</summary><p>${esc(localize(value))}</p></details>`).join("");
-  const official = (state.data.evidenceSources || []).map((source) => `<details><summary>${esc(localize(source.title))}</summary><p>${esc(localize(source.scope))}</p><p><a href="${esc(source.url)}" target="_blank" rel="noopener noreferrer">${esc(source.url)}</a></p></details>`).join("");
+  const official = (state.data.evidenceSources || []).map((source) => {
+    const safeUrl = safeHttpUrl(source?.url);
+    const linkHtml = safeUrl
+      ? `<p><a href="${esc(safeUrl)}" target="_blank" rel="noopener noreferrer">${esc(safeUrl)}</a></p>`
+      : `<p>${esc(source?.url || "")}</p>`;
+    return `<details><summary>${esc(localize(source.title))}</summary><p>${esc(localize(source.scope))}</p>${linkHtml}</details>`;
+  }).join("");
   const introText = state.data.meta.sourcesIntro ? localize(state.data.meta.sourcesIntro) : t("sourcesIntro");
   $("#source-register").innerHTML = `<p class="citation-line">${esc(introText)}</p>${official}${citationHtml}`;
 }

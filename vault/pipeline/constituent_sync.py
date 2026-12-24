@@ -26,6 +26,7 @@ HSI_OFFICAL_URL = "https://www.hsi.com.hk/content/dam/wpb/hsil/en_hk/press_relea
 SEC_TICKERS_URL = "https://www.sec.gov/files/company_tickers.json"
 USER_AGENT = "HKYHUGH-Vault/2.0 (research@master-ky.github.io)"
 DUAL_CLASS_EXCLUDE = {"GOOG", "FOX", "NWS"}
+SYMBOL_RE = re.compile(r"^[A-Z0-9-]{1,12}$")
 
 SECTORS = [
     {"code": "tech_ai", "name": {"zh": "科技與 AI 半導體", "en": "Technology and AI Semiconductors"}},
@@ -137,7 +138,7 @@ def load_sec_ticker_map(refresh: bool = False) -> dict[str, str]:
     for item in payload.values():
         ticker = str(item.get("ticker", "")).upper().replace(".", "-")
         cik = int(item.get("cik_str", 0))
-        if ticker and cik:
+        if ticker and cik and SYMBOL_RE.fullmatch(ticker):
             result[ticker] = f"{cik:010d}"
     return result
 
@@ -160,6 +161,8 @@ def fetch_sp500(refresh: bool = False) -> list[dict[str, Any]]:
         symbol = str(row["Symbol"]).strip().upper().replace(".", "-")
         if symbol in DUAL_CLASS_EXCLUDE:
             continue
+        if not SYMBOL_RE.fullmatch(symbol):
+            raise ValueError(f"Unsafe S&P 500 symbol: {symbol!r}")
         records.append({
             "symbol": symbol,
             "nameEn": str(row["Security"]).strip(),

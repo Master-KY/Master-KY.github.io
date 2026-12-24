@@ -6,6 +6,11 @@
 export const SAVE_KEY = "cool01-city-king-save-v2";
 export const INITIAL_CASH = 180000;
 export const INITIAL_REPUTATION = 78;
+export const MAX_SAVE_CODE_BYTES = 65_536;
+const DANGEROUS_KEYS = new Set(["__proto__", "constructor", "prototype"]);
+const VALID_TABS = new Set(["map", "managers", "universities", "leaderboard", "wardrobe"]);
+const VALID_RARITIES = new Set(["R", "SR", "SSR", "MYTHIC"]);
+const VALID_TONES = new Set(["info", "good", "warn", "gold"]);
 
 export const DB = {
   mapViewBox: { width: 1100, height: 760 },
@@ -149,35 +154,266 @@ export function createFreshState() {
   };
 }
 
-function hydrateState(loaded) {
+function stripDangerousKeys(value, depth = 0) {
+  if (depth > 32 || value === null || value === undefined) return value;
+  const t = typeof value;
+  if (t === "string" || t === "number" || t === "boolean") return value;
+  if (t !== "object") return undefined;
+  if (Array.isArray(value)) {
+    return value.map((item) => stripDangerousKeys(item, depth + 1));
+  }
+  const clean = {};
+  for (const key of Object.keys(value)) {
+    if (DANGEROUS_KEYS.has(key)) continue;
+    clean[key] = stripDangerousKeys(value[key], depth + 1);
+  }
+  return clean;
+}
+
+function clampFinite(value, min, max, fallback) {
+  if (typeof value !== "number" || !Number.isFinite(value)) return fallback;
+  return Math.min(max, Math.max(min, value));
+}
+
+function clampInt(value, min, max, fallback) {
+  if (typeof value !== "number" || !Number.isFinite(value)) return fallback;
+  return Math.min(max, Math.max(min, Math.trunc(value)));
+}
+
+function safeStr(value, maxLen = 120) {
+  if (typeof value !== "string") return "";
+  return value.slice(0, maxLen);
+}
+
+function safeTrilingual(value, fallback = null) {
+  if (!value || typeof value !== "object" || Array.isArray(value)) return fallback;
+  const sc = safeStr(value.sc, 200);
+  const tc = safeStr(value.tc, 200);
+  const en = safeStr(value.en, 200);
+  if (!sc && !tc && !en) return fallback;
+  return { sc: sc || tc || en, tc: tc || sc || en, en: en || sc || tc };
+}
+
+export function hydrateState(rawLoaded) {
   const fresh = createFreshState();
+  if (!rawLoaded || typeof rawLoaded !== "object" || Array.isArray(rawLoaded)) {
+    return fresh;
+  }
+  const loaded = stripDangerousKeys(rawLoaded);
+  if (!loaded || typeof loaded !== "object" || Array.isArray(loaded)) {
+    return fresh;
+  }
+  try {
+    const encodedBytes = new TextEncoder().encode(JSON.stringify(loaded)).length;
+    if (encodedBytes > MAX_SAVE_CODE_BYTES) {
+      return fresh;
+    }
+  } catch (_) {
+    return fresh;
+  }
+
+  const uniCooldowns = { ...fresh.uniProgress.cooldowns };
+  if (loaded.uniProgress?.cooldowns && typeof loaded.uniProgress.cooldowns === "object") {
+    for (const u of DB.universities) {
+      if (Object.hasOwn(loaded.uniProgress.cooldowns, u.id)) {
+        uniCooldowns[u.id] = clampInt(loaded.uniProgress.cooldowns[u.id], 0, 365, 0);
+      }
+    }
+  }
+
   const merged = {
     ...fresh,
-    ...loaded,
     version: 2,
+    day: clampInt(loaded.day, 1, 1_000_000, fresh.day),
+    cash: clampFinite(loaded.cash, -1e12, 1e15, fresh.cash),
+    reputation: clampFinite(loaded.reputation, 0, 100, fresh.reputation),
+    speed: 0, // Always boot paused so events/stock don't ambush player on reload
+    unlockedAct: clampInt(loaded.unlockedAct, 1, 4, fresh.unlockedAct),
+    selectedPlotId: typeof loaded.selectedPlotId === "string" && DB.plotsById.has(loaded.selectedPlotId)
+      ? loaded.selectedPlotId
+      : (DB.plots[0]?.id || fresh.selectedPlotId),
+    selectedDistrictId: loaded.selectedDistrictId === "all" || (typeof loaded.selectedDistrictId === "string" && DB.districtsById.has(loaded.selectedDistrictId))
+      ? loaded.selectedDistrictId
+      : "all",
+    activeTab: VALID_TABS.has(loaded.activeTab) ? loaded.activeTab : "map",
+    currentEnvId: typeof loaded.currentEnvId === "string" && DB.envsById.has(loaded.currentEnvId)
+      ? loaded.currentEnvId
+      : "sunny_normal",
+    stores: {},
+    managers: [],
+    gachaPool: [],
+    gachaRefreshCountToday: clampInt(loaded.gachaRefreshCountToday, 0, 10_000, 0),
+    nextManagerSeq: clampInt(loaded.nextManagerSeq, 1, 1_000_000_000, 1),
+    nextBubbleSeq: clampInt(loaded.nextBubbleSeq, 1, 1_000_000_000, 1),
+    activeBubbles: [],
+    eventCooldowns: {},
     uniProgress: {
-      ...fresh.uniProgress,
-      ...(loaded.uniProgress || {}),
-      cooldowns: {
-        ...fresh.uniProgress.cooldowns,
-        ...(loaded.uniProgress?.cooldowns || {})
-      }
+      opsFloor: clampInt(loaded.uniProgress?.opsFloor, 0, 100, 0),
+      prFloor: clampInt(loaded.uniProgress?.prFloor, 0, 100, 0),
+      luckFloor: clampInt(loaded.uniProgress?.luckFloor, 0, 100, 0),
+      ssrBonusPct: clampFinite(loaded.uniProgress?.ssrBonusPct, 0, 100, 0),
+      lecturesCount: clampInt(loaded.uniProgress?.lecturesCount, 0, 100_000, 0),
+      cooldowns: uniCooldowns
     },
+    monopolies: {},
+    overtakenRivals: {},
+    kingCrowned: Boolean(loaded.kingCrowned),
+    autoRestockToastShown: Boolean(loaded.autoRestockToastShown),
+    hqButlerToastShown: Boolean(loaded.hqButlerToastShown),
     chainDebuff: {
-      ...fresh.chainDebuff,
-      ...(loaded.chainDebuff || {})
+      daysLeft: clampInt(loaded.chainDebuff?.daysLeft, 0, 365, 0),
+      mult: clampFinite(loaded.chainDebuff?.mult, 0.1, 2.0, 1.0)
     },
-    activeBubbles: Array.isArray(loaded.activeBubbles) ? loaded.activeBubbles : [],
-    eventCooldowns: loaded.eventCooldowns && typeof loaded.eventCooldowns === "object"
-      ? loaded.eventCooldowns
-      : {},
-    speed: 0 // Always boot paused so events/stock don't ambush player on reload
+    triggeredOneTimeEvents: {},
+    lastEventDay: clampInt(loaded.lastEventDay, 0, 1_000_000, 0),
+    lastDayProfit: clampFinite(loaded.lastDayProfit, -1e14, 1e14, 0),
+    lastDayRevenue: clampFinite(loaded.lastDayRevenue, 0, 1e14, 0),
+    liveFeed: []
   };
 
-  // Ensure every loaded store has a valid strategyId
-  for (const store of Object.values(merged.stores || {})) {
-    if (!store.strategyId || !DB.strategiesById.has(store.strategyId)) {
-      store.strategyId = "signature_balanced";
+  if (loaded.stores && typeof loaded.stores === "object" && !Array.isArray(loaded.stores)) {
+    for (const plotId of Object.keys(loaded.stores)) {
+      if (!DB.plotsById.has(plotId)) continue;
+      const rawStore = loaded.stores[plotId];
+      if (!rawStore || typeof rawStore !== "object" || Array.isArray(rawStore)) continue;
+      if (typeof rawStore.shopTypeId !== "string" || !DB.shopTypesById.has(rawStore.shopTypeId)) continue;
+      const shopType = DB.shopTypesById.get(rawStore.shopTypeId);
+      const maxStock = shopType?.maxStockDays > 0 ? shopType.maxStockDays : 0;
+      merged.stores[plotId] = {
+        plotId,
+        shopTypeId: rawStore.shopTypeId,
+        level: clampInt(rawStore.level, 1, 3, 1),
+        strategyId: typeof rawStore.strategyId === "string" && DB.strategiesById.has(rawStore.strategyId)
+          ? rawStore.strategyId
+          : "signature_balanced",
+        stockDays: maxStock > 0 ? clampFinite(rawStore.stockDays, 0, maxStock, maxStock) : 0,
+        investedCapital: clampFinite(rawStore.investedCapital, 0, 1e14, 0),
+        managerId: typeof rawStore.managerId === "string" && rawStore.managerId.length <= 64 ? rawStore.managerId : null,
+        openedDay: clampInt(rawStore.openedDay, 1, 1_000_000, 1),
+        lastProfit: clampFinite(rawStore.lastProfit, -1e14, 1e14, 0),
+        lastRevenue: clampFinite(rawStore.lastRevenue, 0, 1e14, 0),
+        todayBoostMult: clampFinite(rawStore.todayBoostMult, 0.1, 10, 1.0),
+        totalEarned: clampFinite(rawStore.totalEarned, -1e15, 1e15, 0),
+        isViralToday: Boolean(rawStore.isViralToday),
+        isSlackingToday: Boolean(rawStore.isSlackingToday)
+      };
+    }
+  }
+
+  const managersById = new Map();
+  if (Array.isArray(loaded.managers)) {
+    for (const rawMgr of loaded.managers.slice(0, 200)) {
+      if (!rawMgr || typeof rawMgr !== "object" || Array.isArray(rawMgr)) continue;
+      if (typeof rawMgr.id !== "string" || !rawMgr.id || rawMgr.id.length > 64) continue;
+      if (typeof rawMgr.traitId !== "string" || !DB.traitsById.has(rawMgr.traitId)) continue;
+      if (managersById.has(rawMgr.id)) continue;
+      const trait = DB.traitsById.get(rawMgr.traitId);
+      const assignedPlotId = typeof rawMgr.assignedPlotId === "string" && Object.hasOwn(merged.stores, rawMgr.assignedPlotId)
+        ? rawMgr.assignedPlotId
+        : null;
+      const mgr = {
+        id: rawMgr.id,
+        name: safeTrilingual(rawMgr.name, { sc: "店长", tc: "店長", en: "Manager" }),
+        rarity: VALID_RARITIES.has(rawMgr.rarity) ? rawMgr.rarity : (trait?.rarity || "R"),
+        ops: clampInt(rawMgr.ops, 0, 200, 30),
+        pr: clampInt(rawMgr.pr, 0, 200, 30),
+        luck: clampInt(rawMgr.luck, 0, 200, 30),
+        traitId: rawMgr.traitId,
+        assignedPlotId
+      };
+      managersById.set(mgr.id, mgr);
+      merged.managers.push(mgr);
+    }
+  }
+
+  for (const store of Object.values(merged.stores)) {
+    if (store.managerId && !managersById.has(store.managerId)) {
+      store.managerId = null;
+    }
+  }
+
+  if (Array.isArray(loaded.gachaPool)) {
+    for (const rawCand of loaded.gachaPool.slice(0, 10)) {
+      if (!rawCand || typeof rawCand !== "object" || Array.isArray(rawCand)) continue;
+      if (typeof rawCand.id !== "string" || !rawCand.id || rawCand.id.length > 64) continue;
+      if (typeof rawCand.traitId !== "string" || !DB.traitsById.has(rawCand.traitId)) continue;
+      merged.gachaPool.push({
+        id: rawCand.id,
+        name: safeTrilingual(rawCand.name, { sc: "候选人", tc: "候選人", en: "Candidate" }),
+        rarity: VALID_RARITIES.has(rawCand.rarity) && rawCand.rarity !== "MYTHIC" ? rawCand.rarity : "R",
+        ops: clampInt(rawCand.ops, 0, 200, 30),
+        pr: clampInt(rawCand.pr, 0, 200, 30),
+        luck: clampInt(rawCand.luck, 0, 200, 30),
+        traitId: rawCand.traitId,
+        hireCost: clampFinite(rawCand.hireCost, 0, 1e12, 22000),
+        hired: Boolean(rawCand.hired)
+      });
+    }
+  }
+
+  if (Array.isArray(loaded.activeBubbles)) {
+    for (const rawBubble of loaded.activeBubbles.slice(0, 20)) {
+      if (!rawBubble || typeof rawBubble !== "object" || Array.isArray(rawBubble)) continue;
+      if (typeof rawBubble.uid !== "string" || !rawBubble.uid || rawBubble.uid.length > 64) continue;
+      if (typeof rawBubble.eventId !== "string" || !DB.eventsById.has(rawBubble.eventId)) continue;
+      if (typeof rawBubble.plotId !== "string" || !Object.hasOwn(merged.stores, rawBubble.plotId)) continue;
+      const ev = DB.eventsById.get(rawBubble.eventId);
+      const maxDays = clampInt(rawBubble.maxDays, 1, 365, ev.durationDays || 14);
+      merged.activeBubbles.push({
+        uid: rawBubble.uid,
+        eventId: rawBubble.eventId,
+        plotId: rawBubble.plotId,
+        bubbleType: ev.bubbleType || "opportunity",
+        bubbleIcon: ev.bubbleIcon || "✨",
+        daysLeft: clampInt(rawBubble.daysLeft, 0, maxDays, maxDays),
+        maxDays,
+        spawnedDay: clampInt(rawBubble.spawnedDay, 1, 1_000_000, merged.day)
+      });
+    }
+  }
+
+  if (loaded.eventCooldowns && typeof loaded.eventCooldowns === "object" && !Array.isArray(loaded.eventCooldowns)) {
+    for (const evId of Object.keys(loaded.eventCooldowns)) {
+      if (!DB.eventsById.has(evId)) continue;
+      const days = clampInt(loaded.eventCooldowns[evId], 0, 365, 0);
+      if (days > 0) merged.eventCooldowns[evId] = days;
+    }
+  }
+
+  if (loaded.monopolies && typeof loaded.monopolies === "object" && !Array.isArray(loaded.monopolies)) {
+    for (const distId of Object.keys(loaded.monopolies)) {
+      if (DB.districtsById.has(distId) && loaded.monopolies[distId]) {
+        merged.monopolies[distId] = true;
+      }
+    }
+  }
+
+  if (loaded.overtakenRivals && typeof loaded.overtakenRivals === "object" && !Array.isArray(loaded.overtakenRivals)) {
+    for (const rivalId of Object.keys(loaded.overtakenRivals)) {
+      if (DB.rivalsById.has(rivalId) && loaded.overtakenRivals[rivalId]) {
+        merged.overtakenRivals[rivalId] = true;
+      }
+    }
+  }
+
+  if (loaded.triggeredOneTimeEvents && typeof loaded.triggeredOneTimeEvents === "object" && !Array.isArray(loaded.triggeredOneTimeEvents)) {
+    for (const evId of Object.keys(loaded.triggeredOneTimeEvents)) {
+      if (DB.eventsById.has(evId) && loaded.triggeredOneTimeEvents[evId]) {
+        merged.triggeredOneTimeEvents[evId] = true;
+      }
+    }
+  }
+
+  if (Array.isArray(loaded.liveFeed)) {
+    for (const entry of loaded.liveFeed.slice(0, 17)) {
+      if (!entry || typeof entry !== "object" || Array.isArray(entry)) continue;
+      const text = safeTrilingual(entry.text, null);
+      if (!text) continue;
+      merged.liveFeed.push({
+        day: clampInt(entry.day, 1, 1_000_000, merged.day),
+        text,
+        tone: VALID_TONES.has(entry.tone) ? entry.tone : "info"
+      });
     }
   }
 
@@ -191,16 +427,6 @@ function hydrateState(loaded) {
   }
   merged.unlockedAct = computedAct;
 
-  if (!DB.plotsById.has(merged.selectedPlotId) && DB.plots.length > 0) {
-    merged.selectedPlotId = DB.plots[0].id;
-  }
-  if (!DB.envsById.has(merged.currentEnvId)) {
-    merged.currentEnvId = "sunny_normal";
-  }
-  // Drop orphaned bubbles referencing missing events or plots
-  merged.activeBubbles = merged.activeBubbles.filter(
-    (b) => DB.eventsById.has(b.eventId) && Boolean(merged.stores[b.plotId])
-  );
   return merged;
 }
 
@@ -259,16 +485,20 @@ export function exportSaveCode(state = STATE) {
 
 export function importSaveCode(code, rollGachaFn) {
   try {
-    const trimmed = String(code || "").trim();
+    if (typeof code !== "string") return { ok: false };
+    const trimmed = code.trim();
+    if (!trimmed) return { ok: false };
     const payload = trimmed.startsWith("CK2:") ? trimmed.slice(4) : trimmed;
+    if (payload.length > 90_000) return { ok: false };
     const binary = atob(payload);
+    if (binary.length > MAX_SAVE_CODE_BYTES) return { ok: false };
     const bytes = new Uint8Array(binary.length);
     for (let i = 0; i < binary.length; i++) {
       bytes[i] = binary.charCodeAt(i);
     }
     const jsonStr = new TextDecoder().decode(bytes);
     const parsed = JSON.parse(jsonStr);
-    if (!parsed || typeof parsed !== "object" || typeof parsed.cash !== "number" || typeof parsed.day !== "number") {
+    if (!parsed || typeof parsed !== "object" || Array.isArray(parsed) || !Number.isFinite(parsed.cash) || !Number.isFinite(parsed.day)) {
       return { ok: false };
     }
     STATE = hydrateState(parsed);

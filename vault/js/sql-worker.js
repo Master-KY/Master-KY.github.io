@@ -8,6 +8,9 @@
 const VENDOR_BASE = "../vendor/";
 const CACHE_BUST = "20261223";
 const MAX_RETURN_ROWS = 500;
+const MAX_CELL_CHARS = 512;
+const MAX_RESULT_BYTES = 256 * 1024;
+const textEncoder = new TextEncoder();
 
 let db = null;
 let readyMeta = null;
@@ -84,6 +87,7 @@ function isSafeReadOnlySql(sql) {
     if (ch === "'") {
       sanitized += " '' ";
       i += 1;
+      let closed = false;
       while (i < source.length) {
         if (source[i] === "'") {
           if (source[i + 1] === "'") {
@@ -91,15 +95,18 @@ function isSafeReadOnlySql(sql) {
             continue;
           }
           i += 1;
+          closed = true;
           break;
         }
         i += 1;
       }
+      if (!closed) return false;
       continue;
     }
     if (ch === '"') {
       sanitized += ' "" ';
       i += 1;
+      let closed = false;
       while (i < source.length) {
         if (source[i] === '"') {
           if (source[i + 1] === '"') {
@@ -107,10 +114,46 @@ function isSafeReadOnlySql(sql) {
             continue;
           }
           i += 1;
+          closed = true;
           break;
         }
         i += 1;
       }
+      if (!closed) return false;
+      continue;
+    }
+    if (ch === "`") {
+      sanitized += " `` ";
+      i += 1;
+      let closed = false;
+      while (i < source.length) {
+        if (source[i] === "`") {
+          if (source[i + 1] === "`") {
+            i += 2;
+            continue;
+          }
+          i += 1;
+          closed = true;
+          break;
+        }
+        i += 1;
+      }
+      if (!closed) return false;
+      continue;
+    }
+    if (ch === "[") {
+      sanitized += " [] ";
+      i += 1;
+      let closed = false;
+      while (i < source.length) {
+        if (source[i] === "]") {
+          i += 1;
+          closed = true;
+          break;
+        }
+        i += 1;
+      }
+      if (!closed) return false;
       continue;
     }
     if (ch === "-" && next === "-") {
@@ -121,8 +164,16 @@ function isSafeReadOnlySql(sql) {
     }
     if (ch === "/" && next === "*") {
       i += 2;
-      while (i < source.length && !(source[i] === "*" && source[i + 1] === "/")) i += 1;
-      i = Math.min(source.length, i + 2);
+      let closed = false;
+      while (i < source.length) {
+        if (source[i] === "*" && source[i + 1] === "/") {
+          i += 2;
+          closed = true;
+          break;
+        }
+        i += 1;
+      }
+      if (!closed) return false;
       sanitized += " ";
       continue;
     }
@@ -203,6 +254,7 @@ function hydrateSqliteDb(SQL, schemaSql, viewsSql, csvRecords) {
   insertMany("etl_quality_audit", auditCols, auditRows);
   database.run("COMMIT;");
   database.run(viewsSql);
+  database.run("PRAGMA query_only = ON;");
   return { database, companyCount: seenDim.size, rowCount: csvRecords.length };
 }
 
@@ -253,22 +305,69 @@ function handleQuery(id, sql) {
   }
   const started = performance.now();
   try {
-    const results = db.exec(sql);
-    const elapsedMs = performance.now() - started;
-    if (!results.length) {
-      self.postMessage({ type: "result", id, columns: [], values: [], totalRows: 0, elapsedMs });
+    let stmtCount = 0;
+    for (const _stmt of db.iterateStatements(sql)) {
+      stmtCount += 1;
+    }
+    if (stmtCount > 1) {
+      self.postMessage({ type: "error", id, message: "Read-only guard rejected multi-statement SQL" });
       return;
     }
-    const last = results[results.length - 1];
-    const totalRows = last.values.length;
-    self.postMessage({
+    if (stmtCount === 0) {
+      self.postMessage({ type: "result", id, columns: [], values: [], totalRows: 0, elapsedMs: performance.now() - started });
+      return;
+    }
+
+    const stmt = db.prepare(sql);
+    const columns = [];
+    const values = [];
+    let totalRows = 0;
+    try {
+      for (const col of stmt.getColumnNames()) {
+        const colName = String(col ?? "");
+        columns.push(colName.length > MAX_CELL_CHARS ? colName.slice(0, MAX_CELL_CHARS) : colName);
+      }
+      const baseOverhead = textEncoder.encode(
+        JSON.stringify({ type: "result", id, columns, values: [], totalRows: 0, elapsedMs: 0 })
+      ).length + 64;
+      let byteBudget = Math.max(0, MAX_RESULT_BYTES - baseOverhead);
+      let budgetExhausted = false;
+
+      while (stmt.step()) {
+        totalRows += 1;
+        if (values.length < MAX_RETURN_ROWS && !budgetExhausted) {
+          const row = stmt.get().map((cell) => {
+            if (typeof cell === "string" && cell.length > MAX_CELL_CHARS) {
+              return cell.slice(0, MAX_CELL_CHARS);
+            }
+            return cell;
+          });
+          const rowBytes = textEncoder.encode(JSON.stringify(row)).length + 1;
+          if (rowBytes <= byteBudget) {
+            values.push(row);
+            byteBudget -= rowBytes;
+          } else {
+            budgetExhausted = true;
+          }
+        }
+      }
+    } finally {
+      stmt.free();
+    }
+
+    const elapsedMs = performance.now() - started;
+    const payload = {
       type: "result",
       id,
-      columns: last.columns,
-      values: last.values.slice(0, MAX_RETURN_ROWS),
+      columns,
+      values,
       totalRows,
       elapsedMs,
-    });
+    };
+    while (values.length > 0 && textEncoder.encode(JSON.stringify(payload)).length > MAX_RESULT_BYTES) {
+      values.pop();
+    }
+    self.postMessage(payload);
   } catch (error) {
     self.postMessage({
       type: "error",

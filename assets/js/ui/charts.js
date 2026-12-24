@@ -27,12 +27,13 @@ export function lineChart({ labels, values, title = "Financial trend", formatter
   const firstSegment = segments[0] || [];
   const area = firstSegment.length > 1 ? `${paths[0]} L${firstSegment.at(-1).x.toFixed(1)},${baselineY.toFixed(1)} L${firstSegment[0].x.toFixed(1)},${baselineY.toFixed(1)} Z` : "";
   const ticks = Array.from({ length: 4 }, (_, index) => min + (max - min) * index / 3);
+  const safeColor = typeof color === "string" && /^#[0-9a-fA-F]{3,8}$/.test(color.trim()) ? color.trim() : null;
   return `<svg viewBox="0 0 ${width} ${height}" role="img" aria-label="${escape(title)}">
     <title>${escape(title)}</title>
     ${ticks.map((tick) => `<line class="chart-grid" x1="${margin.left}" x2="${width - margin.right}" y1="${y(tick)}" y2="${y(tick)}"></line><text class="chart-axis-text" x="${margin.left - 10}" y="${y(tick) + 4}" text-anchor="end">${escape(formatter(tick))}</text>`).join("")}
-    ${area ? `<path class="chart-area" d="${area}"${color ? ` style="fill:${color}"` : ""}></path>` : ""}
-    ${paths.map((path) => `<path class="chart-line" d="${path}"${color ? ` style="stroke:${color}"` : ""}></path>`).join("")}
-    ${points.filter(Boolean).map((point) => `<circle class="chart-dot" cx="${point.x}" cy="${point.y}" r="4"${color ? ` style="stroke:${color}"` : ""}></circle><text class="chart-value" x="${point.x}" y="${point.y - 12}" text-anchor="middle">${escape(formatter(point.value))}</text>`).join("")}
+    ${area ? `<path class="chart-area" d="${area}"${safeColor ? ` style="fill:${safeColor}"` : ""}></path>` : ""}
+    ${paths.map((path) => `<path class="chart-line" d="${path}"${safeColor ? ` style="stroke:${safeColor}"` : ""}></path>`).join("")}
+    ${points.filter(Boolean).map((point) => `<circle class="chart-dot" cx="${point.x}" cy="${point.y}" r="4"${safeColor ? ` style="stroke:${safeColor}"` : ""}></circle><text class="chart-value" x="${point.x}" y="${point.y - 12}" text-anchor="middle">${escape(formatter(point.value))}</text>`).join("")}
     ${labels.map((label, index) => `<text class="chart-axis-text" x="${x(index)}" y="${height - 16}" text-anchor="middle">${escape(label)}</text>`).join("")}
   </svg>`;
 }

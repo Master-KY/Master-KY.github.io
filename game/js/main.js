@@ -4,7 +4,7 @@
 // Rival Chase & Trophy Buffs · Non-Blocking Map + Side-Queue Bubbles
 // ============================================================================
 
-import { initI18n, getLang, setLang, L, T, formatHKD } from "./game-i18n.js";
+import { initI18n, getLang, setLang, L, T, formatHKD, esc } from "./game-i18n.js";
 import {
   isMuted,
   toggleMute,
@@ -463,10 +463,14 @@ function handleProgressionCelebrations(newOvertakes = [], newActs = []) {
   }
 }
 
-export function showCelebrationToast(htmlText, durationMs = 4600) {
+export function showCelebrationToast(htmlText, durationMs = 4600, isTrustedHtml = false) {
   const el = document.getElementById("map-celebration-toast");
   if (!el) return;
-  el.innerHTML = htmlText;
+  if (isTrustedHtml) {
+    el.innerHTML = htmlText;
+  } else {
+    el.textContent = String(htmlText ?? "");
+  }
   el.classList.add("show");
   if (toastTimeout) clearTimeout(toastTimeout);
   toastTimeout = setTimeout(() => {
@@ -657,14 +661,14 @@ function renderHud() {
   // Permanent Rival Trophy Buff Icons Strip
   const trophyStrip = document.getElementById("trophy-strip");
   if (trophies.unlockedList.length === 0) {
-    trophyStrip.innerHTML = `<span class="trophy-empty-chip">🏆 ${T("trophyNoneYet")}</span>`;
+    trophyStrip.innerHTML = `<span class="trophy-empty-chip">🏆 ${esc(T("trophyNoneYet"))}</span>`;
   } else {
     trophyStrip.innerHTML = `
-      <span class="trophy-strip-title">${T("trophyBarLabel")}:</span>
+      <span class="trophy-strip-title">${esc(T("trophyBarLabel"))}:</span>
       ${trophies.unlockedList
         .map(
           (r) =>
-            `<span class="trophy-icon-chip" title="${L(r.trophy.name)} — ${L(r.trophy.desc)}">${r.trophy.icon}</span>`
+            `<span class="trophy-icon-chip" title="${esc(L(r.trophy.name))} — ${esc(L(r.trophy.desc))}">${esc(r.trophy.icon)}</span>`
         )
         .join("")}
     `;
@@ -698,7 +702,7 @@ function renderDistrictFilterBar() {
   const chips = [
     `<button type="button" class="district-chip ${
       STATE.selectedDistrictId === "all" ? "active" : ""
-    }" data-dist="all">${T("filterAllHk")} ${getOwnedStoreCount(STATE)}/${DB.plots.length}</button>`
+    }" data-dist="all">${esc(T("filterAllHk"))} ${esc(getOwnedStoreCount(STATE))}/${esc(DB.plots.length)}</button>`
   ];
 
   for (const d of DB.districts) {
@@ -711,7 +715,7 @@ function renderDistrictFilterBar() {
     chips.push(
       `<button type="button" class="district-chip ${isActive ? "active" : ""} ${
         isMono ? "monopoly" : ""
-      } ${unlocked ? "" : "locked"}" data-dist="${d.id}">${prefix}${L(d.name)}${countTxt}</button>`
+      } ${unlocked ? "" : "locked"}" data-dist="${esc(d.id)}">${prefix}${esc(L(d.name))}${esc(countTxt)}</button>`
     );
   }
 
@@ -755,26 +759,26 @@ function renderBubbleQueueRail() {
 
   rail.classList.remove("is-empty");
   rail.innerHTML = `
-    <div class="bubble-rail-title">${T("bubbleQueueTitle")} (${bubbles.length})</div>
+    <div class="bubble-rail-title">${esc(T("bubbleQueueTitle"))} (${esc(bubbles.length)})</div>
     ${bubbles
       .map((b) => {
         const ctx = getBubbleContext(b, STATE);
         if (!ctx) return "";
         const urgentCls = b.daysLeft <= 3 ? "is-urgent" : "";
         return `
-          <div class="bubble-queue-item type-${b.bubbleType} ${urgentCls}" data-bubble-uid="${b.uid}">
-            <button type="button" class="bubble-queue-main" data-open-bubble="${b.uid}">
-              <span class="bq-icon">${b.bubbleIcon}</span>
+          <div class="bubble-queue-item type-${esc(b.bubbleType)} ${urgentCls}" data-bubble-uid="${esc(b.uid)}">
+            <button type="button" class="bubble-queue-main" data-open-bubble="${esc(b.uid)}">
+              <span class="bq-icon">${esc(b.bubbleIcon)}</span>
               <span class="bq-text">
-                <span class="bq-title">${L(ctx.plot.name)}</span>
-                <span class="bq-sub">${T("bubbleDaysLeft", { days: b.daysLeft })}</span>
+                <span class="bq-title">${esc(L(ctx.plot.name))}</span>
+                <span class="bq-sub">${esc(T("bubbleDaysLeft", { days: b.daysLeft }))}</span>
               </span>
             </button>
             ${
               ctx.canManagerAutoResolve
-                ? `<button type="button" class="bq-auto-btn" data-auto-bubble="${b.uid}" title="${T(
+                ? `<button type="button" class="bq-auto-btn" data-auto-bubble="${esc(b.uid)}" title="${esc(T(
                     "bubbleAutoResolveBtn"
-                  )}">🛡️</button>`
+                  ))}">🛡️</button>`
                 : ""
             }
           </div>
@@ -848,10 +852,10 @@ function renderNewsTicker(force = false) {
 
   const items = [];
   for (const f of (STATE.liveFeed || []).slice(0, 3)) {
-    items.push(`<span class="news-item feed-highlight">${L(f.text)}</span>`);
+    items.push(`<span class="news-item feed-highlight">${esc(L(f.text))}</span>`);
   }
   for (const n of DB.newsTicker) {
-    items.push(`<span class="news-item">${L(n)}</span>`);
+    items.push(`<span class="news-item">${esc(L(n))}</span>`);
   }
   const html = items.join("");
   track.innerHTML = html + html;
@@ -894,7 +898,7 @@ function renderMapInspectorTab(container) {
   const rankInfo = getPlayerRankInfo(STATE);
 
   const specialTagHtml = plot.specialTag
-    ? `<span class="tag-pill special">${
+    ? `<span class="tag-pill special">${esc(
         plot.specialTag === "hkust"
           ? T("specialHkust")
           : plot.specialTag === "sai_kung_pier"
@@ -904,7 +908,7 @@ function renderMapInspectorTab(container) {
           : plot.specialTag === "tourist_hub"
           ? T("specialTourist")
           : T("specialCbd")
-      }</span>`
+      )}</span>`
     : "";
 
   const headerHtml = `
@@ -912,28 +916,28 @@ function renderMapInspectorTab(container) {
       <div class="plot-tag-row">
         <span class="tag-pill ${unlocked ? "district" : "locked"}">${
           unlocked ? "" : "🔒 "
-        }${L(district.name)} (${ownedInDist}/${district.plotCount})</span>
-        <span class="tag-pill">${plot.isIndoor ? T("indoorTag") : T("streetTag")}</span>
+        }${esc(L(district.name))} (${esc(ownedInDist)}/${esc(district.plotCount)})</span>
+        <span class="tag-pill">${esc(plot.isIndoor ? T("indoorTag") : T("streetTag"))}</span>
         ${specialTagHtml}
-        ${isMono ? `<span class="tag-pill monopoly">👑 ${T("monopolyActiveTag")}</span>` : ""}
+        ${isMono ? `<span class="tag-pill monopoly">👑 ${esc(T("monopolyActiveTag"))}</span>` : ""}
       </div>
-      <h2 class="plot-title">${L(plot.name)}</h2>
-      <p class="plot-flavor">${L(plot.flavor)}</p>
+      <h2 class="plot-title">${esc(L(plot.name))}</h2>
+      <p class="plot-flavor">${esc(L(plot.flavor))}</p>
       <div class="district-profile-line">
-        <strong>${T("districtProfileLabel")}:</strong> ${L(district.customerProfile)}
+        <strong>${esc(T("districtProfileLabel"))}:</strong> ${esc(L(district.customerProfile))}
       </div>
       <div class="plot-meta-grid">
         <div class="meta-box">
-          <div class="meta-k">${T("trafficLabel")}</div>
-          <div class="meta-v">${plot.trafficMultiplier.toFixed(2)}x</div>
+          <div class="meta-k">${esc(T("trafficLabel"))}</div>
+          <div class="meta-v">${esc(plot.trafficMultiplier.toFixed(2))}x</div>
         </div>
         <div class="meta-box">
-          <div class="meta-k">${T("dailyRent")}</div>
-          <div class="meta-v">${formatHKD(plot.baseRentDaily, true)}</div>
+          <div class="meta-k">${esc(T("dailyRent"))}</div>
+          <div class="meta-v">${esc(formatHKD(plot.baseRentDaily, true))}</div>
         </div>
         <div class="meta-box">
-          <div class="meta-k">${T("actBadgeShort", { act: district.unlockTier || 1 })}</div>
-          <div class="meta-v">${district.revenueTierMult}x</div>
+          <div class="meta-k">${esc(T("actBadgeShort", { act: district.unlockTier || 1 }))}</div>
+          <div class="meta-v">${esc(district.revenueTierMult)}x</div>
         </div>
       </div>
     </div>
@@ -948,18 +952,18 @@ function renderMapInspectorTab(container) {
       ${headerHtml}
       <div class="locked-act-card">
         <div class="locked-act-icon">🔒</div>
-        <h3 class="locked-act-title">${L(actObj?.title)}</h3>
-        <p class="locked-act-desc">${T("districtLockedDetail", {
+        <h3 class="locked-act-title">${esc(L(actObj?.title))}</h3>
+        <p class="locked-act-desc">${esc(T("districtLockedDetail", {
           actTitle: L(actObj?.title),
           req: formatHKD(req, true)
-        })}</p>
+        }))}</p>
         <div class="locked-progress-track">
           <div class="locked-progress-fill" style="width:${Math.max(4, pct)}%"></div>
         </div>
-        <div class="locked-progress-meta">${T("districtLockedProgress", {
+        <div class="locked-progress-meta">${esc(T("districtLockedProgress", {
           cur: formatHKD(rankInfo.netWorth, true),
           req: formatHKD(req, true)
-        })} (${pct}%)</div>
+        }))} (${pct}%)</div>
       </div>
     `;
     return;
@@ -983,50 +987,50 @@ function renderMapInspectorTab(container) {
         const missing = Math.max(0, est.openCost - STATE.cash);
         const fitBadge =
           est.fitStatus === "preferred"
-            ? `<span class="fit-badge preferred">${T("fitPreferredTag")}</span>`
+            ? `<span class="fit-badge preferred">${esc(T("fitPreferredTag"))}</span>`
             : est.fitStatus === "mismatched"
-            ? `<span class="fit-badge mismatch">${T("fitMismatchTag")}</span>`
-            : `<span class="fit-badge neutral">${T("fitNeutralTag")}</span>`;
+            ? `<span class="fit-badge mismatch">${esc(T("fitMismatchTag"))}</span>`
+            : `<span class="fit-badge neutral">${esc(T("fitNeutralTag"))}</span>`;
 
         return `
-          <div class="shop-choice-card ${est.fitStatus}">
+          <div class="shop-choice-card ${esc(est.fitStatus)}">
             <div class="shop-card-top">
               <div class="shop-name-group">
-                <span class="shop-emoji">${shop.icon}</span>
+                <span class="shop-emoji">${esc(shop.icon)}</span>
                 <div>
-                  <div class="shop-name">${L(shop.name)}</div>
-                  <div class="shop-tagline">${L(shop.tagline)}</div>
+                  <div class="shop-name">${esc(L(shop.name))}</div>
+                  <div class="shop-tagline">${esc(L(shop.tagline))}</div>
                 </div>
               </div>
               ${fitBadge}
             </div>
-            <p class="shop-flavor">${L(shop.flavor)}</p>
+            <p class="shop-flavor">${esc(L(shop.flavor))}</p>
             <div class="shop-numbers-row">
               <div class="shop-num-cell">
-                <span>${T("estDailyRev")}</span>
-                <strong>${formatHKD(est.estRevenue, true)}</strong>
+                <span>${esc(T("estDailyRev"))}</span>
+                <strong>${esc(formatHKD(est.estRevenue, true))}</strong>
               </div>
               <div class="shop-num-cell">
-                <span>${T("netProfitEst")}</span>
+                <span>${esc(T("netProfitEst"))}</span>
                 <strong style="color:${est.estNetProfit >= 0 ? "#059669" : "#E11D48"}">${
           est.estNetProfit >= 0 ? "+" : ""
-        }${formatHKD(est.estNetProfit, true)}</strong>
+        }${esc(formatHKD(est.estNetProfit, true))}</strong>
               </div>
               <div class="shop-num-cell">
-                <span>${T("paybackEst")}</span>
-                <strong>${T("daysUnit", { n: est.paybackDays })}</strong>
+                <span>${esc(T("paybackEst"))}</span>
+                <strong>${esc(T("daysUnit", { n: est.paybackDays }))}</strong>
               </div>
             </div>
-            <button type="button" class="open-shop-btn" data-open-shop="${shop.id}" ${
+            <button type="button" class="open-shop-btn" data-open-shop="${esc(shop.id)}" ${
           canAfford ? "" : "disabled"
         }>
-              ${
+              ${esc(
                 canAfford
                   ? `${T("openShopBtn")} · ${formatHKD(est.openCost, true)}`
                   : `${formatHKD(est.openCost, true)} (${T("needMoreCash", {
                       amt: formatHKD(missing, true)
                     })})`
-              }
+              )}
             </button>
           </div>
         `;
@@ -1035,7 +1039,7 @@ function renderMapInspectorTab(container) {
 
     container.innerHTML = `
       ${headerHtml}
-      <div class="section-heading">${T("emptyPlotTitle")}</div>
+      <div class="section-heading">${esc(T("emptyPlotTitle"))}</div>
       <div class="shop-picker-list">${cards}</div>
     `;
 
@@ -1050,8 +1054,9 @@ function renderMapInspectorTab(container) {
         if (res.unlockedMilestone === "king_of_city") {
           playMonopoly();
           showCelebrationToast(
-            `<strong>${T("kingBannerTitle")}</strong><br/>${T("kingBannerSub")}`,
-            8500
+            `<strong>${esc(T("kingBannerTitle"))}</strong><br/>${esc(T("kingBannerSub"))}`,
+            8500,
+            true
           );
         } else if (res.newMonopolyDistrict) {
           playMonopoly();
@@ -1093,39 +1098,39 @@ function renderMapInspectorTab(container) {
   // 3-Way Operating Strategy Switcher
   const strategyHtml = `
     <div class="strategy-section">
-      <div class="strategy-header">${T("strategyTitle")}</div>
+      <div class="strategy-header">${esc(T("strategyTitle"))}</div>
       <div class="strategy-grid">
         ${DB.operatingStrategies
           .map((st) => {
             const isSel = st.id === currentStrategyId;
             return `
               <button type="button" class="strategy-btn ${isSel ? "active" : ""}" data-strategy-id="${
-              st.id
-            }" title="${L(st.desc)}">
-                <span class="st-icon">${st.icon}</span>
-                <span class="st-name">${L(st.name)}</span>
+              esc(st.id)
+            }" title="${esc(L(st.desc))}">
+                <span class="st-icon">${esc(st.icon)}</span>
+                <span class="st-name">${esc(L(st.name))}</span>
                 <span class="st-meta">${Math.round(st.revenueMult * 100)}%${
-              st.stockConsumeMult > 1 ? ` · ${T("strategyStockDouble")}` : ""
+              st.stockConsumeMult > 1 ? ` · ${esc(T("strategyStockDouble"))}` : ""
             }</span>
               </button>
             `;
           })
           .join("")}
       </div>
-      <div class="strategy-desc-note">${L(
+      <div class="strategy-desc-note">${esc(L(
         DB.strategiesById.get(currentStrategyId)?.desc
-      )}</div>
+      ))}</div>
     </div>
   `;
 
   const managerAssignOptions = [
-    `<option value="">— ${T("unassignBtn")} —</option>`,
+    `<option value="">— ${esc(T("unassignBtn"))} —</option>`,
     ...(STATE.managers || []).map((m) => {
       const mPlot = m.assignedPlotId ? DB.plotsById.get(m.assignedPlotId) : null;
       const where = mPlot ? ` [${L(mPlot.name)}]` : "";
-      return `<option value="${m.id}" ${m.id === store.managerId ? "selected" : ""}>[${
-        m.rarity
-      }] ${L(m.name)} (⚡${m.ops}/🛡️${m.pr})${where}</option>`;
+      return `<option value="${esc(m.id)}" ${m.id === store.managerId ? "selected" : ""}>[${
+        esc(m.rarity)
+      }] ${esc(L(m.name))} (⚡${esc(m.ops)}/🛡️${esc(m.pr)})${esc(where)}</option>`;
     })
   ].join("");
 
@@ -1136,9 +1141,9 @@ function renderMapInspectorTab(container) {
           .map((b) => {
             const ev = DB.eventsById.get(b.eventId);
             return `
-              <button type="button" class="store-bubble-alert-btn type-${b.bubbleType}" data-inspect-bubble="${b.uid}">
-                <span>${b.bubbleIcon} ${L(ev?.title)}</span>
-                <span class="sba-days">${T("bubbleDaysLeft", { days: b.daysLeft })} →</span>
+              <button type="button" class="store-bubble-alert-btn type-${esc(b.bubbleType)}" data-inspect-bubble="${esc(b.uid)}">
+                <span>${esc(b.bubbleIcon)} ${esc(L(ev?.title))}</span>
+                <span class="sba-days">${esc(T("bubbleDaysLeft", { days: b.daysLeft }))} →</span>
               </button>
             `;
           })
@@ -1151,49 +1156,49 @@ function renderMapInspectorTab(container) {
     <div class="owned-store-card">
       <div class="owned-store-banner">
         <div class="owned-store-title">
-          <span style="font-size:26px;">${shopType.icon}</span>
+          <span style="font-size:26px;">${esc(shopType.icon)}</span>
           <div>
-            <h3>${L(shopType.name)}</h3>
-            <div class="shop-tagline">${L(curUpgrade?.title)} · ${
+            <h3>${esc(L(shopType.name))}</h3>
+            <div class="shop-tagline">${esc(L(curUpgrade?.title))} · ${esc(
               est.fitStatus === "preferred"
                 ? T("fitPreferredTag")
                 : est.fitStatus === "mismatched"
                 ? T("fitMismatchTag")
                 : T("fitNeutralTag")
-            }</div>
+            )}</div>
           </div>
         </div>
-        <span class="level-badge">Lv.${store.level} / 3</span>
+        <span class="level-badge">Lv.${esc(store.level)} / 3</span>
       </div>
 
       <div class="store-pnl-grid">
         <div class="pnl-cell">
-          <span>${T("estDailyRev")}</span>
-          <strong>${formatHKD(est.estRevenue, true)}</strong>
+          <span>${esc(T("estDailyRev"))}</span>
+          <strong>${esc(formatHKD(est.estRevenue, true))}</strong>
         </div>
         <div class="pnl-cell">
-          <span>${T("dailyRent")}</span>
-          <strong class="neg">-${formatHKD(est.dailyRent, true)}</strong>
+          <span>${esc(T("dailyRent"))}</span>
+          <strong class="neg">-${esc(formatHKD(est.dailyRent, true))}</strong>
         </div>
         <div class="pnl-cell">
-          <span>${T("opsCostLabel")}</span>
-          <strong class="neg">-${formatHKD(est.dailyOps, true)}</strong>
+          <span>${esc(T("opsCostLabel"))}</span>
+          <strong class="neg">-${esc(formatHKD(est.dailyOps, true))}</strong>
         </div>
         <div class="pnl-cell">
-          <span>${T("netProfitEst")}</span>
+          <span>${esc(T("netProfitEst"))}</span>
           <strong class="${est.estNetProfit >= 0 ? "pos" : "neg"}">${
     est.estNetProfit >= 0 ? "+" : ""
-  }${formatHKD(est.estNetProfit, true)}</strong>
+  }${esc(formatHKD(est.estNetProfit, true))}</strong>
         </div>
         <div class="pnl-cell">
-          <span>${T("lastProfitLabel")}</span>
+          <span>${esc(T("lastProfitLabel"))}</span>
           <strong class="${store.lastProfit >= 0 ? "pos" : "neg"}">${
     store.lastProfit >= 0 ? "+" : ""
-  }${formatHKD(store.lastProfit, true)}</strong>
+  }${esc(formatHKD(store.lastProfit, true))}</strong>
         </div>
         <div class="pnl-cell">
-          <span>${T("totalEarnedLabel")}</span>
-          <strong>${formatHKD(store.totalEarned, true)}</strong>
+          <span>${esc(T("totalEarnedLabel"))}</span>
+          <strong>${esc(formatHKD(store.totalEarned, true))}</strong>
         </div>
       </div>
 
@@ -1201,11 +1206,11 @@ function renderMapInspectorTab(container) {
 
       <div class="stock-bar-wrap">
         <div class="stock-bar-header">
-          <span>${
+          <span>${esc(
             shopType.maxStockDays > 0
               ? T("stockDaysLabel", { cur: store.stockDays, max: shopType.maxStockDays })
               : T("noRestockNeeded")
-          }</span>
+          )}</span>
           ${isAutoRestockUnlocked(STATE) ? `<span style="color:#059669;">🤖 Auto</span>` : ""}
         </div>
         <div class="stock-progress-track">
@@ -1218,44 +1223,44 @@ function renderMapInspectorTab(container) {
           shopType.maxStockDays > 0 && restockCost > 0
             ? `<button type="button" class="secondary-action-btn" id="btn-restock-one" ${
                 STATE.cash < restockCost ? "disabled" : ""
-              }>📦 ${T("restockForAmt", { amt: formatHKD(restockCost, true) })}</button>`
+              }>📦 ${esc(T("restockForAmt", { amt: formatHKD(restockCost, true) }))}</button>`
             : ""
         }
         ${
           nextUpgrade
             ? `<button type="button" class="primary-action-btn" id="btn-upgrade-one" ${
                 STATE.cash < nextUpgradeCost ? "disabled" : ""
-              }>⬆️ ${T("upgradeForAmt", {
+              }>⬆️ ${esc(T("upgradeForAmt", {
                 lv: nextUpgrade.level,
                 title: L(nextUpgrade.title),
                 amt: formatHKD(nextUpgradeCost, true)
-              })}</button>`
-            : `<button type="button" class="secondary-action-btn" disabled>${T(
+              }))}</button>`
+            : `<button type="button" class="secondary-action-btn" disabled>${esc(T(
                 "maxLevelReached"
-              )}</button>`
+              ))}</button>`
         }
       </div>
 
       <div class="manager-slot-box">
         <div class="slot-title-row">
-          <span>👤 ${T("assignManager")}</span>
-          ${est.traitMatched ? `<span class="fit-badge preferred">${T("traitMatchTag")}</span>` : ""}
+          <span>👤 ${esc(T("assignManager"))}</span>
+          ${est.traitMatched ? `<span class="fit-badge preferred">${esc(T("traitMatchTag"))}</span>` : ""}
         </div>
         ${
           mgr
             ? `
           <div class="assigned-mgr-summary">
-            <span class="rarity-badge rarity-${mgr.rarity}">${mgr.rarity}</span>
-            <strong>${L(mgr.name)}</strong>
-            <span style="color:#64748B;">⚡${mgr.ops} · 🛡️${mgr.pr} · 🍀${mgr.luck}</span>
+            <span class="rarity-badge rarity-${esc(mgr.rarity)}">${esc(mgr.rarity)}</span>
+            <strong>${esc(L(mgr.name))}</strong>
+            <span style="color:#64748B;">⚡${esc(mgr.ops)} · 🛡️${esc(mgr.pr)} · 🍀${esc(mgr.luck)}</span>
           </div>
           <div class="trait-box" style="margin-bottom:8px;">
-            <strong>${L(mgrTrait?.name)}</strong>：${L(mgrTrait?.desc)}
+            <strong>${esc(L(mgrTrait?.name))}</strong>：${esc(L(mgrTrait?.desc))}
           </div>
         `
-            : `<div style="font-size:12px;color:#64748B;margin-bottom:8px;">${T(
+            : `<div style="font-size:12px;color:#64748B;margin-bottom:8px;">${esc(T(
                 "noManagerAssigned"
-              )}</div>`
+              ))}</div>`
         }
         <select class="assign-select" id="select-plot-manager">
           ${managerAssignOptions}
@@ -1331,32 +1336,32 @@ function renderManagersTab(container) {
         <div class="manager-card">
           <div class="manager-card-head">
             <div class="manager-name-row">
-              <span class="rarity-badge rarity-${cand.rarity}">${cand.rarity}</span>
-              <span class="manager-name">${L(cand.name)}</span>
+              <span class="rarity-badge rarity-${esc(cand.rarity)}">${esc(cand.rarity)}</span>
+              <span class="manager-name">${esc(L(cand.name))}</span>
             </div>
-            <strong style="font-family:var(--font-mono);font-size:12.5px;">${formatHKD(
+            <strong style="font-family:var(--font-mono);font-size:12.5px;">${esc(formatHKD(
               cand.hireCost,
               true
-            )}</strong>
+            ))}</strong>
           </div>
           <div class="stat-bars-row">
-            <div class="stat-pill"><span>${T("statOps")}</span><strong>${cand.ops}</strong></div>
-            <div class="stat-pill"><span>${T("statPr")}</span><strong>${cand.pr}</strong></div>
-            <div class="stat-pill"><span>${T("statLuck")}</span><strong>${cand.luck}</strong></div>
+            <div class="stat-pill"><span>${esc(T("statOps"))}</span><strong>${esc(cand.ops)}</strong></div>
+            <div class="stat-pill"><span>${esc(T("statPr"))}</span><strong>${esc(cand.pr)}</strong></div>
+            <div class="stat-pill"><span>${esc(T("statLuck"))}</span><strong>${esc(cand.luck)}</strong></div>
           </div>
           <div class="trait-box">
-            <strong>${L(trait?.name)}</strong>：${L(trait?.desc)}
+            <strong>${esc(L(trait?.name))}</strong>：${esc(L(trait?.desc))}
           </div>
-          <button type="button" class="primary-action-btn" data-hire-cand="${cand.id}" ${
+          <button type="button" class="primary-action-btn" data-hire-cand="${esc(cand.id)}" ${
         cand.hired || !canAfford ? "disabled" : ""
       }>
-            ${
+            ${esc(
               cand.hired
                 ? `✅ ${T("alreadyHired")}`
                 : canAfford
                 ? `${T("hireBtn")} (-${formatHKD(cand.hireCost, true)})`
                 : T("needMoreCash", { amt: formatHKD(cand.hireCost - STATE.cash, true) })
-            }
+            )}
           </button>
         </div>
       `;
@@ -1366,21 +1371,21 @@ function renderManagersTab(container) {
   const ownedStores = Object.values(STATE.stores || {});
   const rosterHtml =
     (STATE.managers || []).length === 0
-      ? `<div class="inspector-header-card" style="font-size:12.5px;color:#64748B;">${T(
+      ? `<div class="inspector-header-card" style="font-size:12.5px;color:#64748B;">${esc(T(
           "noManagersYet"
-        )}</div>`
+        ))}</div>`
       : STATE.managers
           .map((m) => {
             const trait = DB.traitsById.get(m.traitId);
             const assignedPlot = m.assignedPlotId ? DB.plotsById.get(m.assignedPlotId) : null;
             const storeOpts = [
-              `<option value="">— ${T("unassignBtn")} —</option>`,
+              `<option value="">— ${esc(T("unassignBtn"))} —</option>`,
               ...ownedStores.map((s) => {
                 const p = DB.plotsById.get(s.plotId);
                 const sh = DB.shopTypesById.get(s.shopTypeId);
-                return `<option value="${s.plotId}" ${
+                return `<option value="${esc(s.plotId)}" ${
                   m.assignedPlotId === s.plotId ? "selected" : ""
-                }>${sh?.icon || "🏪"} ${L(p?.name)}</option>`;
+                }>${esc(sh?.icon || "🏪")} ${esc(L(p?.name))}</option>`;
               })
             ].join("");
 
@@ -1388,30 +1393,30 @@ function renderManagersTab(container) {
               <div class="manager-card">
                 <div class="manager-card-head">
                   <div class="manager-name-row">
-                    <span class="rarity-badge rarity-${m.rarity}">${m.rarity}</span>
-                    <span class="manager-name">${L(m.name)}</span>
+                    <span class="rarity-badge rarity-${esc(m.rarity)}">${esc(m.rarity)}</span>
+                    <span class="manager-name">${esc(L(m.name))}</span>
                   </div>
                   <span style="font-size:11.5px;font-weight:700;color:${
                     assignedPlot ? "#059669" : "#64748B"
                   };">
-                    ${
+                    ${esc(
                       assignedPlot
                         ? T("stationedAt", { plot: L(assignedPlot.name) })
                         : T("idleStandby")
-                    }
+                    )}
                   </span>
                 </div>
                 <div class="stat-bars-row">
-                  <div class="stat-pill"><span>${T("statOps")}</span><strong>${m.ops}</strong></div>
-                  <div class="stat-pill"><span>${T("statPr")}</span><strong>${m.pr}</strong></div>
-                  <div class="stat-pill"><span>${T("statLuck")}</span><strong>${m.luck}</strong></div>
+                  <div class="stat-pill"><span>${esc(T("statOps"))}</span><strong>${esc(m.ops)}</strong></div>
+                  <div class="stat-pill"><span>${esc(T("statPr"))}</span><strong>${esc(m.pr)}</strong></div>
+                  <div class="stat-pill"><span>${esc(T("statLuck"))}</span><strong>${esc(m.luck)}</strong></div>
                 </div>
                 <div class="trait-box">
-                  <strong>${L(trait?.name)}</strong>：${L(trait?.desc)}
+                  <strong>${esc(L(trait?.name))}</strong>：${esc(L(trait?.desc))}
                 </div>
                 ${
                   ownedStores.length > 0
-                    ? `<select class="assign-select" data-assign-mgr="${m.id}">${storeOpts}</select>`
+                    ? `<select class="assign-select" data-assign-mgr="${esc(m.id)}">${storeOpts}</select>`
                     : ""
                 }
               </div>
@@ -1421,25 +1426,25 @@ function renderManagersTab(container) {
 
   container.innerHTML = `
     <div class="uni-summary-banner">
-      ${T("uniBoostSummary", {
+      ${esc(T("uniBoostSummary", {
         ops: STATE.uniProgress.opsFloor,
         pr: STATE.uniProgress.prFloor,
         luck: STATE.uniProgress.luckFloor,
         ssr: totalSsrBonus
-      })}
+      }))}
     </div>
     <div class="gacha-header-row">
-      <div class="section-heading" style="margin:0;">🎁 ${T("gachaTitle")}</div>
+      <div class="section-heading" style="margin:0;">🎁 ${esc(T("gachaTitle"))}</div>
       <button type="button" class="secondary-action-btn" id="btn-refresh-gacha" style="width:auto;padding:5px 10px;font-size:11.5px;" ${
         canRefresh ? "" : "disabled"
       }>
-        ${T("refreshForAmt", { amt: formatHKD(refreshCost, true) })}
+        ${esc(T("refreshForAmt", { amt: formatHKD(refreshCost, true) }))}
       </button>
     </div>
     <div style="display:flex;flex-direction:column;gap:9px;">${gachaCards}</div>
-    <div class="section-heading" style="margin-top:14px;">${T("hiredRosterTitle", {
+    <div class="section-heading" style="margin-top:14px;">${esc(T("hiredRosterTitle", {
       n: STATE.managers.length
-    })}</div>
+    }))}</div>
     <div style="display:flex;flex-direction:column;gap:9px;">${rosterHtml}</div>
   `;
 
@@ -1496,28 +1501,28 @@ function renderUniversitiesTab(container) {
       return `
         <div class="uni-card">
           <div class="uni-head">
-            <span class="uni-name">🎓 ${L(u.name)}</span>
-            <span class="uni-cost">${formatHKD(u.lectureCost, true)}</span>
+            <span class="uni-name">🎓 ${esc(L(u.name))}</span>
+            <span class="uni-cost">${esc(formatHKD(u.lectureCost, true))}</span>
           </div>
-          <p class="uni-joke">「${L(u.campusJoke)}」</p>
+          <p class="uni-joke">「${esc(L(u.campusJoke))}」</p>
           <div class="uni-buff-line">
-            ${T("uniEffectDesc", {
+            ${esc(T("uniEffectDesc", {
               ops: u.statFloorBoost.ops,
               pr: u.statFloorBoost.pr,
               luck: u.statFloorBoost.luck,
               ssr: u.ssrRateBoostPct
-            })}
+            }))}
           </div>
-          <button type="button" class="primary-action-btn" data-lecture-uni="${u.id}" ${
+          <button type="button" class="primary-action-btn" data-lecture-uni="${esc(u.id)}" ${
         disabled ? "disabled" : ""
       }>
-            ${
+            ${esc(
               cd > 0
                 ? T("uniCooldown", { days: cd })
                 : canAfford
                 ? `${T("giveLectureBtn")} (-${formatHKD(u.lectureCost, true)})`
                 : T("needMoreCash", { amt: formatHKD(u.lectureCost - STATE.cash, true) })
-            }
+            )}
           </button>
         </div>
       `;
@@ -1526,12 +1531,12 @@ function renderUniversitiesTab(container) {
 
   container.innerHTML = `
     <div class="uni-summary-banner">
-      ${T("uniBoostSummary", {
+      ${esc(T("uniBoostSummary", {
         ops: STATE.uniProgress.opsFloor,
         pr: STATE.uniProgress.prFloor,
         luck: STATE.uniProgress.luckFloor,
         ssr: totalSsrBonus
-      })}
+      }))}
     </div>
     <div style="display:flex;flex-direction:column;gap:9px;">${cards}</div>
   `;
@@ -1591,10 +1596,10 @@ function renderLeaderboardTab(container) {
         !entry.isPlayer && entry.trophy
           ? `
             <div class="rival-trophy-line ${isOvertaken ? "unlocked" : "locked"}">
-              <span>${entry.trophy.icon} <strong>${L(entry.trophy.name)}</strong></span>
-              <span class="rtl-badge">${isOvertaken ? T("trophyUnlockedTag") : T("trophyLockedTag")}</span>
+              <span>${esc(entry.trophy.icon)} <strong>${esc(L(entry.trophy.name))}</strong></span>
+              <span class="rtl-badge">${esc(isOvertaken ? T("trophyUnlockedTag") : T("trophyLockedTag"))}</span>
             </div>
-            <div class="rival-trophy-desc">${L(entry.trophy.desc)}</div>
+            <div class="rival-trophy-desc">${esc(L(entry.trophy.desc))}</div>
           `
           : "";
 
@@ -1604,12 +1609,12 @@ function renderLeaderboardTab(container) {
       }">
           <div class="rival-row-main">
             <div class="rival-rank">#${idx + 1}</div>
-            <div class="rival-avatar">${entry.avatar}</div>
+            <div class="rival-avatar">${esc(entry.avatar)}</div>
             <div class="rival-info">
-              <div class="rival-name">${L(entry.name)}</div>
-              <div class="rival-title">${L(entry.title)}</div>
+              <div class="rival-name">${esc(L(entry.name))}</div>
+              <div class="rival-title">${esc(L(entry.title))}</div>
             </div>
-            <div class="rival-worth">${formatHKD(entry.netWorthHkd, true)}</div>
+            <div class="rival-worth">${esc(formatHKD(entry.netWorthHkd, true))}</div>
           </div>
           ${trophyHtml}
         </div>
@@ -1619,8 +1624,8 @@ function renderLeaderboardTab(container) {
 
   container.innerHTML = `
     <div class="uni-summary-banner" style="background:linear-gradient(135deg,#0F172A,#1E293B);color:#FDE68A;border-color:#F59E0B;">
-      <strong>${T("rankBadgeLabel", { rank: rankInfo.rank })}</strong><br/>
-      <span style="font-weight:600;color:#CBD5E1;">${gapBanner}</span>
+      <strong>${esc(T("rankBadgeLabel", { rank: rankInfo.rank }))}</strong><br/>
+      <span style="font-weight:600;color:#CBD5E1;">${esc(gapBanner)}</span>
     </div>
     <div class="rival-list">${rowsHtml}</div>
   `;
@@ -1633,14 +1638,14 @@ function renderLeaderboardTab(container) {
 function renderWardrobeTab(container) {
   container.innerHTML = `
     <div class="wardrobe-hero">
-      <span class="wardrobe-pill">🚀 ${T("wardrobeStage3Note")}</span>
-      <h3>${T("wardrobeTitle")}</h3>
-      <p>${T("wardrobeDesc")}</p>
+      <span class="wardrobe-pill">🚀 ${esc(T("wardrobeStage3Note"))}</span>
+      <h3>${esc(T("wardrobeTitle"))}</h3>
+      <p>${esc(T("wardrobeDesc"))}</p>
     </div>
     <div class="wardrobe-feature-list">
-      <div class="wardrobe-feature-card">${T("wardrobePreviewCard1")}</div>
-      <div class="wardrobe-feature-card">${T("wardrobePreviewCard2")}</div>
-      <div class="wardrobe-feature-card">${T("wardrobePreviewCard3")}</div>
+      <div class="wardrobe-feature-card">${esc(T("wardrobePreviewCard1"))}</div>
+      <div class="wardrobe-feature-card">${esc(T("wardrobePreviewCard2"))}</div>
+      <div class="wardrobe-feature-card">${esc(T("wardrobePreviewCard3"))}</div>
     </div>
   `;
 }
@@ -1717,7 +1722,7 @@ function renderEventModalContent() {
     const autoBtnHtml = canManagerAutoResolve
       ? `
         <button type="button" class="manager-auto-banner-btn" id="btn-modal-manager-auto">
-          ${T("bubbleAutoResolveBtn")}
+          ${esc(T("bubbleAutoResolveBtn"))}
         </button>
       `
       : "";
@@ -1728,14 +1733,14 @@ function renderEventModalContent() {
         let lockNote = "";
         if (!avail.unlocked) {
           if (avail.reason === "pr") {
-            lockNote = `<span class="choice-lock-note">${T("reqPrLocked", {
+            lockNote = `<span class="choice-lock-note">${esc(T("reqPrLocked", {
               req: avail.req,
               cur: avail.cur
-            })}${avail.hasButler ? ` ${T("butlerPrSupport")}` : ""}</span>`;
+            }))}${avail.hasButler ? ` ${esc(T("butlerPrSupport"))}` : ""}</span>`;
           } else {
-            lockNote = `<span class="choice-lock-note">${T("reqStoresLocked", {
+            lockNote = `<span class="choice-lock-note">${esc(T("reqStoresLocked", {
               req: avail.req
-            })}</span>`;
+            }))}</span>`;
           }
         }
         const estCash = computeDynamicCashDelta(choice.effects, store, STATE);
@@ -1743,15 +1748,15 @@ function renderEventModalContent() {
           avail.unlocked && estCash !== 0
             ? `<span class="choice-cash-preview ${estCash > 0 ? "pos" : "neg"}">${
                 estCash > 0 ? "+" : ""
-              }${formatHKD(estCash, true)}</span>`
+              }${esc(formatHKD(estCash, true))}</span>`
             : "";
 
         return `
-          <button type="button" class="event-choice-btn" data-event-choice="${choice.id}" ${
+          <button type="button" class="event-choice-btn" data-event-choice="${esc(choice.id)}" ${
           avail.unlocked ? "" : "disabled"
         }>
             <div class="choice-top-row">
-              <span>${L(choice.label)}</span>
+              <span>${esc(L(choice.label))}</span>
               ${previewTag}
             </div>
             ${lockNote}
@@ -1762,14 +1767,14 @@ function renderEventModalContent() {
 
     body.innerHTML = `
       <div class="event-store-pill">
-        📍 ${T("eventTargetStore", {
+        📍 ${esc(T("eventTargetStore", {
           district: L(district?.name),
           plot: L(plot?.name),
           shop: `${shopType?.icon || "🏪"} ${L(shopType?.name)}`
-        })}
+        }))}
       </div>
-      <h2 class="event-title">${event.bubbleIcon} ${L(event.title)}</h2>
-      <p class="event-story">${L(event.story)}</p>
+      <h2 class="event-title">${esc(event.bubbleIcon)} ${esc(L(event.title))}</h2>
+      <p class="event-story">${esc(L(event.story))}</p>
       ${autoBtnHtml}
       <div class="event-choices-stack">${choiceButtons}</div>
     `;
@@ -1806,49 +1811,49 @@ function renderEventModalContent() {
   const chips = [];
   if (outcomeResult.cashDelta !== 0) {
     chips.push(
-      `<span class="outcome-chip ${outcomeResult.cashDelta > 0 ? "pos" : "neg"}">${T(
+      `<span class="outcome-chip ${outcomeResult.cashDelta > 0 ? "pos" : "neg"}">${esc(T(
         "outcomeCash"
-      )}: ${outcomeResult.cashDelta > 0 ? "+" : ""}${formatHKD(outcomeResult.cashDelta, true)}</span>`
+      ))}: ${outcomeResult.cashDelta > 0 ? "+" : ""}${esc(formatHKD(outcomeResult.cashDelta, true))}</span>`
     );
   }
   if (outcomeResult.repDelta !== 0) {
     chips.push(
-      `<span class="outcome-chip ${outcomeResult.repDelta > 0 ? "pos" : "neg"}">${T(
+      `<span class="outcome-chip ${outcomeResult.repDelta > 0 ? "pos" : "neg"}">${esc(T(
         "outcomeRep"
-      )}: ${outcomeResult.repDelta > 0 ? "+" : ""}${outcomeResult.repDelta}</span>`
+      ))}: ${outcomeResult.repDelta > 0 ? "+" : ""}${esc(outcomeResult.repDelta)}</span>`
     );
   }
   if (outcomeResult.storeBoostTodayMult && outcomeResult.storeBoostTodayMult !== 1.0) {
     chips.push(
-      `<span class="outcome-chip pos">${T("outcomeBoost")}: ${outcomeResult.storeBoostTodayMult.toFixed(
+      `<span class="outcome-chip pos">${esc(T("outcomeBoost"))}: ${esc(outcomeResult.storeBoostTodayMult.toFixed(
         2
-      )}x</span>`
+      ))}x</span>`
     );
   }
   if (outcomeResult.appliedChainDebuff) {
     chips.push(
-      `<span class="outcome-chip neg">${T("outcomeChainDebuff", {
+      `<span class="outcome-chip neg">${esc(T("outcomeChainDebuff", {
         days: outcomeResult.appliedChainDebuff.daysLeft,
         pct: Math.round((outcomeResult.appliedChainDebuff.mult - 1) * 100)
-      })}</span>`
+      }))}</span>`
     );
   }
   if (outcomeResult.mutatedTrait) {
     chips.push(
-      `<span class="outcome-chip mythic">${T("outcomeMutation", {
+      `<span class="outcome-chip mythic">${esc(T("outcomeMutation", {
         trait: L(outcomeResult.mutatedTrait.name)
-      })}</span>`
+      }))}</span>`
     );
   }
 
   body.innerHTML = `
-    <h2 class="event-title">${event.bubbleIcon} ${L(event.title)}</h2>
+    <h2 class="event-title">${esc(event.bubbleIcon)} ${esc(L(event.title))}</h2>
     <div class="event-outcome-box">
-      <p class="event-outcome-text">${L(outcomeResult.choice.outcome)}</p>
+      <p class="event-outcome-text">${esc(L(outcomeResult.choice.outcome))}</p>
       <div class="outcome-chips">${chips.join("")}</div>
     </div>
     <button type="button" class="primary-action-btn" id="btn-event-continue" style="margin-top:14px;">
-      ${T("eventContinueBtn")}
+      ${esc(T("eventContinueBtn"))}
     </button>
   `;
 

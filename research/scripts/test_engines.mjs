@@ -182,12 +182,6 @@ deepEqual(calculateCredibility([]), {
   method: credibility.method,
 }, "空数组应可计算且总分为 0");
 
-const _unused = {
-
-  Equal: equal,
-};
-void Equal;
-
 // 6. 跨行业自定义 JSON 排雷指标（如 Apple US GAAP / 银行业 NIM & 拨备覆盖率）。
 const customSectorChecks = evaluateForensics([
   { id: "fcf_cash_quality", direction: "higher", latestValue: 0.88, thresholds: { green: 0.95, yellow: 0.8 } },

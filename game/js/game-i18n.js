@@ -389,10 +389,20 @@ export function L(trilingualObj) {
   return trilingualObj[currentLang] || trilingualObj.sc || trilingualObj.tc || trilingualObj.en || "";
 }
 
+export function esc(value) {
+  return String(value ?? "").replace(/[&<>"']/g, (char) => ({
+    "&": "&amp;",
+    "<": "&lt;",
+    ">": "&gt;",
+    '"': "&quot;",
+    "'": "&#39;"
+  }[char]));
+}
+
 export function T(key, vars = {}) {
-  const dict = uiMessages[currentLang] || {};
-  const extra = EXTRA_UI[currentLang] || {};
-  let raw = dict[key] !== undefined ? dict[key] : extra[key] !== undefined ? extra[key] : key;
+  const dict = Object.hasOwn(uiMessages, currentLang) ? uiMessages[currentLang] : {};
+  const extra = Object.hasOwn(EXTRA_UI, currentLang) ? EXTRA_UI[currentLang] : {};
+  let raw = Object.hasOwn(dict, key) ? dict[key] : Object.hasOwn(extra, key) ? extra[key] : key;
   for (const [k, v] of Object.entries(vars)) {
     raw = raw.replaceAll(`{${k}}`, String(v));
   }

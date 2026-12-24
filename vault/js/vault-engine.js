@@ -268,6 +268,7 @@ export function isSafeReadOnlySql(sql) {
     if (ch === "'") {
       sanitized += " '' ";
       i += 1;
+      let closed = false;
       while (i < source.length) {
         if (source[i] === "'") {
           if (source[i + 1] === "'") {
@@ -275,15 +276,18 @@ export function isSafeReadOnlySql(sql) {
             continue;
           }
           i += 1;
+          closed = true;
           break;
         }
         i += 1;
       }
+      if (!closed) return false;
       continue;
     }
     if (ch === '"') {
-      sanitized += " \"\" ";
+      sanitized += ' "" ';
       i += 1;
+      let closed = false;
       while (i < source.length) {
         if (source[i] === '"') {
           if (source[i + 1] === '"') {
@@ -291,10 +295,46 @@ export function isSafeReadOnlySql(sql) {
             continue;
           }
           i += 1;
+          closed = true;
           break;
         }
         i += 1;
       }
+      if (!closed) return false;
+      continue;
+    }
+    if (ch === "`") {
+      sanitized += " `` ";
+      i += 1;
+      let closed = false;
+      while (i < source.length) {
+        if (source[i] === "`") {
+          if (source[i + 1] === "`") {
+            i += 2;
+            continue;
+          }
+          i += 1;
+          closed = true;
+          break;
+        }
+        i += 1;
+      }
+      if (!closed) return false;
+      continue;
+    }
+    if (ch === "[") {
+      sanitized += " [] ";
+      i += 1;
+      let closed = false;
+      while (i < source.length) {
+        if (source[i] === "]") {
+          i += 1;
+          closed = true;
+          break;
+        }
+        i += 1;
+      }
+      if (!closed) return false;
       continue;
     }
     if (ch === "-" && next === "-") {
@@ -305,8 +345,16 @@ export function isSafeReadOnlySql(sql) {
     }
     if (ch === "/" && next === "*") {
       i += 2;
-      while (i < source.length && !(source[i] === "*" && source[i + 1] === "/")) i += 1;
-      i = Math.min(source.length, i + 2);
+      let closed = false;
+      while (i < source.length) {
+        if (source[i] === "*" && source[i + 1] === "/") {
+          i += 2;
+          closed = true;
+          break;
+        }
+        i += 1;
+      }
+      if (!closed) return false;
       sanitized += " ";
       continue;
     }
@@ -338,7 +386,7 @@ export function simulateCompounder(inputs = {}) {
   for (const [name, value] of Object.entries({ years, growthPct, buybackShrinkPct, dividendYieldPct, entryPe, exitPe })) {
     requireFinite(name, value);
   }
-  if (!Number.isInteger(years) || years < 1) throw new RangeError("years must be a positive integer");
+  if (!Number.isInteger(years) || years < 1 || years > 100) throw new RangeError("years must be an integer from 1 to 100");
   if (growthPct <= -100) throw new RangeError("growthPct must be greater than -100");
   if (buybackShrinkPct <= -100 || buybackShrinkPct / 100 >= 0.5) throw new RangeError("Normalized buyback shrink must be greater than -1 and less than 0.5");
   if (dividendYieldPct < 0) throw new RangeError("dividendYieldPct cannot be negative");
