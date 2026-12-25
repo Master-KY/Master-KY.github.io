@@ -44,7 +44,7 @@ jobs:
           BASELINE="data/market-pulse.json"
           ONLINE_BASELINE="$RUNNER_TEMP/market-pulse.online.json"
           if curl --fail --silent --show-error --location --max-time 30 \
-              "https://master-ky.github.io/data/market-pulse.json" \
+              "https://hughky.com/data/market-pulse.json" \
               --output "$ONLINE_BASELINE" \
               && python -c "import json, sys; d=json.load(open(sys.argv[1], encoding='utf-8')); fx=d.get('fxRatesToUsd',{}); assert d.get('schemaVersion')=='1.0' and 7.0<=fx.get('HKD',0)<=8.5 and 5.5<=fx.get('RMB',0)<=9.0 and len(d.get('equities',{}))>=3" "$ONLINE_BASELINE"; then
             BASELINE="$ONLINE_BASELINE"

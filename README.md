@@ -1,6 +1,6 @@
 # HKYHUGH — 商业研究与数字作品集 (`Master-KY.github.io`)
 
-> **Live Site**: https://master-ky.github.io/  
+> **Live Site**: https://hughky.com/  
 > **Architecture**: Zero-build static ES Modules + Python 3.12 / SQLite 3.45 ETL & Validation + Two-Layer Lazy Ledger + Trilingual (`简 / 繁 / ENG`)  
 > **Updated**: `2026-12-23`
 
