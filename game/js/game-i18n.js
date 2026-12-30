@@ -119,7 +119,10 @@ const EXTRA_UI = {
     mobJumpShop: "🏪 开店管店",
     mobJumpMgr: "🧢 抽店长",
     mobJumpRank: "🏆 首富榜",
-    mobPlotSelectedHint: "📍 已选中【{name}】· 点下方【🏪 开店管店】即可开铺！"
+    mobPlotSelectedHint: "📍 已选中【{name}】· 下滑至管理面板即可开铺！",
+    docTitleGame: "城市之王 · King of the City | HKYHUGH",
+    statLegend: "属性说明：⚡ 运营力（提营收）· 🛡️ 稳场力（抗危机）· 🍀 奇遇值（促爆单）",
+    dangerZoneTitle: "⚠️ 危险操作区（不可撤销）"
   },
   tc: {
     dayCardHeader: "營業日程",
@@ -229,7 +232,10 @@ const EXTRA_UI = {
     mobJumpShop: "🏪 開舖管舖",
     mobJumpMgr: "🧢 抽店長",
     mobJumpRank: "🏆 首富榜",
-    mobPlotSelectedHint: "📍 已揀中【{name}】· 撳下面【🏪 開舖管舖】即刻開檔！"
+    mobPlotSelectedHint: "📍 已揀中【{name}】· 碌落下面管理面板即刻開檔！",
+    docTitleGame: "城市之王 · King of the City | HKYHUGH",
+    statLegend: "屬性說明：⚡ 營運力（提營收）· 🛡️ 鎮場力（抗危機）· 🍀 奇遇值（促爆單）",
+    dangerZoneTitle: "⚠️ 危險操作區（不可復原）"
   },
   en: {
     dayCardHeader: "Calendar",
@@ -339,7 +345,10 @@ const EXTRA_UI = {
     mobJumpShop: "🏪 Shops",
     mobJumpMgr: "🧢 Hire",
     mobJumpRank: "🏆 Rivals",
-    mobPlotSelectedHint: "📍 Selected [{name}] · Tap [🏪 Shops] below to build!"
+    mobPlotSelectedHint: "📍 Selected [{name}] · Scroll down to the control dock to build!",
+    docTitleGame: "King of the City · 18-District HK Tycoon | HKYHUGH",
+    statLegend: "Stats: ⚡ Hustle (Revenue) · 🛡️ Chill (Crisis Defense) · 🍀 Chaos Luck (Viral Rush)",
+    dangerZoneTitle: "⚠️ Danger Zone (Irreversible)"
   }
 };
 
@@ -349,6 +358,11 @@ function detectInitialLang() {
     if (VALID_LANGS.includes(saved)) return saved;
     const siteLang = localStorage.getItem("cool01-language");
     if (siteLang === "en") return "en";
+    if (siteLang === "tc") return "tc";
+    if (siteLang === "zh") return "sc";
+    const nav = String(navigator?.language || "").toLowerCase();
+    if (nav.startsWith("en")) return "en";
+    if (nav.includes("hk") || nav.includes("tw") || nav.includes("mo") || nav.includes("hant")) return "tc";
   } catch (_) {
     // ignore storage errors
   }
@@ -376,6 +390,7 @@ export function setLang(nextLang) {
   currentLang = nextLang;
   try {
     localStorage.setItem(STORAGE_KEY, currentLang);
+    localStorage.setItem("cool01-language", currentLang === "sc" ? "zh" : currentLang);
   } catch (_) {
     // ignore
   }

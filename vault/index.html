@@ -17,13 +17,13 @@
       <span>HKYHUGH</span>
       <small data-i18n="brandSubWorkbench">← 返回作品收藏夹</small>
     </a>
-    <span class="series-header-tag" data-i18n="seriesBadge">SERIES 02 · 港美 599 企财报数据库</span>
+    <span class="series-header-tag" data-i18n="seriesBadge">系列 02 · 港美 599 企财报数据库</span>
     <div class="header-actions">
       <a class="header-ext-link" href="../tools/" data-i18n="toolkitLink">口袋工具箱 ↗</a>
       <a class="header-ext-link" href="mailto:hkyhugh@gmail.com">Email ↗</a>
       <a class="header-ext-link" href="https://www.linkedin.com/in/hugh-hon" target="_blank" rel="noopener noreferrer">LinkedIn ↗</a>
       <div class="language-control" role="group" aria-label="Language">
-        <button type="button" data-set-language="zh" class="is-active">简</button>
+        <button type="button" data-set-language="zh">简</button>
         <button type="button" data-set-language="tc">繁</button>
         <button type="button" data-set-language="en">ENG</button>
       </div>
@@ -32,27 +32,21 @@
 
   <main class="vault-main">
     <section class="vault-hero" aria-labelledby="vault-title">
-      <div class="vault-hero-grid" aria-hidden="true"></div>
-      <div class="vault-folio-bar" aria-hidden="true">
-        <span>SECTION B · S&amp;P 500 ∪ HSI ∪ CURATED · FOUR-TRACK ARCHIVE</span>
-        <strong>◆ THE HKYHUGH FINANCIAL GAZETTE ◆</strong>
-        <span>SEC XBRL · SQLITE 3.45 · TWO-LAYER LAZY LEDGER</span>
-      </div>
       <div class="vault-hero-inner">
         <div class="vault-hero-copy">
           <p class="collection-eyebrow" data-i18n="heroEyebrow">S&amp;P 500 ∪ HSI ∪ CURATED · FOUR-TRACK NORMALIZED LEDGERS</p>
           <h1 id="vault-title" data-i18n="heroTitle">把不同账本，放上同一把尺。</h1>
           <p class="vault-hero-lead" data-i18n="heroLead">汇集标普 500、恒生指数与精选核心池共 599 家港美股连续年度财报，按一般企业、金融、REIT 与公用事业四轨清洗，支持美元百万与原财报币种双轨对照与双层按需查账。</p>
-          <div class="vault-hero-actions">
-            <a class="vault-primary-link" href="#profit" data-i18n="heroPrimary">查看赚钱实力榜 ↓</a>
-            <a class="vault-text-link" href="#sandbox" data-i18n="heroSecondary">打开复利沙盘 ↗</a>
-          </div>
         </div>
         <aside class="vault-edition-card" aria-label="Dataset edition">
-          <div class="vault-edition-top"><span>HKYHUGH / VAULT EDITION</span><span id="schema-version">SCHEMA —</span></div>
-          <strong id="hero-company-count">—</strong>
-          <span data-i18n="heroCompanyUnit">家港美股 · 双层按需查账</span>
-          <dl class="vault-edition-stats vault-edition-stats--4">
+          <div class="vault-edition-head">
+            <div class="vault-edition-total">
+              <strong id="hero-company-count">—</strong>
+              <span data-i18n="heroCompanyUnit">家港美股 · 双层按需查账</span>
+            </div>
+            <span id="schema-version" class="vault-schema-tag">SCHEMA —</span>
+          </div>
+          <dl class="vault-edition-stats">
             <div><dt data-i18n="marketUsShort">美股 US</dt><dd id="hero-us-count">—</dd></div>
             <div><dt data-i18n="marketHkShort">港股 HKEX</dt><dd id="hero-hk-count">—</dd></div>
             <div><dt data-i18n="tier1Short">Tier 1 精审</dt><dd id="hero-tier1-count">—</dd></div>
@@ -149,6 +143,7 @@
           <summary data-i18n="plainCardTitle">口径、四轨分流与信任边界说明</summary>
           <div class="vault-plain-grid"><p data-i18n="plainCash">现金含金量：一般企业考察经营现金流 ÷ 净利润；金融、REIT 与公用事业因准备金、折旧或受监管资本开支结构不同，按专属轨道单独标识。</p><p data-i18n="plainFinancial">四轨会计分流：金融机构保留毛利/净现金空白并聚焦 ROE；REIT 不强算 ROIC，改以资产负债率、OCF 覆盖与分派率评估；公用事业重点考察经营现金偿债与分红稳健度。</p><p data-i18n="plainRank">双层信任边界：Tier 1 精审旗舰来自逐页官方年报底稿并直连估值工作台；Tier 2 为 SEC XBRL / 自动化财报初筛，点击单企档案可随时查验数据源与审计备注。</p></div>
         </details>
+        <p class="vault-mobile-scroll-hint" data-i18n="tableScrollHint">左右滑动查看完整数据 →</p>
         <div class="vault-table-shell" id="profit-table-shell" aria-busy="false">
           <div class="vault-table-scroll" tabindex="0" role="region" aria-label="Profit ranking table">
             <table class="vault-table" id="profit-table">
@@ -169,6 +164,7 @@
           <summary data-i18n="plainCardTitle">口径、四轨分流与信任边界说明</summary>
           <div class="vault-plain-grid"><p data-i18n="plainBuyback">回购注销：总利润不变时，回购并真正注销股份将直接缩减总股本分母、增厚每股收益（EPS）；仅回购作库存股或抵消股权激励发股则不能混为一谈。</p><p data-i18n="plainHealth">四轨健康分（0–100）：一般企业综合净现金垫、现金转化与 ROIC；金融、REIT 与公用事业均采用适配本行业的独立规则打分，重点看多年演变方向。</p><p data-i18n="plainLag">LAG() 与 FIRST_VALUE()：将基期与过往年度数据对齐至同一行，直接测算财务健康分与总股本的跨期增减；点开单企档案可查阅完整逐年折线。</p></div>
         </details>
+        <p class="vault-mobile-scroll-hint" data-i18n="tableScrollHint">左右滑动查看完整数据 →</p>
         <div class="vault-table-shell" id="capital-table-shell" aria-busy="false">
           <div class="vault-table-scroll" tabindex="0" role="region" aria-label="Capital allocation ranking table">
             <table class="vault-table vault-table--capital" id="capital-table">

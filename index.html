@@ -11,8 +11,8 @@
   <link rel="stylesheet" href="./assets/css/desk-widgets.css">
   <link rel="stylesheet" href="./assets/css/theme-scroll.css">
 </head>
-<body class="portfolio-page gallery-scroll-page" data-theme="lobby">
-  <!-- Spine 2: Zero-Shift Fixed Top Bar (64px) -->
+<body class="portfolio-page gallery-scroll-page" data-theme="lobby" data-page-title-key="docTitleHome">
+  <!-- Spine 2: Zero-Shift Fixed Top Bar (58px) -->
   <header class="site-header gallery-topbar">
     <div class="topbar-left">
       <a class="brand" href="#top" aria-label="HKYHUGH Collection Home">
@@ -28,8 +28,8 @@
         <nav id="hall-quick-menu" class="hall-quick-menu" aria-label="Exhibition halls" hidden>
           <a href="#top" data-hall-jump="00"><span>00</span><b data-i18n="spine00">大厅</b></a>
           <a href="#hall-research" data-hall-jump="01"><span>01</span><b data-i18n="spine01">公司拆解</b></a>
-          <a href="#hall-vault" data-hall-jump="02"><span>02</span><b data-i18n="spine02">数据库</b></a>
-          <a href="#hall-screening" data-hall-jump="03"><span>03</span><b data-i18n="spine03">短片室</b></a>
+          <a href="#hall-vault" data-hall-jump="02"><span>02</span><b data-i18n="spine02">财报库</b></a>
+          <a href="#hall-screening" data-hall-jump="03"><span>03</span><b data-i18n="spine03">商业图解</b></a>
           <a href="#hall-game" data-hall-jump="04"><span>04</span><b data-i18n="spine04">城市之王</b></a>
           <a href="#profile" data-hall-jump="05"><span>05</span><b data-i18n="spine05">关于我</b></a>
         </nav>
@@ -45,7 +45,7 @@
       <a class="header-ext-link" href="mailto:hkyhugh@gmail.com">Email ↗</a>
       <a class="header-ext-link" href="https://www.linkedin.com/in/hugh-hon" target="_blank" rel="noopener noreferrer">LinkedIn ↗</a>
       <div class="language-control" role="group" aria-label="Language">
-        <button type="button" data-set-language="zh" class="is-active">简</button>
+        <button type="button" data-set-language="zh">简</button>
         <button type="button" data-set-language="tc">繁</button>
         <button type="button" data-set-language="en">ENG</button>
       </div>
@@ -60,59 +60,36 @@
     <ol class="spine-nodes">
       <li><a href="#top" data-spine-node="00" class="is-active"><span class="spine-code">00</span><em data-i18n="spine00">大厅</em></a></li>
       <li><a href="#hall-research" data-spine-node="01"><span class="spine-code">01</span><em data-i18n="spine01">公司拆解</em></a></li>
-      <li><a href="#hall-vault" data-spine-node="02"><span class="spine-code">02</span><em data-i18n="spine02">数据库</em></a></li>
-      <li><a href="#hall-screening" data-spine-node="03"><span class="spine-code">03</span><em data-i18n="spine03">短片室</em></a></li>
+      <li><a href="#hall-vault" data-spine-node="02"><span class="spine-code">02</span><em data-i18n="spine02">财报库</em></a></li>
+      <li><a href="#hall-screening" data-spine-node="03"><span class="spine-code">03</span><em data-i18n="spine03">商业图解</em></a></li>
       <li><a href="#hall-game" data-spine-node="04"><span class="spine-code">04</span><em data-i18n="spine04">城市之王</em></a></li>
       <li><a href="#profile" data-spine-node="05"><span class="spine-code">05</span><em data-i18n="spine05">关于我</em></a></li>
     </ol>
   </aside>
 
   <main>
-    <!-- HALL 00: LOBBY — Financial Broadsheet Masthead + J.P. Morgan Live Stage -->
+    <!-- HALL 00: LOBBY — Compact Editorial Broadsheet Masthead + Live Valuation Stage -->
     <section id="top" class="hall-section hall-lobby" data-hall="00" data-hall-theme="lobby" data-hall-pill="hallPill00">
-      <!-- Newspaper Broadsheet Print Backdrop (Column Hairlines, Halftone Dots & Press Seal) -->
-      <div class="broadsheet-backdrop" aria-hidden="true">
-        <div class="broadsheet-columns"></div>
-        <div class="broadsheet-halftone"></div>
-        <div class="broadsheet-press-stamp broadsheet-press-stamp--right">
-          <span>AUDITED EDITION</span>
-          <strong>10-K · HKEX</strong>
-          <small>PRIMARY FILINGS</small>
-        </div>
-      </div>
-
       <div class="hall-container">
-        <!-- Classic Broadsheet Banner Masthead (Inspired by The Moonlight Gazette) -->
-        <div class="gazette-masthead-block">
-          <div class="gazette-ear gazette-ear--left">
-            <span data-i18n="paperEarLeftKicker">本期主笔 · HKUST SBM</span>
-            <strong data-i18n="paperEarLeftTitle">从年报到判断</strong>
-            <small data-i18n="paperEarLeftSub">公司拆解 · 599 企库 · 港式商战</small>
-          </div>
-          <div class="gazette-title-center">
+        <!-- Compact Single-Tier Broadsheet Masthead (110-130px total on desktop) -->
+        <div class="gazette-masthead-compact">
+          <div class="gazette-masthead-left">
             <div class="gazette-display-name" data-i18n="paperMastheadTitle">商业账本新报</div>
-            <div class="gazette-sub-name" data-i18n="paperMastheadSub">The HKYHUGH Financial &amp; Business Gazette</div>
-            <p class="gazette-motto" data-i18n="paperMastheadMotto">READ THE LEDGER · KEEP YOUR JUDGMENT · 一纸看懂生意底牌</p>
+            <span class="gazette-sub-name" data-i18n="paperMastheadSub">The HKYHUGH Financial Gazette</span>
           </div>
-          <div class="gazette-ear gazette-ear--right">
-            <span data-i18n="paperEarRightKicker">馆藏实况 · ARCHIVE</span>
-            <strong data-i18n="paperEarRightTitle">14 精审 · 599 企</strong>
-            <small data-i18n="paperEarRightSub">2,376 份年报入库 · 四轨同台</small>
-          </div>
+          <div class="gazette-masthead-meta" data-i18n="paperCompactMeta">HKUST SBM · 14 精审 · 599 企 · 2,376 份年报</div>
         </div>
 
-        <!-- Newspaper Double-Rule Dateline Strip -->
+        <!-- Restrained Newspaper Double-Rule Dateline Strip -->
         <div class="broadsheet-masthead" aria-hidden="true">
-          <span data-i18n="paperEditionLeft">第 003 卷 · 港美跨市场特刊 · HONG KONG &amp; NEW YORK</span>
-          <strong data-i18n="paperEditionCenter">◆ HKYHUGH 商业与账本特刊 · FOUR SERIES IN ONE SCROLL ◆</strong>
-          <span data-i18n="paperEditionRight">一手年报核验 · 14 大深度拆解 · 599 企港美财报库</span>
+          <span class="nowrap-meta" data-i18n="paperEditionLeft">第 003 卷 · 港美跨市场特刊 · HONG KONG &amp; NEW YORK</span>
+          <span class="nowrap-meta" data-i18n="paperMastheadMotto">READ THE LEDGER · KEEP YOUR JUDGMENT · 一纸看懂生意底牌</span>
         </div>
 
         <div class="jpm-hero-stage">
-          <div class="jpm-hero-copy" data-gsap-reveal>
-            <p class="hall-eyebrow" data-i18n="heroOverline">HKYHUGH FINANCIAL GAZETTE · 01 公司拆解 · 02 599 企财报库 · 03 商业图解 · 04 经营模拟</p>
+          <div class="jpm-hero-copy">
             <h1 class="jpm-hero-title" data-i18n-html="heroTitle">从一手年报到商业推演，<br>一纸读透生意的底牌。</h1>
-            <p class="jpm-hero-lead" data-i18n="heroSummary">跨行业上市公司年报拆解、599 企港美财报清洗数据库、商业图解与香港 18 区经营模拟。</p>
+            <p class="jpm-hero-lead" data-i18n="heroSummary">跨行业年报拆解、599 企港美财报数据库、商业图解与香港 18 区经营模拟。</p>
 
             <!-- 2x2 Quick-Launch Matrix for All 4 Series -->
             <nav class="hero-series-matrix" aria-label="All 4 series quick links">
@@ -124,7 +101,7 @@
               <a class="hero-series-tile hero-series-tile--s2" href="./vault/">
                 <span class="tile-kicker"><i class="tile-dot tile-dot--s2"></i><b data-i18n="quick02Tag">系列 02 · 已上线</b><em>↗</em></span>
                 <strong data-i18n="quick02Title">599 企财报数据库</strong>
-                <small data-i18n="quick02Sub">跨行业利润与多年健康度排行</small>
+                <small data-i18n="quick02Sub">标普 500 × 恒指四轨健康度排行</small>
               </a>
               <a class="hero-series-tile hero-series-tile--s3" href="#hall-screening">
                 <span class="tile-kicker"><i class="tile-dot tile-dot--s3"></i><b data-i18n="quick03Tag">系列 03 · 交互图解</b><em>↓</em></span>
@@ -138,15 +115,15 @@
               </a>
             </nav>
 
-            <!-- Paired Toolkit & Upcoming Standalone Value Compounder Radar Bar -->
+            <!-- Paired Toolkit & Value Compounder Quick Links -->
             <div class="hero-labs-bar">
               <a class="hero-lab-pill" href="./tools/" data-i18n="heroSecondaryCta">口袋算账工具箱 ↗</a>
-              <a id="cool-labs-entry" class="hero-lab-pill" href="./vault/#capital" data-i18n="coolLabsBtn">长期复利与资本配置榜 ↗</a>
+              <a id="cool-labs-entry" class="hero-lab-pill hero-lab-pill--subtle" href="./vault/#capital" data-i18n="coolLabsBtn">长期复利与资本配置榜 ↗</a>
             </div>
           </div>
 
           <!-- Asymmetric Interactive Brand & Audited Data Valuation Stage -->
-          <div class="jpm-spotlight-card" id="hero-spotlight-card" data-gsap-reveal>
+          <div class="jpm-spotlight-card" id="hero-spotlight-card">
             <div class="spotlight-topline">
               <span class="spotlight-kicker" data-i18n="spotlightTag">LIVE SANDBOX · 实时估值焦点</span>
               <span id="spotlight-gap-badge" class="spotlight-gap-badge">HKEX · IFRS</span>
@@ -161,6 +138,7 @@
               </div>
               <p id="spotlight-hook" class="spotlight-hook">盲盒随机奖励飞轮 × 66.8% 高毛利与租金还原现金流</p>
               <div id="spotlight-proof" class="spotlight-proof" aria-label="Three-year audited key metric comparison"></div>
+              <div id="spotlight-gauge" class="spotlight-gauge" aria-label="Market price versus base valuation anchor"></div>
               <div class="spotlight-metrics">
                 <div>
                   <span data-i18n="spotlightMktLabel">实时市价</span>
@@ -260,18 +238,6 @@
 
     <!-- HALL 01: FT EDITORIAL — Inside a Company -->
     <section id="hall-research" class="hall-section hall-editorial" data-hall="01" data-hall-theme="editorial" data-hall-pill="hallPill01">
-      <!-- Broadsheet Newspaper Backdrop (Column Rules, Newsprint Grain & Section Folio Watermark) -->
-      <div class="broadsheet-backdrop broadsheet-backdrop--editorial" aria-hidden="true">
-        <div class="broadsheet-columns"></div>
-        <div class="broadsheet-halftone"></div>
-        <div class="broadsheet-watermark">SECTION A // EQUITY RESEARCH &amp; VALUATION</div>
-        <div class="broadsheet-press-stamp broadsheet-press-stamp--left">
-          <span>SERIES 01</span>
-          <strong>14 COMPANIES</strong>
-          <small>3 VALUATION ENGINES</small>
-        </div>
-      </div>
-
       <div class="hall-container">
         <div class="broadsheet-folio-bar" aria-hidden="true">
           <span>SECTION A · DEEP-DIVE EQUITY COVERAGE</span>
@@ -290,14 +256,20 @@
           <a class="hall-header-link" href="./workbench/" data-i18n="h1OpenAll">进入完整工作台 ↗</a>
         </header>
 
-        <!-- Sector Filter Toolbar (keeps Hall 01 compact & navigable even at 30+ companies) -->
-        <div class="hall01-toolbar" id="hall01-filter-bar" role="tablist" aria-label="Filter companies by sector">
-          <button type="button" class="h1-filter-pill is-active" data-h1-sector="all"><span data-i18n="h1FilterAll">全部精选</span> <b>14</b></button>
-          <button type="button" class="h1-filter-pill" data-h1-sector="consumer"><span data-i18n="h1FilterConsumer">消费与餐饮</span> <b>3</b></button>
-          <button type="button" class="h1-filter-pill" data-h1-sector="tech"><span data-i18n="h1FilterTech">科技与 AI</span> <b>4</b></button>
-          <button type="button" class="h1-filter-pill" data-h1-sector="finance"><span data-i18n="h1FilterFinance">金融与交易所</span> <b>5</b></button>
-          <button type="button" class="h1-filter-pill" data-h1-sector="healthcare"><span data-i18n="h1FilterHealthcare">医疗制药</span> <b>1</b></button>
-          <button type="button" class="h1-filter-pill" data-h1-sector="infra"><span data-i18n="h1FilterInfra">基建与工业</span> <b>1</b></button>
+        <!-- Sector Filter Toolbar + Clear 6-Dot Forensics Legend -->
+        <div class="hall01-toolbar-row">
+          <div class="hall01-toolbar" id="hall01-filter-bar" role="tablist" aria-label="Filter companies by sector">
+            <button type="button" class="h1-filter-pill is-active" data-h1-sector="all"><span data-i18n="h1FilterAll">全部精选</span> <b>14</b></button>
+            <button type="button" class="h1-filter-pill" data-h1-sector="consumer"><span data-i18n="h1FilterConsumer">消费与餐饮</span> <b>3</b></button>
+            <button type="button" class="h1-filter-pill" data-h1-sector="tech"><span data-i18n="h1FilterTech">科技与 AI</span> <b>4</b></button>
+            <button type="button" class="h1-filter-pill" data-h1-sector="finance"><span data-i18n="h1FilterFinance">金融与交易所</span> <b>5</b></button>
+            <button type="button" class="h1-filter-pill" data-h1-sector="healthcare"><span data-i18n="h1FilterHealthcare">医疗制药</span> <b>1</b></button>
+            <button type="button" class="h1-filter-pill" data-h1-sector="infra"><span data-i18n="h1FilterInfra">基建与工业</span> <b>1</b></button>
+          </div>
+          <div class="h1-forensic-legend" aria-label="Forensic traffic light legend">
+            <span class="traffic-pills" aria-hidden="true"><i class="dot-g"></i><i class="dot-y"></i><i class="dot-r"></i></span>
+            <span data-i18n="h1ForensicLegend">6 项财报排雷：绿灯健康 · 黄灯留意 · 红灯预警</span>
+          </div>
         </div>
 
         <!-- Dynamic Live Flagship Grid (Capped at 2x2 Featured Cards by default so page height stays balanced!) -->
@@ -319,7 +291,8 @@
             <div class="hall01-folded-chips" id="hall01-folded-chips"></div>
             <button type="button" class="hall01-roster-toggle" id="hall01-roster-toggle" aria-expanded="false">展开全部 14 家紧凑名录 ▾</button>
           </div>
-          <div class="hall01-roster-table-wrap" id="hall01-roster-panel" hidden>
+          <div class="hall01-roster-table-wrap mobile-scroll-table" id="hall01-roster-panel" hidden>
+            <div class="mobile-scroll-hint" data-i18n="tableScrollHint">左右滑动查看完整数据 →</div>
             <table class="hall01-roster-table">
               <thead>
                 <tr>
@@ -343,28 +316,11 @@
       </div>
     </section>
 
-    <!-- HALL 02: ARCHIVAL DOSSIER & CLIPPING BOARD — Corporate Profit & Multi-Year Financial Health Rankings -->
+    <!-- HALL 02: ARCHIVAL DOSSIER — Corporate Profit & Multi-Year Financial Health Rankings -->
     <section id="hall-vault" class="hall-section hall-cleanroom" data-hall="02" data-hall-theme="cleanroom" data-hall-pill="hallPill02">
-      <!-- Newsprint Archival Dossier & Pinned Clippings Scenery -->
-      <div class="cleanroom-backdrop dossier-backdrop" aria-hidden="true">
-        <div class="cleanroom-blueprint-grid"></div>
-        <div class="dossier-clipping-ghost dossier-clipping-ghost--left">
-          <span>FILED // S&amp;P 500 ∪ HSI</span>
-          <strong>2,376 ANNUAL LEDGERS</strong>
-        </div>
-        <div class="dossier-clipping-ghost dossier-clipping-ghost--right">
-          <span>INDEX CARD // SQLITE 3.45</span>
-          <strong>FOUR-TRACK + NATIVE FX</strong>
-        </div>
-        <div class="cleanroom-cartouche dossier-stamp">
-          <span>ARCHIVAL DOSSIER // SEC. B</span>
-          <strong>599 EQUITIES FILED</strong>
-        </div>
-      </div>
-
       <div class="hall-container">
         <div class="broadsheet-folio-bar" aria-hidden="true">
-          <span>SECTION B · ARCHIVAL CLIPPINGS &amp; LEDGER DOSSIERS</span>
+          <span>SECTION B · ARCHIVAL LEDGER DOSSIERS</span>
           <span>◆ 599-EQUITY S&amp;P 500 &amp; HSI FINANCIAL ARCHIVE ◆</span>
           <span>SEC XBRL · SQL WINDOW FUNCTIONS</span>
         </div>
@@ -410,7 +366,8 @@
           </div>
 
           <!-- Single-Screen Top-5 Interactive Ranking Table -->
-          <div class="vault-table-wrap">
+          <div class="vault-table-wrap mobile-scroll-table">
+            <div class="mobile-scroll-hint" data-i18n="tableScrollHint">左右滑动查看完整数据 →</div>
             <table class="vault-rank-table">
               <thead id="vault-rank-thead"></thead>
               <tbody id="vault-rank-tbody"></tbody>
@@ -516,25 +473,13 @@
           <line x1="320" y1="182" x2="320" y2="254" stroke="rgba(30,27,24,0.24)" stroke-width="1.2"/>
           <line x1="334" y1="182" x2="334" y2="254" stroke="rgba(30,27,24,0.24)" stroke-width="1.2"/>
 
-          <!-- Restrained Blueprint-Blue Power & Film-Transport Callout Path (Inspired by Watch Diagram) -->
-          <path d="M256,98 L442,242 L504,214 L656,209 L682,92" fill="none" stroke="rgba(43,84,154,0.42)" stroke-width="2.4" stroke-linecap="round" stroke-linejoin="round"/>
-          <circle cx="256" cy="98" r="4.5" fill="#2B549A"/>
-          <circle cx="442" cy="242" r="4.5" fill="#2B549A"/>
-          <circle cx="504" cy="214" r="5" fill="#2B549A"/>
-          <circle cx="656" cy="209" r="4.5" fill="#8F2B24"/>
-          <circle cx="682" cy="92" r="4.5" fill="#2B549A"/>
-
-          <!-- Technical Copperplate Callout Annotations -->
-          <g font-family="monospace" font-size="10.5" fill="rgba(30,27,24,0.62)" font-weight="700" letter-spacing="1.2">
-            <line x1="174" y1="62" x2="210" y2="78" stroke="rgba(43,84,154,0.55)" stroke-width="1"/>
-            <text x="68" y="58">主供片卷盘 · SUPPLY</text>
-            <line x1="504" y1="258" x2="528" y2="324" stroke="rgba(43,84,154,0.55)" stroke-width="1"/>
-            <text x="534" y="332">传动轮系 · GEAR TRAIN</text>
-            <line x1="676" y1="238" x2="726" y2="278" stroke="rgba(143,43,36,0.58)" stroke-width="1"/>
-            <text x="732" y="284" fill="rgba(143,43,36,0.78)">光学放映镜组 · OPTICS</text>
-            <line x1="744" y1="60" x2="718" y2="74" stroke="rgba(43,84,154,0.55)" stroke-width="1"/>
-            <text x="750" y="58">收片卷盘 · TAKE-UP</text>
-          </g>
+          <!-- Restrained Slate Power & Film-Transport Callout Path -->
+          <path d="M256,98 L442,242 L504,214 L656,209 L682,92" fill="none" stroke="rgba(75,93,115,0.42)" stroke-width="2.2" stroke-linecap="round" stroke-linejoin="round"/>
+          <circle cx="256" cy="98" r="4" fill="#4B5D73"/>
+          <circle cx="442" cy="242" r="4" fill="#4B5D73"/>
+          <circle cx="504" cy="214" r="4.5" fill="#4B5D73"/>
+          <circle cx="656" cy="209" r="4" fill="#8C2B26"/>
+          <circle cx="682" cy="92" r="4" fill="#4B5D73"/>
         </svg>
       </div>
 
@@ -562,22 +507,21 @@
           <button type="button" class="cinema-card" data-open-modal="s4" data-episode="ep1" data-gsap-reveal>
             <div class="cinema-screen">
               <svg class="cinema-art" viewBox="0 0 320 180" aria-hidden="true">
-                <!-- Etched Registration Corner Brackets -->
-                <path d="M22 34 V20 H36 M284 20 H298 V34 M22 122 V136 H36 M284 136 H298 V122" fill="none" stroke="rgba(30,27,24,0.45)" stroke-width="1.5"/>
-                <text x="36" y="35" fill="#8F2B24" font-size="10.5" font-family="monospace" font-weight="700">FIG 3.1 · 9992.HK GROSS MARGIN</text>
-                <line x1="36" y1="116" x2="284" y2="116" stroke="rgba(30,27,24,0.32)" stroke-width="1"/>
-                <!-- Labeled 3-Year Margin Bars in Letterpress Ink on Warm Parchment -->
-                <rect x="46" y="88" width="52" height="28" rx="2" fill="rgba(30,27,24,0.16)" stroke="#1E1B18" stroke-width="1"/>
-                <text x="72" y="82" text-anchor="middle" fill="#1E1B18" font-size="11" font-family="monospace" font-weight="700">57.5%</text>
-                <text x="72" y="130" text-anchor="middle" fill="#5B5348" font-size="10" font-family="monospace">FY22</text>
+                <path d="M22 34 V20 H36 M284 20 H298 V34 M22 122 V136 H36 M284 136 H298 V122" fill="none" stroke="rgba(26,25,22,0.38)" stroke-width="1.4"/>
+                <text x="36" y="35" fill="#8C2B26" font-size="10.5" font-family="monospace" font-weight="700">FIG 3.1 · 9992.HK GROSS MARGIN</text>
+                <line x1="36" y1="116" x2="284" y2="116" stroke="rgba(26,25,22,0.28)" stroke-width="1"/>
+                <!-- 0-Baseline Labeled 3-Year Margin Bars (0% -> 100% scale: 72px max height) -->
+                <rect x="46" y="75" width="52" height="41" rx="2" fill="rgba(26,25,22,0.14)" stroke="#5F5A51" stroke-width="1"/>
+                <text x="72" y="69" text-anchor="middle" fill="#1A1916" font-size="11" font-family="monospace" font-weight="700">57.5%</text>
+                <text x="72" y="130" text-anchor="middle" fill="#5F5A51" font-size="10" font-family="monospace">FY22</text>
 
-                <rect x="132" y="74" width="52" height="42" rx="2" fill="rgba(43,84,154,0.24)" stroke="#2B549A" stroke-width="1.2"/>
-                <text x="158" y="68" text-anchor="middle" fill="#2B549A" font-size="11" font-family="monospace" font-weight="700">61.3%</text>
-                <text x="158" y="130" text-anchor="middle" fill="#5B5348" font-size="10" font-family="monospace">FY23</text>
+                <rect x="132" y="72" width="52" height="44" rx="2" fill="rgba(75,93,115,0.22)" stroke="#4B5D73" stroke-width="1.2"/>
+                <text x="158" y="66" text-anchor="middle" fill="#4B5D73" font-size="11" font-family="monospace" font-weight="700">61.3%</text>
+                <text x="158" y="130" text-anchor="middle" fill="#5F5A51" font-size="10" font-family="monospace">FY23</text>
 
-                <rect x="218" y="54" width="56" height="62" rx="2" fill="#8F2B24" stroke="#1E1B18" stroke-width="1.2"/>
-                <text x="246" y="47" text-anchor="middle" fill="#8F2B24" font-size="12" font-weight="800" font-family="monospace">66.8%</text>
-                <text x="246" y="130" text-anchor="middle" fill="#8F2B24" font-size="10" font-weight="700" font-family="monospace">FY24</text>
+                <rect x="218" y="68" width="56" height="48" rx="2" fill="#8C2B26" stroke="#1A1916" stroke-width="1.1"/>
+                <text x="246" y="61" text-anchor="middle" fill="#8C2B26" font-size="12" font-weight="800" font-family="monospace">66.8%</text>
+                <text x="246" y="130" text-anchor="middle" fill="#8C2B26" font-size="10" font-weight="700" font-family="monospace">FY24</text>
               </svg>
               <span class="cinema-timecode" data-i18n="ep1Dur">EP.01 · 03:40</span>
               <span class="cinema-play-badge" aria-hidden="true">▶</span>
@@ -616,15 +560,15 @@
                 <path d="M22 34 V20 H36 M284 20 H298 V34 M22 122 V136 H36 M284 136 H298 V122" fill="none" stroke="rgba(30,27,24,0.45)" stroke-width="1.5"/>
                 <text x="36" y="35" fill="#8F2B24" font-size="10.5" font-family="monospace" font-weight="700">FIG 3.3 · 6862.HK BREAKEVEN</text>
                 <line x1="36" y1="116" x2="284" y2="116" stroke="rgba(30,27,24,0.32)" stroke-width="1"/>
-                <rect x="46" y="92" width="52" height="24" rx="2" fill="rgba(30,27,24,0.16)" stroke="#1E1B18" stroke-width="1"/>
-                <text x="72" y="130" text-anchor="middle" fill="#5B5348" font-size="10" font-family="monospace">2.2x LOSS</text>
-                <rect x="134" y="62" width="52" height="54" rx="2" fill="rgba(43,84,154,0.24)" stroke="#2B549A" stroke-width="1.2"/>
-                <text x="160" y="130" text-anchor="middle" fill="#1E1B18" font-size="10" font-family="monospace">3.8x FY23</text>
-                <rect x="220" y="56" width="52" height="60" rx="2" fill="#245E52" stroke="#1E1B18" stroke-width="1.2"/>
-                <text x="246" y="49" text-anchor="middle" fill="#245E52" font-size="11.5" font-weight="800" font-family="monospace">3.9x</text>
-                <text x="246" y="130" text-anchor="middle" fill="#245E52" font-size="10" font-weight="700" font-family="monospace">FY25 LIVE</text>
-                <line x1="36" y1="78" x2="282" y2="78" stroke="#8F2B24" stroke-width="1.8" stroke-dasharray="6 4"/>
-                <text x="38" y="72" fill="#8F2B24" font-size="9.5" font-weight="800" font-family="monospace">~3.0x BREAKEVEN</text>
+                <rect x="46" y="92" width="52" height="24" rx="2" fill="rgba(26,25,22,0.14)" stroke="#5F5A51" stroke-width="1"/>
+                <text x="72" y="130" text-anchor="middle" fill="#5F5A51" font-size="10" font-family="monospace">2.2x LOSS</text>
+                <rect x="134" y="62" width="52" height="54" rx="2" fill="rgba(75,93,115,0.22)" stroke="#4B5D73" stroke-width="1.2"/>
+                <text x="160" y="130" text-anchor="middle" fill="#1A1916" font-size="10" font-family="monospace">3.8x FY23</text>
+                <rect x="220" y="56" width="52" height="60" rx="2" fill="#2E6A4E" stroke="#1A1916" stroke-width="1.1"/>
+                <text x="246" y="49" text-anchor="middle" fill="#2E6A4E" font-size="11.5" font-weight="800" font-family="monospace">3.9x</text>
+                <text x="246" y="130" text-anchor="middle" fill="#2E6A4E" font-size="10" font-weight="700" font-family="monospace">FY25 LIVE</text>
+                <line x1="36" y1="78" x2="282" y2="78" stroke="#8C2B26" stroke-width="1.8" stroke-dasharray="6 4"/>
+                <text x="38" y="72" fill="#8C2B26" font-size="9.5" font-weight="800" font-family="monospace">~3.0x BREAKEVEN</text>
               </svg>
               <span class="cinema-timecode" data-i18n="ep3Dur">EP.03 · 03:50</span>
               <span class="cinema-play-badge" aria-hidden="true">▶</span>
@@ -639,80 +583,8 @@
       </div>
     </section>
 
-    <!-- HALL 04: CYBER ARCADE — King of the City (v2.0 Hong Kong 18 Districts) -->
+    <!-- HALL 04: HONG KONG GAZETTE SUPPLEMENT — King of the City (v2.0 Hong Kong 18 Districts) -->
     <section id="hall-game" class="hall-section hall-cyber" data-hall="04" data-hall-theme="cyber" data-hall-pill="hallPill04">
-      <!-- Animated 60fps 8-Bit Hong Kong Neon Pixel Night Backdrop (active only in cyber theme) -->
-      <div class="cyber-pixel-backdrop" aria-hidden="true">
-        <div class="cyber-horizon-grid"></div>
-
-        <!-- Shimmering HK Pixel Neon Street Sign Frames in Outer Margins -->
-        <div class="pixel-neon-sign pixel-neon-sign--left">
-          <span class="neon-sign-cn">冰室</span>
-          <small class="neon-sign-sub">24H OPEN</small>
-        </div>
-        <div class="pixel-neon-sign pixel-neon-sign--right">
-          <span class="neon-sign-cn">當</span>
-          <small class="neon-sign-sub">HK PAWN</small>
-        </div>
-
-        <!-- Stepped Charcoal Line-Art Victoria Harbour Skyline + Two-Color Letterpress Windows -->
-        <svg class="cyber-skyline-svg" viewBox="0 0 1440 420" preserveAspectRatio="xMidYMax slice">
-          <!-- Distant Letterpress Registration Stars -->
-          <g class="px-stars">
-            <rect class="px-twinkle-a" x="88" y="38" width="4" height="4" fill="#8F2B24"/>
-            <rect class="px-twinkle-b" x="214" y="68" width="4" height="4" fill="#1D5B63"/>
-            <rect class="px-twinkle-c" x="356" y="28" width="5" height="5" fill="#1E1B18"/>
-            <rect class="px-twinkle-d" x="518" y="52" width="4" height="4" fill="#8F2B24"/>
-            <rect class="px-twinkle-a" x="742" y="34" width="4" height="4" fill="#1D5B63"/>
-            <rect class="px-twinkle-c" x="920" y="60" width="4" height="4" fill="#1E1B18"/>
-            <rect class="px-twinkle-b" x="1115" y="30" width="5" height="5" fill="#8F2B24"/>
-            <rect class="px-twinkle-d" x="1290" y="54" width="4" height="4" fill="#1D5B63"/>
-            <rect class="px-twinkle-a" x="1376" y="88" width="4" height="4" fill="#1E1B18"/>
-          </g>
-
-          <!-- Stepped Pen-and-Ink Harbour Skyscraper Silhouettes on Aged Newsprint -->
-          <g fill="rgba(222,208,183,0.68)" stroke="rgba(30,27,24,0.34)" stroke-width="1.3">
-            <path d="M0,420 L0,210 L24,210 L24,174 L68,174 L68,140 L74,140 L74,174 L108,174 L108,246 L136,246 L136,126 L154,126 L154,92 L160,92 L160,126 L196,126 L196,268 L234,268 L234,192 L292,192 L292,294 L350,294 L350,224 L412,224 L412,312 L486,312 L486,252 L554,252 L554,324 L640,324 L640,260 L714,260 L714,320 L792,320 L792,238 L858,238 L858,306 L934,306 L934,198 L996,198 L996,282 L1052,282 L1052,152 L1076,152 L1076,104 L1082,104 L1082,152 L1124,152 L1124,256 L1172,256 L1172,176 L1244,176 L1244,244 L1288,244 L1288,134 L1318,134 L1318,96 L1324,96 L1324,134 L1364,134 L1364,216 L1440,216 L1440,420 Z"/>
-          </g>
-
-          <!-- Two-Color Letterpress Window Lights (Charcoal, Vermilion & Vintage Teal) -->
-          <g class="px-twinkle-a" fill="rgba(29,91,99,0.55)">
-            <rect x="38" y="192" width="6" height="6"/><rect x="54" y="192" width="6" height="6"/>
-            <rect x="38" y="214" width="6" height="6"/><rect x="82" y="204" width="6" height="6"/>
-            <rect x="148" y="146" width="6" height="6"/><rect x="172" y="146" width="6" height="6"/>
-            <rect x="148" y="170" width="6" height="6"/><rect x="172" y="194" width="6" height="6"/>
-            <rect x="952" y="218" width="6" height="6"/><rect x="974" y="240" width="6" height="6"/>
-            <rect x="1068" y="172" width="6" height="6"/><rect x="1096" y="172" width="6" height="6"/>
-            <rect x="1068" y="198" width="6" height="6"/><rect x="1304" y="156" width="6" height="6"/>
-            <rect x="1336" y="156" width="6" height="6"/><rect x="1336" y="182" width="6" height="6"/>
-          </g>
-          <g class="px-twinkle-b" fill="rgba(143,43,36,0.55)">
-            <rect x="54" y="214" width="6" height="6"/><rect x="82" y="228" width="6" height="6"/>
-            <rect x="160" y="158" width="6" height="6"/><rect x="148" y="216" width="6" height="6"/>
-            <rect x="250" y="212" width="6" height="6"/><rect x="270" y="232" width="6" height="6"/>
-            <rect x="368" y="244" width="6" height="6"/><rect x="388" y="264" width="6" height="6"/>
-            <rect x="814" y="258" width="6" height="6"/><rect x="1096" y="198" width="6" height="6"/>
-            <rect x="1192" y="196" width="6" height="6"/><rect x="1218" y="216" width="6" height="6"/>
-            <rect x="1304" y="182" width="6" height="6"/><rect x="1392" y="238" width="6" height="6"/>
-          </g>
-          <g class="px-twinkle-c" fill="rgba(30,27,24,0.45)">
-            <rect x="38" y="238" width="6" height="6"/><rect x="172" y="170" width="6" height="6"/>
-            <rect x="250" y="232" width="6" height="6"/><rect x="270" y="212" width="6" height="6"/>
-            <rect x="506" y="272" width="6" height="6"/><rect x="528" y="272" width="6" height="6"/>
-            <rect x="664" y="280" width="6" height="6"/><rect x="834" y="258" width="6" height="6"/>
-            <rect x="952" y="240" width="6" height="6"/><rect x="1082" y="222" width="6" height="6"/>
-            <rect x="1192" y="216" width="6" height="6"/><rect x="1320" y="206" width="6" height="6"/>
-            <rect x="1410" y="260" width="6" height="6"/>
-          </g>
-          <g class="px-twinkle-d" fill="rgba(168,110,36,0.5)">
-            <rect x="82" y="252" width="6" height="6"/><rect x="160" y="238" width="6" height="6"/>
-            <rect x="368" y="264" width="6" height="6"/><rect x="686" y="280" width="6" height="6"/>
-            <rect x="974" y="218" width="6" height="6"/><rect x="1068" y="222" width="6" height="6"/>
-            <rect x="1218" y="196" width="6" height="6"/><rect x="1392" y="260" width="6" height="6"/>
-          </g>
-        </svg>
-      </div>
-
       <div class="hall-container">
         <div class="broadsheet-folio-bar" aria-hidden="true">
           <span>SECTION D · HONG KONG ARCADE SUPPLEMENT</span>
@@ -722,15 +594,15 @@
         <div class="cyber-stage">
           <article class="cyber-narrative-card" data-cyber-spark data-gsap-reveal>
             <div class="hall-meta-row">
-              <span class="hall-code" data-i18n="h4Code">系列 04 / CYBER ARCADE · 港式商业生存挑战</span>
+              <span class="hall-code" data-i18n="h4Code">第 D 版 / SECTION D · 香江副刊 · 18 区商业生存挑战</span>
               <span class="hall-badge hall-badge--cyber"><i class="live-dot"></i><b data-i18n="h4Status">v2.0 霓虹 18 区可玩版</b></span>
             </div>
             <h2 class="cyber-title" data-i18n="h4Title">城市之王 · King of the City</h2>
             <p class="cyber-lead" data-i18n="h4Lead">揣着第一桶金从深水埗小冰室杀进中环——在寸土寸金的香港 18 区，你撑得过第一年吗？</p>
             <ul class="cyber-bullets">
-              <li><span aria-hidden="true">⚡</span><b data-i18n="h4Bullet1">爆单断货、奇葩碰瓷、西贡外星人……海量荒诞突发事件随时砸脸，一步踏错直接关门吃土！</b></li>
-              <li><span aria-hidden="true">🎲</span><b data-i18n="h4Bullet2">盲盒抽神级店长替你挡刀镇场，从街角小档一路狂开 54 家连锁分店！</b></li>
-              <li><span aria-hidden="true">👑</span><b data-i18n="h4Bullet3">正面硬刚 9 大本土首富对手——你能否一路逆袭，登顶全港首富榜 No.1？</b></li>
+              <li><span class="bullet-num" aria-hidden="true">01</span><b data-i18n="h4Bullet1">爆单断货、奇葩碰瓷、西贡外星人……海量荒诞突发事件随时砸脸，一步踏错直接关门吃土！</b></li>
+              <li><span class="bullet-num" aria-hidden="true">02</span><b data-i18n="h4Bullet2">盲盒抽神级店长替你挡刀镇场，从街角小档一路狂开 54 家连锁分店！</b></li>
+              <li><span class="bullet-num" aria-hidden="true">03</span><b data-i18n="h4Bullet3">正面硬刚 9 大本土首富对手——你能否一路逆袭，登顶全港首富榜 No.1？</b></li>
             </ul>
             <div class="cyber-cta-row">
               <a class="cyber-play-btn" href="./game/" data-i18n="h4PlayBtn">接受挑战 · 开玩《城市之王》 ↗</a>
@@ -798,12 +670,8 @@
       </div>
     </section>
 
-    <!-- HALL 05: PROFILE COLOPHON — Warm Evening Study (Zero Harsh Flash) -->
+    <!-- HALL 05: PROFILE COLOPHON -->
     <section id="profile" class="hall-section hall-profile" data-hall="05" data-hall-theme="profile" data-hall-pill="hallPill05">
-      <div class="profile-colophon-backdrop" aria-hidden="true">
-        <div class="colophon-glow"></div>
-        <div class="colophon-watermark">COLOPHON // HKYHUGH · HKUST SBM</div>
-      </div>
       <div class="hall-container">
         <div class="broadsheet-folio-bar" aria-hidden="true">
           <span>FINAL PAGE · COLOPHON &amp; EDITOR'S NOTE</span>

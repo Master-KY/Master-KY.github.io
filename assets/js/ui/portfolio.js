@@ -30,10 +30,11 @@ const STORYBOARDS = {
           en: "Pop Mart's gross margin climbed from 57.5% in FY2022 to 66.8% in FY2024—leaving traditional toy manufacturing behind and approaching luxury retail."
         },
         bars: [
-          { label: "FY2022", val: "57.5%", pct: 64, tone: "muted" },
-          { label: "FY2023", val: "61.3%", pct: 76, tone: "cobalt" },
-          { label: "FY2024", val: "66.8%", pct: 94, tone: "crimson" }
-        ]
+          { label: "FY2022", val: "57.5%", pct: 57.5, tone: "muted" },
+          { label: "FY2023", val: "61.3%", pct: 61.3, tone: "cobalt" },
+          { label: "FY2024", val: "66.8%", pct: 66.8, tone: "crimson" }
+        ],
+        isZeroScalePct: true
       },
       {
         kicker: { zh: "第二幕 · 核心利润引擎", en: "ACT II · MARGIN ENGINE" },
@@ -43,9 +44,9 @@ const STORYBOARDS = {
           en: "Owning proprietary IPs avoids heavy licensing royalties, while overseas retail pricing carries a structural premium that lifts blended gross margin."
         },
         bars: [
-          { label: "自主/独家 IP", val: "核心护城河", pct: 88, tone: "teal" },
-          { label: "海外收入扩张", val: "高毛利增量", pct: 92, tone: "crimson" },
-          { label: "会员复购粘性", val: "高频连带", pct: 78, tone: "cobalt" }
+          { label: { zh: "自主/独家 IP", en: "Proprietary IP" }, val: { zh: "核心护城河", en: "Core Moat" }, pct: 88, tone: "teal" },
+          { label: { zh: "海外收入扩张", en: "Overseas Mix" }, val: { zh: "高毛利增量", en: "Margin Lift" }, pct: 92, tone: "crimson" },
+          { label: { zh: "会员复购粘性", en: "Member Repeat" }, val: { zh: "高频连带", en: "High Repeat" }, pct: 78, tone: "cobalt" }
         ]
       },
       {
@@ -56,9 +57,9 @@ const STORYBOARDS = {
           en: "Under IFRS 16, store rent shifts out of operating cash flow. Even after deducting full lease principal and interest, real cash conversion stays above 1.0x."
         },
         bars: [
-          { label: "IFRS 账面净利", val: "1.00x 基准", pct: 66, tone: "muted" },
-          { label: "扣租金后真 OCF", val: ">1.2x 充沛", pct: 88, tone: "teal" },
-          { label: "有息负债压力", val: "净现金底座", pct: 92, tone: "cobalt" }
+          { label: { zh: "IFRS 账面净利", en: "IFRS Net Profit" }, val: { zh: "1.00x 基准", en: "1.00x Base" }, pct: 66, tone: "muted" },
+          { label: { zh: "扣租金后真 OCF", en: "Lease-Adj. OCF" }, val: { zh: ">1.2x 充沛", en: ">1.2x Solid" }, pct: 84, tone: "teal" },
+          { label: { zh: "资产负债安全垫", en: "Net-Cash Cushion" }, val: { zh: "净现金底座", en: "Net-Cash Base" }, pct: 90, tone: "teal" }
         ]
       },
       {
@@ -69,10 +70,11 @@ const STORYBOARDS = {
           en: "Top-1 IP revenue share reached 23.3% in FY2024 (above our 20% watch threshold). Valuation requires monitoring multi-IP durability rather than extrapolating peak growth."
         },
         bars: [
-          { label: "审慎观察线", val: "20.0%", pct: 68, tone: "muted" },
-          { label: "Top 1 IP 占比", val: "23.3% 黄灯", pct: 82, tone: "amber" },
-          { label: "言行核验得分", val: "91.7 / 100", pct: 91, tone: "teal" }
-        ]
+          { label: { zh: "审慎观察线", en: "Watch Threshold" }, val: "20.0%", pct: 20, tone: "muted" },
+          { label: { zh: "Top 1 IP 占比", en: "Top-1 IP Share" }, val: { zh: "23.3% 黄灯", en: "23.3% Watch" }, pct: 23.3, tone: "amber" },
+          { label: { zh: "言行核验得分", en: "Say–Do Score" }, val: "91.7 / 100", pct: 91.7, tone: "teal" }
+        ],
+        isZeroScalePct: true
       }
     ]
   },
@@ -88,9 +90,9 @@ const STORYBOARDS = {
           en: "Under accrual accounting, revenue is booked upon delivery. Rising receivables or inventory can inflate reported earnings while operating cash lags behind."
         },
         bars: [
-          { label: "现金奶牛标准", val: "OCF/NI ≥ 1.1x", pct: 92, tone: "teal" },
-          { label: "稳健匹配区间", val: "0.85x – 1.1x", pct: 74, tone: "cobalt" },
-          { label: "应收存货预警", val: "OCF/NI < 0.85x", pct: 44, tone: "crimson" }
+          { label: { zh: "现金奶牛标准", en: "Cash Cow" }, val: "OCF/NI ≥ 1.1x", pct: 92, tone: "teal" },
+          { label: { zh: "稳健匹配区间", en: "Solid Match" }, val: "0.85x – 1.1x", pct: 74, tone: "cobalt" },
+          { label: { zh: "应收存货预警", en: "Accrual Watch" }, val: "OCF/NI < 0.85x", pct: 44, tone: "crimson" }
         ]
       },
       {
@@ -101,9 +103,9 @@ const STORYBOARDS = {
           en: "Non-GAAP earnings often exclude stock-based compensation (SBC), yet equity grants dilute shareholders. Deducting SBC reveals true owner free cash flow."
         },
         bars: [
-          { label: "NVDA 官方 FCF", val: "US$96.6B", pct: 90, tone: "teal" },
-          { label: "扣 SBC 现金转化", val: "0.75x 黄灯", pct: 64, tone: "amber" },
-          { label: "表外供应承诺", val: "1.52x COGS 红灯", pct: 94, tone: "crimson" }
+          { label: { zh: "NVDA 官方 FCF", en: "NVDA Official FCF" }, val: "US$96.6B", pct: 90, tone: "teal" },
+          { label: { zh: "扣 SBC 现金转化", en: "Ex-SBC Cash Conv." }, val: { zh: "0.75x 黄灯", en: "0.75x Watch" }, pct: 64, tone: "amber" },
+          { label: { zh: "表外供应承诺", en: "Off-BS Supply" }, val: { zh: "1.52x COGS 红灯", en: "1.52x COGS Red" }, pct: 94, tone: "crimson" }
         ]
       },
       {
@@ -114,22 +116,22 @@ const STORYBOARDS = {
           en: "Customer deposits are bank liabilities, making corporate net-cash metrics meaningless. Instead, inspect Stage 3 credit provisions, RoTE bridges, and CET1 ratios."
         },
         bars: [
-          { label: "HSBC 核心 RoTE", val: "17.2%", pct: 88, tone: "cobalt" },
-          { label: "CET1 资本充足率", val: "14.9% 绿灯", pct: 82, tone: "teal" },
-          { label: "信用成本观察", val: "39.7 bps 黄灯", pct: 58, tone: "amber" }
+          { label: { zh: "HSBC 核心 RoTE", en: "HSBC Core RoTE" }, val: "17.2%", pct: 86, tone: "cobalt" },
+          { label: { zh: "CET1 资本充足率", en: "CET1 Capital" }, val: { zh: "14.9% 绿灯", en: "14.9% Green" }, pct: 75, tone: "teal" },
+          { label: { zh: "信用成本观察", en: "Credit Cost" }, val: { zh: "39.7 bps 黄灯", en: "39.7 bps Watch" }, pct: 58, tone: "amber" }
         ]
       },
       {
         kicker: { zh: "第四幕 · 跨市场统一标尺", en: "ACT IV · ONE CONSISTENT RULER" },
         title: { zh: "三表交叉印证：利润看质量，资产看安全垫", en: "Cross-check all three statements before valuing growth" },
         body: {
-          zh: "在《百企财报数据库》中，我们将实体企业与金融机构严格分轨，并追踪连续 3–4 年现金含金量与健康分轨迹，快速筛出真复利标的。",
-          en: "Our 118-company archive separates financial and non-financial regimes, pairing cash conversion with 3–4 year health trajectories to filter durable compounders."
+          zh: "在《599 企财报数据库》中，我们将实体企业、金融、REIT 与公用事业严格分轨，追踪连续多年现金含金量与健康分轨迹，快速筛出真复利标的。",
+          en: "Our 599-company archive separates General, Financial, REIT, and Utility regimes, pairing cash conversion with multi-year health trajectories to filter durable compounders."
         },
         bars: [
-          { label: "入库跨市场标的", val: "118 家", pct: 92, tone: "cobalt" },
-          { label: "经核验年度记录", val: "458 份年报", pct: 96, tone: "teal" },
-          { label: "长期复利候选", val: "32 家入选", pct: 56, tone: "crimson" }
+          { label: { zh: "入库跨市场标的", en: "Equities Indexed" }, val: { zh: "599 家", en: "599 Cos" }, pct: 92, tone: "cobalt" },
+          { label: { zh: "多年期年度记录", en: "Annual Filings" }, val: { zh: "2,376 份", en: "2,376 Rows" }, pct: 96, tone: "teal" },
+          { label: { zh: "Tier 1 精审旗舰", en: "Tier 1 Audited" }, val: { zh: "14 家旗舰", en: "14 Flagships" }, pct: 64, tone: "crimson" }
         ]
       }
     ]
@@ -146,10 +148,11 @@ const STORYBOARDS = {
           en: "Each table's bill minus ingredient cost yields contribution margin. Daily contribution must first cover fixed rent and base payroll before generating store profit."
         },
         bars: [
-          { label: "食材可变成本", val: "~40.5% 营收", pct: 62, tone: "muted" },
-          { label: "人工+租金刚性率", val: "35.3% 营收", pct: 56, tone: "cobalt" },
-          { label: "单店边际贡献率", val: "59.5% 毛利空间", pct: 86, tone: "teal" }
-        ]
+          { label: { zh: "食材可变成本", en: "Food Cost Ratio" }, val: { zh: "~40.5% 营收", en: "~40.5% Rev" }, pct: 40.5, tone: "muted" },
+          { label: { zh: "人工+租金刚性率", en: "Labor + Rent" }, val: { zh: "35.3% 营收", en: "35.3% Rev" }, pct: 35.3, tone: "cobalt" },
+          { label: { zh: "单店边际贡献率", en: "Contribution" }, val: { zh: "59.5% 毛利", en: "59.5% GM" }, pct: 59.5, tone: "teal" }
+        ],
+        isZeroScalePct: true
       },
       {
         kicker: { zh: "第二幕 · 翻台率经营杠杆", en: "ACT II · OPERATING LEVERAGE" },
@@ -159,9 +162,9 @@ const STORYBOARDS = {
           en: "Below ~3.0x daily turns, rigid fixed costs overwhelm store margins. Once turns reach 3.9x, fixed costs are covered and incremental tables flow heavily to operating profit."
         },
         bars: [
-          { label: "低迷期亏算模拟", val: "2.2x 亏损区", pct: 46, tone: "crimson" },
-          { label: "单店盈亏平衡点", val: "~3.0x 保本线", pct: 66, tone: "amber" },
-          { label: "海底捞 FY25 实际", val: "3.9x 盈利区", pct: 90, tone: "teal" }
+          { label: { zh: "低迷期亏损模拟", en: "Downturn Zone" }, val: { zh: "2.2x 亏损区", en: "2.2x Loss" }, pct: 44, tone: "crimson" },
+          { label: { zh: "单店盈亏平衡点", en: "Breakeven Line" }, val: { zh: "~3.0x 保本线", en: "~3.0x Even" }, pct: 60, tone: "amber" },
+          { label: { zh: "海底捞 FY25 实际", en: "FY25 Actual" }, val: { zh: "3.9x 盈利区", en: "3.9x Profit" }, pct: 78, tone: "teal" }
         ]
       },
       {
@@ -172,9 +175,9 @@ const STORYBOARDS = {
           en: "Deducting IFRS 16 lease payments yields RMB 4,640.4m in lease-adjusted OCF, and RMB 2,953.5m in true free cash flow after capital expenditures."
         },
         bars: [
-          { label: "租金还原后 OCF", val: "RMB 4,640m", pct: 92, tone: "cobalt" },
-          { label: "真实自由现金流", val: "RMB 2,954m", pct: 74, tone: "teal" },
-          { label: "现金含金量倍比", val: "1.15x 绿灯", pct: 84, tone: "teal" }
+          { label: { zh: "租金还原后 OCF", en: "Lease-Adj. OCF" }, val: "RMB 4,640m", pct: 92, tone: "cobalt" },
+          { label: { zh: "真实自由现金流", en: "Lease-Adj. FCF" }, val: "RMB 2,954m", pct: 59, tone: "teal" },
+          { label: { zh: "现金含金量倍比", en: "OCF / NI Ratio" }, val: { zh: "1.15x 绿灯", en: "1.15x Green" }, pct: 84, tone: "teal" }
         ]
       },
       {
@@ -185,9 +188,9 @@ const STORYBOARDS = {
           en: "High dividend payouts reward shareholders in a mature store phase, though an 86.0% payout ratio triggers a yellow watch flag against annual FCF coverage."
         },
         bars: [
-          { label: "净现金安全垫", val: "正净现金底座", pct: 82, tone: "teal" },
-          { label: "当年宣派派息率", val: "86.0% 黄灯", pct: 86, tone: "amber" },
-          { label: "口袋工具箱实测", val: "可自设租金推演", pct: 94, tone: "crimson" }
+          { label: { zh: "净现金安全垫", en: "Net-Cash Cushion" }, val: { zh: "正净现金底座", en: "Net-Cash Base" }, pct: 82, tone: "teal" },
+          { label: { zh: "当年宣派派息率", en: "Declared Payout" }, val: { zh: "86.0% 黄灯", en: "86.0% Watch" }, pct: 86, tone: "amber" },
+          { label: { zh: "口袋工具箱实测", en: "Pocket Toolkit" }, val: { zh: "可自设租金推演", en: "Custom Rent Sim" }, pct: 94, tone: "crimson" }
         ]
       }
     ]
@@ -223,32 +226,42 @@ function syncCoolLabsLink() {
 
 function buildStoryboardSvg(epCode, act, actIdx, totalActs) {
   const toneColors = {
-    crimson: { fill: "#8F2B24", stroke: "#1E1B18", text: "#8F2B24" },
-    cobalt: { fill: "rgba(43, 76, 126, 0.24)", stroke: "#2B4C7E", text: "#24426E" },
-    teal: { fill: "rgba(31, 87, 75, 0.22)", stroke: "#1F574B", text: "#1F574B" },
-    amber: { fill: "rgba(154, 91, 19, 0.22)", stroke: "#8C5612", text: "#7D460B" },
-    muted: { fill: "rgba(30, 27, 24, 0.14)", stroke: "#5B5348", text: "#4A433A" }
+    crimson: { fill: "#8C2B26", stroke: "#1A1916", text: "#8C2B26" },
+    cobalt: { fill: "rgba(75, 93, 115, 0.24)", stroke: "#4B5D73", text: "#4B5D73" },
+    teal: { fill: "rgba(46, 106, 78, 0.22)", stroke: "#2E6A4E", text: "#2E6A4E" },
+    amber: { fill: "rgba(169, 113, 40, 0.22)", stroke: "#A97128", text: "#8A5A1A" },
+    muted: { fill: "rgba(26, 25, 22, 0.13)", stroke: "#5F5A51", text: "#4F4A42" }
   };
+  const trackX = 138;
+  const trackW = 240;
   const rowsSvg = act.bars.map((bar, i) => {
-    const y = 52 + i * 34;
-    const width = Math.max(24, Math.round((bar.pct / 100) * 238));
+    const y = 44 + i * 28;
+    const width = Math.max(8, Math.round((Math.max(0, Math.min(100, bar.pct)) / 100) * trackW));
     const c = toneColors[bar.tone] || toneColors.cobalt;
     const labelText = localize(typeof bar.label === "string" ? { zh: bar.label, en: bar.label } : bar.label);
     const valText = localize(typeof bar.val === "string" ? { zh: bar.val, en: bar.val } : bar.val);
     return `
-      <text x="26" y="${y + 13}" fill="#3A332B" font-size="11" font-weight="600">${esc(labelText)}</text>
-      <rect x="136" y="${y}" width="244" height="17" rx="1.5" fill="rgba(30,27,24,0.07)"/>
-      <rect x="136" y="${y}" width="${width}" height="17" rx="1.5" fill="${c.fill}" stroke="${c.stroke}" stroke-width="1.1"/>
-      <text x="488" y="${y + 13}" text-anchor="end" fill="${c.text}" font-size="11.5" font-weight="700">${esc(valText)}</text>
+      <text x="24" y="${y + 12}" fill="#1A1916" font-size="10.5" font-weight="600">${esc(labelText)}</text>
+      <rect x="${trackX}" y="${y}" width="${trackW}" height="15" rx="1.5" fill="rgba(26,25,22,0.08)"/>
+      <rect x="${trackX}" y="${y}" width="${width}" height="15" rx="1.5" fill="${c.fill}" stroke="${c.stroke}" stroke-width="1"/>
+      <text x="488" y="${y + 12}" text-anchor="end" fill="${c.text}" font-size="11" font-weight="700">${esc(valText)}</text>
     `;
   }).join("");
 
-  return `<svg class="sb-plate-svg" viewBox="0 0 512 172" role="img" aria-label="${esc(localize(act.title))}">
-    <rect x="1" y="1" width="510" height="170" fill="#F3E9D5" stroke="rgba(30,27,24,0.3)" stroke-width="1"/>
-    <path d="M12 24 V12 H24 M488 12 H500 V24 M12 148 V160 H24 M488 160 H500 V148" fill="none" stroke="rgba(30,27,24,0.45)" stroke-width="1.3"/>
-    <text x="26" y="28" fill="#8F2B24" font-size="10.5" font-weight="700" letter-spacing="1.1">${esc(epCode)} // FRAME 0${actIdx + 1} OF 0${totalActs}</text>
-    <line x1="26" y1="37" x2="488" y2="37" stroke="rgba(30,27,24,0.18)" stroke-width="1"/>
+  const axisSvg = act.isZeroScalePct ? `
+    <line x1="${trackX}" y1="128" x2="${trackX + trackW}" y2="128" stroke="rgba(26,25,22,0.22)" stroke-width="0.9"/>
+    <text x="${trackX}" y="139" fill="#5F5A51" font-size="9">0%</text>
+    <text x="${trackX + trackW / 2}" y="139" text-anchor="middle" fill="#5F5A51" font-size="9">50%</text>
+    <text x="${trackX + trackW}" y="139" text-anchor="end" fill="#5F5A51" font-size="9">100%</text>
+  ` : "";
+
+  return `<svg class="sb-plate-svg" viewBox="0 0 512 146" role="img" aria-label="${esc(localize(act.title))}">
+    <rect x="1" y="1" width="510" height="144" fill="#F5F1E8" stroke="#DFD7C8" stroke-width="1"/>
+    <path d="M12 22 V12 H22 M490 12 H500 V22 M12 124 V134 H22 M490 134 H500 V124" fill="none" stroke="rgba(26,25,22,0.35)" stroke-width="1.2"/>
+    <text x="24" y="25" fill="#8C2B26" font-size="10" font-weight="700" letter-spacing="1">${esc(epCode)} // FRAME 0${actIdx + 1} OF 0${totalActs}</text>
+    <line x1="24" y1="33" x2="488" y2="33" stroke="#DFD7C8" stroke-width="1"/>
     ${rowsSvg}
+    ${axisSvg}
   </svg>`;
 }
 

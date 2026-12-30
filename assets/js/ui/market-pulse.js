@@ -52,6 +52,25 @@ function directionMark(direction) {
 }
 
 function renderMacro(anchor) {
+  if (anchor.id === "fx_cross" && finite(anchor.value) && finite(anchor.secondaryValue)) {
+    return `<div class="pulse-anchor-row pulse-anchor-row--fx">
+      <div class="pulse-anchor-copy">
+        <strong>${esc(localize(anchor.name))}</strong>
+        <span>${esc(localize(anchor.roleNote))}</span>
+      </div>
+      <div class="pulse-anchor-value pulse-anchor-value--fx">
+        <div class="fx-pair-item">
+          <small class="fx-pair-tag">USD/HKD</small>
+          <strong>${number(anchor.value, 2)}</strong>
+          <span class="market-change ${esc(anchor.direction)}">${directionMark(anchor.direction)} ${esc(anchor.changeDisplay)}</span>
+        </div>
+        <div class="fx-pair-item">
+          <small class="fx-pair-tag">RMB/HKD</small>
+          <strong>${number(anchor.secondaryValue, 3)}</strong>
+        </div>
+      </div>
+    </div>`;
+  }
   return `<div class="pulse-anchor-row">
     <div class="pulse-anchor-copy">
       <strong>${esc(localize(anchor.name))}</strong>

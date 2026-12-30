@@ -91,9 +91,19 @@ export function getGachaRefreshCost(state = STATE) {
   return Math.round((9000 + (state.gachaRefreshCountToday || 0) * 4500) * actScale);
 }
 
-export function buildRandomManagerName() {
-  const s = pickRandom(DB.namePool.surnames) || { sc: "陈", tc: "陳", en: "Chan" };
-  const n = pickRandom(DB.namePool.nicknames) || { sc: "算盘精", tc: "算盤精", en: "Abacus Pro" };
+export function buildRandomManagerName(usedSurnames = null, usedNicknames = null) {
+  const allSurnames = DB.namePool.surnames || [];
+  const allNicknames = DB.namePool.nicknames || [];
+  const availSurnames = usedSurnames
+    ? allSurnames.filter((x) => !usedSurnames.has(x.sc))
+    : allSurnames;
+  const availNicknames = usedNicknames
+    ? allNicknames.filter((x) => !usedNicknames.has(x.sc))
+    : allNicknames;
+  const s = pickRandom(availSurnames.length ? availSurnames : allSurnames) || { sc: "陈", tc: "陳", en: "Chan" };
+  const n = pickRandom(availNicknames.length ? availNicknames : allNicknames) || { sc: "算盘精", tc: "算盤精", en: "Abacus Pro" };
+  if (usedSurnames) usedSurnames.add(s.sc);
+  if (usedNicknames) usedNicknames.add(n.sc);
   return {
     sc: `${s.sc}店长 ·「${n.sc}」`,
     tc: `${s.tc}店長 ·「${n.tc}」`,
@@ -117,6 +127,10 @@ export function rollGachaCandidates(state = STATE, free = false) {
   const luckFloor = state.uniProgress?.luckFloor || 0;
 
   const pool = [];
+  const usedTraitIds = new Set();
+  const usedSurnames = new Set();
+  const usedNicknames = new Set();
+
   for (let i = 0; i < 3; i++) {
     const roll = Math.random() * 100;
     let rarity = "R";
@@ -132,7 +146,9 @@ export function rollGachaCandidates(state = STATE, free = false) {
     }
 
     const traitsList = DB.gachaTraitsByRarity[rarity] || DB.gachaTraitsByRarity.R;
-    const trait = pickRandom(traitsList) || DB.traits[0];
+    const distinctTraits = traitsList.filter((tr) => !usedTraitIds.has(tr.id));
+    const trait = pickRandom(distinctTraits.length ? distinctTraits : traitsList) || DB.traits[0];
+    if (trait?.id) usedTraitIds.add(trait.id);
 
     const baseRange =
       rarity === "SSR" ? [70, 90] : rarity === "SR" ? [48, 74] : [26, 54];
@@ -143,7 +159,7 @@ export function rollGachaCandidates(state = STATE, free = false) {
 
     pool.push({
       id: `cand_${state.day}_${state.nextManagerSeq++}`,
-      name: buildRandomManagerName(),
+      name: buildRandomManagerName(usedSurnames, usedNicknames),
       rarity,
       ops,
       pr,

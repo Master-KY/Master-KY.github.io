@@ -517,6 +517,102 @@ function buildOverviewKpis() {
   ];
 }
 
+const FORENSIC_FORMULA_ZH = {
+  // 0005.HK 汇丰控股
+  bank_nim_resilience: "净利息收入 ÷ 平均生息资产 × 100%",
+  bank_credit_cost_and_ecl: "预期信用减值准备 (ECL) ÷ 平均客户贷款总额 × 10,000（基点）",
+  bank_stage3_npl_ratio: "第三阶段（不良）客户贷款总额 ÷ 客户贷款总额 × 100%",
+  bank_cet1_capital_buffer: "核心一级资本 (CET1) ÷ 风险加权资产 (RWA) × 100%",
+  bank_cost_to_income_efficiency: "列账营业支出 ÷ 列账营业收入 × 100%",
+  bank_loan_to_deposit_liquidity: "客户贷款净额 ÷ 客户存款总额 × 100%",
+  // 0700.HK 腾讯控股
+  tech_cash_conversion_fcf: "官方自由现金流 (FCF) ÷ Non-IFRS 归母净利润",
+  tech_non_ifrs_quality_gap: "|Non-IFRS 归母净利 − IFRS 归母净利| ÷ IFRS 归母净利",
+  tech_ai_capex_intensity: "总资本开支 (CapEx) ÷ 总收入",
+  tech_sbc_buyback_offset: "股份支付薪酬 (SBC) ÷ 现金股份回购支出",
+  tech_deferred_revenue_buffer: "递延收入总额 ÷ 增值服务 (VAS) 收入",
+  tech_investment_balance_sheet_exposure: "股权投资组合账面价值 ÷ 总资产",
+  // 1299.HK 友邦保险
+  ins_vonb_margin_quality: "新业务价值 (VONB) ÷ 年化新保费 (ANP) × 100%",
+  ins_csm_replenishment: "新业务合约服务边际 (CSM) ÷ 当期 CSM 释放额",
+  ins_opat_earnings_quality: "|税后营运溢利 (OPAT) − IFRS 净利润| ÷ OPAT × 100%",
+  ins_ufsg_capital_return_coverage: "基本自由盈余产生 (UFSG) ÷ 税后营运溢利 (OPAT) × 100%",
+  ins_ev_operating_variance: "内含价值营运溢利 ÷ 期初内含价值 (EV) × 100%",
+  ins_lcsm_solvency_buffer: "集团监管合资格资本资源 ÷ 集团规定资本要求 (GPCR) × 100%",
+  // 6862.HK 海底捞
+  hdl_lease_adjusted_cash_quality: "(IFRS 经营现金流 − 租赁本息现金流出) ÷ IFRS 净利润",
+  hdl_table_turnover_health: "餐厅平均翻台率（次/天）",
+  hdl_labor_and_rent_rigidity: "(员工成本 + 使用权资产折旧 + 物业租金及相关开支) ÷ 总收入 × 100%",
+  hdl_store_impairment_ratio: "物业设备及使用权资产减值损失 ÷ 经营利润 (EBIT) × 100%",
+  hdl_lease_leverage_rigidity: "IFRS 16 租赁负债总额 ÷ 经营利润 (EBIT)",
+  hdl_payout_sustainability: "宣派股息总额 ÷ 归属股东净利润 × 100%",
+  // 9992.HK 泡泡玛特
+  ifrs16_cash_quality: "(经营现金流 − IFRS 16 租赁本息流出) ÷ IFRS 净利润",
+  inventory_divergence_and_provision: "存货净额增速 − 收入增速；平均存货 ÷ 销售成本 × 365；跌价准备 ÷ 存货原值",
+  ip_concentration_risk: "第一大 IP 收入 ÷ 总收入；前五大 IP 收入合计 ÷ 总收入",
+  non_ifrs_sbc_gap: "(Non-IFRS 净利 ÷ IFRS 净利 − 1) × 100%；SBC ÷ IFRS 净利 × 100%",
+  ar_channel_stuffing_check: "贸易应收款增速 vs 海外收入增速；平均应收账款 ÷ 总收入 × 365",
+  lease_leverage_rigidity: "IFRS 16 租赁负债总额 ÷ 经营利润 (EBIT)",
+  // AAPL.US 苹果
+  fcf_cash_quality: "(经营现金流 − 资本开支 CapEx) ÷ GAAP 净利润",
+  negative_working_capital_ccc: "存货天数 (DIO) + 应收天数 (DSO) − 应付天数 (DPO)（严格剔除非贸易应收）",
+  capital_return_equity_leverage: "有息债务总额 ÷ 股东权益总额",
+  sbc_buyback_dilution_offset: "股份支付薪酬 (SBC) ÷ GAAP 净利润 × 100%（并单列 SBC ÷ 现金回购）",
+  greater_china_geo_risk: "大中华区收入 ÷ 总收入 × 100%",
+  services_profit_concentration: "服务业务毛利 ÷ 总毛利 × 100%",
+  // CB.US 安达保险
+  pc_combined_ratio_discipline: "(产险赔付及理赔费用 + 保单获取成本 + 管理费用) ÷ 产险已赚净保费 × 100%",
+  pc_cay_ex_cat_underwriting: "列报综合成本率 − 巨灾损失百分点 − 往期准备金发展百分点",
+  pc_catastrophe_loss_load: "产险巨灾净损失 ÷ 产险已赚净保费 × 100%",
+  pc_reserve_development_integrity: "往期准备金发展对综合成本率的影响（负值代表准备金审慎释放）",
+  pc_goodwill_intangible_overhang: "(商誉 + 无形资产净额) ÷ 归属股东权益 × 100%",
+  pc_financial_leverage_and_aoci: "金融债务总额 ÷ (金融债务总额 + 归属股东权益) × 100%",
+  // COST.US 好市多
+  retail_membership_profit_concentration: "会员费收入 ÷ 经营利润 (EBIT) × 100%",
+  retail_merchandise_margin_discipline: "(商品净销售额 − 商品销售成本) ÷ 商品净销售额 × 100%",
+  retail_renewal_and_deferred_quality: "全球会员续费率（%）",
+  retail_ap_inventory_float: "应付账款 ÷ 商品存货 × 100%",
+  retail_fcf_cash_conversion: "(经营现金流 − 资本开支) ÷ 净利润 × 100%",
+  retail_sbc_buyback_dilution_check: "股份支付薪酬 (SBC) ÷ 现金回购支出 × 100%",
+  // GS.US 高盛
+  ib_comp_to_revenue_ratio: "员工薪酬及福利支出 ÷ 总净收入 × 100%",
+  ib_efficiency_ratio: "总营业费用 ÷ 总净收入 × 100%",
+  ib_awm_revenue_durability: "资产与财富管理 (AWM) 净收入 ÷ 总净收入 × 100%",
+  ib_level3_fair_value_opacity: "第三层级公允价值资产 (Level 3) ÷ 普通股股东权益 × 100%",
+  ib_cet1_capital_buffer: "标准法核心一级资本 (CET1) ÷ 标准法风险加权资产 × 100%",
+  ib_slr_leverage_headroom: "一级资本 ÷ 补充杠杆率风险敞口总额 (SLR) × 100%",
+  // LLY.US 礼来
+  pharma_single_molecule_concentration: "(Mounjaro + Zepbound 收入) ÷ 总收入 × 100%",
+  pharma_gtn_rebate_accrual_ratio: "销售返利与折扣计提余额 ÷ 总收入 × 100%",
+  pharma_acquired_iprd_drag: "外购在研研发费用 (IPR&D) ÷ (税前利润 + 外购 IPR&D) × 100%",
+  pharma_fcf_cash_conversion: "(经营现金流 − 物业设备资本开支) ÷ GAAP 净利润 × 100%",
+  pharma_cip_manufacturing_overhang: "在建工程 (CIP) ÷ 物业及设备净额 × 100%",
+  pharma_wholesaler_and_leverage_check: "净债务 ÷ (核心 EBIT + 折旧摊销 D&A)",
+  // NVDA.US 英伟达
+  semi_supply_commitment_overhang: "供应链与采购承诺总额 ÷ 年度销售成本",
+  semi_customer_concentration: "披露占比 ≥10% 直接客户收入份额合计",
+  semi_inventory_provision_drag: "存货及采购承诺减值计提 ÷ 总收入 × 100%",
+  semi_sbc_adjusted_cash_conversion: "(官方自由现金流 − 股份支付薪酬 SBC) ÷ GAAP 净利润",
+  semi_receivables_dso_quality: "平均应收账款 ÷ 总收入 × 365（天）",
+  semi_cloud_and_equity_exposure: "(多年期云服务协议承诺 + 非上市战略股权) ÷ 股东权益总额 × 100%",
+  // TSM.US 台积电
+  foundry_capex_intensity: "资本开支总额 (CapEx) ÷ 总收入 × 100%",
+  foundry_customer_concentration: "第一大客户收入 ÷ 总收入 × 100%",
+  foundry_depreciation_wall: "年度折旧与摊销 (D&A) ÷ 总收入 × 100%",
+  foundry_advanced_node_moat: "7nm 及以下先进制程晶圆收入占比（%）",
+  foundry_fcf_dividend_coverage: "自由现金流 (FCF) ÷ 已付现金股息",
+  foundry_net_cash_fortress: "(现金及有价证券 − 有息债务) ÷ 股东权益总额 × 100%"
+};
+
+const FORENSIC_FORMULA_EN_FALLBACK = {
+  foundry_capex_intensity: "Capital expenditures / Total revenue × 100",
+  foundry_customer_concentration: "Largest customer revenue / Total revenue × 100",
+  foundry_depreciation_wall: "Depreciation & amortization / Total revenue × 100",
+  foundry_advanced_node_moat: "7nm & below advanced-node wafer revenue share (%)",
+  foundry_fcf_dividend_coverage: "Free cash flow / Cash dividends paid",
+  foundry_net_cash_fortress: "(Cash & marketable securities − Total debt) / Total equity × 100"
+};
+
 function renderOverview() {
   const { data } = state;
   const years = data.meta.fiscalYears;
@@ -526,7 +622,11 @@ function renderOverview() {
   const marketPrefix = state.activeCompanyMeta?.market ? `${state.activeCompanyMeta.market} · ` : "";
   const unitText = localize(data.meta.unitLabel) || data.meta.unit;
 
-  $("#company-name").textContent = `${localize(data.meta.name)} · ${data.meta.ticker}`;
+  const companyDisplayName = localize(data.meta.name);
+  $("#company-name").textContent = `${companyDisplayName} · ${data.meta.ticker}`;
+  try {
+    document.title = `${companyDisplayName} (${data.meta.ticker}) — ${t("docTitleWorkbench")}`;
+  } catch (_) {}
   $("#company-tagline").textContent = localize(data.meta.tagline);
   $("#nav-company-ticker").textContent = data.meta.ticker;
   $("#nav-company-market").textContent = `${marketPrefix}${std} / ${tradingCurrency()}`;
@@ -602,13 +702,14 @@ function renderMainChart() {
         : (income.operatingMarginPct || []);
   const marginDigits = hasNim ? 2 : 1;
 
+  const unitText = localize(state.data.meta.unitLabel) || reportingUnitShort();
   const config = {
-    revenue: { values: revenueSeries, title: revenueOptionLabel, formatter: (v) => number(v, Math.abs(v) >= 1000 ? 0 : 1) },
-    profit: { values: profitSeries, title: profitOptionLabel, formatter: (v) => number(v, 0) },
-    margin: { values: marginSeries, title: marginOptionLabel, formatter: (v) => percent(v, marginDigits) }
+    revenue: { values: revenueSeries, title: revenueOptionLabel, formatter: (v) => number(v, Math.abs(v) >= 1000 ? 0 : 1), unit: unitText },
+    profit: { values: profitSeries, title: profitOptionLabel, formatter: (v) => number(v, 0), unit: unitText },
+    margin: { values: marginSeries, title: marginOptionLabel, formatter: (v) => percent(v, marginDigits), unit: "%" }
   }[state.chartMetric];
 
-  $("#main-chart").innerHTML = lineChart({ labels: state.data.meta.fiscalYears, values: config.values, title: config.title, formatter: config.formatter });
+  $("#main-chart").innerHTML = lineChart({ labels: state.data.meta.fiscalYears, values: config.values, title: config.title, formatter: config.formatter, unit: config.unit });
   const select = $("#chart-metric");
   select.options[0].textContent = revenueOptionLabel;
   select.options[1].textContent = profitOptionLabel;
@@ -641,25 +742,70 @@ function splitExecutiveLead(rawText) {
   return { lead: text, rest: "" };
 }
 
+function inferPillDimension(rawText, matchIndex, valText) {
+  const isEn = currentLanguage() === "en";
+  const prefix = rawText.slice(Math.max(0, matchIndex - 22), matchIndex).trim();
+  const suffix = rawText.slice(matchIndex + valText.length, matchIndex + valText.length + 16).trim();
+  const windowText = `${prefix} ${suffix}`.toLowerCase();
+
+  if (/1\/\d+/.test(valText)) {
+    return tr("隐藏概率", "Odds");
+  }
+  const rules = [
+    [/毛利率|gross margin/, "毛利率", "GM"],
+    [/净利率|net margin/, "净利率", "Net Margin"],
+    [/经营利润率|营业利润率|operating margin|ebit/, "经营利润率", "EBIT"],
+    [/复购|repeat|续费|renewal/, "复购/续费", "Retention"],
+    [/海外|国际|overseas|international/, "海外表现", "Overseas"],
+    [/门店|单店|store|翻台|turnover/, "门店指标", "Store KPI"],
+    [/毛利|gross profit/, "毛利贡献", "GP"],
+    [/收入占比|营收占比|revenue share|占比|share/, "收入占比", "Share"],
+    [/收入|营收|revenue|sales/, "收入指标", "Revenue"],
+    [/现金流|cash flow|fcf|ocf/, "现金流", "Cash"],
+    [/会员|用户|活跃|member|active|mau/, "用户规模", "Users"],
+    [/回购|buyback|分红|dividend|派息/, "股东回报", "Return"],
+    [/市占|份额|market share/, "市占率", "Share"],
+    [/增速|增长|cagr|growth|yoy|同比/, "同比增速", "Growth"],
+    [/研发|r&d|capex|资本开支/, "投入强度", "Spend"],
+    [/roe|rote|roic/, "资本回报", "Return"],
+    [/息差|nim|成本收入|cir|cet1|不良|npl/, "银行指标", "Bank KPI"],
+    [/vonb|csm|ev|保费|承保|综合成本/, "保险指标", "Ins. KPI"]
+  ];
+  for (const [re, zhLbl, enLbl] of rules) {
+    if (re.test(windowText)) return tr(zhLbl, enLbl);
+  }
+  if (valText.includes("→")) return tr("变化区间", "Trend");
+  return isEn ? "Signal" : tr("关键量化", "Signal");
+}
+
 function extractMetricPills(rawText, limit = 3) {
   const text = String(rawText ?? "");
   if (!text) return [];
   const found = [];
-  const pushUnique = (val) => {
+  const pushUnique = (val, matchIndex) => {
     const clean = val.trim();
-    if (clean && !found.includes(clean) && found.length < limit) found.push(clean);
+    if (clean && !found.some((item) => item.val === clean) && found.length < limit) {
+      const ctxStart = Math.max(0, matchIndex - 20);
+      const ctxEnd = Math.min(text.length, matchIndex + clean.length + 24);
+      const context = text.slice(ctxStart, ctxEnd).replace(/\s+/g, " ").trim();
+      found.push({
+        dim: inferPillDimension(text, matchIndex, clean),
+        val: clean,
+        context
+      });
+    }
   };
   const shiftRe = /([+-]?\d+(?:,\d{3})*(?:\.\d+)?(?:\s*(?:%|pp|bps|x)))\s*(?:跃升至|升至|提升至|下降至|微降至|降至|扩张至|至|to|→)\s*([+-]?\d+(?:,\d{3})*(?:\.\d+)?(?:\s*(?:%|pp|bps|x)))/gi;
   let m;
   while ((m = shiftRe.exec(text)) !== null) {
-    pushUnique(`${m[1].replace(/\s+/g, "")} → ${m[2].replace(/\s+/g, "")}`);
+    pushUnique(`${m[1].replace(/\s+/g, "")} → ${m[2].replace(/\s+/g, "")}`, m.index);
   }
   const tokenRe = /(?:HK\$|US\$|RMB\s*)?[+-−]?\d+(?:,\d{3})*(?:\.\d+)?(?:\s*(?:%|pp|bps|x|B|M|百万人|百萬人))|\b1\/\d+\b/g;
   while ((m = tokenRe.exec(text)) !== null) {
     const tok = m[0].trim();
     if (/^(?:19|20)\d{2}$/.test(tok)) continue;
-    if (found.some((existing) => existing.includes(tok))) continue;
-    pushUnique(tok);
+    if (found.some((existing) => existing.val.includes(tok))) continue;
+    pushUnique(tok, m.index);
   }
   return found;
 }
@@ -681,7 +827,7 @@ function renderBehavior() {
     const impactPills = extractMetricPills(impactFull, 3);
 
     const renderPills = (pills) => pills.length
-      ? `<div class="mck-pill-row">${pills.map((p) => `<span class="mck-metric-pill">${esc(p)}</span>`).join("")}</div>`
+      ? `<div class="mck-pill-row">${pills.map((p) => `<span class="mck-metric-pill" title="${esc(p.context)}"><em class="mck-pill-dim">${esc(p.dim)}</em><b>${esc(p.val)}</b></span>`).join("")}</div>`
       : "";
 
     return `
@@ -780,7 +926,16 @@ function renderForensics() {
         : formatCell(key, last(values));
       return `<div><dt>${esc(label(key))}</dt><dd>${esc(seriesText)}</dd></div>`;
     }).join("");
-    const formulaText = typeof check.formula === "object" && check.formula ? localize(check.formula) : (check.formula || "");
+    const rawFormula = check.formula;
+    let formulaText = "";
+    if (typeof rawFormula === "object" && rawFormula) {
+      formulaText = localize(rawFormula);
+    } else if (currentLanguage() !== "en" && FORENSIC_FORMULA_ZH[check.id]) {
+      const zhFormula = FORENSIC_FORMULA_ZH[check.id];
+      formulaText = currentLanguage() === "tc" ? toTraditionalHK(zhFormula) : zhFormula;
+    } else {
+      formulaText = rawFormula || FORENSIC_FORMULA_EN_FALLBACK[check.id] || "";
+    }
     const calcText = check.calculation ? localize(check.calculation) : formulaText;
     const trendSeries = Array.isArray(check.valuesByYear) && check.valuesByYear.length
       ? check.valuesByYear.map((v, idx) => `${years[idx] || `Y${idx + 1}`}: ${formatCheckUnitValue(check.unit, v)}`).join("  →  ")
@@ -954,9 +1109,21 @@ function renderMultiplesFootballField(input, result) {
     const maxCandidate = Math.max(result.perShareHkd, pevPriceHigh, popatPriceHigh, finite(refPrice) ? refPrice : 0, 1);
     const scaleMax = maxCandidate * 1.15;
     const pos = (val) => Math.max(0, Math.min(100, (val / scaleMax) * 100));
-    const refLineHtml = finite(refPrice) && refPrice > 0
-      ? `<span class="ff-ref-line" style="left:${pos(refPrice).toFixed(2)}%" title="${esc(t("refPriceLabel"))}: ${esc(formatSharePrice(refPrice, 2))}"></span>`
-      : "";
+    const buildRefLine = (withBadge = false) => {
+      if (!finite(refPrice) || refPrice <= 0) return "";
+      const leftPct = pos(refPrice);
+      const alignCls = leftPct < 16 ? " is-left" : (leftPct > 84 ? " is-right" : "");
+      const badge = withBadge
+        ? `<span class="ff-ref-badge${alignCls}">${esc(tr("现价", "Ref"))} ${esc(formatSharePrice(refPrice, 2, true))}</span>`
+        : "";
+      return `<span class="ff-ref-line" style="left:${leftPct.toFixed(2)}%" title="${esc(t("refPriceLabel"))}: ${esc(formatSharePrice(refPrice, 2))}">${badge}</span>`;
+    };
+    const axisTicksHtml = `
+      <div class="ff-axis-ticks" aria-hidden="true">
+        <span>${esc(formatSharePrice(0, 0, true))}</span>
+        <span>${esc(formatSharePrice(scaleMax / 2, 0, true))}</span>
+        <span>${esc(formatSharePrice(scaleMax, 0, true))}</span>
+      </div>`;
 
     let refImpliedText = "";
     if (finite(refPrice) && refPrice > 0) {
@@ -968,7 +1135,7 @@ function renderMultiplesFootballField(input, result) {
     const peersList = Array.isArray(comp.peers) && comp.peers.length ? `${t("ffPeersLabel")}: ${comp.peers.join(" · ")}` : "";
 
     container.innerHTML = `
-      <div class="ff-row">
+      <div class="ff-row ff-row--first">
         <div class="ff-row-head">
           <span>${esc(t("ffAvBar"))}</span>
           <strong>${esc(formatSharePrice(result.perShareHkd, 2))} <small>(${esc(fy)} P/EV ${number(impliedPev, 2)}x · NBV ${number(impliedNbv, 2)}x · P/OPAT ${number(impliedPopat, 1)}x)</small></strong>
@@ -976,7 +1143,7 @@ function renderMultiplesFootballField(input, result) {
         <div class="ff-track">
           <span class="ff-range-bar" style="left:0%;width:${pos(result.perShareHkd).toFixed(2)}%;background:var(--accent)"></span>
           <span class="ff-point-marker" style="left:${pos(result.perShareHkd).toFixed(2)}%"></span>
-          ${refLineHtml}
+          ${buildRefLine(true)}
         </div>
       </div>
       <div class="ff-row">
@@ -986,7 +1153,7 @@ function renderMultiplesFootballField(input, result) {
         </div>
         <div class="ff-track">
           <span class="ff-range-bar" style="left:${pos(pevPriceLow).toFixed(2)}%;width:${Math.max(1, pos(pevPriceHigh) - pos(pevPriceLow)).toFixed(2)}%"></span>
-          ${refLineHtml}
+          ${buildRefLine(false)}
         </div>
       </div>
       <div class="ff-row">
@@ -996,9 +1163,10 @@ function renderMultiplesFootballField(input, result) {
         </div>
         <div class="ff-track">
           <span class="ff-range-bar" style="left:${pos(popatPriceLow).toFixed(2)}%;width:${Math.max(1, pos(popatPriceHigh) - pos(popatPriceLow)).toFixed(2)}%"></span>
-          ${refLineHtml}
+          ${buildRefLine(false)}
         </div>
       </div>
+      ${axisTicksHtml}
       <div class="ff-meta-footer">
         <span>${esc(peersList)}</span>
         <span>${esc(refImpliedText)}</span>
@@ -1030,9 +1198,21 @@ function renderMultiplesFootballField(input, result) {
     const maxCandidate = Math.max(result.perShareHkd, pbPriceHigh, pePriceHigh, finite(refPrice) ? refPrice : 0, 1);
     const scaleMax = maxCandidate * 1.15;
     const pos = (val) => Math.max(0, Math.min(100, (val / scaleMax) * 100));
-    const refLineHtml = finite(refPrice) && refPrice > 0
-      ? `<span class="ff-ref-line" style="left:${pos(refPrice).toFixed(2)}%" title="${esc(t("refPriceLabel"))}: ${esc(formatSharePrice(refPrice, 2))}"></span>`
-      : "";
+    const buildRefLine = (withBadge = false) => {
+      if (!finite(refPrice) || refPrice <= 0) return "";
+      const leftPct = pos(refPrice);
+      const alignCls = leftPct < 16 ? " is-left" : (leftPct > 84 ? " is-right" : "");
+      const badge = withBadge
+        ? `<span class="ff-ref-badge${alignCls}">${esc(tr("现价", "Ref"))} ${esc(formatSharePrice(refPrice, 2, true))}</span>`
+        : "";
+      return `<span class="ff-ref-line" style="left:${leftPct.toFixed(2)}%" title="${esc(t("refPriceLabel"))}: ${esc(formatSharePrice(refPrice, 2))}">${badge}</span>`;
+    };
+    const axisTicksHtml = `
+      <div class="ff-axis-ticks" aria-hidden="true">
+        <span>${esc(formatSharePrice(0, 0, true))}</span>
+        <span>${esc(formatSharePrice(scaleMax / 2, 0, true))}</span>
+        <span>${esc(formatSharePrice(scaleMax, 0, true))}</span>
+      </div>`;
 
     const tceLatest = state.data.historicalFinancials.balanceSheet?.tangibleCommonEquity?.[i];
     const isTangible = finite(tceLatest) && Math.abs(bookVal - tceLatest) < 1;
@@ -1049,7 +1229,7 @@ function renderMultiplesFootballField(input, result) {
     const peersList = Array.isArray(comp.peers) && comp.peers.length ? `${t("ffPeersLabel")}: ${comp.peers.join(" · ")}` : "";
 
     container.innerHTML = `
-      <div class="ff-row">
+      <div class="ff-row ff-row--first">
         <div class="ff-row-head">
           <span>${esc(t("ffRiBar"))}</span>
           <strong>${esc(formatSharePrice(result.perShareHkd, 2))} <small>(${esc(fy)} ${esc(pbLabel)} ${number(impliedPb, 2)}x · P/E ${number(impliedPe, 1)}x)</small></strong>
@@ -1057,7 +1237,7 @@ function renderMultiplesFootballField(input, result) {
         <div class="ff-track">
           <span class="ff-range-bar" style="left:0%;width:${pos(result.perShareHkd).toFixed(2)}%;background:var(--accent)"></span>
           <span class="ff-point-marker" style="left:${pos(result.perShareHkd).toFixed(2)}%"></span>
-          ${refLineHtml}
+          ${buildRefLine(true)}
         </div>
       </div>
       <div class="ff-row">
@@ -1067,7 +1247,7 @@ function renderMultiplesFootballField(input, result) {
         </div>
         <div class="ff-track">
           <span class="ff-range-bar" style="left:${pos(pbPriceLow).toFixed(2)}%;width:${Math.max(1, pos(pbPriceHigh) - pos(pbPriceLow)).toFixed(2)}%"></span>
-          ${refLineHtml}
+          ${buildRefLine(false)}
         </div>
       </div>
       <div class="ff-row">
@@ -1077,9 +1257,10 @@ function renderMultiplesFootballField(input, result) {
         </div>
         <div class="ff-track">
           <span class="ff-range-bar" style="left:${pos(pePriceLow).toFixed(2)}%;width:${Math.max(1, pos(pePriceHigh) - pos(pePriceLow)).toFixed(2)}%"></span>
-          ${refLineHtml}
+          ${buildRefLine(false)}
         </div>
       </div>
+      ${axisTicksHtml}
       <div class="ff-meta-footer">
         <span>${esc(peersList)}</span>
         <span>${esc(refImpliedText)}</span>
@@ -1118,9 +1299,21 @@ function renderMultiplesFootballField(input, result) {
   const maxCandidate = Math.max(result.perShareHkd, sotpPerShare, mtrSotpPerShare, mtrBvps, pePriceHigh, evPriceHigh, finite(refPrice) ? refPrice : 0, 10);
   const scaleMax = maxCandidate * 1.15;
   const pos = (val) => Math.max(0, Math.min(100, (val / scaleMax) * 100));
-  const refLineHtml = finite(refPrice) && refPrice > 0
-    ? `<span class="ff-ref-line" style="left:${pos(refPrice).toFixed(2)}%" title="${esc(t("refPriceLabel"))}: ${esc(formatSharePrice(refPrice, 2))}"></span>`
-    : "";
+  const buildRefLine = (withBadge = false) => {
+    if (!finite(refPrice) || refPrice <= 0) return "";
+    const leftPct = pos(refPrice);
+    const alignCls = leftPct < 16 ? " is-left" : (leftPct > 84 ? " is-right" : "");
+    const badge = withBadge
+      ? `<span class="ff-ref-badge${alignCls}">${esc(tr("现价", "Ref"))} ${esc(formatSharePrice(refPrice, 2, true))}</span>`
+      : "";
+    return `<span class="ff-ref-line" style="left:${leftPct.toFixed(2)}%" title="${esc(t("refPriceLabel"))}: ${esc(formatSharePrice(refPrice, 2))}">${badge}</span>`;
+  };
+  const axisTicksHtml = `
+    <div class="ff-axis-ticks" aria-hidden="true">
+      <span>${esc(formatSharePrice(0, 0, true))}</span>
+      <span>${esc(formatSharePrice(scaleMax / 2, 0, true))}</span>
+      <span>${esc(formatSharePrice(scaleMax, 0, true))}</span>
+    </div>`;
 
   let refImpliedText = "";
   if (finite(refPrice) && refPrice > 0) {
@@ -1140,9 +1333,9 @@ function renderMultiplesFootballField(input, result) {
         <strong>${esc(formatSharePrice(sotpPerShare, 2))}</strong>
       </div>
       <div class="ff-track">
-        <span class="ff-range-bar" style="left:0%;width:${pos(sotpPerShare).toFixed(2)}%;background:rgba(153,15,61,0.58)"></span>
+        <span class="ff-range-bar" style="left:0%;width:${pos(sotpPerShare).toFixed(2)}%;background:rgba(140,43,38,0.68)"></span>
         <span class="ff-point-marker" style="left:${pos(sotpPerShare).toFixed(2)}%"></span>
-        ${refLineHtml}
+        ${buildRefLine(false)}
       </div>
     </div>` : (hasMtrSotp ? `
     <div class="ff-row">
@@ -1151,9 +1344,9 @@ function renderMultiplesFootballField(input, result) {
         <strong>${esc(formatSharePrice(mtrSotpPerShare, 2))}</strong>
       </div>
       <div class="ff-track">
-        <span class="ff-range-bar" style="left:0%;width:${pos(mtrSotpPerShare).toFixed(2)}%;background:rgba(153,15,61,0.58)"></span>
+        <span class="ff-range-bar" style="left:0%;width:${pos(mtrSotpPerShare).toFixed(2)}%;background:rgba(140,43,38,0.68)"></span>
         <span class="ff-point-marker" style="left:${pos(mtrSotpPerShare).toFixed(2)}%"></span>
-        ${refLineHtml}
+        ${buildRefLine(false)}
       </div>
     </div>
     <div class="ff-row">
@@ -1162,14 +1355,14 @@ function renderMultiplesFootballField(input, result) {
         <strong>${esc(formatSharePrice(mtrBvps, 2))}</strong>
       </div>
       <div class="ff-track">
-        <span class="ff-range-bar" style="left:0%;width:${pos(mtrBvps).toFixed(2)}%;background:rgba(31,87,75,0.45)"></span>
+        <span class="ff-range-bar" style="left:0%;width:${pos(mtrBvps).toFixed(2)}%;background:rgba(75,93,115,0.65)"></span>
         <span class="ff-point-marker" style="left:${pos(mtrBvps).toFixed(2)}%"></span>
-        ${refLineHtml}
+        ${buildRefLine(false)}
       </div>
     </div>` : "");
 
   container.innerHTML = `
-    <div class="ff-row">
+    <div class="ff-row ff-row--first">
       <div class="ff-row-head">
         <span>${esc(t("ffDcfBar"))}</span>
         <strong>${esc(formatSharePrice(result.perShareHkd, 2))} <small>(${esc(fy)} P/E ${number(dcfPe, 1)}x · EV/EBITDA ${number(dcfEvEbitda, 1)}x)</small></strong>
@@ -1177,7 +1370,7 @@ function renderMultiplesFootballField(input, result) {
       <div class="ff-track">
         <span class="ff-range-bar" style="left:0%;width:${pos(result.perShareHkd).toFixed(2)}%;background:var(--accent)"></span>
         <span class="ff-point-marker" style="left:${pos(result.perShareHkd).toFixed(2)}%"></span>
-        ${refLineHtml}
+        ${buildRefLine(true)}
       </div>
     </div>
     ${sotpRowHtml}
@@ -1188,7 +1381,7 @@ function renderMultiplesFootballField(input, result) {
       </div>
       <div class="ff-track">
         <span class="ff-range-bar" style="left:${pos(pePriceLow).toFixed(2)}%;width:${Math.max(1, pos(pePriceHigh) - pos(pePriceLow)).toFixed(2)}%"></span>
-        ${refLineHtml}
+        ${buildRefLine(false)}
       </div>
     </div>
     <div class="ff-row">
@@ -1198,9 +1391,10 @@ function renderMultiplesFootballField(input, result) {
       </div>
       <div class="ff-track">
         <span class="ff-range-bar" style="left:${pos(evPriceLow).toFixed(2)}%;width:${Math.max(1, pos(evPriceHigh) - pos(evPriceLow)).toFixed(2)}%"></span>
-        ${refLineHtml}
+        ${buildRefLine(false)}
       </div>
     </div>
+    ${axisTicksHtml}
     <div class="ff-meta-footer">
       <span>${esc(peersList)}</span>
       <span>${esc(refImpliedText)}</span>
@@ -1323,7 +1517,8 @@ function renderValuation(syncControls = false) {
     $("#projection-chart").innerHTML = projectionChart(
       result.yearlyProjection,
       (value) => number(value, 0),
-      insuranceMode ? t("projectionTitleInsurance") : bankMode ? t("projectionTitleBank") : t("projectionTitle")
+      insuranceMode ? t("projectionTitleInsurance") : bankMode ? t("projectionTitleBank") : t("projectionTitle"),
+      unitShort
     );
   } catch (error) {
     state.dcfResult = null;

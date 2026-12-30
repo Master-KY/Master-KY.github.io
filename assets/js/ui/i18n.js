@@ -2,6 +2,9 @@ import { toTraditionalHK } from "./zh-hk-converter.js";
 
 export const messages = {
   zh: {
+    docTitleHome: "HKYHUGH — 商业研究与数字作品集",
+    docTitleWorkbench: "看懂一家公司 — HKYHUGH 作品收藏夹",
+    docTitleTools: "口袋算账工具箱 — HKYHUGH",
     brandSubPortfolio: "商业研究与数字作品集",
     brandSubWorkbench: "← 返回作品收藏夹",
     workbenchSeriesBadge: "系列 01 · 看懂一家公司",
@@ -12,20 +15,20 @@ export const messages = {
     hallPill00: "00 · 收藏夹大厅",
     hallPill01: "01 · 看懂一家公司",
     hallPill02: "02 · 599 企财报数据库",
-    hallPill03: "03 · 商业账本图解",
+    hallPill03: "03 · 商业与账本图解",
     hallPill04: "04 · 城市之王",
     hallPill05: "05 · 关于我",
 
     spine00: "大厅",
     spine01: "公司拆解",
     spine02: "财报库",
-    spine03: "短片室",
+    spine03: "商业图解",
     spine04: "城市之王",
     spine05: "关于我",
 
-    heroOverline: "HKYHUGH FINANCIAL GAZETTE · 01 公司拆解 · 02 599 企财报库 · 03 商业图解 · 04 经营模拟",
+    heroOverline: "01 公司拆解 · 02 599 企财报库 · 03 商业图解 · 04 经营模拟",
     heroTitle: "从一手年报到商业推演，<br>一纸读透生意的底牌。",
-    heroSummary: "跨行业上市公司年报拆解、599 企港美财报清洗数据库、商业图解与香港 18 区经营模拟。",
+    heroSummary: "跨行业年报拆解、599 企港美财报数据库、商业图解与香港 18 区经营模拟。",
     heroPrimaryCta: "进入《看懂一家公司》 ↗",
     heroSecondaryCta: "口袋算账工具箱 ↗",
     quick01Tag: "系列 01 · 已上线",
@@ -46,7 +49,7 @@ export const messages = {
     paperEditionCenter: "◆ HKYHUGH 商业与账本特刊 · FOUR SERIES IN ONE SCROLL ◆",
     paperEditionRight: "一手年报核验 · 14 大深度拆解 · 599 企港美财报库",
     paperMastheadTitle: "商业账本新报",
-    paperMastheadSub: "The HKYHUGH Financial & Business Gazette",
+    paperMastheadSub: "The HKYHUGH Financial Gazette",
     paperMastheadMotto: "READ THE LEDGER · KEEP YOUR JUDGMENT · 一纸看懂生意底牌",
     paperEarLeftKicker: "本期主笔 · HKUST SBM",
     paperEarLeftTitle: "从年报到判断",
@@ -58,6 +61,11 @@ export const messages = {
     spotlightMktLabel: "实时市价",
     spotlightBaseLabel: "基准估值",
     spotlightOpenBtn: "带现价进沙盘推演",
+    spotlightGaugeTitle: "现价 vs. 基准估值锚",
+    paperCompactMeta: "HKUST SBM · 14 精审 · 599 企 · 2,376 份年报",
+    h1ForensicLegend: "6 项财报排雷：绿灯健康 · 黄灯留意 · 红灯预警",
+    tableScrollHint: "左右滑动查看完整数据 →",
+    ffAxisLabel: "估值标尺",
 
     h1Code: "第 A 版 / SECTION A · 上市公司年报拆解专刊",
     h1Status: "14 家旗舰上线 · 港美镜像全覆盖",
@@ -152,7 +160,7 @@ export const messages = {
     h3Lead: "不照本宣科，三分钟拆解日常生意背后的真实财务逻辑。",
     ep1Dur: "EP.01 · 4 幕图解",
     ep1Title: "69 元盲盒背后的定价权：66.8% 毛利率如何炼成？",
-    ep1Sub: "拆解随机奖励机制、海外渠道溢价与单 IP 集中度",
+    ep1Sub: "拆解随机奖励、海外溢价与单一 IP 集中度",
     ep2Dur: "EP.02 · 4 幕图解",
     ep2Title: "识别“纸面盈利”：损益表利润与自由现金流的温差",
     ep2Sub: "为何账面盈利稳健，现金流与拨备却亮起黄灯",
@@ -461,7 +469,7 @@ export const messages = {
     valuationUnavailable: "暂时无法复算基准估值，请进入工作台查看完整数据。",
     loadingMarketPulse: "正在读取市场快照…",
     marketPulseUnavailable: "市场快照暂时不可用，各展厅仍可正常浏览。",
-    toolkitSeriesBadge: "POCKET TOOLKIT · 口袋算账工具箱",
+    toolkitSeriesBadge: "实用工具 · 口袋算账工具箱",
     toolsOverline: "POCKET FINANCE TOOLKIT · 先看懂数字，再追问为什么",
     toolsTitle: "口袋算账工具箱",
     toolsIntro: "整理年报阅读、门店盈亏与估值测算最常用的三项工具——公式完全公开，参数可随时调整。",
@@ -541,6 +549,9 @@ export const messages = {
     backToCollection: "返回 HKYHUGH 作品收藏夹 ↑"
   },
   en: {
+    docTitleHome: "HKYHUGH — Equity Research & Digital Archive",
+    docTitleWorkbench: "Inside a Company — HKYHUGH Collection",
+    docTitleTools: "Pocket Finance Toolkit — HKYHUGH",
     brandSubPortfolio: "RESEARCH & DIGITAL ARCHIVE",
     brandSubWorkbench: "← BACK TO COLLECTION",
     workbenchSeriesBadge: "SERIES 01 · INSIDE A COMPANY",
@@ -550,19 +561,19 @@ export const messages = {
 
     hallPill00: "00 · Collection Lobby",
     hallPill01: "01 · Inside a Company",
-    hallPill02: "02 · Financial & Health DB",
-    hallPill03: "03 · Video Screening",
+    hallPill02: "02 · 599-Equity Database",
+    hallPill03: "03 · Illustrated Ledgers",
     hallPill04: "04 · King of the City",
     hallPill05: "05 · About Me",
 
     spine00: "Lobby",
     spine01: "Research",
     spine02: "Database",
-    spine03: "Screening",
+    spine03: "Illustrated",
     spine04: "City King",
     spine05: "About",
 
-    heroOverline: "THE HKYHUGH GAZETTE · 01 RESEARCH · 02 VAULT · 03 FEATURES · 04 SIM",
+    heroOverline: "01 RESEARCH · 02 VAULT · 03 FEATURES · 04 SIM",
     heroTitle: "From primary filings to live models,<br>one gazette for business judgment.",
     heroSummary: "Audited company breakdowns, a 599-equity S&P 500 & HSI financial database, visual explainers, and an 18-district HK business simulation.",
     heroPrimaryCta: "Open Inside a Company ↗",
@@ -570,8 +581,8 @@ export const messages = {
     quick01Tag: "SERIES 01 · LIVE",
     quick01Title: "Inside a Company",
     quick01Sub: "Audited filings & DCF sliders",
-    quick02Tag: "Series 02 · Live",
-    quick02Title: "Financial & Health DB",
+    quick02Tag: "SERIES 02 · LIVE",
+    quick02Title: "599-Equity Database",
     quick02Sub: "Profit & multi-year health ranks",
     quick03Tag: "SERIES 03 · INTERACTIVE",
     quick03Title: "Illustrated Ledgers",
@@ -597,6 +608,11 @@ export const messages = {
     spotlightMktLabel: "Market Price",
     spotlightBaseLabel: "Base Value",
     spotlightOpenBtn: "Test in Valuation Sandbox",
+    spotlightGaugeTitle: "Market Price vs. Base Valuation",
+    paperCompactMeta: "HKUST SBM · 14 Deep Dives · 599 Equities · 2,376 Filings",
+    h1ForensicLegend: "6 Forensics: Green Healthy · Yellow Watch · Red Warning",
+    tableScrollHint: "Swipe for more columns →",
+    ffAxisLabel: "Valuation Scale",
 
     h1Code: "SECTION A / EQUITY RESEARCH · COMPANY BREAKDOWNS",
     h1Status: "14 LIVE · FULL MIRROR PANTHEON",
@@ -1000,7 +1016,7 @@ export const messages = {
     valuationUnavailable: "Base valuation is temporarily unavailable. Open the workbench for complete data.",
     loadingMarketPulse: "Loading market snapshot…",
     marketPulseUnavailable: "Market snapshot is temporarily unavailable. All halls remain accessible.",
-    toolkitSeriesBadge: "POCKET TOOLKIT · PRACTICAL FINANCE CALCULATORS",
+    toolkitSeriesBadge: "UTILITY · POCKET FINANCE TOOLKIT",
     toolsOverline: "POCKET FINANCE TOOLKIT · READ THE NUMBER, THEN ASK WHY",
     toolsTitle: "Pocket Finance Toolkit",
     toolsIntro: "Three transparent calculators I use while reading filings, checking shops, and testing valuations—every formula open, every assumption editable.",
@@ -1013,7 +1029,7 @@ export const messages = {
     unitRaw: "Raw Units",
     unitThousand: "Thousand / '000",
     unitMillion: "Million",
-    unitYi: "100 Million / 億円",
+    unitYi: "100 Million (Yi)",
     unitBillion: "Billion",
     fxEdit: "Adjust FX Rates (per 1 USD)",
     presetPopmart: "Pop Mart FY24 Revenue",
@@ -1174,6 +1190,10 @@ function syncStorage(lang) {
 
 export function applyLanguage(root = document) {
   document.documentElement.lang = language === "tc" ? "zh-Hant-HK" : language === "zh" ? "zh-Hans" : "en";
+  const pageTitleKey = document.body?.dataset?.pageTitleKey;
+  if (pageTitleKey && Object.hasOwn(messages.zh, pageTitleKey)) {
+    document.title = t(pageTitleKey);
+  }
   root.querySelectorAll("[data-i18n]").forEach((node) => { node.textContent = t(node.dataset.i18n); });
   root.querySelectorAll("[data-i18n-html]").forEach((node) => { node.innerHTML = t(node.dataset.i18nHtml); });
   root.querySelectorAll("[data-set-language]").forEach((button) => {

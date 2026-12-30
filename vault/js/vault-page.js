@@ -6,6 +6,7 @@ import {
   localize,
   t,
 } from "../../assets/js/ui/i18n.js?v=20261223";
+import { toTraditionalHK } from "../../assets/js/ui/zh-hk-converter.js";
 import {
   countRowsBy,
   countRowsByIndex,
@@ -171,13 +172,35 @@ function multiple(value, digits = 2, signed = false) {
   return `${sign}${number(parsed, digits)}x`;
 }
 
-function companyName(row) {
-  return localize({ zh: row.name_zh, en: row.name_en }) || row.ticker || "—";
+function cleanZhCompanyLabel(rawName) {
+  const cleaned = String(rawName ?? "").split(/[｜|]/)[0].trim();
+  return currentLanguage() === "tc" ? toTraditionalHK(cleaned) : cleaned;
 }
+
+function companyName(row) {
+  if (currentLanguage() === "en") return row.name_en || row.ticker || "—";
+  const zhClean = cleanZhCompanyLabel(row.name_zh);
+  return zhClean || row.name_en || row.ticker || "—";
+}
+
+const SECTOR_ZH_SIMPLIFIED = {
+  tech_ai: "科技与 AI 半导体",
+  internet_platform: "互联网与平台生态",
+  consumer_retail: "消费零售与餐饮",
+  healthcare: "医疗制药与器械",
+  industrials_moat: "工业基建与材料",
+  financials_fig: "银行保险与金融基础设施",
+  real_estate_reit: "房地产与信托",
+  utilities_energy: "公用事业与能源",
+};
 
 function sectorName(code) {
   const sector = state.dataset?.sectors?.find((item) => item.code === code);
-  return sector ? localize(sector.name) : code || "—";
+  if (!sector) return code || "—";
+  if (currentLanguage() === "zh" && SECTOR_ZH_SIMPLIFIED[code]) {
+    return SECTOR_ZH_SIMPLIFIED[code];
+  }
+  return localize(sector.name) || code || "—";
 }
 
 function isFinancial(row) {
@@ -261,7 +284,7 @@ function companyCell(row, rank) {
   const dossierAria = text("openDossierAria", { company: name });
   const sandboxAria = text("openSandboxAria", { company: name });
   const candidate = Number(row.is_buffett_compounder) === 1
-    ? `<span class="company-tag company-tag--candidate">${escapeHtml(t("compounderOnly"))}</span>`
+    ? `<span class="company-tag company-tag--candidate">${escapeHtml(t("compounderBadge"))}</span>`
     : "";
   const dossierBtn = `<button type="button" class="company-tag company-tag--dossier" data-open-dossier="${escapeHtml(row.ticker)}" aria-label="${escapeHtml(dossierAria)}">${escapeHtml(t("openDossier"))}</button>`;
   const sandboxBtn = `<button type="button" class="company-tag company-tag--sandbox" data-open-sandbox="${escapeHtml(row.ticker)}" aria-label="${escapeHtml(sandboxAria)}">${escapeHtml(t("openSandbox"))}</button>`;
@@ -367,7 +390,7 @@ function capitalRow(row, index, start) {
 
 const PROFIT_COLUMNS = [
   { label: "colCompany" },
-  { label: "colRank", key: "global_profit_rank" },
+  { label: "colProfitRank", key: "global_profit_rank" },
   { label: "colNetProfit", key: "net_income_usd_mn" },
   { label: "colGrossMargin", key: "gross_margin_pct" },
   { label: "colNetMargin", key: "net_margin_pct" },
@@ -376,7 +399,7 @@ const PROFIT_COLUMNS = [
 ];
 const CAPITAL_COLUMNS = [
   { label: "colCompany" },
-  { label: "colRank", key: "global_health_rank" },
+  { label: "colHealthRank", key: "global_health_rank" },
   { label: "colHealth", key: "health_score_latest" },
   { label: "colNetCash", key: "net_cash_usd_mn" },
   { label: "colAvgReturn", key: "avg_core_return_pct" },
@@ -428,7 +451,7 @@ function buildSectorFilters() {
   const sectors = Array.isArray(state.dataset.sectors) ? state.dataset.sectors : [];
   byId("sector-filters").innerHTML = [
     `<button type="button" data-sector="ALL"><span>${escapeHtml(t("allSectors"))}</span> <b data-sector-count="ALL">0</b></button>`,
-    ...sectors.map((sector) => `<button type="button" data-sector="${escapeHtml(sector.code)}"><span>${escapeHtml(localize(sector.name))}</span> <b data-sector-count="${escapeHtml(sector.code)}">0</b></button>`),
+    ...sectors.map((sector) => `<button type="button" data-sector="${escapeHtml(sector.code)}"><span>${escapeHtml(sectorName(sector.code))}</span> <b data-sector-count="${escapeHtml(sector.code)}">0</b></button>`),
   ].join("");
 }
 
@@ -563,16 +586,21 @@ function buildSparklineMarkup(annuals) {
     .sort((a, b) => Number(a.fiscalYear) - Number(b.fiscalYear));
   if (!pointsData.length) return `<p class="text-muted">${escapeHtml(t("noData"))}</p>`;
   const width = 220;
-  const height = 56;
+  const height = 68;
+  const topPad = 16;
+  const bottomPad = 14;
+  const plotH = height - topPad - bottomPad;
   const points = pointsData.map((point, index) => {
-    const x = pointsData.length === 1 ? width / 2 : 12 + index * ((width - 24) / (pointsData.length - 1));
-    const y = 46 - Math.min(100, Math.max(0, Number(point.healthScore))) * 0.36;
+    const x = pointsData.length === 1 ? width / 2 : 14 + index * ((width - 28) / (pointsData.length - 1));
+    const score = Math.min(100, Math.max(0, Number(point.healthScore)));
+    const y = topPad + ((100 - score) / 100) * plotH;
     return { ...point, x, y };
   });
   const poly = points.map((p) => `${p.x.toFixed(1)},${p.y.toFixed(1)}`).join(" ");
   const circles = points.map((p) => `<circle cx="${p.x.toFixed(1)}" cy="${p.y.toFixed(1)}" r="3.4"/>`).join("");
+  const guides = `<line class="spark-guide" x1="8" x2="${width - 8}" y1="${topPad}" y2="${topPad}"/><line class="spark-guide" x1="8" x2="${width - 8}" y1="${topPad + plotH / 2}" y2="${topPad + plotH / 2}"/><line class="spark-guide" x1="8" x2="${width - 8}" y1="${topPad + plotH}" y2="${topPad + plotH}"/>`;
   const labels = pointsData.map((p) => `FY${String(p.fiscalYear).slice(-2)}: <strong>${number(p.healthScore, 1)}</strong>`).join(" → ");
-  return `<div class="drawer-spark-card"><div><span class="health-scores">${labels}</span></div><svg class="health-spark" style="width:${width}px;height:${height}px;flex:0 0 ${width}px" viewBox="0 0 ${width} ${height}" aria-hidden="true"><polyline points="${poly}"/>${circles}</svg></div>`;
+  return `<div class="drawer-spark-card"><div><span class="health-scores">${labels}</span></div><svg class="health-spark" style="width:${width}px;height:${height}px;flex:0 0 ${width}px" viewBox="0 0 ${width} ${height}" aria-hidden="true">${guides}<polyline points="${poly}"/>${circles}</svg></div>`;
 }
 
 function renderDrawerDetail(row, detail) {
@@ -856,10 +884,14 @@ function renderDrivers(contributions) {
   ];
   const maximum = Math.max(0.01, ...drivers.map(([, value]) => Math.abs(value)));
   byId("driver-bars").innerHTML = drivers.map(([labelKey, value]) => {
-    const width = Math.abs(value) / maximum * 48;
-    const left = value >= 0 ? 50 : 50 - width;
-    const label = `${t(labelKey)}: ${multiple(value, 2, true)}`;
-    return `<div class="driver-row" role="img" aria-label="${escapeHtml(label)}"><div class="driver-meta"><span>${escapeHtml(t(labelKey))}</span><strong class="${value >= 0 ? "text-positive" : "text-negative"}">${escapeHtml(multiple(value, 2, true))}</strong></div><div class="driver-track" aria-hidden="true"><span class="driver-zero"></span><span class="driver-bar ${value >= 0 ? "is-positive" : "is-negative"}" style="--bar-left:${left.toFixed(2)}%;--bar-width:${width.toFixed(2)}%"></span></div></div>`;
+    const isNeutral = !Number.isFinite(value) || Math.abs(value) < 0.05;
+    const width = isNeutral ? 0 : (Math.abs(value) / maximum) * 48;
+    const left = isNeutral ? 50 : (value >= 0 ? 50 : 50 - width);
+    const displayText = isNeutral ? "0.0x" : multiple(value, 2, true);
+    const toneClass = isNeutral ? "text-muted" : (value >= 0 ? "text-positive" : "text-negative");
+    const barClass = isNeutral ? "" : (value >= 0 ? "is-positive" : "is-negative");
+    const label = `${t(labelKey)}: ${displayText}`;
+    return `<div class="driver-row" role="img" aria-label="${escapeHtml(label)}"><div class="driver-meta"><span>${escapeHtml(t(labelKey))}</span><strong class="${toneClass}">${escapeHtml(displayText)}</strong></div><div class="driver-track" aria-hidden="true"><span class="driver-zero"></span><span class="driver-bar ${barClass}" style="--bar-left:${left.toFixed(2)}%;--bar-width:${width.toFixed(2)}%"></span></div></div>`;
   }).join("");
 }
 
@@ -1161,10 +1193,22 @@ function renderSqlResult(columns, values, elapsedMs, totalRows = null) {
   const maxRows = 120;
   const shown = values.slice(0, maxRows);
   const numericCols = columns.map((_, idx) => shown.some((row) => typeof row[idx] === "number" && Number.isFinite(row[idx])));
+  const nameColIdx = columns.findIndex((c) => String(c).toLowerCase() === "name_zh");
   byId("sql-result-thead").innerHTML = `<tr>${columns.map((col, idx) => `<th scope="col" class="${numericCols[idx] ? "is-num" : ""}">${escapeHtml(col)}</th>`).join("")}</tr>`;
   byId("sql-result-tbody").innerHTML = shown.map((row) => `<tr>${row.map((cell, idx) => {
     const isNum = typeof cell === "number" && Number.isFinite(cell);
-    const display = cell === null || cell === undefined || cell === "" ? "—" : (isNum ? number(cell, 2) : String(cell));
+    let display;
+    if (cell === null || cell === undefined || cell === "") {
+      display = "—";
+    } else if (isNum) {
+      display = number(cell, 2);
+    } else {
+      let rawStr = String(cell);
+      if (idx === nameColIdx) {
+        rawStr = rawStr.split(/[｜|]/)[0].trim();
+      }
+      display = currentLanguage() === "tc" ? toTraditionalHK(rawStr) : rawStr;
+    }
     return `<td class="${numericCols[idx] ? "is-num" : ""}">${escapeHtml(display)}</td>`;
   }).join("")}</tr>`).join("");
   shell.hidden = false;
@@ -1291,12 +1335,12 @@ function showLoadError(error) {
 }
 
 async function bootstrap() {
+  initI18n();
   byId("boot-state").hidden = false;
   byId("error-state").hidden = true;
   byId("vault-workbench").hidden = true;
   try {
     await loadLocaleBundle("./locales.json");
-    initI18n();
     refreshDynamicLanguage();
     const response = await fetch("./data/index.json", { cache: "no-cache" });
     if (!response.ok) throw new Error(`HTTP ${response.status} · index.json`);
@@ -1468,11 +1512,10 @@ function bindEvents() {
     }
   });
   document.querySelector(".vault-tabs").addEventListener("keydown", (event) => {
-    if (!["ArrowLeft", "ArrowRight", "Home", "End"].includes(event.key)) return;
+    if (!["ArrowLeft", "ArrowRight"].includes(event.key)) return;
     event.preventDefault();
     const current = ROUTES.indexOf(state.route);
-    const next = event.key === "Home" ? 0 : event.key === "End" ? ROUTES.length - 1
-      : (current + (event.key === "ArrowRight" ? 1 : -1) + ROUTES.length) % ROUTES.length;
+    const next = (current + (event.key === "ArrowRight" ? 1 : -1) + ROUTES.length) % ROUTES.length;
     globalThis.location.hash = ROUTES[next];
     applyRoute({ focusTab: true });
   });

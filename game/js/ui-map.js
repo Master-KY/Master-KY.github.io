@@ -38,17 +38,22 @@ const BUBBLE_COLORS = {
   crisis: { bg: "#4C0519", stroke: "#F43F5E", ring: "#FDA4AF" }
 };
 
-// Fine-tuned label offsets for dense urban districts so zero labels overlap at 1x overview
-const LABEL_OFFSETS = {
-  d01_sham_shui_po: { dx: -26, dy: -8 },
-  d02_kwun_tong: { dx: 24, dy: 8 },
-  d03_wong_tai_sin: { dx: 6, dy: -16 },
-  d07_yau_tsim_mong: { dx: -30, dy: 8 },
-  d08_kowloon_city: { dx: 12, dy: -4 },
-  d12_wan_chai: { dx: 8, dy: -10 },
-  d18_central_western: { dx: -28, dy: 4 },
-  d15_eastern: { dx: 22, dy: 6 },
-  d16_southern: { dx: 6, dy: 16 }
+// Calibrated 1x overview radial offsets & leader lines for dense Kowloon/HK Island districts
+// Zero edits to locked hk18_geography.json; prevents all label & plot pin overlaps at 1x zoom
+const OVERVIEW_LABEL_CONFIG = {
+  d06_tsuen_wan: { dx: -44, dy: -22, leader: true, short: { sc: "荃湾", tc: "荃灣", en: "Tsuen Wan" } },
+  d05_kwai_tsing: { dx: -82, dy: 0, leader: true, short: { sc: "葵青", tc: "葵青", en: "Kwai Tsing" } },
+  d07_sha_tin: { dx: 36, dy: -36, leader: true, short: { sc: "沙田", tc: "沙田", en: "Sha Tin" } },
+  d01_sham_shui_po: { dx: -108, dy: 22, leader: true, short: { sc: "深水埗", tc: "深水埗", en: "SSP" } },
+  d12_yau_tsim_mong: { dx: -94, dy: 28, leader: true, short: { sc: "油尖旺", tc: "油尖旺", en: "YTM" } },
+  d02_wong_tai_sin: { dx: 84, dy: -26, leader: true, short: { sc: "黄大仙", tc: "黃大仙", en: "WTS" } },
+  d11_kowloon_city: { dx: 102, dy: -14, leader: true, short: { sc: "九龙城", tc: "九龍城", en: "Kln City" } },
+  d03_kwun_tong: { dx: 88, dy: 26, leader: true, short: { sc: "观塘", tc: "觀塘", en: "Kwun Tong" } },
+  d18_central_western: { dx: -94, dy: 40, leader: true, short: { sc: "中西区", tc: "中西區", en: "Central" } },
+  d17_wan_chai: { dx: -36, dy: 78, leader: true, short: { sc: "湾仔", tc: "灣仔", en: "Wan Chai" } },
+  d13_eastern: { dx: 92, dy: 0, leader: true, short: { sc: "东区", tc: "東區", en: "Eastern" } },
+  d16_southern: { dx: 64, dy: 52, leader: true, short: { sc: "南区", tc: "南區", en: "Southern" } },
+  d10_north: { dx: 0, dy: 4, leader: false, short: { sc: "北区", tc: "北區", en: "North" } }
 };
 
 const camera = {
@@ -204,7 +209,7 @@ function buildStaticBaseMarkup() {
 
     <!-- 7. Harbour Ambience (Watermark, Star Ferry, Compass) -->
     <g pointer-events="none">
-      <text x="530" y="556" fill="#38BDF8" fill-opacity="0.44" font-size="9.5" font-weight="800" letter-spacing="3.2">VICTORIA HARBOUR · 維多利亞港</text>
+      <text x="360" y="696" fill="#7DD3FC" fill-opacity="0.38" font-size="9.5" font-weight="800" letter-spacing="3.2">VICTORIA HARBOUR · 維多利亞港</text>
 
       <!-- Tiny Neon-Lit Star Ferry gliding across Victoria Harbour -->
       <g class="harbour-ferry-1">
@@ -504,35 +509,68 @@ function renderDistrictLabels() {
     const unlocked = isDistrictUnlocked(d.id, STATE);
     const owned = getDistrictOwnedCount(d.id, STATE);
     const isMono = Boolean(STATE.monopolies?.[d.id]);
-    const offset = isZoomedIn ? { dx: 0, dy: 0 } : LABEL_OFFSETS[d.id] || { dx: 0, dy: 0 };
-    const cx = geo.labelCenter.x + offset.dx;
-    const cy = geo.labelCenter.y + offset.dy;
+    const cfg = OVERVIEW_LABEL_CONFIG[d.id] || null;
+    const dx = isZoomedIn ? 0 : (cfg?.dx || 0);
+    const dy = isZoomedIn ? 0 : (cfg?.dy || 0);
+    const ax = geo.labelCenter.x;
+    const ay = geo.labelCenter.y;
+    const cx = ax + dx;
+    const cy = ay + dy;
 
+    const baseName = !isZoomedIn && cfg?.short ? L(cfg.short) : L(d.name);
     const labelStr = !unlocked
-      ? `🔒 ${L(d.name)}`
+      ? `🔒 ${baseName}`
       : isMono
-      ? `👑 ${L(d.name)}`
-      : `${L(d.name)} ${owned}/${d.plotCount}`;
+      ? `👑 ${baseName}`
+      : isZoomedIn
+      ? `${baseName} ${owned}/${d.plotCount}`
+      : owned > 0
+      ? `${baseName} ${owned}/${d.plotCount}`
+      : baseName;
 
-    const textColor = !unlocked ? "#64748B" : isMono ? "#FEF08A" : "#E2E8F0";
-    const fontSize = isZoomedIn ? 8.2 : 9.2;
+    const textColor = !unlocked ? "#94A3B8" : isMono ? "#E5B85C" : "#F1F5F9";
+    const fontSize = isZoomedIn ? 8.2 : 9.0;
+
+    if (!isZoomedIn && cfg?.leader) {
+      gLabels.appendChild(
+        elSvg("line", {
+          x1: ax.toFixed(1),
+          y1: ay.toFixed(1),
+          x2: (cx - Math.sign(dx) * 14).toFixed(1),
+          y2: (cy - Math.sign(dy) * 4).toFixed(1),
+          stroke: !unlocked ? "#475569" : isMono ? "#E5B85C" : "#64748B",
+          "stroke-width": 0.9,
+          "stroke-opacity": !unlocked ? 0.45 : 0.72,
+          "stroke-dasharray": "2 2"
+        })
+      );
+      gLabels.appendChild(
+        elSvg("circle", {
+          cx: ax.toFixed(1),
+          cy: ay.toFixed(1),
+          r: 1.8,
+          fill: !unlocked ? "#64748B" : "#CBD5E1",
+          opacity: 0.75
+        })
+      );
+    }
 
     gLabels.appendChild(
       elSvg(
         "text",
         {
-          x: cx,
-          y: cy,
+          x: cx.toFixed(1),
+          y: cy.toFixed(1),
           "text-anchor": "middle",
           "dominant-baseline": "middle",
           fill: textColor,
           "font-size": fontSize,
           "font-weight": 800,
           "paint-order": "stroke",
-          stroke: "#040B14",
-          "stroke-width": 3.0,
+          stroke: "#090D14",
+          "stroke-width": 3.4,
           "stroke-linejoin": "round",
-          opacity: !unlocked ? 0.68 : 0.94
+          opacity: !unlocked ? 0.78 : 0.96
         },
         labelStr
       )

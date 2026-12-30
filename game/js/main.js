@@ -154,7 +154,7 @@ async function bootGame() {
     console.error("Failed to boot King of the City v2.0:", err);
     const body = document.getElementById("dock-body");
     if (body) {
-      body.innerHTML = `<div class="inspector-header-card">Failed to load v2.0 game assets. Please serve via local HTTP server (e.g. python cool01/scripts/dev_server.py 7101).</div>`;
+      body.innerHTML = `<div class="inspector-header-card">Failed to load game assets. Please serve via local HTTP server.</div>`;
     }
   }
 }
@@ -174,6 +174,7 @@ function bindGlobalEvents() {
       renderEventModalContent();
     }
   });
+  window.addEventListener("resize", () => renderMasthead(), { passive: true });
 
   // Sound toggle
   document.getElementById("btn-sound-toggle")?.addEventListener("click", () => {
@@ -229,18 +230,29 @@ function bindGlobalEvents() {
     closeEventModalAndResume();
   });
 
-  // Reset save
+  // Reset save (inside Save Code modal danger zone)
   document.getElementById("btn-reset-save")?.addEventListener("click", () => {
     playClick();
     if (window.confirm(T("confirmResetMsg"))) {
       activeBubbleModalState = null;
       closeEventModalDom();
+      closeSaveCodeModal();
       resetState(rollGachaCandidates);
       displayedCash = STATE.cash;
       resetMapCamera();
       syncClockLoop();
       renderAll(true);
     }
+  });
+
+  // District filter bar horizontal arrow controls
+  document.getElementById("btn-dist-scroll-left")?.addEventListener("click", () => {
+    const bar = document.getElementById("district-filter-bar");
+    if (bar) bar.scrollBy({ left: -240, behavior: "smooth" });
+  });
+  document.getElementById("btn-dist-scroll-right")?.addEventListener("click", () => {
+    const bar = document.getElementById("district-filter-bar");
+    if (bar) bar.scrollBy({ left: 240, behavior: "smooth" });
   });
 
   // Speed controls
@@ -551,12 +563,32 @@ function renderMasthead() {
     if (el) el.textContent = val;
   };
 
-  setTxt("back-hub-link", `← ${T("backToHub")}`);
+  document.title = T("docTitleGame");
+  const isCompactMob = window.innerWidth <= 560;
+  const backLink = document.getElementById("back-hub-link");
+  if (backLink) {
+    backLink.textContent = isCompactMob ? "←" : `← ${T("backToHub")}`;
+    backLink.title = T("backToHub");
+    backLink.setAttribute("aria-label", T("backToHub"));
+  }
   setTxt("game-title", T("gameTitle"));
   setTxt("game-subtitle", T("gameSubtitle"));
-  setTxt("btn-sound-toggle", isMuted() ? T("soundOff") : T("soundOn"));
-  setTxt("btn-save-code", T("saveCodeBtn"));
+  const soundBtn = document.getElementById("btn-sound-toggle");
+  if (soundBtn) {
+    const soundLabel = isMuted() ? T("soundOff") : T("soundOn");
+    soundBtn.textContent = isCompactMob ? (isMuted() ? "🔇" : "🔊") : soundLabel;
+    soundBtn.title = soundLabel;
+    soundBtn.setAttribute("aria-label", soundLabel);
+  }
+  const saveBtn = document.getElementById("btn-save-code");
+  if (saveBtn) {
+    const saveLabel = T("saveCodeBtn");
+    saveBtn.textContent = isCompactMob ? "💾" : saveLabel;
+    saveBtn.title = saveLabel;
+    saveBtn.setAttribute("aria-label", saveLabel);
+  }
   setTxt("btn-reset-save", `🗑️ ${T("saveResetBtn")}`);
+  setTxt("danger-zone-label", T("dangerZoneTitle"));
   setTxt("btn-zoom-reset", T("zoomReset"));
   setTxt("news-badge-label", T("newsHeader"));
   const panBtn = document.getElementById("btn-touch-pan");
@@ -1425,6 +1457,7 @@ function renderManagersTab(container) {
           .join("");
 
   container.innerHTML = `
+    <div class="stat-legend-bar">${esc(T("statLegend"))}</div>
     <div class="uni-summary-banner">
       ${esc(T("uniBoostSummary", {
         ops: STATE.uniProgress.opsFloor,
@@ -1530,6 +1563,7 @@ function renderUniversitiesTab(container) {
     .join("");
 
   container.innerHTML = `
+    <div class="stat-legend-bar">${esc(T("statLegend"))}</div>
     <div class="uni-summary-banner">
       ${esc(T("uniBoostSummary", {
         ops: STATE.uniProgress.opsFloor,

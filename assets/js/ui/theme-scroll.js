@@ -565,6 +565,36 @@ function renderActiveSpotlight(animate = false) {
     $("#spotlight-mkt-price").textContent = finite(item.price) ? `${currency} ${fmtNum(item.price)}` : "—";
     $("#spotlight-base-val").textContent = finite(item.baseValue) ? `${currency} ${fmtNum(item.baseValue)}` : "—";
 
+    const gaugeEl = $("#spotlight-gauge");
+    if (gaugeEl) {
+      if (finite(item.price) && finite(item.baseValue) && item.price > 0 && item.baseValue > 0) {
+        const maxRef = Math.max(item.price, item.baseValue) * 1.18;
+        const mktPct = Math.max(6, Math.min(96, (item.price / maxRef) * 100));
+        const basePct = Math.max(6, Math.min(96, (item.baseValue / maxRef) * 100));
+        const lowPct = Math.min(mktPct, basePct);
+        const spanPct = Math.max(2, Math.abs(mktPct - basePct));
+        const isPrem = item.price > item.baseValue;
+        gaugeEl.hidden = false;
+        gaugeEl.innerHTML = `
+          <div class="sp-gauge-head">
+            <span>${esc(t("spotlightGaugeTitle"))}</span>
+            <small>${esc(currency)} 0 → ${esc(fmtNum(maxRef, 0))}</small>
+          </div>
+          <div class="sp-gauge-track">
+            <span class="sp-gauge-span ${isPrem ? "is-premium" : "is-discount"}" style="left:${lowPct.toFixed(1)}%;width:${spanPct.toFixed(1)}%"></span>
+            <span class="sp-gauge-pin sp-gauge-pin--base" style="left:${basePct.toFixed(1)}%" title="${esc(t("spotlightBaseLabel"))}: ${esc(currency)} ${esc(fmtNum(item.baseValue))}"></span>
+            <span class="sp-gauge-pin sp-gauge-pin--mkt" style="left:${mktPct.toFixed(1)}%" title="${esc(t("spotlightMktLabel"))}: ${esc(currency)} ${esc(fmtNum(item.price))}"></span>
+          </div>
+          <div class="sp-gauge-legend">
+            <span><i class="sp-pin-dot sp-pin-dot--base"></i>${esc(t("spotlightBaseLabel"))}</span>
+            <span><i class="sp-pin-dot sp-pin-dot--mkt"></i>${esc(t("spotlightMktLabel"))}</span>
+          </div>
+        `;
+      } else {
+        gaugeEl.hidden = true;
+      }
+    }
+
     const badge = $("#spotlight-gap-badge");
     if (badge && finite(item.premiumPct)) {
       const isPrem = item.premiumPct > 0;
@@ -602,7 +632,12 @@ function restartSpotlightAutoCycle() {
   if (window.matchMedia("(prefers-reduced-motion: reduce)").matches) return;
   galleryState.spotlightTimer = setInterval(() => {
     if (galleryState.spotlightPaused || document.hidden || galleryState.spotlightItems.length < 2) return;
-    galleryState.spotlightIndex = (galleryState.spotlightIndex + 1) % galleryState.spotlightItems.length;
+    const visible = getHeroVisibleIndices();
+    const posInVisible = visible.indexOf(galleryState.spotlightIndex);
+    galleryState.spotlightIndex = posInVisible >= 0
+      ? visible[(posInVisible + 1) % visible.length]
+      : visible[0];
+    renderSpotlightTabs();
     renderActiveSpotlight(true);
   }, 5500);
 }
@@ -650,6 +685,8 @@ async function loadCompaniesAndSpotlight() {
 
     galleryState.spotlightItems = items;
     galleryState.vaultRows = vaultRows;
+    const initialVisible = getHeroVisibleIndices();
+    if (initialVisible.length) galleryState.spotlightIndex = initialVisible[0];
     renderSpotlightTabs();
     renderActiveSpotlight(false);
     renderHall02Vault();
@@ -1075,44 +1112,26 @@ function setupScrollChoreography() {
       });
     }
 
-    // Accessible motion-guarded reveal & flowing newspaper parallax via gsap.matchMedia()
+    // Accessible motion-guarded reveal via gsap.matchMedia() — NEVER hide Hero (#top) at opacity: 0!
     const mm = gsap.matchMedia();
     mm.add("(prefers-reduced-motion: no-preference)", () => {
       sections.forEach((section) => {
+        if (section.id === "top" || section.classList.contains("hall-lobby")) return;
         const targets = section.querySelectorAll("[data-gsap-reveal]");
         if (!targets.length) return;
         gsap.from(targets, {
-          y: 18,
+          y: 16,
           opacity: 0,
-          duration: 0.62,
-          stagger: 0.07,
+          duration: 0.55,
+          stagger: 0.06,
           ease: "power2.out",
           clearProps: "transform,opacity",
           scrollTrigger: {
             trigger: section,
-            start: "top 84%",
+            start: "top 88%",
             once: true
           }
         });
-      });
-
-      // Flowing Broadsheet Parallax: gentle compositor-only drift on press watermarks & copperplate projector
-      $$(".broadsheet-watermark, .dossier-clipping-ghost, .projector-engraving-svg").forEach((el) => {
-        const host = el.closest(".hall-section") || el;
-        gsap.fromTo(
-          el,
-          { yPercent: -6 },
-          {
-            yPercent: 6,
-            ease: "none",
-            scrollTrigger: {
-              trigger: host,
-              start: "top bottom",
-              end: "bottom top",
-              scrub: 0.45
-            }
-          }
-        );
       });
     });
   }

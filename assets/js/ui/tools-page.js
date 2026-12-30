@@ -1,4 +1,4 @@
-import { initI18n, currentLanguage, localize, t } from "./i18n.js";
+import { initI18n, currentLanguage, localize, t, tr } from "./i18n.js";
 import { convertFilingAmount, calculateStoreBreakeven, solveImpliedGrowth, calculateCagr, projectCagr } from "../engines/tools.js";
 
 const $ = (selector) => document.querySelector(selector);
@@ -16,10 +16,101 @@ const inputNumber = (selector) => $(selector).valueAsNumber;
 let fxTouched = false;
 let fxSnapshotHkt = "";
 
+function friendlyToolError(error) {
+  const msg = String(error?.message || "");
+  if (msg.includes("grossMarginPct")) {
+    return tr("毛利率须在 0%（不含）至 100% 之间，请重新输入。", "Gross margin must be greater than 0% and at most 100%.");
+  }
+  if (msg.includes("avgOrderValue")) {
+    return tr("平均客单价必须大于 0。", "Average order value must be greater than 0.");
+  }
+  if (msg.includes("operatingDaysPerMonth")) {
+    return tr("每月营业天数须在 1 至 31 天之间。", "Operating days per month must be between 1 and 31.");
+  }
+  if (msg.includes("fixedTotal")) {
+    return tr("每月租金、人工与其他固定开支之和必须大于 0。", "Total monthly fixed costs (rent, labor, and other) must be greater than 0.");
+  }
+  if (msg.includes("monthlyRent") || msg.includes("monthlyLabor") || msg.includes("monthlyOtherFixed") || msg.includes("initialCapex") || msg.includes("simulatedDailyOrders")) {
+    return tr("门店各项费用、投入与日单量不能为负数，请输入有效数字。", "Costs, initial outlay, and daily orders must be valid non-negative numbers.");
+  }
+  if (msg.includes("fxRatesToUsd")) {
+    return tr("所有参考汇率必须大于 0，请检查微调汇率输入框。", "All exchange rates must be positive numbers greater than 0.");
+  }
+  if (msg.includes("amount")) {
+    return tr("请输入有效的财报金额数字。", "Please enter a valid numeric filing amount.");
+  }
+  if (msg.includes("discountRatePct") && msg.includes("terminalGrowthPct")) {
+    return tr("折现率必须严格高于永续增长率，才能计算合理终值。", "Discount rate must be strictly higher than terminal growth rate.");
+  }
+  if (msg.includes("currentMultiple") && msg.includes("[-90%, 500%]")) {
+    return tr("当前输入的估值倍数超出合理反推区间，请调低倍数或检查折现率设置。", "The valuation multiple falls outside the solvable growth range; adjust the multiple or discount rate.");
+  }
+  if (msg.includes("currentMultiple")) {
+    return tr("当前盈利倍数（P/E）必须大于 0。", "Current valuation multiple (P/E) must be greater than 0.");
+  }
+  if (msg.includes("highGrowthYears")) {
+    return tr("前段增长年数须为 1 至 15 之间的整数。", "High-growth horizon must be a whole number between 1 and 15 years.");
+  }
+  if (msg.includes("fcfConversionRatio")) {
+    return tr("自由现金流转化率必须大于 0。", "Free cash flow conversion ratio must be greater than 0.");
+  }
+  if (msg.includes("startValue") || msg.includes("endValue")) {
+    return tr("起点值与终点值必须大于 0，才能计算复合增速。", "Starting and ending values must both be greater than 0.");
+  }
+  if (msg.includes("cagrPct")) {
+    return tr("投影年复合增速须高于 -100%。", "Projected CAGR must be greater than -100%.");
+  }
+  if (msg.includes("years")) {
+    return tr("年数须为 1 至 100 之间的整数。", "Number of years must be a whole number between 1 and 100.");
+  }
+  return tr("输入数值超出有效范围，请检查后重试。", "Please enter valid numbers within the supported range.");
+}
+
 function showError(id, error) {
   const node = $(id);
   node.hidden = !error;
-  node.textContent = error ? error.message : "";
+  node.textContent = error ? friendlyToolError(error) : "";
+}
+
+const READOUT_INPUT_IDS = [
+  "convert-amount",
+  "store-rent",
+  "store-labor",
+  "store-other",
+  "store-capex",
+  "cagr-start",
+  "cagr-end",
+];
+
+function updateLargeInputReadouts() {
+  for (const id of READOUT_INPUT_IDS) {
+    const input = document.getElementById(id);
+    if (!input) continue;
+    const label = input.closest("label");
+    if (!label) continue;
+    let hint = label.querySelector(".input-readout-hint");
+    if (!hint) {
+      const titleSpan = label.querySelector("span");
+      if (titleSpan) {
+        const row = document.createElement("div");
+        row.className = "input-label-row";
+        titleSpan.replaceWith(row);
+        row.appendChild(titleSpan);
+        hint = document.createElement("em");
+        hint.className = "input-readout-hint";
+        row.appendChild(hint);
+      }
+    }
+    if (!hint) continue;
+    const val = input.valueAsNumber;
+    if (Number.isFinite(val) && Math.abs(val) >= 1000) {
+      hint.textContent = `= ${val.toLocaleString(locale(), { maximumFractionDigits: 2 })}`;
+      hint.hidden = false;
+    } else {
+      hint.textContent = "";
+      hint.hidden = true;
+    }
+  }
 }
 
 function currentFx() {
@@ -41,6 +132,7 @@ function renderHeroFx() {
 }
 
 function renderConverter() {
+  updateLargeInputReadouts();
   renderHeroFx();
   try {
     const sourceCurrency = $("#convert-currency").value;
@@ -58,6 +150,7 @@ function renderConverter() {
 }
 
 function renderBreakeven() {
+  updateLargeInputReadouts();
   try {
     const simulatedDailyOrders = inputNumber("#store-orders");
     $("#store-orders-output").textContent = number(simulatedDailyOrders, 0);
@@ -107,6 +200,7 @@ function renderReverse() {
 }
 
 function renderCagr() {
+  updateLargeInputReadouts();
   try {
     const startValue = inputNumber("#cagr-start");
     const years = inputNumber("#cagr-years");
@@ -182,7 +276,7 @@ fetch("../data/market-pulse.json").then((response) => response.ok ? response.jso
       const value = pulse?.fxRatesToUsd?.[currency];
       const input = document.getElementById(`fx-${currency}`);
       if (input && Number.isFinite(Number(value)) && Number(value) > 0) {
-        input.value = value;
+        input.value = Number(value).toFixed(4);
       }
     }
     renderConverter();
