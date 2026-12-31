@@ -1249,9 +1249,9 @@ button {
 
 .open-shop-btn:disabled,
 .primary-action-btn:disabled {
-  background: #272B36;
-  border-color: var(--night-border);
-  color: #6B7280;
+  background: #242A36;
+  border-color: #414B5F;
+  color: #B6BFCE;
   cursor: not-allowed;
 }
 
@@ -1267,8 +1267,9 @@ button {
 }
 
 .secondary-action-btn:disabled {
-  border-color: var(--night-border);
-  color: #6B7280;
+  background: #202530;
+  border-color: #3A4356;
+  color: #ABB5C5;
   cursor: not-allowed;
 }
 
@@ -1376,6 +1377,7 @@ button {
   font-size: 11px;
   color: var(--ink-secondary);
   line-height: 1.45;
+  text-wrap: pretty;
   margin-bottom: 8px;
 }
 
@@ -1416,8 +1418,8 @@ button {
 .rarity-SSR { background: var(--gold); }
 .rarity-MYTHIC { background: linear-gradient(135deg, #22D3EE, #C084FC); }
 
-.stat-bars-row { display: grid; grid-template-columns: repeat(3, 1fr); gap: 5px; margin-bottom: 7px; }
-.stat-pill { background: var(--night-card-alt); border: 1px solid var(--night-border); border-radius: 6px; padding: 4px 6px; display: flex; justify-content: space-between; font-size: 11px; color: var(--ink-secondary); }
+.stat-bars-row { display: grid; grid-template-columns: repeat(3, minmax(0, 1fr)); gap: 5px; margin-bottom: 7px; }
+.stat-pill { background: var(--night-card-alt); border: 1px solid var(--night-border); border-radius: 6px; padding: 4px 6px; display: flex; align-items: center; justify-content: space-between; gap: 4px; font-size: 11px; color: var(--ink-secondary); white-space: nowrap; }
 .stat-pill strong { font-family: var(--font-mono); color: var(--ink-primary); }
 
 .trait-box {

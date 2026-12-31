@@ -1,5 +1,6 @@
 import { currentLanguage, localize, t, tr } from "./i18n.js";
 import { runDCF } from "../engines/dcf.js";
+import { evaluateForensics } from "../engines/forensics.js";
 
 const $ = (sel) => document.querySelector(sel);
 const $$ = (sel) => [...document.querySelectorAll(sel)];
@@ -20,11 +21,11 @@ const COMPANY_VISUAL_META = {
       en: "Variable-reward blind boxes × 66.8% margin & lease-adjusted cash"
     },
     brandBadgeSvg: `<svg class="brand-emblem-svg" viewBox="0 0 56 56" aria-hidden="true"><rect x="2" y="2" width="52" height="52" rx="12" fill="#D91F2A" stroke="rgba(255,255,255,0.28)" stroke-width="1.5"/><path d="M16 21 L22 14 L28 19 L34 14 L40 21 Z" fill="#FACC15"/><rect x="14" y="23" width="28" height="20" rx="4" fill="#FFFFFF"/><text x="28" y="36.5" text-anchor="middle" fill="#D91F2A" font-family="Inter,Arial,sans-serif" font-size="10.5" font-weight="900" letter-spacing="0.4">POP</text></svg>`,
-    proofTitle: { zh: "经审计整体毛利率三级跳 (Gross Margin)", en: "Audited 3-Year Gross Margin Expansion" },
+    proofTitle: { zh: "经审计整体毛利率三级跳 (0–100%)", en: "Audited 3-Year Gross Margin (0–100%)" },
     proofBars: [
-      { label: { zh: "FY2022", en: "FY2022" }, val: "57.5%", pct: 74, tone: "muted" },
-      { label: { zh: "FY2023", en: "FY2023" }, val: "61.3%", pct: 84, tone: "mid" },
-      { label: { zh: "FY2024", en: "FY2024" }, val: "66.8%", pct: 96, tone: "accent" }
+      { label: { zh: "FY2022", en: "FY2022" }, val: "57.5%", cap: "/ 100%", pct: 57.5, tone: "muted" },
+      { label: { zh: "FY2023", en: "FY2023" }, val: "61.3%", cap: "/ 100%", pct: 61.3, tone: "mid" },
+      { label: { zh: "FY2024", en: "FY2024" }, val: "66.8%", cap: "/ 100%", pct: 66.8, tone: "accent" }
     ]
   },
   "AAPL.US": {
@@ -41,9 +42,9 @@ const COMPANY_VISUAL_META = {
     brandBadgeSvg: `<svg class="brand-emblem-svg" viewBox="0 0 56 56" aria-hidden="true"><rect x="2" y="2" width="52" height="52" rx="12" fill="#1E293B" stroke="rgba(255,255,255,0.28)" stroke-width="1.5"/><path d="M31 12 C31 9, 34 7, 36.5 7 C36.5 10, 34 12, 31 12 Z" fill="#E2E8F0"/><path d="M28 16 C23 16, 18.5 20, 18.5 26.5 C18.5 34, 23 40, 26.5 40 C28 40, 29 39, 30.5 39 C32 39, 33 40, 34.5 40 C37.5 40, 40.5 35.5, 41 32.5 C37.5 31, 37 26, 40.5 23.5 C38.8 20.5, 36 19, 33.5 19 C31.2 19, 29.5 16, 28 16 Z" fill="#F8FAFC"/></svg>`,
     proofTitle: { zh: "FY25 软硬件毛利分野与负现金周期", en: "FY25 Margin Split & Negative Cash Cycle" },
     proofBars: [
-      { label: { zh: "硬件毛利", en: "Products GM" }, val: "36.8%", pct: 49, tone: "muted" },
-      { label: { zh: "服务毛利", en: "Services GM" }, val: "75.4%", pct: 98, tone: "accent" },
-      { label: { zh: "现金周期", en: "Cash Cycle" }, val: "−86.2d", pct: 86, tone: "teal" }
+      { label: { zh: "硬件毛利", en: "Products GM" }, val: "36.8%", cap: "/ 100%", pct: 36.8, tone: "muted" },
+      { label: { zh: "服务毛利", en: "Services GM" }, val: "75.4%", cap: "/ 100%", pct: 75.4, tone: "accent" },
+      { label: { zh: "现金周期", en: "Cash Cycle" }, val: "−86.2d", cap: "/ −100d", pct: 86.2, tone: "teal" }
     ]
   },
   "0005.HK": {
@@ -58,11 +59,11 @@ const COMPANY_VISUAL_META = {
       en: "HK deposit moat × Residual Income valuation & HK CRE audit"
     },
     brandBadgeSvg: `<svg class="brand-emblem-svg" viewBox="0 0 56 56" aria-hidden="true"><rect x="2" y="2" width="52" height="52" rx="12" fill="#FFFFFF" stroke="rgba(219,0,17,0.45)" stroke-width="1.8"/><polygon points="18,18 38,18 28,28" fill="#DB0011"/><polygon points="18,38 38,38 28,28" fill="#DB0011"/><polygon points="18,18 18,38 9,28" fill="#DB0011"/><polygon points="38,18 38,38 47,28" fill="#DB0011"/></svg>`,
-    proofTitle: { zh: "FY25 有形股本回报率 RoTE 与资本缓冲", en: "FY25 RoTE Bridge & CET1 Capital Cushion" },
+    proofTitle: { zh: "FY25 有形股本回报与资本缓冲 (0–25%)", en: "FY25 RoTE Bridge & CET1 Cushion (0–25%)" },
     proofBars: [
-      { label: { zh: "账面 RoTE", en: "Reported RoTE" }, val: "13.3%", pct: 68, tone: "muted" },
-      { label: { zh: "核心 RoTE", en: "Core RoTE" }, val: "17.2%", pct: 92, tone: "accent" },
-      { label: { zh: "核心资本 CET1", en: "CET1 Ratio" }, val: "14.9%", pct: 80, tone: "teal" }
+      { label: { zh: "账面 RoTE", en: "Reported RoTE" }, val: "13.3%", cap: "/ 25%", pct: 53.2, tone: "muted" },
+      { label: { zh: "核心 RoTE", en: "Core RoTE" }, val: "17.2%", cap: "/ 25%", pct: 68.8, tone: "accent" },
+      { label: { zh: "核心资本 CET1", en: "CET1 Ratio" }, val: "14.9%", cap: "/ 25%", pct: 59.6, tone: "teal" }
     ]
   },
   "6862.HK": {
@@ -77,11 +78,11 @@ const COMPANY_VISUAL_META = {
       en: "3.9x table-turn leverage × lease-adjusted FCF & 86% payout check"
     },
     brandBadgeSvg: `<svg class="brand-emblem-svg" viewBox="0 0 56 56" aria-hidden="true"><rect x="2" y="2" width="52" height="52" rx="12" fill="#C81E1E" stroke="rgba(255,255,255,0.28)" stroke-width="1.5"/><circle cx="28" cy="29" r="14" fill="none" stroke="#FDE68A" stroke-width="2.5"/><path d="M28 15 C32 21, 24 27, 28 43" fill="none" stroke="#FDE68A" stroke-width="2.2"/><text x="28" y="13" text-anchor="middle" fill="#FFFFFF" font-family="Inter,Arial,sans-serif" font-size="8.5" font-weight="900">Hi</text></svg>`,
-    proofTitle: { zh: "门店日均翻台率 vs 单店保本生死线", en: "Daily Table Turns vs Store Survival Line" },
+    proofTitle: { zh: "门店日均翻台率 vs 保本线 (0–5.0x)", en: "Daily Table Turns vs Survival (0–5.0x)" },
     proofBars: [
-      { label: { zh: "保本底线", en: "Survival Line" }, val: "~3.0x", pct: 64, tone: "muted" },
-      { label: { zh: "FY24 翻台", en: "FY24 Turns" }, val: "4.1x", pct: 94, tone: "mid" },
-      { label: { zh: "FY25 翻台", en: "FY25 Turns" }, val: "3.9x", pct: 89, tone: "accent" }
+      { label: { zh: "保本底线", en: "Survival Line" }, val: "~3.0x", cap: "/ 5.0x", pct: 60.0, tone: "muted" },
+      { label: { zh: "FY24 翻台", en: "FY24 Turns" }, val: "4.1x", cap: "/ 5.0x", pct: 82.0, tone: "mid" },
+      { label: { zh: "FY25 翻台", en: "FY25 Turns" }, val: "3.9x", cap: "/ 5.0x", pct: 78.0, tone: "accent" }
     ]
   },
   "1299.HK": {
@@ -96,11 +97,11 @@ const COMPANY_VISUAL_META = {
       en: "Premier Agency × CSM profit pool and actuarial compounding"
     },
     brandBadgeSvg: `<svg class="brand-emblem-svg" viewBox="0 0 56 56" aria-hidden="true"><rect x="2" y="2" width="52" height="52" rx="12" fill="#D31145" stroke="rgba(255,255,255,0.28)" stroke-width="1.5"/><path d="M13 36 L24 16 L31 28 L36 20 L44 36 Z" fill="#FFFFFF"/><text x="28" y="47" text-anchor="middle" fill="#FDE68A" font-family="Inter,Arial,sans-serif" font-size="9.5" font-weight="900" letter-spacing="1.2">AIA</text></svg>`,
-    proofTitle: { zh: "新业务价值率 (VONB Margin) 三年抬升", en: "3-Year VONB Margin Expansion" },
+    proofTitle: { zh: "新业务价值率 VONB 三年抬升 (0–100%)", en: "3-Year VONB Margin Expansion (0–100%)" },
     proofBars: [
-      { label: { zh: "FY2023", en: "FY2023" }, val: "52.6%", pct: 76, tone: "muted" },
-      { label: { zh: "FY2024", en: "FY2024" }, val: "54.5%", pct: 84, tone: "mid" },
-      { label: { zh: "FY2025", en: "FY2025" }, val: "58.5%", pct: 95, tone: "accent" }
+      { label: { zh: "FY2023", en: "FY2023" }, val: "52.6%", cap: "/ 100%", pct: 52.6, tone: "muted" },
+      { label: { zh: "FY2024", en: "FY2024" }, val: "54.5%", cap: "/ 100%", pct: 54.5, tone: "mid" },
+      { label: { zh: "FY2025", en: "FY2025" }, val: "58.5%", cap: "/ 100%", pct: 58.5, tone: "accent" }
     ]
   },
   "0700.HK": {
@@ -115,11 +116,11 @@ const COMPANY_VISUAL_META = {
       en: "Weixin monetisation × AI CapEx & investment portfolio SOTP"
     },
     brandBadgeSvg: `<svg class="brand-emblem-svg" viewBox="0 0 56 56" aria-hidden="true"><rect x="2" y="2" width="52" height="52" rx="12" fill="#07C160" stroke="rgba(255,255,255,0.28)" stroke-width="1.5"/><ellipse cx="24" cy="24" rx="11" ry="9" fill="#FFFFFF"/><ellipse cx="34" cy="31" rx="9.5" ry="7.8" fill="#064E3B" stroke="#FFFFFF" stroke-width="1.5"/><circle cx="20.5" cy="23" r="1.4" fill="#07C160"/><circle cx="27.5" cy="23" r="1.4" fill="#07C160"/><circle cx="31.5" cy="30.5" r="1.2" fill="#FFFFFF"/><circle cx="36.5" cy="30.5" r="1.2" fill="#FFFFFF"/></svg>`,
-    proofTitle: { zh: "高毛利业务转型与核心 EBIT 利润率", en: "Gross Margin Mix Shift & Core EBIT" },
+    proofTitle: { zh: "高毛利转型与核心 EBIT 率 (0–100%)", en: "Gross Margin Mix & Core EBIT (0–100%)" },
     proofBars: [
-      { label: { zh: "FY23 毛利", en: "FY23 GM" }, val: "48.1%", pct: 74, tone: "muted" },
-      { label: { zh: "FY25 毛利", en: "FY25 GM" }, val: "56.2%", pct: 94, tone: "accent" },
-      { label: { zh: "核心 EBIT", en: "Core EBIT" }, val: "32.6%", pct: 60, tone: "teal" }
+      { label: { zh: "FY23 毛利", en: "FY23 GM" }, val: "48.1%", cap: "/ 100%", pct: 48.1, tone: "muted" },
+      { label: { zh: "FY25 毛利", en: "FY25 GM" }, val: "56.2%", cap: "/ 100%", pct: 56.2, tone: "accent" },
+      { label: { zh: "核心 EBIT", en: "Core EBIT" }, val: "32.6%", cap: "/ 100%", pct: 32.6, tone: "teal" }
     ]
   },
   "NVDA.US": {
@@ -134,11 +135,11 @@ const COMPANY_VISUAL_META = {
       en: "CUDA full-stack moat × US$95.2B supply locks & concentration audit"
     },
     brandBadgeSvg: `<svg class="brand-emblem-svg" viewBox="0 0 56 56" aria-hidden="true"><rect x="2" y="2" width="52" height="52" rx="12" fill="#111827" stroke="#76B900" stroke-width="2"/><rect x="15" y="15" width="26" height="26" rx="4" fill="none" stroke="#76B900" stroke-width="2.2"/><rect x="22" y="22" width="12" height="12" rx="2" fill="#76B900"/><path d="M21 10 V15 M28 10 V15 M35 10 V15 M21 41 V46 M28 41 V46 M35 41 V46 M10 21 H15 M10 28 H15 M10 35 H15 M41 21 H46 M41 28 H46 M41 35 H46" stroke="#A3E635" stroke-width="1.8" stroke-linecap="round"/></svg>`,
-    proofTitle: { zh: "数据中心收入占比跃升与表外锁单红灯", en: "Data Center Share & Off-BS Supply Lock" },
+    proofTitle: { zh: "数据中心收入占比与表外锁单红灯", en: "Data Center Share & Off-BS Supply Lock" },
     proofBars: [
-      { label: { zh: "FY24 算力占比", en: "FY24 DC Share" }, val: "78.0%", pct: 78, tone: "muted" },
-      { label: { zh: "FY26 算力占比", en: "FY26 DC Share" }, val: "89.7%", pct: 94, tone: "accent" },
-      { label: { zh: "表外承诺/成本", en: "Supply / COGS" }, val: "1.52x", pct: 88, tone: "alert" }
+      { label: { zh: "FY24 算力占比", en: "FY24 DC Share" }, val: "78.0%", cap: "/ 100%", pct: 78.0, tone: "muted" },
+      { label: { zh: "FY26 算力占比", en: "FY26 DC Share" }, val: "89.7%", cap: "/ 100%", pct: 89.7, tone: "accent" },
+      { label: { zh: "表外承诺/成本", en: "Supply / COGS" }, val: "1.52x", cap: "/ 2.0x", pct: 76.0, tone: "alert" }
     ]
   },
   "0066.HK": {
@@ -153,11 +154,11 @@ const COMPANY_VISUAL_META = {
       en: "Rail + Property model × HKAS 40 & HK$23.5B perpetual-debt audit"
     },
     brandBadgeSvg: `<svg class="brand-emblem-svg" viewBox="0 0 56 56" aria-hidden="true"><rect x="2" y="2" width="52" height="52" rx="12" fill="#AC2E44" stroke="rgba(255,255,255,0.32)" stroke-width="1.5"/><path d="M16 17 C22 17, 22 39, 16 39 M40 17 C34 17, 34 39, 40 39 M28 15 V41 M18 28 H38" fill="none" stroke="#FFFFFF" stroke-width="3.2" stroke-linecap="round"/></svg>`,
-    proofTitle: { zh: "FY25 物业依赖、穿透杠杆与车务 EBIT 真相", en: "FY25 Property Reliance, Look-Through Debt & Rail EBIT" },
+    proofTitle: { zh: "FY25 物业依赖、穿透杠杆与车务利润 (0–100%)", en: "FY25 Property Reliance, Debt & Rail EBIT (0–100%)" },
     proofBars: [
-      { label: { zh: "卖楼利润占比", en: "Property Share" }, val: "66.2%", pct: 88, tone: "alert" },
-      { label: { zh: "穿透净负债率", en: "Adj. Net Debt/Eq" }, val: "37.5%", pct: 74, tone: "mid" },
-      { label: { zh: "香港车务 EBIT", en: "HK Rail Margin" }, val: "−1.1%", pct: 24, tone: "alert" }
+      { label: { zh: "卖楼利润占比", en: "Property Share" }, val: "66.2%", cap: "/ 100%", pct: 66.2, tone: "alert" },
+      { label: { zh: "穿透净负债率", en: "Adj. Net Debt/Eq" }, val: "37.5%", cap: "/ 100%", pct: 37.5, tone: "mid" },
+      { label: { zh: "香港车务 EBIT", en: "HK Rail Margin" }, val: "−1.1%", cap: "/ 100%", pct: 3.0, tone: "alert" }
     ]
   },
   "LLY.US": {
@@ -172,11 +173,11 @@ const COMPANY_VISUAL_META = {
       en: "83% GLP-1 margin × US$17.4B rebates, acquired IPR&D & CIP audit"
     },
     brandBadgeSvg: `<svg class="brand-emblem-svg" viewBox="0 0 56 56" aria-hidden="true"><rect x="2" y="2" width="52" height="52" rx="12" fill="#D52B1E" stroke="rgba(255,255,255,0.32)" stroke-width="1.5"/><rect x="13" y="21" width="30" height="14" rx="7" fill="none" stroke="#FFFFFF" stroke-width="2.2"/><path d="M28 21 V35" stroke="#FFFFFF" stroke-width="2"/><text x="28" y="47" text-anchor="middle" fill="#FDE68A" font-family="Georgia,serif" font-style="italic" font-size="10.5" font-weight="700">Lilly</text></svg>`,
-    proofTitle: { zh: "FY25 单分子集中度、在建工程与返利负债", en: "FY25 Molecule Concentration, CIP & Rebate Accrual" },
+    proofTitle: { zh: "FY25 单分子集中度、扩产与返利 (0–100%)", en: "FY25 Concentration, CIP & Rebates (0–100%)" },
     proofBars: [
-      { label: { zh: "替尔泊肽占比", en: "Tirzepatide %" }, val: "56.0%", pct: 86, tone: "alert" },
-      { label: { zh: "在建工程/PPE", en: "CIP / Net PPE" }, val: "52.7%", pct: 82, tone: "alert" },
-      { label: { zh: "返利负债/收入", en: "Rebates / Rev" }, val: "26.7%", pct: 68, tone: "mid" }
+      { label: { zh: "替尔泊肽占比", en: "Tirzepatide %" }, val: "56.0%", cap: "/ 100%", pct: 56.0, tone: "alert" },
+      { label: { zh: "在建工程/PPE", en: "CIP / Net PPE" }, val: "52.7%", cap: "/ 100%", pct: 52.7, tone: "alert" },
+      { label: { zh: "返利负债/收入", en: "Rebates / Rev" }, val: "26.7%", cap: "/ 100%", pct: 26.7, tone: "mid" }
     ]
   },
   "COST.US": {
@@ -191,11 +192,11 @@ const COMPANY_VISUAL_META = {
       en: "11.1% merchandise margin × membership engine & LIFO reserve audit"
     },
     brandBadgeSvg: `<svg class="brand-emblem-svg" viewBox="0 0 56 56" aria-hidden="true"><rect x="2" y="2" width="52" height="52" rx="12" fill="#005DAA" stroke="rgba(255,255,255,0.32)" stroke-width="1.5"/><rect x="9" y="15" width="38" height="10" rx="2.5" fill="#E31837"/><rect x="9" y="30" width="38" height="5" rx="2" fill="#FFFFFF" opacity="0.92"/><rect x="9" y="38" width="24" height="4" rx="2" fill="#93C5FD"/><text x="28" y="23" text-anchor="middle" fill="#FFFFFF" font-family="Inter,Arial,sans-serif" font-size="7.6" font-weight="900" letter-spacing="0.6">COSTCO</text></svg>`,
-    proofTitle: { zh: "FY26 极低商品毛利、会员费贡献与负营运资金", en: "FY26 Low Margin, Membership EBIT & Negative NWC" },
+    proofTitle: { zh: "FY26 低商品毛利、会员费与负营运资金 (0–150%)", en: "FY26 Margin, Membership & Negative NWC (0–150%)" },
     proofBars: [
-      { label: { zh: "商品毛利率", en: "Merchandise GM" }, val: "11.1%", pct: 26, tone: "muted" },
-      { label: { zh: "会员费/EBIT", en: "Fees / EBIT" }, val: "50.6%", pct: 76, tone: "mid" },
-      { label: { zh: "应付/存货", en: "AP / Inventory" }, val: "116.9%", pct: 95, tone: "teal" }
+      { label: { zh: "商品毛利率", en: "Merchandise GM" }, val: "11.1%", cap: "/ 150%", pct: 7.4, tone: "muted" },
+      { label: { zh: "会员费/EBIT", en: "Fees / EBIT" }, val: "50.6%", cap: "/ 150%", pct: 33.7, tone: "mid" },
+      { label: { zh: "应付/存货", en: "AP / Inventory" }, val: "116.9%", cap: "/ 150%", pct: 77.9, tone: "teal" }
     ]
   },
   "0388.HK": {
@@ -210,11 +211,11 @@ const COMPANY_VISUAL_META = {
       en: "79% EBITDA monopoly leverage × strict client-margin fund isolation"
     },
     brandBadgeSvg: `<svg class="brand-emblem-svg" viewBox="0 0 56 56" aria-hidden="true"><rect x="2" y="2" width="52" height="52" rx="12" fill="#0B2E59" stroke="#22C55E" stroke-width="1.6"/><path d="M12 34 C19 18, 37 18, 44 34" fill="none" stroke="#22C55E" stroke-width="3" stroke-linecap="round"/><path d="M12 24 C19 40, 37 40, 44 24" fill="none" stroke="#FFFFFF" stroke-width="2.2" stroke-linecap="round" opacity="0.88"/><text x="28" y="47" text-anchor="middle" fill="#E2E8F0" font-family="Inter,Arial,sans-serif" font-size="8.2" font-weight="900" letter-spacing="1.1">HKEX</text></svg>`,
-    proofTitle: { zh: "FY25 极致 EBITDA 杠杆、客户保证金虚增与派息覆盖", en: "FY25 EBITDA Leverage, Client-Fund Gross-Up & Coverage" },
+    proofTitle: { zh: "FY25 EBITDA 杠杆、客户保证金与派息覆盖 (0–200%)", en: "FY25 EBITDA, Client Funds & Payout Cover (0–200%)" },
     proofBars: [
-      { label: { zh: "EBITDA 率", en: "EBITDA Margin" }, val: "78.2%", pct: 92, tone: "teal" },
-      { label: { zh: "客户资金/总资产", en: "Client / Assets" }, val: "76.9%", pct: 88, tone: "alert" },
-      { label: { zh: "FCF/股息", en: "FCF / Dividend" }, val: "174.1%", pct: 96, tone: "accent" }
+      { label: { zh: "EBITDA 率", en: "EBITDA Margin" }, val: "78.2%", cap: "/ 200%", pct: 39.1, tone: "teal" },
+      { label: { zh: "客户资金/总资产", en: "Client / Assets" }, val: "76.9%", cap: "/ 200%", pct: 38.5, tone: "alert" },
+      { label: { zh: "FCF/股息", en: "FCF / Dividend" }, val: "174.1%", cap: "/ 200%", pct: 87.1, tone: "accent" }
     ]
   },
   "GS.US": {
@@ -229,11 +230,11 @@ const COMPANY_VISUAL_META = {
       en: "Wall Street IB & AWM shift × comp ratio, Level 3 & Residual Income"
     },
     brandBadgeSvg: `<svg class="brand-emblem-svg" viewBox="0 0 56 56" aria-hidden="true"><rect x="2" y="2" width="52" height="52" rx="12" fill="#4B79A1" stroke="rgba(255,255,255,0.42)" stroke-width="1.6"/><rect x="8" y="8" width="40" height="40" rx="6" fill="none" stroke="rgba(255,255,255,0.55)" stroke-width="1.2"/><text x="28" y="34" text-anchor="middle" fill="#FFFFFF" font-family="Georgia,'Times New Roman',serif" font-size="21" font-weight="700" letter-spacing="0.5">GS</text></svg>`,
-    proofTitle: { zh: "FY25 普通股 ROE、标准化 CET1 与薪酬收入比", en: "FY25 Common ROE, Standardized CET1 & Comp Ratio" },
+    proofTitle: { zh: "FY25 普通股 ROE、CET1 与薪酬收入比 (0–40%)", en: "FY25 ROE, Std. CET1 & Comp Ratio (0–40%)" },
     proofBars: [
-      { label: { zh: "普通股 ROE", en: "Common ROE" }, val: "15.0%", pct: 84, tone: "accent" },
-      { label: { zh: "标准化 CET1", en: "Std. CET1" }, val: "14.3%", pct: 80, tone: "teal" },
-      { label: { zh: "薪酬收入比", en: "Comp Ratio" }, val: "32.4%", pct: 64, tone: "mid" }
+      { label: { zh: "普通股 ROE", en: "Common ROE" }, val: "15.0%", cap: "/ 40%", pct: 37.5, tone: "accent" },
+      { label: { zh: "标准化 CET1", en: "Std. CET1" }, val: "14.3%", cap: "/ 40%", pct: 35.8, tone: "teal" },
+      { label: { zh: "薪酬收入比", en: "Comp Ratio" }, val: "32.4%", cap: "/ 40%", pct: 81.0, tone: "mid" }
     ]
   },
   "TSM.US": {
@@ -248,11 +249,11 @@ const COMPANY_VISUAL_META = {
       en: "74% leading-edge yield moat × heavy CapEx & 78% client concentration"
     },
     brandBadgeSvg: `<svg class="brand-emblem-svg" viewBox="0 0 56 56" aria-hidden="true"><rect x="2" y="2" width="52" height="52" rx="12" fill="#8B1D24" stroke="rgba(255,255,255,0.38)" stroke-width="1.5"/><circle cx="28" cy="24" r="14" fill="none" stroke="#FFFFFF" stroke-width="1.8"/><path d="M18 19 H38 M15 24 H41 M18 29 H38 M23 11 V37 M28 10 V38 M33 11 V37" stroke="rgba(255,255,255,0.55)" stroke-width="1"/><text x="28" y="48" text-anchor="middle" fill="#FDE68A" font-family="Inter,Arial,sans-serif" font-size="8.4" font-weight="900" letter-spacing="1.2">TSMC</text></svg>`,
-    proofTitle: { zh: "FY25 先进制程浓度、资本开支强度与客户集中度", en: "FY25 Advanced Nodes, CapEx Intensity & Client Risk" },
+    proofTitle: { zh: "FY25 先进制程、资本开支与客户集中度 (0–100%)", en: "FY25 Advanced Nodes, CapEx & Client Risk (0–100%)" },
     proofBars: [
-      { label: { zh: "先进制程 ≤7nm", en: "≤7nm Wafer %" }, val: "74.0%", pct: 90, tone: "teal" },
-      { label: { zh: "资本开支/收入", en: "CapEx / Rev" }, val: "33.4%", pct: 66, tone: "mid" },
-      { label: { zh: "前十大客户", en: "Top-10 Clients" }, val: "78.0%", pct: 92, tone: "alert" }
+      { label: { zh: "先进制程 ≤7nm", en: "≤7nm Wafer %" }, val: "74.0%", cap: "/ 100%", pct: 74.0, tone: "teal" },
+      { label: { zh: "资本开支/收入", en: "CapEx / Rev" }, val: "33.4%", cap: "/ 100%", pct: 33.4, tone: "mid" },
+      { label: { zh: "前十大客户", en: "Top-10 Clients" }, val: "78.0%", cap: "/ 100%", pct: 78.0, tone: "alert" }
     ]
   },
   "CB.US": {
@@ -267,11 +268,11 @@ const COMPANY_VISUAL_META = {
       en: "85.7% underwriting float × tangible-equity P/TBV Residual Income"
     },
     brandBadgeSvg: `<svg class="brand-emblem-svg" viewBox="0 0 56 56" aria-hidden="true"><rect x="2" y="2" width="52" height="52" rx="12" fill="#1C2541" stroke="#38BDF8" stroke-width="1.5"/><path d="M28 10 L42 16 V28 C42 36 35.5 42 28 45 C20.5 42 14 36 14 28 V16 Z" fill="none" stroke="#FFFFFF" stroke-width="2"/><text x="28" y="31" text-anchor="middle" fill="#38BDF8" font-family="Georgia,serif" font-size="11.5" font-weight="700" letter-spacing="0.6">CB</text></svg>`,
-    proofTitle: { zh: "FY25 当期承保纪律、核心有形回报与商誉敞口", en: "FY25 CAY Discipline, Core ROTE & Goodwill Overhang" },
+    proofTitle: { zh: "FY25 承保纪律、核心回报与商誉敞口 (0–100%)", en: "FY25 CAY Discipline, Core ROTE & Goodwill (0–100%)" },
     proofBars: [
-      { label: { zh: "CAY ex-Cat", en: "CAY ex-Cat CR" }, val: "81.9%", pct: 86, tone: "teal" },
-      { label: { zh: "核心经营 ROTE", en: "Core ROTE" }, val: "20.5%", pct: 88, tone: "accent" },
-      { label: { zh: "商誉无形/权益", en: "Goodwill / Eq" }, val: "35.9%", pct: 76, tone: "alert" }
+      { label: { zh: "CAY ex-Cat", en: "CAY ex-Cat CR" }, val: "81.9%", cap: "/ 100%", pct: 81.9, tone: "teal" },
+      { label: { zh: "核心经营 ROTE", en: "Core ROTE" }, val: "20.5%", cap: "/ 100%", pct: 20.5, tone: "accent" },
+      { label: { zh: "商誉无形/权益", en: "Goodwill / Eq" }, val: "35.9%", cap: "/ 100%", pct: 35.9, tone: "alert" }
     ]
   }
 };
@@ -330,8 +331,50 @@ const galleryState = {
   vaultView: "profit",
   vaultSector: "all",
   vaultSqlOpen: false,
-  vaultRows: []
+  vaultRows: [],
+  forensicsByTicker: {}
 };
+
+function statusCodeFromForensic(status) {
+  if (status === "green") return "g";
+  if (status === "yellow") return "y";
+  if (status === "red") return "r";
+  return "y";
+}
+
+function statusWord(code) {
+  if (code === "g") return tr("绿灯健康", "Green · Healthy");
+  if (code === "r") return tr("红灯预警", "Red · Alert");
+  return tr("黄灯留意", "Yellow · Watch");
+}
+
+function fmtForensicVal(check) {
+  if (!finite(check?.latestValue)) return "";
+  const unit = check.unit || "";
+  if (unit === "%" || unit === "pp") return `${fmtNum(check.latestValue, 1)}${unit}`;
+  if (unit === "x") return `${fmtNum(check.latestValue, 2)}x`;
+  if (unit === "bps") return `${fmtNum(check.latestValue, 1)} bps`;
+  if (unit === "days") return `${fmtNum(check.latestValue, 1)}d`;
+  return `${fmtNum(check.latestValue, 2)}${unit ? ` ${unit}` : ""}`;
+}
+
+function renderForensicDotsHtml(ticker, fallbackDots) {
+  const evaluated = galleryState.forensicsByTicker[ticker];
+  if (Array.isArray(evaluated) && evaluated.length) {
+    return evaluated.map((check, idx) => {
+      const code = statusCodeFromForensic(check.status);
+      const name = localize(check.name) || `${tr("财报排雷", "Check")} #${idx + 1}`;
+      const valStr = fmtForensicVal(check);
+      const tip = `${idx + 1}. ${name}: ${statusWord(code)}${valStr ? ` (${valStr})` : ""}`;
+      return `<i class="dot-${esc(code)}" title="${esc(tip)}" aria-label="${esc(tip)}"></i>`;
+    }).join("");
+  }
+  const dots = fallbackDots || ["g", "g", "g", "g", "g", "y"];
+  return dots.map((d, idx) => {
+    const tip = `${tr("财报排雷", "Forensic Check")} #${idx + 1}: ${statusWord(d)}`;
+    return `<i class="dot-${esc(d)}" title="${esc(tip)}" aria-label="${esc(tip)}"></i>`;
+  }).join("");
+}
 
 function fmtNum(value, digits = 2) {
   if (!finite(value)) return "—";
@@ -362,9 +405,7 @@ function buildDcfInput(data) {
    ========================================================================== */
 function buildCardHtml(company) {
   const vmeta = COMPANY_VISUAL_META[company.ticker] || COMPANY_VISUAL_META["9992.HK"];
-  const dotsHtml = (vmeta.dots || ["g", "g", "g", "g", "g", "y"])
-    .map((d) => `<i class="dot-${esc(d)}"></i>`)
-    .join("");
+  const dotsHtml = renderForensicDotsHtml(company.ticker, vmeta.dots);
   return `<a class="editorial-card" href="./workbench/?ticker=${encodeURIComponent(company.ticker)}">
     <div class="editorial-card-top">
       <span class="mono-kicker">${esc(company.ticker)} · ${esc(company.market || "EQUITY")}</span>
@@ -383,7 +424,7 @@ function buildCardHtml(company) {
         <b class="editorial-trend-tag">${esc(localize(vmeta.trendNote))}</b>
         <div class="editorial-forensic-meta">
           <span class="model-engine-tag">${esc(vmeta.modelTag || "DCF")}</span>
-          <span class="traffic-pills" aria-hidden="true">${dotsHtml}</span>
+          <span class="traffic-pills" role="group" aria-label="${esc(localize(vmeta.forensicNote))}">${dotsHtml}</span>
         </div>
       </div>
     </div>
@@ -455,7 +496,7 @@ function renderHall01Cards() {
 
     tbodyEl.innerHTML = matching.map((company) => {
       const vmeta = COMPANY_VISUAL_META[company.ticker] || COMPANY_VISUAL_META["9992.HK"];
-      const dotsHtml = (vmeta.dots || []).map((d) => `<i class="dot-${esc(d)}"></i>`).join("");
+      const dotsHtml = renderForensicDotsHtml(company.ticker, vmeta.dots);
       return `<tr>
         <td>
           <a class="roster-co-link" href="./workbench/?ticker=${encodeURIComponent(company.ticker)}">
@@ -546,18 +587,18 @@ function renderActiveSpotlight(animate = false) {
     $("#spotlight-art").innerHTML = vmeta.brandBadgeSvg;
     const proofEl = $("#spotlight-proof");
     if (proofEl) {
-      const dotsHtml = (vmeta.dots || []).map((d) => `<i class="dot-${esc(d)}"></i>`).join("");
+      const dotsHtml = renderForensicDotsHtml(item.company.ticker, vmeta.dots);
       const barsHtml = (vmeta.proofBars || []).map((b) => `
         <div class="sp-proof-row">
           <span class="sp-proof-lbl">${esc(localize(b.label))}</span>
-          <div class="sp-proof-track"><i class="sp-proof-fill sp-proof-fill--${esc(b.tone || "accent")}" style="width:${Math.max(12, Math.min(100, Number(b.pct) || 60))}%"></i></div>
-          <strong class="sp-proof-val">${esc(b.val)}</strong>
+          <div class="sp-proof-track" title="${esc(b.val)}${b.cap ? ` (${esc(b.cap)})` : ""}"><i class="sp-proof-fill sp-proof-fill--${esc(b.tone || "accent")}" style="width:${Math.max(3, Math.min(100, Number(b.pct) || 0)).toFixed(1)}%"></i></div>
+          <span class="sp-proof-val-wrap"><strong class="sp-proof-val">${esc(b.val)}</strong>${b.cap ? `<small class="sp-proof-cap">${esc(b.cap)}</small>` : ""}</span>
         </div>
       `).join("");
       proofEl.innerHTML = `
         <div class="sp-proof-head">
           <span>${esc(localize(vmeta.proofTitle))}</span>
-          <em class="sp-proof-forensic"><span class="traffic-pills" aria-hidden="true">${dotsHtml}</span>${esc(localize(vmeta.forensicNote))}</em>
+          <em class="sp-proof-forensic"><span class="traffic-pills" role="group" aria-label="${esc(localize(vmeta.forensicNote))}">${dotsHtml}</span>${esc(localize(vmeta.forensicNote))}</em>
         </div>
         <div class="sp-proof-bars">${barsHtml}</div>
       `;
@@ -662,6 +703,13 @@ async function loadCompaniesAndSpotlight() {
         const res = await fetch(cleanPath);
         if (!res.ok) throw new Error("fetch failed");
         const data = await res.json();
+        if (Array.isArray(data.forensicChecks) && data.forensicChecks.length) {
+          try {
+            galleryState.forensicsByTicker[company.ticker] = evaluateForensics(data.forensicChecks);
+          } catch (_) {
+            // keep static fallback dots
+          }
+        }
         vaultRows.push(computeCompanyVaultRow(company, data, pulseData?.fxRatesToUsd));
         const baseValue = runDCF(buildDcfInput(data)).perShareHkd;
         const quote = pulseData?.equities?.[company.ticker];
@@ -687,11 +735,12 @@ async function loadCompaniesAndSpotlight() {
     galleryState.vaultRows = vaultRows;
     const initialVisible = getHeroVisibleIndices();
     if (initialVisible.length) galleryState.spotlightIndex = initialVisible[0];
+    renderHall01Cards();
     renderSpotlightTabs();
     renderActiveSpotlight(false);
     renderHall02Vault();
     restartSpotlightAutoCycle();
-    if (window.ScrollTrigger) window.ScrollTrigger.refresh();
+    scheduleHallSync();
   } catch (_) {
     // static HTML fallback stays visible
   }
@@ -1016,30 +1065,63 @@ function activateHall(section) {
 function setupHallQuickMenu() {
   const pillBtn = $("#hall-status-pill");
   const menu = $("#hall-quick-menu");
-  if (!pillBtn || !menu) return;
+  const appsBtn = $("#apps-switcher-btn");
+  const appsMenu = $("#apps-switcher-menu");
 
-  const closeMenu = () => {
+  const closeHallMenu = () => {
+    if (!menu || menu.hidden) return;
     menu.hidden = true;
-    pillBtn.setAttribute("aria-expanded", "false");
+    pillBtn?.setAttribute("aria-expanded", "false");
   };
 
-  pillBtn.addEventListener("click", (event) => {
-    event.stopPropagation();
-    const nextOpen = menu.hidden;
-    menu.hidden = !nextOpen;
-    pillBtn.setAttribute("aria-expanded", String(nextOpen));
-  });
+  const closeAppsMenu = (restoreFocus = false) => {
+    if (!appsMenu || appsMenu.hidden) return;
+    appsMenu.hidden = true;
+    appsBtn?.setAttribute("aria-expanded", "false");
+    if (restoreFocus) appsBtn?.focus();
+  };
 
-  menu.addEventListener("click", (event) => {
-    if (event.target.closest("a")) closeMenu();
-  });
+  if (pillBtn && menu) {
+    pillBtn.addEventListener("click", (event) => {
+      event.stopPropagation();
+      closeAppsMenu(false);
+      const nextOpen = menu.hidden;
+      menu.hidden = !nextOpen;
+      pillBtn.setAttribute("aria-expanded", String(nextOpen));
+    });
+
+    menu.addEventListener("click", (event) => {
+      if (event.target.closest("a")) closeHallMenu();
+    });
+  }
+
+  if (appsBtn && appsMenu) {
+    appsBtn.addEventListener("click", (event) => {
+      event.stopPropagation();
+      closeHallMenu();
+      const nextOpen = appsMenu.hidden;
+      appsMenu.hidden = !nextOpen;
+      appsBtn.setAttribute("aria-expanded", String(nextOpen));
+    });
+
+    appsMenu.addEventListener("click", (event) => {
+      if (event.target.closest("a")) closeAppsMenu(false);
+    });
+  }
 
   document.addEventListener("click", (event) => {
-    if (!menu.hidden && !event.target.closest(".hall-pill-wrap")) closeMenu();
+    if (menu && !menu.hidden && !event.target.closest(".hall-pill-wrap")) closeHallMenu();
+    if (appsMenu && !appsMenu.hidden && !event.target.closest(".apps-switcher-wrap")) closeAppsMenu(false);
   });
 
   document.addEventListener("keydown", (event) => {
-    if (event.key === "Escape" && !menu.hidden) closeMenu();
+    if (event.key === "Escape") {
+      if (appsMenu && !appsMenu.hidden) closeAppsMenu(true);
+      if (menu && !menu.hidden) {
+        closeHallMenu();
+        pillBtn?.focus();
+      }
+    }
   });
 }
 
@@ -1052,24 +1134,29 @@ function syncActiveHallFromViewport() {
   hallScrollTicking = false;
   const sections = $$(".hall-section");
   if (!sections.length) return;
-  if (window.scrollY <= 36) {
-    if (galleryState.activeHall !== sections[0].dataset.hall) activateHall(sections[0]);
-    return;
+
+  // Single unified scroll source of truth: progress bar + left spine nodes + topbar pill
+  const progressBar = $("#spine-progress-bar");
+  const maxScroll = Math.max(1, document.documentElement.scrollHeight - window.innerHeight);
+  if (progressBar) {
+    const ratio = Math.max(0.06, Math.min(1, window.scrollY / maxScroll));
+    progressBar.style.transform = `scaleY(${ratio.toFixed(4)})`;
   }
-  const atBottom = window.innerHeight + window.scrollY >= document.documentElement.scrollHeight - 28;
-  if (atBottom) {
-    const lastSec = sections[sections.length - 1];
-    if (galleryState.activeHall !== lastSec.dataset.hall) activateHall(lastSec);
-    return;
-  }
-  const probeY = window.innerHeight * 0.46;
+
   let chosen = sections[0];
-  for (const section of sections) {
-    const rect = section.getBoundingClientRect();
-    if (rect.top <= probeY) {
-      chosen = section;
-    } else {
-      break;
+  if (window.scrollY <= 36) {
+    chosen = sections[0];
+  } else if (window.innerHeight + window.scrollY >= document.documentElement.scrollHeight - 28) {
+    chosen = sections[sections.length - 1];
+  } else {
+    const probeY = Math.max(96, window.innerHeight * 0.38);
+    for (const section of sections) {
+      const rect = section.getBoundingClientRect();
+      if (rect.top <= probeY) {
+        chosen = section;
+      } else {
+        break;
+      }
     }
   }
   if (chosen && galleryState.activeHall !== chosen.dataset.hall) {
@@ -1090,51 +1177,49 @@ function setupScrollChoreography() {
 
   window.addEventListener("scroll", scheduleHallSync, { passive: true });
   window.addEventListener("resize", scheduleHallSync, { passive: true });
+  window.addEventListener("hashchange", () => setTimeout(scheduleHallSync, 60));
+  $$("[data-spine-node], [data-hall-jump]").forEach((link) => {
+    link.addEventListener("click", () => {
+      const code = link.dataset.spineNode || link.dataset.hallJump;
+      const target = sections.find((s) => s.dataset.hall === code);
+      if (target) activateHall(target);
+      setTimeout(scheduleHallSync, 120);
+      setTimeout(scheduleHallSync, 420);
+    });
+  });
   syncActiveHallFromViewport();
 
-  const hasGSAP = typeof window.gsap !== "undefined" && typeof window.ScrollTrigger !== "undefined";
-  if (hasGSAP) {
-    const { gsap, ScrollTrigger } = window;
-    gsap.registerPlugin(ScrollTrigger);
+  // Fast, height-agnostic IntersectionObserver reveal (zero stale GSAP scroll triggers, immediate Section B reveal)
+  const reduced = window.matchMedia("(prefers-reduced-motion: reduce)").matches;
+  const targets = [];
+  sections.forEach((section) => {
+    if (section.id === "top" || section.classList.contains("hall-lobby")) return;
+    section.querySelectorAll("[data-gsap-reveal]").forEach((el) => targets.push(el));
+  });
 
-    // Continuous left spine scaleY progress bar
-    const progressBar = $("#spine-progress-bar");
-    if (progressBar) {
-      gsap.to(progressBar, {
-        scaleY: 1,
-        ease: "none",
-        scrollTrigger: {
-          trigger: document.documentElement,
-          start: "top top",
-          end: "max",
-          scrub: 0.2
-        }
-      });
-    }
-
-    // Accessible motion-guarded reveal via gsap.matchMedia() — NEVER hide Hero (#top) at opacity: 0!
-    const mm = gsap.matchMedia();
-    mm.add("(prefers-reduced-motion: no-preference)", () => {
-      sections.forEach((section) => {
-        if (section.id === "top" || section.classList.contains("hall-lobby")) return;
-        const targets = section.querySelectorAll("[data-gsap-reveal]");
-        if (!targets.length) return;
-        gsap.from(targets, {
-          y: 16,
-          opacity: 0,
-          duration: 0.55,
-          stagger: 0.06,
-          ease: "power2.out",
-          clearProps: "transform,opacity",
-          scrollTrigger: {
-            trigger: section,
-            start: "top 88%",
-            once: true
-          }
-        });
-      });
-    });
+  if (reduced || typeof IntersectionObserver === "undefined") {
+    targets.forEach((el) => el.classList.add("is-revealed"));
+    return;
   }
+
+  const io = new IntersectionObserver((entries) => {
+    entries.forEach((entry) => {
+      if (entry.isIntersecting) {
+        entry.target.classList.add("is-revealed");
+        io.unobserve(entry.target);
+      }
+    });
+  }, { threshold: 0.01, rootMargin: "0px 0px 80px 0px" });
+
+  targets.forEach((el) => {
+    const rect = el.getBoundingClientRect();
+    if (rect.top <= window.innerHeight + 60) {
+      el.classList.add("is-revealed");
+    } else {
+      el.classList.add("reveal-ready");
+      io.observe(el);
+    }
+  });
 }
 
 /* ==========================================================================

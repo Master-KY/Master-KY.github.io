@@ -121,7 +121,8 @@ const EXTRA_UI = {
     mobJumpRank: "🏆 首富榜",
     mobPlotSelectedHint: "📍 已选中【{name}】· 下滑至管理面板即可开铺！",
     docTitleGame: "城市之王 · King of the City | HKYHUGH",
-    statLegend: "属性说明：⚡ 运营力（提营收）· 🛡️ 稳场力（抗危机）· 🍀 奇遇值（促爆单）",
+    harbourWatermark: "VICTORIA HARBOUR · 维多利亚港",
+    statLegend: "⚡ 运营力（提营收）· 🛡️ 稳场力（抗危机）· 🍀 奇遇（促爆单）",
     dangerZoneTitle: "⚠️ 危险操作区（不可撤销）"
   },
   tc: {
@@ -234,7 +235,8 @@ const EXTRA_UI = {
     mobJumpRank: "🏆 首富榜",
     mobPlotSelectedHint: "📍 已揀中【{name}】· 碌落下面管理面板即刻開檔！",
     docTitleGame: "城市之王 · King of the City | HKYHUGH",
-    statLegend: "屬性說明：⚡ 營運力（提營收）· 🛡️ 鎮場力（抗危機）· 🍀 奇遇值（促爆單）",
+    harbourWatermark: "VICTORIA HARBOUR · 維多利亞港",
+    statLegend: "⚡ 營運力（提營收）· 🛡️ 鎮場力（抗危機）· 🍀 奇遇（促爆單）",
     dangerZoneTitle: "⚠️ 危險操作區（不可復原）"
   },
   en: {
@@ -347,7 +349,8 @@ const EXTRA_UI = {
     mobJumpRank: "🏆 Rivals",
     mobPlotSelectedHint: "📍 Selected [{name}] · Scroll down to the control dock to build!",
     docTitleGame: "King of the City · 18-District HK Tycoon | HKYHUGH",
-    statLegend: "Stats: ⚡ Hustle (Revenue) · 🛡️ Chill (Crisis Defense) · 🍀 Chaos Luck (Viral Rush)",
+    harbourWatermark: "VICTORIA HARBOUR",
+    statLegend: "Stats: ⚡ Hustle (Revenue) · 🛡️ Chill (Defense) · 🍀 Luck (Viral Rush)",
     dangerZoneTitle: "⚠️ Danger Zone (Irreversible)"
   }
 };

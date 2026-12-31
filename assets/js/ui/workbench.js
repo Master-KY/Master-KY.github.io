@@ -704,7 +704,7 @@ function renderMainChart() {
 
   const unitText = localize(state.data.meta.unitLabel) || reportingUnitShort();
   const config = {
-    revenue: { values: revenueSeries, title: revenueOptionLabel, formatter: (v) => number(v, Math.abs(v) >= 1000 ? 0 : 1), unit: unitText },
+    revenue: { values: revenueSeries, title: revenueOptionLabel, formatter: (v) => number(v, (Math.abs(v) < 1e-9 || Math.abs(v) >= 1000) ? 0 : 1), unit: unitText },
     profit: { values: profitSeries, title: profitOptionLabel, formatter: (v) => number(v, 0), unit: unitText },
     margin: { values: marginSeries, title: marginOptionLabel, formatter: (v) => percent(v, marginDigits), unit: "%" }
   }[state.chartMetric];

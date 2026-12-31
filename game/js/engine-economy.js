@@ -128,6 +128,7 @@ export function rollGachaCandidates(state = STATE, free = false) {
 
   const pool = [];
   const usedTraitIds = new Set();
+  const usedTraitDescs = new Set();
   const usedSurnames = new Set();
   const usedNicknames = new Set();
 
@@ -146,9 +147,14 @@ export function rollGachaCandidates(state = STATE, free = false) {
     }
 
     const traitsList = DB.gachaTraitsByRarity[rarity] || DB.gachaTraitsByRarity.R;
-    const distinctTraits = traitsList.filter((tr) => !usedTraitIds.has(tr.id));
+    const isFreshTrait = (tr) => tr && !usedTraitIds.has(tr.id) && !usedTraitDescs.has(tr.desc?.sc || "");
+    let distinctTraits = traitsList.filter(isFreshTrait);
+    if (!distinctTraits.length) {
+      distinctTraits = (DB.traits || []).filter((tr) => tr.rarity !== "MYTHIC" && isFreshTrait(tr));
+    }
     const trait = pickRandom(distinctTraits.length ? distinctTraits : traitsList) || DB.traits[0];
     if (trait?.id) usedTraitIds.add(trait.id);
+    if (trait?.desc?.sc) usedTraitDescs.add(trait.desc.sc);
 
     const baseRange =
       rarity === "SSR" ? [70, 90] : rarity === "SR" ? [48, 74] : [26, 54];

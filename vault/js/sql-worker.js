@@ -227,12 +227,20 @@ function hydrateSqliteDb(SQL, schemaSql, viewsSql, csvRecords) {
     stmt.free();
   };
 
+  const cleanNameZh = (val) => {
+    if (typeof val !== "string") return val;
+    return val.split(/[｜|]/)[0].trim();
+  };
+
   const dimRows = [];
   const snapRows = [];
   const auditRows = [];
   for (const rec of csvRecords) {
     const ticker = rec.ticker;
     if (!ticker) continue;
+    if (typeof rec.name_zh === "string" && /[｜|]/.test(rec.name_zh)) {
+      rec.name_zh = cleanNameZh(rec.name_zh);
+    }
     if (!seenDim.has(ticker)) {
       seenDim.add(ticker);
       dimRows.push(rec);

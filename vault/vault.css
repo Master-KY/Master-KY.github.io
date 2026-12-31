@@ -203,6 +203,8 @@
   gap: 6px;
   grid-template-columns: repeat(3, minmax(0, 1fr));
   margin-bottom: 10px;
+  max-width: 100%;
+  min-width: 0;
 }
 .vault-tabs a {
   background: var(--vault-paper-deep);
@@ -697,8 +699,8 @@
 
 @media (max-width: 899px) {
   .vault-workbench { padding-inline: 18px; }
-  .vault-tabs a { padding-inline: 12px; }
-  .vault-tabs a b { font-size: 15px; }
+  .vault-tabs a { min-width: 0; overflow: hidden; padding: 9px 10px; }
+  .vault-tabs a b { font-size: 13.5px; line-height: 1.3; overflow-wrap: anywhere; text-wrap: balance; white-space: normal; }
   .vault-tabs a small { display: none; }
   .vault-search-row { align-items: stretch; }
   .vault-search { flex-basis: 100%; }
@@ -708,9 +710,8 @@
   .vault-mobile-scroll-hint { display: block; }
   .vault-table-scroll {
     max-height: 68vh;
-    background-image: linear-gradient(to left, rgba(245, 241, 232, 0.92), transparent 24px);
-    background-position: right center;
-    background-repeat: no-repeat;
+    mask-image: linear-gradient(to right, #000 0, #000 calc(100% - 20px), rgba(0, 0, 0, 0.14) 100%);
+    -webkit-mask-image: linear-gradient(to right, #000 0, #000 calc(100% - 20px), rgba(0, 0, 0, 0.14) 100%);
   }
   .vault-table th:first-child, .vault-table td:first-child { background: var(--vault-paper-light); box-shadow: 2px 0 6px rgba(26, 25, 22, 0.08); left: 0; position: sticky; z-index: 2; }
   .vault-table th:first-child { background: var(--vault-paper-deep); z-index: 5; }
@@ -729,10 +730,10 @@
   .vault-edition-stats { grid-template-columns: repeat(2, minmax(0, 1fr)); }
   .vault-edition-stats div:nth-child(3) { border-left: 0; padding-left: 0; }
   .vault-workbench { padding: 12px 12px 48px; }
-  .vault-tabs { gap: 4px; }
-  .vault-tabs a { display: flex; flex-direction: column; gap: 3px; padding: 10px 8px; }
-  .vault-tabs a b { font-size: 12.5px; line-height: 1.35; }
-  .vault-tabs a > span { font-size: 9.5px; }
+  .vault-tabs { gap: 4px; max-width: 100%; min-width: 0; }
+  .vault-tabs a { align-items: flex-start; display: flex; flex-direction: column; gap: 2px; min-width: 0; overflow: hidden; padding: 8px 6px; }
+  .vault-tabs a b { font-size: 11.5px; line-height: 1.28; overflow-wrap: anywhere; text-wrap: balance; white-space: normal; }
+  .vault-tabs a > span { font-size: 9px; }
   .vault-controls { margin-bottom: 14px; padding: 12px; }
   .vault-search kbd { display: none; }
   .vault-compounder-toggle, .vault-currency-switch { flex: 1 1 100%; }

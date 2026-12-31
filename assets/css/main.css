@@ -876,13 +876,18 @@ input[type="range"] { accent-color: var(--accent); height: 22px; width: 100%; }
   .mobile-table-hint {
     display: block;
   }
+  .workbench-page .table-toolbar {
+    position: relative;
+    -webkit-overflow-scrolling: touch;
+    padding-right: 18px;
+    mask-image: linear-gradient(to right, #000 0, #000 calc(100% - 22px), rgba(0, 0, 0, 0.14) 100%);
+    -webkit-mask-image: linear-gradient(to right, #000 0, #000 calc(100% - 22px), rgba(0, 0, 0, 0.14) 100%);
+  }
   .workbench-page .table-scroll {
     position: relative;
     -webkit-overflow-scrolling: touch;
-    background-image: linear-gradient(to left, rgba(245, 241, 232, 0.92), transparent 22px);
-    background-position: right center;
-    background-repeat: no-repeat;
-    background-attachment: scroll;
+    mask-image: linear-gradient(to right, #000 0, #000 calc(100% - 20px), rgba(0, 0, 0, 0.14) 100%);
+    -webkit-mask-image: linear-gradient(to right, #000 0, #000 calc(100% - 20px), rgba(0, 0, 0, 0.14) 100%);
   }
   .workbench-page .financial-table th:first-child,
   .workbench-page .financial-table td:first-child,
@@ -922,7 +927,9 @@ input[type="range"] { accent-color: var(--accent); height: 22px; width: 100%; }
   flex: 1 1 auto;
   min-width: 0;
   width: 100%;
+  height: 36px;
   min-height: 36px;
+  line-height: 34px;
   padding: 0 26px 0 10px;
   background: var(--surface-raised);
   border: 1.5px solid var(--p-ink);
@@ -930,6 +937,7 @@ input[type="range"] { accent-color: var(--accent); height: 22px; width: 100%; }
   color: var(--text);
   font-size: 13.5px;
   font-weight: 650;
+  white-space: nowrap;
   overflow: hidden;
   text-overflow: ellipsis;
 }
@@ -981,7 +989,9 @@ input[type="range"] { accent-color: var(--accent); height: 22px; width: 100%; }
 
 .drawer-company-select {
   width: 100%;
+  height: 40px;
   min-height: 40px;
+  line-height: 38px;
   padding: 0 10px;
   background: var(--surface-raised);
   color: var(--p-ink);
@@ -989,6 +999,9 @@ input[type="range"] { accent-color: var(--accent); height: 22px; width: 100%; }
   border-radius: 2px;
   font-size: 13.5px;
   font-weight: 600;
+  white-space: nowrap;
+  overflow: hidden;
+  text-overflow: ellipsis;
 }
 
 @media (max-width: 420px) {

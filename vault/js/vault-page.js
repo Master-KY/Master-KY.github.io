@@ -151,25 +151,35 @@ function number(value, maximumFractionDigits = 1) {
   return new Intl.NumberFormat(locale, { maximumFractionDigits }).format(parsed);
 }
 
+function fixedNumber(value, digits = 1) {
+  const parsed = typeof value === "number" ? value : Number(value);
+  if (value === null || value === undefined || value === "" || !Number.isFinite(parsed)) return "—";
+  const locale = currentLanguage() === "en" ? "en-HK" : "zh-HK";
+  return new Intl.NumberFormat(locale, {
+    minimumFractionDigits: digits,
+    maximumFractionDigits: digits,
+  }).format(parsed);
+}
+
 function percent(value, digits = 1, signed = false) {
   const parsed = Number(value);
   if (value === null || value === undefined || value === "" || !Number.isFinite(parsed)) return "—";
   const sign = signed && parsed > 0 ? "+" : "";
-  return `${sign}${number(parsed, digits)}%`;
+  return `${sign}${fixedNumber(parsed, digits)}%`;
 }
 
 function signedNumber(value, digits = 1) {
   const parsed = Number(value);
   if (value === null || value === undefined || value === "" || !Number.isFinite(parsed)) return "—";
   const sign = parsed > 0 ? "+" : "";
-  return `${sign}${number(parsed, digits)}`;
+  return `${sign}${fixedNumber(parsed, digits)}`;
 }
 
 function multiple(value, digits = 2, signed = false) {
   const parsed = Number(value);
   if (value === null || value === undefined || value === "" || !Number.isFinite(parsed)) return "—";
   const sign = signed && parsed > 0 ? "+" : "";
-  return `${sign}${number(parsed, digits)}x`;
+  return `${sign}${fixedNumber(parsed, digits)}x`;
 }
 
 function cleanZhCompanyLabel(rawName) {
@@ -304,12 +314,12 @@ function cashQuality(row) {
   }
   if (isReit(row) || tier === "REIT_REGIME") {
     const ratio = Number(row.ocf_to_ni_ratio);
-    const val = row.ocf_to_ni_ratio !== null && Number.isFinite(ratio) ? `${number(ratio, 2)}x` : "—";
+    const val = row.ocf_to_ni_ratio !== null && Number.isFinite(ratio) ? `${fixedNumber(ratio, 2)}x` : "—";
     return `<span class="metric-main text-muted">${escapeHtml(val)}</span><span class="quality-tag quality-tag--track">${escapeHtml(t("reitBasis"))}</span>`;
   }
   if (isUtility(row) || tier === "UTILITY_REGIME") {
     const ratio = Number(row.ocf_to_ni_ratio);
-    const val = row.ocf_to_ni_ratio !== null && Number.isFinite(ratio) ? `${number(ratio, 2)}x` : "—";
+    const val = row.ocf_to_ni_ratio !== null && Number.isFinite(ratio) ? `${fixedNumber(ratio, 2)}x` : "—";
     return `<span class="metric-main text-muted">${escapeHtml(val)}</span><span class="quality-tag quality-tag--track">${escapeHtml(t("utilityBasis"))}</span>`;
   }
   if (tier === "LOSS_MAKING" || Number(row.net_income_usd_mn) <= 0) {
@@ -322,7 +332,7 @@ function cashQuality(row) {
   const good = ratio >= 1.1;
   const solid = ratio >= 0.85 && ratio < 1.1;
   const label = good ? t("cashCow") : solid ? t("cashSolid") : t("cashWatch");
-  return `<span class="metric-main">${number(ratio, 2)}x</span><span class="quality-tag ${good || solid ? "quality-tag--good" : "quality-tag--watch"}">${escapeHtml(label)}</span>`;
+  return `<span class="metric-main">${fixedNumber(ratio, 2)}x</span><span class="quality-tag ${good || solid ? "quality-tag--good" : "quality-tag--watch"}">${escapeHtml(label)}</span>`;
 }
 
 function coreReturnLabel(row) {
@@ -662,8 +672,103 @@ function renderDrawerDetail(row, detail) {
     </tr>`;
   }).join("");
 
-  const auditNote = meta.auditNote
-    ? `<h3 class="drawer-section-title">${escapeHtml(t("drawerAuditNoteTitle"))}</h3><p class="drawer-audit-note">${escapeHtml(meta.auditNote)}</p>`
+  const localizeDataSource = (raw) => {
+    const key = String(raw || "").trim().toUpperCase();
+    const en = currentLanguage() === "en";
+    const map = {
+      AUDITED_WORKBENCH: en ? "Audited Workbench (Primary Filing)" : "深度精审工作台（一手年报）",
+      SEC_EDGAR_XBRL: en ? "SEC EDGAR Official XBRL (10-K / 20-F)" : "SEC EDGAR 官方 XBRL 年报",
+      SEC_EDGAR_HYBRID: en ? "SEC EDGAR + Field Supplementation" : "SEC EDGAR 年报（含字段补全）",
+      YFINANCE: en ? "Public Filing Feed (Standardized)" : "公开财报数据源（标准清洗）",
+      YFINANCE_FALLBACK: en ? "Public Filing Feed (Single-Source)" : "公开财报数据源（单源兜底）",
+    };
+    const out = map[key] || raw || "—";
+    return currentLanguage() === "tc" ? toTraditionalHK(out) : out;
+  };
+
+  const localizeQualityGrade = (raw) => {
+    const key = String(raw || "").trim().toUpperCase();
+    const en = currentLanguage() === "en";
+    const map = {
+      GOLD_AUDITED: en ? "Gold Audited (Tier 1)" : "黄金精审（一级核验）",
+      PASS_CLEAN: en ? "Clean Pass (Verified)" : "洁净通过（自动质检）",
+      PASS_PARTIAL: en ? "Partial Pass (With Notes)" : "部分通过（附口径备注）",
+    };
+    const out = map[key] || raw || "—";
+    return currentLanguage() === "tc" ? toTraditionalHK(out) : out;
+  };
+
+  const localizeAuditNote = (rawNote) => {
+    if (!rawNote) return "";
+    const en = currentLanguage() === "en";
+    const parts = String(rawNote).split(/\s*[;；]\s*/).map((s) => s.trim()).filter(Boolean);
+    const cleaned = [];
+    for (const part of parts) {
+      if (/^ModuleNotFoundError:/i.test(part)) continue;
+      if (en) {
+        let out = part
+          .replace(/^DataQualityError:\s*/i, "")
+          .replace(/^Quantime\s+/i, "Snapshot ");
+        if (!cleaned.includes(out)) cleaned.push(out);
+        continue;
+      }
+      const zhRules = [
+        [/^DataQualityError:\s*[A-Z0-9._-]+:\s*fewer than three unique annual records$/i, () => "SEC 完整年度周期不足 3 期，已切换连续单源财报口径"],
+        [/^DataQualityError:\s*No complete annual SEC periods after form, duration, unit and instant-date filters$/i, () => "SEC 年度周期未通过完整性筛查，已切换单一公开财报口径"],
+        [/^FY(\d{4}) and earlier shares split-adjusted by ([\d.]+)x$/i, (_, y, m) => `FY${y} 及更早年度股本已按 ${m} 倍拆股口径回溯调整`],
+        [/^FY(\d{4}): REIT (\d+)-year net-loss NAV erosion adjustment \((-?[\d.]+) pts\)$/i, (_, y, n, pts) => `FY${y}：REIT 连续 ${n} 年净亏损触发净资产侵蚀扣分（${pts} 分）`],
+        [/^FY(\d{4}): REIT persistent net-loss NAV erosion adjustment \((-?[\d.]+) pts\)$/i, (_, y, pts) => `FY${y}：REIT 持续净亏损触发净资产侵蚀扣分（${pts} 分）`],
+        [/^FY(\d{4}): ROIC uses documented tax-rate assumption ([\d.]+)%$/i, (_, y, r) => `FY${y}：ROIC 采用披露税率假设（${r}%）`],
+        [/^FY(\d{4}): capex\/FCF unavailable$/i, (_, y) => `FY${y}：资本开支 / 自由现金流未单独披露`],
+        [/^FY(\d{4}): comparable diluted shares unavailable$/i, (_, y) => `FY${y}：可比摊薄股本暂缺`],
+        [/^FY(\d{4}): gross profit inconsistent with operating income suppressed$/i, (_, y) => `FY${y}：毛利与营业利润口径冲突，已留空处理`],
+        [/^FY(\d{4}): historical tax unavailable$/i, (_, y) => `FY${y}：历史所得税数据暂缺`],
+        [/^FY(\d{4}): implausible gross margin \((-?[\d.]+)%\) suppressed$/i, (_, y, g) => `FY${y}：异常毛利率（${g}%）已留空防失真`],
+        [/^FY(\d{4}): negative-equity ROE not applicable$/i, (_, y) => `FY${y}：股东权益为负，ROE 不适用`],
+        [/^FY(\d{4}): thin-equity ROE \((-?[\d.]+)%\) suppressed$/i, (_, y, r) => `FY${y}：极薄权益导致失真 ROE（${r}%）已留空处理`],
+        [/^Annual periods restricted to 10-K\/20-F filings$/i, () => "年度周期严格限定为 10-K / 20-F 正式年报"],
+        [/^CapEx uses capexPaidCash$/i, () => "资本开支采用现金流量表实际支付口径"],
+        [/^FCF is uniform OCF-CapEx, not issuer-defined FCF$/i, () => "自由现金流统一按「经营现金流 − 资本开支」口径计算，非管理层自定义口径"],
+        [/^Incomplete Yahoo annual periods excluded:\s*(.+)$/i, (_, yrs) => `已剔除不完整财年记录：${yrs}`],
+        [/^Market cap uses compatibility snapshot shares$/i, () => "市值采用快照兼容股本口径计算"],
+        [/^Period-end dates use the issuer fiscal calendar$/i, () => "报告期末日期遵循公司自有财年日历"],
+        [/^Quantime share count normalized to trading-class equivalent \(marketCap \/ sharePrice\)$/i, () => "股本按交易类别口径标准化（市值 ÷ 股价）"],
+        [/^ROIC uses transparent ([\d.]+)% fallback$/i, (_, r) => `ROIC 计算采用透明 ${r}% 默认有效税率`],
+        [/^Reporting currency updated from universe default ([A-Z]+) to source value ([A-Z]+)$/i, (_, fromC, toC) => `财报记账币种已依原表从默认 ${fromC} 校准为 ${toC}`],
+        [/^SEC annual records require field-level supplementation$/i, () => "SEC 年报记录已由公开市场数据做字段级补全"],
+        [/^SEC gateway revenue double-counted \(~([\d.]+)x verified filings\)$/i, (_, x) => `SEC 通道营收存在约 ${x} 倍重复汇总，已改采核验单源`],
+        [/^SEC gateway transport used when direct companyfacts access was unavailable$/i, () => "直连通道不可用时已通过 SEC 备用通道拉取年报"],
+        [/^SEC\/Yahoo revenue diverged >([\d.]+)% on overlapping years$/i, (_, p) => `跨源重叠年份营收差异超过 ${p}%，已改用单一来源防拼接失真`],
+        [/^SMIC yfinance financialCurrency RMB overridden to USD per its HKEX (FY\d{4}) annual report$/i, (_, fy) => `中芯国际财报记账币种已依港交所 ${fy} 年报由 RMB 校准为 USD`],
+        [/^audited financial values remain unchanged$/i, () => "经深度精审的核心财务原数保持不变"],
+        [/^check period-end versus weighted-average basis$/i, () => "股本请关注期末口径与加权平均口径差异"],
+        [/^latest filed values prevail$/i, () => "同一财年存在修订时以最新披露年报为准"],
+        [/^switching to single-source Yahoo$/i, () => "已切换至单一公开财报源以维持跨年口径一致"],
+        [/^universe reportingCurrency used$/i, () => "记账币种沿用数据库预设币种"],
+        [/^used single-source Yahoo to prevent field-splicing distortion$/i, () => "采用单一公开财报源以防止跨源字段拼接失真"],
+        [/^yfinance financialCurrency absent$/i, () => "上游未标注记账币种"],
+      ];
+      let translated = part;
+      for (const [re, fn] of zhRules) {
+        const match = part.match(re);
+        if (match) {
+          translated = fn(...match);
+          break;
+        }
+      }
+      if (currentLanguage() === "tc") translated = toTraditionalHK(translated);
+      if (!cleaned.includes(translated)) cleaned.push(translated);
+    }
+    if (!cleaned.length) {
+      const fallback = en ? "Standardized via public filing data pipeline." : "已通过标准公开财报数据管线完成清洗与口径校验。";
+      return currentLanguage() === "tc" ? toTraditionalHK(fallback) : fallback;
+    }
+    return cleaned.join(en ? "; " : "；");
+  };
+
+  const localizedAuditNote = localizeAuditNote(meta.auditNote);
+  const auditNote = localizedAuditNote
+    ? `<h3 class="drawer-section-title">${escapeHtml(t("drawerAuditNoteTitle"))}</h3><p class="drawer-audit-note">${escapeHtml(localizedAuditNote)}</p>`
     : "";
 
   byId("drawer-body").innerHTML = `
@@ -672,8 +777,8 @@ function renderDrawerDetail(row, detail) {
       <p>${escapeHtml(trustText)}</p>
     </div>
     <dl class="drawer-meta-grid">
-      <div><dt>${escapeHtml(t("drawerSourceLabel"))}</dt><dd>${escapeHtml(meta.dataSource || row.data_source || "—")}</dd></div>
-      <div><dt>${escapeHtml(t("drawerGradeLabel"))}</dt><dd>${escapeHtml(meta.qualityGrade || row.quality_grade || "—")}</dd></div>
+      <div><dt>${escapeHtml(t("drawerSourceLabel"))}</dt><dd>${escapeHtml(localizeDataSource(meta.dataSource || row.data_source))}</dd></div>
+      <div><dt>${escapeHtml(t("drawerGradeLabel"))}</dt><dd>${escapeHtml(localizeQualityGrade(meta.qualityGrade || row.quality_grade))}</dd></div>
       <div><dt>${escapeHtml(t("drawerStdLabel"))}</dt><dd>${escapeHtml(meta.accountingStd || row.accounting_std || "—")}</dd></div>
       <div><dt>${escapeHtml(t("drawerCurrencyLabel"))}</dt><dd>${escapeHtml(`${meta.reportingCurrency || row.reporting_currency} / ${meta.tradingCurrency || row.trading_currency}`)}</dd></div>
     </dl>

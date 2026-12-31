@@ -63,10 +63,21 @@ export function lineChart({ labels, values, title = "Financial trend", formatter
   if (!valid.length) return `<p class="empty-state">—</p>`;
 
   const { min, max, ticks } = buildAxisScale(valid);
-  const x = (index) => margin.left + (labels.length === 1 ? innerW / 2 : index * innerW / (labels.length - 1));
+  const padXLeft = labels.length > 1 ? 34 : 0;
+  const padXRight = labels.length > 1 ? 24 : 0;
+  const plotW = Math.max(1, innerW - padXLeft - padXRight);
+  const x = (index) => margin.left + padXLeft + (labels.length === 1 ? innerW / 2 : index * plotW / (labels.length - 1));
   const y = (value) => margin.top + (max - value) * innerH / (max - min);
   const zeroClamped = Math.max(min, Math.min(max, 0));
   const baselineY = y(zeroClamped);
+  const nonZeroHasDecimal = ticks.some((tick) => Math.abs(tick) >= 1e-9 && /\.\d/.test(formatter(tick)));
+  const formatAxisTick = (tick) => {
+    const out = formatter(tick);
+    if (Math.abs(tick) < 1e-9 && !nonZeroHasDecimal) {
+      return out.replace(/\.0+(?=%?$)/, "");
+    }
+    return out;
+  };
 
   const points = values.map((value, index) => Number.isFinite(value) ? { x: x(index), y: y(value), value, index } : null);
   const segments = [];
@@ -91,7 +102,7 @@ export function lineChart({ labels, values, title = "Financial trend", formatter
     ${ticks.map((tick) => {
       const ty = y(tick);
       const isZero = Math.abs(tick) < 1e-9;
-      return `<line class="${isZero ? "chart-grid chart-grid--zero" : "chart-grid"}" x1="${margin.left}" x2="${width - margin.right}" y1="${ty.toFixed(1)}" y2="${ty.toFixed(1)}"></line><text class="chart-axis-text" x="${margin.left - 10}" y="${(ty + 4).toFixed(1)}" text-anchor="end">${escape(formatter(tick))}</text>`;
+      return `<line class="${isZero ? "chart-grid chart-grid--zero" : "chart-grid"}" x1="${margin.left}" x2="${width - margin.right}" y1="${ty.toFixed(1)}" y2="${ty.toFixed(1)}"></line><text class="chart-axis-text" x="${margin.left - 10}" y="${(ty + 4).toFixed(1)}" text-anchor="end">${escape(formatAxisTick(tick))}</text>`;
     }).join("")}
     ${area ? `<path class="chart-area" d="${area}"${safeColor ? ` style="fill:${safeColor}"` : ""}></path>` : ""}
     ${paths.map((path) => `<path class="chart-line" d="${path}"${safeColor ? ` style="stroke:${safeColor}"` : ""}></path>`).join("")}
